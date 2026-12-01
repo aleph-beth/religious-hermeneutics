@@ -74,6 +74,7 @@ Le déploiement sur GitHub Pages se fait automatiquement à chaque fusion dans `
 | 4 | [Voile et recouvrement : le khimār coranique et le niqāb contemporain](https://aleph-beth.github.io/religious-hermeneutics/articles/kpr-kfr-voile/) | [Veil and Recovering: the Qur'anic Khimār and the Contemporary Niqāb](https://aleph-beth.github.io/religious-hermeneutics/articles/kpr-kfr-voile/) |
 | 5 | [Le sémeur et l'oiseau : argumentaire pour une réouverture sémantique](https://aleph-beth.github.io/religious-hermeneutics/articles/kpr-kfr-argumentaire/) | [The Sower and the Bird: an Argument for Semantic Reopening](https://aleph-beth.github.io/religious-hermeneutics/articles/kpr-kfr-argumentaire/) |
 | 6 | [Yom Kippour : la fête du grand pardon](https://aleph-beth.github.io/religious-hermeneutics/articles/kpr-kfr-yom-kippour/) | [Yom Kippur: the Day of Great Atonement](https://aleph-beth.github.io/religious-hermeneutics/articles/kpr-kfr-yom-kippour/) |
+| 7 | [La pierre qui recouvre](https://aleph-beth.github.io/religious-hermeneutics/articles/the-stone-that-covers/) | [The Stone That Covers](https://aleph-beth.github.io/religious-hermeneutics/articles/the-stone-that-covers/) |
 
 ### Dossier — La Charte de Médine : le pacte pluriel
 
