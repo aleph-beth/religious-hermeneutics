@@ -3,7 +3,7 @@ title: "Prophète, laïcité et généalogie des concepts"
 lang: fr
 pair: prophete-laicite-genealogie
 category: philosophy
-description: "La laïcité est une norme universelle que chaque tradition monothéiste atteint par ses propres ressources ; sa justification française reste particulariste, et fabrique l'ennemi qu'elle prétend combattre."
+description: "La laïcité est une norme universelle atteinte par chaque tradition monothéiste ; sa justification française reste particulariste et fabrique l'ennemi qu'elle prétend combattre."
 date: 2026-12-02
 ---
 
@@ -15,17 +15,17 @@ date: 2026-12-02
 
 ---
 
-## Introduction
+## 1. Introduction {#s1}
 
 L'Europe croit avoir inventé la laïcité ; elle en a seulement oublié les généalogies. La neutralité de l'État entre confessions, la séparation du pouvoir et de la parole critique, la lecture rationnelle de la révélation : ces éléments existent, factuellement, dans le judaïsme, le christianisme et l'islam. Ce qui est particulier à la France n'est pas la norme, mais le récit qui la justifie, et le rapport à l'autre que ce récit autorise.
 
 Cet article soutient une thèse en deux temps. D'abord, la laïcité est une norme universelle, au moins à l'échelle du bloc monothéiste : chaque tradition y parvient par ses propres ressources. Ensuite, la justification qu'en donnent les laïcs est particulariste : elle procède d'une seule histoire, lue dans des concepts traduits et appauvris (*nabi*, *khatm*, *Elohim*), et elle produit l'ennemi qu'elle prétend combattre.
 
-La démonstration suit cinq étapes. La première distingue la norme laïque de sa justification (I). La deuxième montre, à partir du couple *Elohim* / *Allah*, que le monothéisme connaît deux régimes de l'unité, par assemblage et par exclusion (II). La troisième définit le prophète comme conjonction de la vision et de l'appel, et la raison comme son appareil, figurée par Gabriel (III). La quatrième lit le sceau de la prophétie comme clôture d'un livre et ouverture d'un second, et en tire une définition de la séparation (IV). La cinquième analyse la perte par traduction, l'ennemi inventé et le parricide européen (V).
+La démonstration suit cinq étapes. La première distingue la norme laïque de sa justification (section 2). La deuxième montre, à partir du couple *Elohim* / *Allah*, que le monothéisme connaît deux régimes de l'unité, par assemblage et par exclusion (section 3). La troisième définit le prophète comme conjonction de la vision et de l'appel, et la raison comme son appareil, figurée par Gabriel (section 4). La quatrième lit le sceau de la prophétie comme clôture d'un livre et ouverture d'un second, et en tire une définition de la séparation (section 5). La cinquième analyse la perte par traduction, l'ennemi inventé et le parricide européen (section 6).
 
 ---
 
-## I. La laïcité : une norme universelle, une justification particulariste
+## 2. La laïcité : une norme universelle, une justification particulariste {#s2}
 
 **Thèse.** La laïcité n'est pas une mauvaise chose ni une invention française. C'est une norme universelle dont les éléments existent dans chaque tradition monothéiste. Ce qui est particulariste, c'est sa justification : les laïcs la tiennent d'une seule histoire (1789-1905) et en déduisent une vérité sur l'autre, sans comprendre sa langue ni sa culture.
 
@@ -66,7 +66,7 @@ Cette posture repose sur une définition implicite de la religion : croyance int
 
 ---
 
-## II. Les dieux : deux régimes de l'unité
+## 3. Les dieux : deux régimes de l'unité {#s3}
 
 **Thèse.** Ce que combat la Bible n'est pas l'existence des dieux, mais leur personnification autonome. Les dieux existent comme puissances, subordonnées. Et le monothéisme connaît deux manières de faire l'unité : par **assemblage** et par **exclusion**. Ce n'est pas l'une vraie et l'autre fausse : ce sont deux rapports différents au divin.
 
@@ -115,7 +115,7 @@ La laïcité et le déterminisme théologique partagent alors un point aveugle :
 
 ---
 
-## III. Qu'est-ce que le prophète ?
+## 4. Qu'est-ce que le prophète ? {#s4}
 
 **Thèse.** Le prophète est la conjonction de deux fonctions : voir avant les autres, et appeler en étant suivi. Son appareil est la raison, que les philosophes arabes figurent par l'ange Gabriel. La religion est raison : *logos* n'est pas ici un concept sémitique, mais le nom grec de ce que la tradition prophétique désigne comme l'ordre intelligible du monde.
 
@@ -141,7 +141,7 @@ La religion-raison est par ailleurs une position **à l'intérieur** de l'islam.
 
 ### 3. Le pont : des dieux aux intellects
 
-Maïmonide relie les parties II et III. Il note que *Elohim* est un terme équivoque, qui désigne Dieu, les anges et les juges (*Guide*, I, 2). Or les anges sont des intellects. La hiérarchie des Intellects séparés apparaît alors comme la version rationalisée du conseil divin : les forces d'*Elohim* deviennent les degrés de la raison, et Gabriel est le dernier, celui qui touche l'homme. Le polythéisme n'est pas aboli ; il est converti en cosmologie de l'intellect. La raison est l'héritière des dieux subordonnés.
+Maïmonide relie les sections 3 et 4. Il note que *Elohim* est un terme équivoque, qui désigne Dieu, les anges et les juges (*Guide*, I, 2). Or les anges sont des intellects. La hiérarchie des Intellects séparés apparaît alors comme la version rationalisée du conseil divin : les forces d'*Elohim* deviennent les degrés de la raison, et Gabriel est le dernier, celui qui touche l'homme. Le polythéisme n'est pas aboli ; il est converti en cosmologie de l'intellect. La raison est l'héritière des dieux subordonnés.
 
 ### 4. Prévoir n'est pas prophétiser
 
@@ -159,7 +159,7 @@ D'où une anomalie contemporaine : plus l'avenir est calculable, plus les voyant
 
 ---
 
-## IV. Le sceau, les deux livres et la séparation
+## 5. Le sceau, les deux livres et la séparation {#s5}
 
 **Thèse.** Muhammad n'est pas le dernier des prophètes au sens fonctionnel : il est le dernier à porter un livre. Le sceau clôt un support, non une fonction. Cette clôture oblige à lire un second livre, le monde. Et la séparation de l'Église et de l'État s'y redéfinit comme la distance entre celui qui voit et celui qui appelle.
 
@@ -170,7 +170,7 @@ Le Coran désigne Muhammad comme « sceau des prophètes » (*khâtam an-nabiyy�
 - **clôture temporelle** : il est le dernier de la série ;
 - **clôture de validité** : le sceau authentifie et interdit la modification.
 
-La seconde lecture permet une synthèse. Si la prophétie est un degré de la raison (partie III), elle n'a pas de dernier porteur. Ce qui est clos, c'est le livre révélé.
+La seconde lecture permet une synthèse. Si la prophétie est un degré de la raison (section 4), elle n'a pas de dernier porteur. Ce qui est clos, c'est le livre révélé.
 
 ### 2. Ce que fait un livre clos
 
@@ -198,7 +198,7 @@ L'histoire montre cependant que la fusion n'a pas tenu. Après la *miḥna*, les
 
 ---
 
-## V. Traduction, ennemi inventé, parricide
+## 6. Traduction, ennemi inventé, parricide {#s6}
 
 **Thèse.** Le rapport défaillant des laïcs à l'autre a une cause matérielle : la transmission des concepts sémitiques vers les langues latines, puis indo-européennes, sans apprentissage des langues sources. Il produit un ennemi inventé, et il repose sur un parricide.
 
@@ -230,7 +230,7 @@ La structure générale est simple. L'héritier qui refuse la dette doit dénigr
 
 ---
 
-## Conclusion
+## 7. Conclusion {#s7}
 
 La laïcité n'est pas en cause ; sa justification l'est. La norme est universelle parce que chaque tradition monothéiste y parvient par ses propres ressources : Médine pour la neutralité, Nathan devant David et les deux pouvoirs pour la séparation, la raison prophétique des philosophes pour la lecture du monde. La posture laïque est particulariste parce qu'elle tient la norme d'une seule histoire, la lit dans des concepts traduits, et fabrique l'ennemi qu'elle croit combattre.
 
@@ -247,7 +247,7 @@ L'article a montré trois choses. Le monothéisme connaît deux régimes de l'un
 
 ---
 
-## Bibliographie
+## 8. Bibliographie {#s8}
 
 **Sources primaires**
 

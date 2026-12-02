@@ -3,7 +3,7 @@ title: "Prophet, Secularism and the Genealogy of Concepts"
 lang: en
 pair: prophete-laicite-genealogie
 category: philosophy
-description: "Secularism is a universal norm that each monotheistic tradition reaches through its own resources; its French justification remains particularist, and manufactures the enemy it claims to fight."
+description: "Secularism is a universal norm reached by each monotheistic tradition; its French justification remains particularist and manufactures the enemy it claims to fight."
 date: 2026-12-02
 ---
 
@@ -15,17 +15,17 @@ date: 2026-12-02
 
 ---
 
-## Introduction
+## 1. Introduction {#s1}
 
 Europe believes it invented secularism; it has only forgotten its genealogies. The neutrality of the state among confessions, the separation of power from critical speech, the rational reading of revelation: these elements exist, factually, in Judaism, Christianity and Islam. What is peculiar to France is not the norm, but the narrative that justifies it, and the relation to the other that this narrative authorizes.
 
 This article advances a two-part thesis. First, secularism is a universal norm, at least on the scale of the monotheistic bloc: each tradition reaches it through its own resources. Second, the justification given for it by secularists is particularist: it proceeds from a single history, read through translated and impoverished concepts (*nabi*, *khatm*, *Elohim*), and it produces the enemy it claims to fight.
 
-The demonstration follows five steps. The first distinguishes the secular norm from its justification (I). The second shows, from the pair *Elohim* / *Allah*, that monotheism knows two regimes of unity, by assembly and by exclusion (II). The third defines the prophet as the conjunction of vision and call, and reason as its apparatus, figured by Gabriel (III). The fourth reads the seal of prophecy as the closing of a book and the opening of a second, and draws from it a definition of separation (IV). The fifth analyses the loss through translation, the invented enemy, and the European parricide (V).
+The demonstration follows five steps. The first distinguishes the secular norm from its justification (section 2). The second shows, from the pair *Elohim* / *Allah*, that monotheism knows two regimes of unity, by assembly and by exclusion (section 3). The third defines the prophet as the conjunction of vision and call, and reason as its apparatus, figured by Gabriel (section 4). The fourth reads the seal of prophecy as the closing of a book and the opening of a second, and draws from it a definition of separation (section 5). The fifth analyses the loss through translation, the invented enemy, and the European parricide (section 6).
 
 ---
 
-## I. Secularism: a universal norm, a particularist justification
+## 2. Secularism: a universal norm, a particularist justification {#s2}
 
 **Thesis.** Secularism is not a bad thing, nor a French invention. It is a universal norm whose elements exist in every monotheistic tradition. What is particularist is its justification: secularists derive it from a single history (1789-1905) and deduce from it a truth about the other, without understanding his language or his culture.
 
@@ -66,7 +66,7 @@ This posture rests on an implicit definition of religion: inner, private, volunt
 
 ---
 
-## II. The gods: two regimes of unity
+## 3. The gods: two regimes of unity {#s3}
 
 **Thesis.** What the Bible fights is not the existence of gods, but their autonomous personification. Gods exist as powers, subordinated. And monotheism knows two ways of making unity: by **assembly** and by **exclusion**. Neither is true and the other false: they are two different relations to the divine.
 
@@ -115,7 +115,7 @@ Secularism and theological determinism then share a blind spot: two opposite neg
 
 ---
 
-## III. What is the prophet?
+## 4. What is the prophet? {#s4}
 
 **Thesis.** The prophet is the conjunction of two functions: seeing before others, and calling while being followed. His apparatus is reason, which the Arab philosophers figure as the angel Gabriel. Religion is reason: *logos* is not here a Semitic concept, but the Greek name for what the prophetic tradition designates as the intelligible order of the world.
 
@@ -141,7 +141,7 @@ Religion-as-reason is moreover a position **within** Islam. The Mu'tazilites hol
 
 ### 3. The bridge: from gods to intellects
 
-Maimonides connects parts II and III. He notes that *Elohim* is an equivocal term, designating God, the angels, and the judges (*Guide*, I, 2). But angels are intellects. The hierarchy of the separate Intellects thus appears as the rationalized version of the divine council: the powers of *Elohim* become the degrees of reason, and Gabriel is the last, the one that touches man. Polytheism is not abolished; it is converted into a cosmology of the intellect. Reason is the heir of the subordinated gods.
+Maimonides connects sections 3 and 4. He notes that *Elohim* is an equivocal term, designating God, the angels, and the judges (*Guide*, I, 2). But angels are intellects. The hierarchy of the separate Intellects thus appears as the rationalized version of the divine council: the powers of *Elohim* become the degrees of reason, and Gabriel is the last, the one that touches man. Polytheism is not abolished; it is converted into a cosmology of the intellect. Reason is the heir of the subordinated gods.
 
 ### 4. Foretelling is not prophesying
 
@@ -159,7 +159,7 @@ Hence a contemporary anomaly: the more calculable the future, the more seers abo
 
 ---
 
-## IV. The seal, the two books and separation
+## 5. The seal, the two books and separation {#s5}
 
 **Thesis.** Muhammad is not the last of the prophets in the functional sense: he is the last to bear a book. The seal closes a medium, not a function. This closure obliges one to read a second book, the world. And the separation of Church and State redefines itself there as the distance between the one who sees and the one who calls.
 
@@ -170,7 +170,7 @@ The Qur'an designates Muhammad as "seal of the prophets" (*khâtam an-nabiyyîn*
 - **temporal closure**: he is the last in the series;
 - **closure of validity**: the seal authenticates and forbids modification.
 
-The second reading allows a synthesis. If prophecy is a degree of reason (part III), it has no last bearer. What is closed is the revealed book.
+The second reading allows a synthesis. If prophecy is a degree of reason (section 4), it has no last bearer. What is closed is the revealed book.
 
 ### 2. What a closed book does
 
@@ -198,7 +198,7 @@ History nevertheless shows that the fusion did not hold. After the *miḥna*, th
 
 ---
 
-## V. Translation, invented enemy, parricide
+## 6. Translation, invented enemy, parricide {#s6}
 
 **Thesis.** The failing relation of secularists to the other has a material cause: the transmission of Semitic concepts into Latin, then Indo-European languages, without learning the source languages. It produces an invented enemy, and it rests on a parricide.
 
@@ -230,7 +230,7 @@ The general structure is simple. The heir who refuses the debt must denigrate th
 
 ---
 
-## Conclusion
+## 7. Conclusion {#s7}
 
 Secularism is not at issue; its justification is. The norm is universal because each monotheistic tradition reaches it through its own resources: Medina for neutrality, Nathan before David and the two powers for separation, the prophetic reason of the philosophers for the reading of the world. The secular posture is particularist because it derives the norm from a single history, reads it through translated concepts, and manufactures the enemy it believes it is fighting.
 
@@ -247,7 +247,7 @@ The article has shown three things. Monotheism knows two regimes of unity, by as
 
 ---
 
-## Bibliography
+## 8. Bibliography {#s8}
 
 **Primary sources**
 
