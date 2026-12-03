@@ -7,8 +7,6 @@ description: "Dans leurs structures observables, les traditions abrahamiques son
 date: 2026-12-01
 ---
 
-*1 décembre 2026 · Arthur*
-
 *Étude de théologie du langage et d'histoire comparée des traditions abrahamiques.*
 
 > **Résumé.** Cet article soutient que les traditions abrahamiques sont, dans leurs structures observables, des systèmes rationnels, et que l'irrationnel qu'on leur impute relève de l'usage humain. La démonstration ne porte pas sur la croyance mais sur ce qui se constate et se documente : la langue, le calendrier, le rite, la transmission et la lecture. Elle s'appuie sur une redéfinition préalable : le mot « religion » n'a pas d'équivalent dans ces traditions, qui se nomment elles-mêmes *dīn* (jugement, dette, compte) et voie (*halakha*, *sharīʿa*, *hodos*). Le croyant y apparaît moins comme celui qui adhère à des propositions que comme celui qui tranche et calcule ses choix : le *dīn* est la voie du mathématicien. Cinq opérateurs sont examinés : la langue-algèbre, le ciel-horloge, le rite réglé, le *logos* transmis et le Midrash. L'article propose un critère réfutable de rationalité, discute les objections (Freud, l'argument fondamentaliste) et interprète l'irrationnel comme un recouvrement, au sens de la racine K-F-R.

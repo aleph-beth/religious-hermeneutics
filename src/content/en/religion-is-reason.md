@@ -7,8 +7,6 @@ description: "In their observable structures, the Abrahamic traditions are ratio
 date: 2026-12-01
 ---
 
-*December 1, 2026 · Arthur*
-
 *A study in the theology of language and the comparative history of the Abrahamic traditions.*
 
 > **Abstract.** This article argues that the Abrahamic traditions are, in their observable structures, rational systems, and that the irrationality attributed to them belongs to human use. The demonstration concerns not belief but what can be observed and documented: language, the calendar, rite, transmission, and reading. It rests on a prior redefinition: the word "religion" has no equivalent in these traditions, which call themselves *dīn* (judgement, debt, account) and a way (*halakha*, *sharīʿa*, *hodos*). The believer appears there less as one who adheres to propositions than as one who decides and calculates his choices: *dīn* is the mathematician's way. Five operators are examined: language as algebra, the sky as clock, the regulated rite, the transmitted *logos*, and midrash. The article proposes a falsifiable criterion of rationality, discusses the objections (Freud, the fundamentalist argument), and reads the irrational as a covering, in the sense of the root K-F-R.

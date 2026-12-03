@@ -7,8 +7,6 @@ description: "Secularism is a universal norm reached by each monotheistic tradit
 date: 2026-12-02
 ---
 
-*December 2, 2026 · Arthur*
-
 > **Abstract.** Europe believes it invented secularism; it has only forgotten its genealogies. This article argues that secularism is a universal norm, at least across the monotheistic bloc — each tradition reaches it through its own resources — and that only its justification is particularist. The demonstration distinguishes the norm from its posture, shows that monotheism knows two regimes of unity (by assembly and by exclusion), defines the prophet as the conjunction of vision and call, reads the seal of prophecy as the closing of one book and the opening of a second, and finally analyses the loss through translation that produces the invented enemy and the European parricide.
 
 **Keywords:** secularism, neutrality, separation, Charter of Medina, *Elohim*, *Allah*, prophet, *nabi*, Gabriel, *khatm*, translation, Talal Asad.

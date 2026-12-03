@@ -7,8 +7,6 @@ description: "La laïcité est une norme universelle atteinte par chaque traditi
 date: 2026-12-02
 ---
 
-*2 décembre 2026 · Arthur*
-
 > **Résumé.** L'Europe croit avoir inventé la laïcité ; elle en a seulement oublié les généalogies. Cet article soutient que la laïcité est une norme universelle au moins à l'échelle du bloc monothéiste — chaque tradition y parvient par ses propres ressources — et que seule sa justification est particulariste. La démonstration distingue la norme de sa posture, montre que le monothéisme connaît deux régimes de l'unité (par assemblage et par exclusion), définit le prophète comme conjonction de la vision et de l'appel, lit le sceau de la prophétie comme clôture d'un livre et ouverture d'un second, et analyse enfin la perte par traduction qui produit l'ennemi inventé et le parricide européen.
 
 **Mots-clés :** laïcité, neutralité, séparation, Charte de Médine, *Elohim*, *Allah*, prophète, *nabi*, Gabriel, *khatm*, traduction, Talal Asad.
