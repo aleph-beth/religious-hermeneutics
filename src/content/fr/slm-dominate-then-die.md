@@ -1,10 +1,10 @@
 ---
-title: "L'islam dominera-t-il le monde pour mourir le lendemain ?"
+title: "Domination totale, mort de l'institution, accomplissement de la voie : le double destin de S-L-M"
 lang: fr
 pair: slm-dominate-then-die
 category: etymology
 dossier: eschatologie-islam
-description: "Nommer la communauté par l'acte de soumission, c'est la définir par une frontière : une domination totale porterait en elle son propre effondrement immédiat."
+description: "Deux définitions du même mot, deux destins : l'institution islamique (frontière, califat) meurt de sa victoire totale — mais la voie S-L-M, elle, s'accomplit à la fin des temps, comme le noyau qui fend et donne un nouvel arbre."
 order: 2
 date: 2026-11-18
 ---
@@ -13,9 +13,9 @@ date: 2026-11-18
 
 ## 1. Introduction {#s1}
 
-Un empire qui s'étend jusqu'à n'avoir plus de frontière n'a plus, du même coup, de miroir : il ne peut plus se voir différent de ce qu'il soumet. Ce paradoxe apparent est ici développé comme une nécessité structurelle. La thèse est en trois propositions : « islam » est une construction théologique postérieure à l'arrivée de l'islam (mécanisme documentaire) ; le nom désigne un acte, non une communauté (mécanisme étymologique) ; un acte totalisé n'a plus de porteur, donc la domination globale d'une construction ainsi nommée porterait en elle son effondrement immédiat (mécanisme eschatologique). Les trois mécanismes s'enchaînent : chacun prépare la validité du suivant.
+Un empire qui s'étend jusqu'à n'avoir plus de frontière n'a plus, du même coup, de miroir : il ne peut plus se voir différent de ce qu'il soumet. Ce paradoxe apparent est ici développé comme une nécessité structurelle — mais à une condition préalable : distinguer deux définitions du même mot. L'**institution** islamique (la frontière entre *dār al-islām* et *dār al-ḥarb*, le califat, le statut de *dhimmi*) et la **voie** S-L-M (l'acte d'*aslama*, le *dîn* accompli) ne meurent pas du même destin. La thèse est en trois propositions : « islam » comme nom d'institution est une construction théologique postérieure à l'arrivée de l'islam (mécanisme documentaire) ; ce nom d'institution désigne un acte de frontière, non la voie elle-même (mécanisme étymologique) ; une institution définie par sa frontière meurt avec elle — tandis que la voie, elle, s'accomplit lorsque la totalité est atteinte (double mécanisme eschatologique). Les mécanismes s'enchaînent : chacun prépare la validité du suivant.
 
-Plan : (1) le document, (2) l'étymologie, (3) l'eschatologie, (4) synthèse, (5) ouverture.
+Plan : (1) le document, (2) l'étymologie, (3) l'eschatologie en deux registres, (4) synthèse, (5) ouverture.
 
 ---
 
@@ -58,20 +58,23 @@ Mécanisme : le passage de *mu'min* à *muslim* est le passage du religieux au p
 
 ---
 
-## 4. Mécanisme eschatologique : la mort par accomplissement {#s4}
+## 4. Double mécanisme eschatologique : mort de l'institution, accomplissement de la voie {#s4}
 
-De ce qui précède découle la proposition centrale : « l'islam doit mourir » n'est ni un vœu ni une prédiction, mais une conséquence de la structure.
+De ce qui précède découle la proposition centrale, qu'il faut énoncer en deux registres pour ne pas les confondre.
 
-1. Une identité définie par frontière meurt avec sa frontière. *Dār al-islām* n'existe que contre *dār al-ḥarb* ; si la soumission devient totale, l'extérieur s'annule et la catégorie qui nommait la différence s'annule avec lui. Quand il n'y a plus de maison de la guerre, il n'y a plus de maison de la soumission — il y a un monde sans reste.
-2. Une *religion* qui nomme l'acte de soumission a son telos dans la soumission accomplie. Quand *shalom* est atteint, l'opération *islām* n'a plus d'objet : la totalité réalisée supprime la tension qui la rendait nécessaire. La racine qui portait les deux mains, l'adhésion et la réduction, n'a plus rien à saisir.
-3. Le scénario « domination un jour, effondrement le lendemain » n'est donc pas paradoxal mais logique. Ce qui s'écroule n'est pas la foi des croyants — la racine A-M-N, qui survit à toute construction politique — mais la construction S-L-M : un nom d'acte devenu nom d'empire, qui meurt au moment exact où l'acte est consumé.
+**Registre 1 — l'institution meurt de sa victoire.** Une identité définie par une frontière meurt avec sa frontière. *Dār al-islām* n'existe que contre *dār al-ḥarb* ; si la soumission devient totale, l'extérieur s'annule et la catégorie qui nommait la différence s'annule avec lui. Le scénario « domination un jour, effondrement le lendemain » n'est pas paradoxal mais logique **pour l'institution** : ce qui s'écroule, c'est la construction politico-juridique — la frontière, le califat, le statut de *dhimmi* — et non la foi des croyants, qui relève de la racine A-M-N et survit à toute construction politique.
+
+**Registre 2 — la voie s'accomplit.** Coran 5,3 formule cet accomplissement dans le texte même : « Aujourd'hui j'ai accompli pour vous votre *dîn*, accompli sur vous Mon bienfait, et agréé pour vous l'islam comme *dîn* » (*akmaltu lakum dīnakum*). Pris à la lettre, ce verset dit que la voie est **parachevée comme norme** — un accomplissement, non une péremption. L'eschatologie poursuit dans la même direction : quand le *salām* est atteint, la totalité est réalisée, et c'est précisément cet état qui était visé. La racine S-L-M n'a plus rien à saisir *par la force* — mais ce qu'elle cherchait, elle l'a trouvé.
+
+**Le symbole du fruit et du noyau.** Les deux corpus décrivent la mort non comme une fin mais comme une fêlure féconde. Coran 6,95 nomme Dieu *Fāliqu-l-ḥabbi wa-n-nawà* — « Celui qui fait fendre le grain et le noyau » : le fruit meurt écrasé, et le noyau fendu germe en un nouvel arbre. Jean 12,24 dit la même chose : « Si le grain de blé ne tombe en terre et ne meurt, il reste seul ; mais s'il meurt, il porte beaucoup de fruit. » Genèse 3 place le symbole au seuil du récit : l'arbre de la connaissance, dont le fruit donne la mort, et l'arbre de vie, dont le fruit est réservé (Gn 3,22-24). Appliqué ici : la mort de l'institution est la fêlure du noyau — ce qui périt, c'est la coquille (la frontière, l'appareil politique) ; ce qui passe dans le fruit, c'est la voie, qui donnera l'arbre nouveau.
 
 **Exemples concrets.**
 
-- Coran 5,3 formule l'accomplissement dans le texte même : « Aujourd'hui j'ai accompli pour vous votre *religion*, accompli sur vous Mon bienfait, et agréé pour vous l'islam comme *religion* » — le mot arabe étant *dîn*, la voie. »
-- En 1855, l'Égypte de Saïd Pacha abolit la *jizya*, et l'Empire ottoman proclame par le Hatt-ı Hümayun de 1856 l'égalité de tous les sujets : le statut de *dhimmi*, qui n'a de sens que dans la frontière entre *dār al-islām* et *dār al-ḥarb*, se dissout par l'intérieur.
-- En 1295, Ghazan, khan des Mongols, se convertit à l'islam : des habitants du *dār al-ḥarb* entrent dans le *dār al-islām*, et la frontière change de camp sans disparaître.
-- En 1924, la Turquie abolit le califat : la prétention à un empire islamique global disparaît avec l'institution qui la portait.
+- En 1855, l'Égypte de Saïd Pacha abolit la *jizya*, et l'Empire ottoman proclame par le Hatt-ı Hürmayun de 1856 l'égalité de tous les sujets : le statut de *dhimmi*, qui n'a de sens que dans la frontière entre *dār al-islām* et *dār al-ḥarb*, se dissout par l'intérieur — l'institution meurt de sa propre victoire.
+- En 1295, Ghazan, khan des Mongols, se convertit à l'islam : des habitants du *dār al-ḥarb* entrent dans le *dār al-islām*, et la frontière change de camp sans disparaître — l'institution se transforme, la voie continue.
+- En 1924, la Turquie abolit le califat : la prétention à un empire islamique global disparaît avec l'institution qui la portait — mais la communauté des croyants (*mu'minūn*, racine A-M-N) demeure.
+- Coran 5,3, lu sans glissement eschatologique, fonde l'autre registre : la voie est accomplie comme norme révélée, agréée comme *dîn* — ce verset fonde un accomplissement, pas un effondrement.
+
 
 ---
 
@@ -79,14 +82,15 @@ De ce qui précède découle la proposition centrale : « l'islam doit mourir »
 
 Les trois axes s'enchaînent par nécessité :
 
-- le document montre que le nom est postérieur à la chose (la construction a une date de naissance) ;
-- l'étymologie montre que le nom désigne un acte et non une communauté (la construction a une forme logique) ;
-- l'eschatologie montre qu'un acte totalisé n'a plus de porteur (la construction a une condition de mort).
+- le document montre que le nom d'institution est postérieur à la chose (la construction a une date de naissance) ;
+- l'étymologie montre que ce nom désigne un acte de frontière, non la voie elle-même (la construction a une forme logique) ;
+- l'eschatologie, lue en deux registres, montre que l'institution définie par sa frontière meurt avec elle — tandis que la voie S-L-M s'accomplit lorsque la totalité est atteinte (le double destin a deux conditions).
 
-L'islam meurt de sa victoire, comme toute construction qui nomme le processus de sa propre disparition. Il peut dominer le monde un jour et s'écrouler le lendemain, non malgré sa force, mais en vertu exacte de sa définition.
+**L'institution islamique peut dominer le monde un jour et s'écrouler le lendemain, non malgré sa force, mais en vertu exacte de sa définition de frontière. La voie, elle, ne meurt pas : comme le noyau fendu, elle porte en elle l'arbre nouveau.**
+
 
 ---
 
 ## 6. Ouverture {#s6}
 
-Le corpus tient désormais trois racines : K-F-R, l'exclusion, qui porte en elle la rédemption (*kafir* / *kippour*) ; S-L-M, l'inclusion totale, qui porte en elle sa propre fin ; A-M-N, la confiance. Question ouverte pour clore le triptyque : A-M-N est-elle la seule racine des trois qui ne contient pas sa propre contradiction — et serait-ce pour cela qu'une *religion* du nom pourrait seule ne pas mourir ?
+Le corpus tient désormais trois racines : K-F-R, l'exclusion, qui porte en elle la rédemption (*kafir* / *kippour*) — et dont la forme ultime est la tombe, le *kafr* qui recouvre le sang des prophètes tués (Luc 11,47-48 ; volet 7 du dossier Kafir/Kippour) ; S-L-M, l'inclusion totale, qui porte en elle deux destins : la mort de l'institution-frontière et l'accomplissement de la voie ; A-M-N, la confiance. Question ouverte pour clore le triptyque : A-M-N est-elle la seule racine des trois qui ne porte ni frontière ni totalité — et serait-ce pour cela que la foi du cœur pourrait seule ne pas mourir ?
