@@ -15,10 +15,20 @@ const { pair } = Astro.props;
 
 const enArticles = await getCollection('en');
 const frArticles = await getCollection('fr');
+const zhArticles = await getCollection('zh');
+const esArticles = await getCollection('es');
+const hiArticles = await getCollection('hi');
 
 const enArticle = enArticles.find(a => a.data.pair === pair)!;
 const frArticle = frArticles.find(a => a.data.pair === pair)!;
+// Fallback to EN when no translation exists yet
+const zhArticle = zhArticles.find(a => a.data.pair === pair) || enArticle;
+const esArticle = esArticles.find(a => a.data.pair === pair) || enArticle;
+const hiArticle = hiArticles.find(a => a.data.pair === pair) || enArticle;
 const frOf = (a: typeof enArticle) => frArticles.find(f => f.data.pair === a.data.pair);
+const zhOf = (a: typeof enArticle) => zhArticles.find(z => z.data.pair === a.data.pair);
+const esOf = (a: typeof enArticle) => esArticles.find(e => e.data.pair === a.data.pair);
+const hiOf = (a: typeof enArticle) => hiArticles.find(h => h.data.pair === a.data.pair);
 
 // ---- Navigation context: inside a dossier, or among standalone essays of the same category
 const dossierId = enArticle.data.dossier;
@@ -41,11 +51,20 @@ const nextFr = nextEn ? frOf(nextEn) : null;
 // ---- Rendering and table of contents (H2 only)
 const { Content: EnContent, headings: enHeadings } = await render(enArticle);
 const { Content: FrContent, headings: frHeadings } = await render(frArticle);
+const { Content: ZhContent, headings: zhHeadings } = await render(zhArticle);
+const { Content: EsContent, headings: esHeadings } = await render(esArticle);
+const { Content: HiContent, headings: hiHeadings } = await render(hiArticle);
 const enToc = enHeadings.filter(h => h.depth === 2);
 const frToc = frHeadings.filter(h => h.depth === 2);
+const zhToc = zhHeadings.filter(h => h.depth === 2);
+const esToc = esHeadings.filter(h => h.depth === 2);
+const hiToc = hiHeadings.filter(h => h.depth === 2);
 
 const readingTimeEn = readingTime(enArticle.body);
 const readingTimeFr = readingTime(frArticle.body);
+const readingTimeZh = readingTime(zhArticle.body);
+const readingTimeEs = readingTime(esArticle.body);
+const readingTimeHi = readingTime(hiArticle.body);
 
 function formatDate(iso: string | undefined, locale: string) {
   if (!iso) return '';
@@ -54,8 +73,11 @@ function formatDate(iso: string | undefined, locale: string) {
 }
 const dateEn = formatDate(enArticle.data.date, 'en-GB');
 const dateFr = formatDate(enArticle.data.date, 'fr-FR');
+const dateZh = formatDate(enArticle.data.date, 'zh-CN');
+const dateEs = formatDate(enArticle.data.date, 'es-ES');
+const dateHi = formatDate(enArticle.data.date, 'hi-IN');
 
-const catInfo = categoryBadges[enArticle.data.category] || { labelEn: 'Essay', labelFr: 'Essai', badgeClass: 'badge-hermeneutics' };
+const catInfo = categoryBadges[enArticle.data.category] || { labelEn: 'Essay', labelFr: 'Essai', labelZh: '文章', labelEs: 'Ensayo', labelHi: 'nibandh', badgeClass: 'badge-hermeneutics' };
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 ---
 
@@ -69,11 +91,17 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
           <>
             <span data-lang="en" class="active">Back to the dossier</span>
             <span data-lang="fr">Retour au dossier</span>
+            <span data-lang="zh">返回专题</span>
+            <span data-lang="es">Volver al dosier</span>
+            <span data-lang="hi">saṅgraha par vāpasa</span>
           </>
         ) : (
           <>
             <span data-lang="en" class="active">All essays</span>
             <span data-lang="fr">Tous les essais</span>
+            <span data-lang="zh">所有文章</span>
+            <span data-lang="es">Todos los ensayos</span>
+            <span data-lang="hi">saare nibandh</span>
           </>
         )}
       </a>
@@ -89,6 +117,11 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
           <span id="share-text" data-lang="en" class="active">Copy link</span>
           <span id="share-text-fr" data-lang="fr">Copier le lien</span>
+          <span id="share-text-zh" data-lang="zh">复制链接</span>
+          <span id="share-text-es" data-lang="es">Copiar enlace</span>
+          <span id="share-text-hi" data-lang="hi">लिंक कॉपी करें</span>
+          <span data-lang="es">Copiar enlace</span>
+          <span data-lang="hi">liṅk kopi kareṁ</span>
         </button>
       </div>
     </nav>
@@ -99,24 +132,36 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         <span class={`badge ${catInfo.badgeClass}`}>
           <span data-lang="en" class="active">{catInfo.labelEn}</span>
           <span data-lang="fr">{catInfo.labelFr}</span>
+          <span data-lang="zh">{catInfo.labelZh}</span>
+          <span data-lang="es">{catInfo.labelEs}</span>
+          <span data-lang="hi">{catInfo.labelHi}</span>
         </span>
 
         {dossierId && dossierMeta && (
           <a href={`${base}dossiers/${dossierId}/`} class="badge badge-dossier badge-link">
             <span data-lang="en" class="active">Dossier · Part {position + 1} of {siblings.length}</span>
             <span data-lang="fr">Dossier · Volet {position + 1} sur {siblings.length}</span>
+            <span data-lang="zh">专题 · 第 {position + 1} 篇，共 {siblings.length} 篇</span>
+            <span data-lang="es">Dosier · Parte {position + 1} de {siblings.length}</span>
+            <span data-lang="hi">saṅgraha · bhāg {position + 1} / {siblings.length}</span>
           </a>
         )}
 
         <span class="meta-item">
           ⏱ <span data-lang="en" class="active">{readingTimeEn} min read</span>
           <span data-lang="fr">{readingTimeFr} min de lecture</span>
+          <span data-lang="zh">{readingTimeZh} 分钟阅读</span>
+          <span data-lang="es">{readingTimeEs} min de lectura</span>
+          <span data-lang="hi">{readingTimeHi} min paṛhiye</span>
         </span>
 
         {dateEn && (
           <span class="meta-item">
             <span data-lang="en" class="active">{dateEn}</span>
             <span data-lang="fr">{dateFr}</span>
+            <span data-lang="zh">{dateZh}</span>
+            <span data-lang="es">{dateEs}</span>
+            <span data-lang="hi">{dateHi}</span>
           </span>
         )}
       </div>
@@ -126,6 +171,9 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
           <a href={`${base}dossiers/${dossierId}/`}>
             <span data-lang="en" class="active">{dossierMeta.titleEn}</span>
             <span data-lang="fr">{dossierMeta.titleFr}</span>
+            <span data-lang="zh">{dossierMeta.titleZh}</span>
+            <span data-lang="es">{dossierMeta.titleEs}</span>
+            <span data-lang="hi">{dossierMeta.titleHi}</span>
           </a>
         </p>
       )}
@@ -133,11 +181,17 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
       <h1 class="article-title">
         <span data-lang="en" class="active">{enArticle.data.title}</span>
         <span data-lang="fr">{frArticle.data.title}</span>
+        <span data-lang="zh">{zhArticle.data.title}</span>
+        <span data-lang="es">{esArticle.data.title}</span>
+        <span data-lang="hi">{hiArticle.data.title}</span>
       </h1>
 
       <p class="article-subtitle">
         <span data-lang="en" class="active">{enArticle.data.description}</span>
         <span data-lang="fr">{frArticle.data.description}</span>
+        <span data-lang="zh">{zhArticle.data.description}</span>
+        <span data-lang="es">{esArticle.data.description}</span>
+        <span data-lang="hi">{hiArticle.data.description}</span>
       </p>
     </header>
 
@@ -148,6 +202,9 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
           <summary>
             <span data-lang="en" class="active">Contents</span>
             <span data-lang="fr">Sommaire</span>
+            <span data-lang="zh">目录</span>
+            <span data-lang="es">Contenido</span>
+            <span data-lang="hi">sūcī</span>
             <span class="toc-count">{enToc.length}</span>
           </summary>
           <nav aria-label="Table of contents">
@@ -158,6 +215,21 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
             </ol>
             <ol data-lang="fr" class="toc-list">
               {frToc.map(h => (
+                <li><a href={`#${h.slug}`} data-target={h.slug}>{h.text}</a></li>
+              ))}
+            </ol>
+            <ol data-lang="zh" class="toc-list">
+              {zhToc.map(h => (
+                <li><a href={`#${h.slug}`} data-target={h.slug}>{h.text}</a></li>
+              ))}
+            </ol>
+            <ol data-lang="es" class="toc-list">
+              {esToc.map(h => (
+                <li><a href={`#${h.slug}`} data-target={h.slug}>{h.text}</a></li>
+              ))}
+            </ol>
+            <ol data-lang="hi" class="toc-list">
+              {hiToc.map(h => (
                 <li><a href={`#${h.slug}`} data-target={h.slug}>{h.text}</a></li>
               ))}
             </ol>
@@ -172,6 +244,15 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         <div data-lang="fr" class="article-content">
           <FrContent />
         </div>
+        <div data-lang="zh" class="article-content">
+          <ZhContent />
+        </div>
+        <div data-lang="es" class="article-content">
+          <EsContent />
+        </div>
+        <div data-lang="hi" class="article-content">
+          <HiContent />
+        </div>
       </main>
     </div>
 
@@ -183,10 +264,16 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
             <span class="pagination-label">
               ← <span data-lang="en" class="active">{dossierId ? 'Previous part' : 'Previous essay'}</span>
               <span data-lang="fr">{dossierId ? 'Volet précédent' : 'Essai précédent'}</span>
+              <span data-lang="zh">{dossierId ? '上一篇' : '上一篇文章'}</span>
+              <span data-lang="es">{dossierId ? 'Parte anterior' : 'Ensayo anterior'}</span>
+              <span data-lang="hi">{dossierId ? 'pichlā bhāg' : 'pichlā nibandh'}</span>
             </span>
             <span class="pagination-title">
               <span data-lang="en" class="active">{prevEn.data.title}</span>
               <span data-lang="fr">{prevFr?.data.title || prevEn.data.title}</span>
+              <span data-lang="zh">{zhOf(prevEn)?.data.title || prevEn.data.title}</span>
+              <span data-lang="es">{esOf(prevEn)?.data.title || prevEn.data.title}</span>
+              <span data-lang="hi">{hiOf(prevEn)?.data.title || prevEn.data.title}</span>
             </span>
           </a>
         ) : <div />}
@@ -195,11 +282,17 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
           <a href={`${base}articles/${nextEn.data.pair}/`} class="pagination-card next-card">
             <span class="pagination-label">
               <span data-lang="en" class="active">{dossierId ? 'Next part' : 'Next essay'}</span>
-              <span data-lang="fr">{dossierId ? 'Volet suivant' : 'Essai suivant'}</span> →
+              <span data-lang="fr">{dossierId ? 'Volet suivant' : 'Essai suivant'}</span>
+              <span data-lang="zh">{dossierId ? '下一篇' : '下一篇文章'}</span> →
+              <span data-lang="es">{dossierId ? 'Parte siguiente' : 'Ensayo siguiente'}</span>
+              <span data-lang="hi">{dossierId ? 'aglā bhāg' : 'aglā nibandh'}</span>
             </span>
             <span class="pagination-title">
               <span data-lang="en" class="active">{nextEn.data.title}</span>
               <span data-lang="fr">{nextFr?.data.title || nextEn.data.title}</span>
+              <span data-lang="zh">{zhOf(nextEn)?.data.title || nextEn.data.title}</span>
+              <span data-lang="es">{esOf(nextEn)?.data.title || nextEn.data.title}</span>
+              <span data-lang="hi">{hiOf(nextEn)?.data.title || nextEn.data.title}</span>
             </span>
           </a>
         ) : <div />}
@@ -210,6 +303,9 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
           <span data-lang="en" class="active">Back to top</span>
           <span data-lang="fr">Haut de page</span>
+          <span data-lang="zh">回到顶部</span>
+          <span data-lang="es">Volver arriba</span>
+          <span data-lang="hi">ūpar jāyeṁ</span>
         </button>
       </div>
     </footer>
@@ -304,13 +400,25 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         await navigator.clipboard.writeText(window.location.href);
         const frEl = document.getElementById('share-text-fr');
         const enEl = document.getElementById('share-text');
+        const zhEl = document.getElementById('share-text-zh');
+        const esEl = document.getElementById('share-text-es');
+        const hiEl = document.getElementById('share-text-hi');
         const originalFr = frEl?.textContent;
         const originalEn = enEl?.textContent;
+        const originalZh = zhEl?.textContent;
+        const originalEs = esEl?.textContent;
+        const originalHi = hiEl?.textContent;
         if (frEl) frEl.textContent = 'Lien copié ✓';
         if (enEl) enEl.textContent = 'Copied ✓';
+        if (zhEl) zhEl.textContent = '已复制 ✓';
+        if (esEl) esEl.textContent = 'Enlace copiado ✓';
+        if (hiEl) hiEl.textContent = 'liṅk kopi ho gayā ✓';
         setTimeout(() => {
           if (frEl && originalFr) frEl.textContent = originalFr;
           if (enEl && originalEn) enEl.textContent = originalEn;
+          if (zhEl && originalZh) zhEl.textContent = originalZh;
+          if (esEl && originalEs) esEl.textContent = originalEs;
+          if (hiEl && originalHi) hiEl.textContent = originalHi;
         }, 2000);
       } catch (err) {
         console.error('Failed to copy', err);

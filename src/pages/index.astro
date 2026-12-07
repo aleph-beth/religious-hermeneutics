@@ -5,7 +5,13 @@ import { dossiers, categories, readingTime } from '../data/dossiers';
 
 const enArticles = await getCollection('en');
 const frArticles = await getCollection('fr');
+const zhArticles = await getCollection('zh');
+const esArticles = await getCollection('es');
+const hiArticles = await getCollection('hi');
 const frOf = (pair: string) => frArticles.find(a => a.data.pair === pair);
+const zhOf = (pair: string) => zhArticles.find(a => a.data.pair === pair);
+const esOf = (pair: string) => esArticles.find(a => a.data.pair === pair);
+const hiOf = (pair: string) => hiArticles.find(a => a.data.pair === pair);
 
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const totalArticlesCount = enArticles.length;
@@ -25,12 +31,15 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
   const category = categories.find(c => c.id === parts[0]?.data.category);
   const latest = parts.reduce((d, a) => ((a.data.date || '') > d ? a.data.date || '' : d), '');
   const searchable = [
-    meta.titleEn, meta.titleFr, meta.descEn, meta.descFr,
-    ...parts.flatMap(a => [a.data.title, a.data.description || '', frOf(a.data.pair)?.data.title || '', frOf(a.data.pair)?.data.description || '']),
+    meta.titleEn, meta.titleFr, meta.titleZh, meta.titleEs, meta.titleHi, meta.descEn, meta.descFr, meta.descZh, meta.descEs, meta.descHi,
+    ...parts.flatMap(a => [a.data.title, a.data.description || '', frOf(a.data.pair)?.data.title || '', frOf(a.data.pair)?.data.description || '', zhOf(a.data.pair)?.data.title || '', zhOf(a.data.pair)?.data.description || '', esOf(a.data.pair)?.data.title || '', esOf(a.data.pair)?.data.description || '', hiOf(a.data.pair)?.data.title || '', hiOf(a.data.pair)?.data.description || '']),
   ].join(' ').toLowerCase();
   const minutesEn = parts.reduce((s, a) => s + readingTime(a.body), 0);
   const minutesFr = parts.reduce((s, a) => s + readingTime(frOf(a.data.pair)?.body), 0);
-  return { id, meta, parts, category, latest, searchable, minutesEn, minutesFr };
+  const minutesZh = parts.reduce((s, a) => s + readingTime(zhOf(a.data.pair)?.body), 0);
+  const minutesEs = parts.reduce((s, a) => s + readingTime(esOf(a.data.pair)?.body), 0);
+  const minutesHi = parts.reduce((s, a) => s + readingTime(hiOf(a.data.pair)?.body), 0);
+  return { id, meta, parts, category, latest, searchable, minutesEn, minutesFr, minutesZh, minutesEs, minutesHi };
 }).sort((a, b) => b.latest.localeCompare(a.latest));
 ---
 
@@ -39,13 +48,19 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
     <div class="hero-content">
       <div class="hero-badge-pill">
         <span class="pulse-dot"></span>
-        <span data-lang="en" class="active">{totalArticlesCount} essays · {dossierCards.length} dossiers · EN/FR</span>
-        <span data-lang="fr">{totalArticlesCount} essais · {dossierCards.length} dossiers · FR/EN</span>
+        <span data-lang="en" class="active">{totalArticlesCount} essays · {dossierCards.length} dossiers · EN/FR/中文</span>
+        <span data-lang="fr">{totalArticlesCount} essais · {dossierCards.length} dossiers · FR/EN/中文</span>
+        <span data-lang="zh">{totalArticlesCount} 篇文章 · {dossierCards.length} 个专题 · 中文/FR/EN</span>
+        <span data-lang="es">{totalArticlesCount} ensayos · {dossierCards.length} dosieres · ES/FR/EN/中文</span>
+        <span data-lang="hi">{totalArticlesCount} nibandh · {dossierCards.length} saṅgraha · HI/ES/FR/EN/中文</span>
       </div>
 
       <h1 class="hero-title">
         <span data-lang="en" class="active">Hermeneutics, Myth & Semitic Reason</span>
         <span data-lang="fr">Herméneutique, Mythe & Raison Sémitique</span>
+        <span data-lang="zh">阐释学、神话与闪米特理性</span>
+        <span data-lang="es">Hermenéutica, mito y razón semítica</span>
+        <span data-lang="hi">vyākhyā, mithak aur semītik tark</span>
       </h1>
 
       <p class="hero-desc">
@@ -57,12 +72,27 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
           Lectures comparées à travers les traditions juive, chrétienne et islamique.
           Le mythe comme mécanisme, le texte comme structure, l'herméneutique comme méthode.
         </span>
+        <span data-lang="zh">
+        <span data-lang="es">
+          Lecturas comparadas a través de las tradiciones judía, cristiana e islámica.
+          El mito como mecanismo, el texto como estructura, la hermenéutica como método.
+        </span></span>
+        <span data-lang="hi">
+          yahūdī, īsāī aur islāmī paramparāõ meṁ tulnātmak paṭhan.
+          mithak prakriyā ke rūp meṁ, pāṭh saṃrachanā ke rūp meṁ, vyākhyā vidhi ke rūp meṁ.
+        </span></span>
+          跨犹太、基督教与伊斯兰传统的比较研究。
+          神话作为机制，文本作为结构，阐释学作为方法。
+        </span>
       </p>
 
       <p class="hero-method">
         <a href={`${base}articles/method-sheet/`}>
           <span data-lang="en" class="active">How we work: read the method sheet →</span>
           <span data-lang="fr">Comment nous travaillons : lire la fiche méthode →</span>
+          <span data-lang="zh">我们的工作方法：阅读方法页 →</span>
+          <span data-lang="es">Cómo trabajamos: leer la hoja metodológica →</span>
+          <span data-lang="hi">hamārī vidhi: vidhi patra paṛhiye →</span>
         </a>
       </p>
 
@@ -77,6 +107,11 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
             id="article-search"
             class="search-input"
             placeholder="Rechercher un article, une racine, un concept (ex : Spinoza, Kafir, Médine…)"
+            data-placeholder-en="Search an article, a root, a concept (e.g. Spinoza, Kafir, Medina…)"
+            data-placeholder-fr="Rechercher un article, une racine, un concept (ex : Spinoza, Kafir, Médine…)"
+            data-placeholder-zh="搜索文章、词根或概念（例如：斯宾诺莎、Kafir、麦地那……）"
+            data-placeholder-es="Buscar un artículo, una raíz, un concepto (ej.: Spinoza, Kafir, Medina…)"
+            data-placeholder-hi="lekh, mūl yā avadhāṇā khojiye (jaise: Spinoza, Kafir, Madīnā…)"
             aria-label="Rechercher des articles"
           />
           <button type="button" id="search-clear" class="search-clear-btn" aria-label="Effacer" style="display:none;">✕</button>
@@ -86,15 +121,24 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
           <button type="button" class="filter-tab active" data-filter="all">
             <span data-lang="en" class="active">All</span>
             <span data-lang="fr">Tout</span>
+            <span data-lang="zh">全部</span>
+            <span data-lang="es">Todo</span>
+            <span data-lang="hi">sab</span>
           </button>
           <button type="button" class="filter-tab" data-filter="dossiers">
             <span data-lang="en" class="active">Dossiers</span>
             <span data-lang="fr">Dossiers</span>
+            <span data-lang="zh">专题</span>
+            <span data-lang="es">Dosieres</span>
+            <span data-lang="hi">saṅgraha</span>
           </button>
           {categories.map(cat => (
             <button type="button" class="filter-tab" data-filter={cat.id}>
               <span data-lang="en" class="active">{cat.titleEn}</span>
               <span data-lang="fr">{cat.titleFr}</span>
+              <span data-lang="zh">{cat.titleZh}</span>
+              <span data-lang="es">{cat.titleEs}</span>
+              <span data-lang="hi">{cat.titleHi}</span>
             </button>
           ))}
         </div>
@@ -110,12 +154,16 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
           <span class="badge badge-dossier">
             <span data-lang="en" class="active">Dossiers</span>
             <span data-lang="fr">Dossiers</span>
+            <span data-lang="zh">专题</span>
           </span>
           <span class="category-count">{dossierCards.length}</span>
         </div>
         <p class="category-desc">
           <span data-lang="en" class="active">Multi-part investigations, to be read in order.</span>
           <span data-lang="fr">Enquêtes en plusieurs volets, à lire dans l'ordre.</span>
+          <span data-lang="zh">分多篇展开的专题调查，请按顺序阅读。</span>
+          <span data-lang="es"> Investigaciones en varios capítulos, para leer en orden.</span>
+          <span data-lang="hi">kai bhāgon meṁ vibhājit jomatic jōm, kram meṁ paṛhiye.</span>
         </p>
       </div>
 
@@ -127,16 +175,25 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
                 <span class="badge badge-dossier">
                   <span data-lang="en" class="active">{d.parts.length} parts</span>
                   <span data-lang="fr">{d.parts.length} volets</span>
+                  <span data-lang="zh">{d.parts.length} 篇</span>
+                  <span data-lang="es">{d.parts.length} partes</span>
+                  <span data-lang="hi">{d.parts.length} bhāg</span>
                 </span>
                 {d.category && (
                   <span class={`badge ${d.category.badgeClass}`}>
                     <span data-lang="en" class="active">{d.category.titleEn}</span>
                     <span data-lang="fr">{d.category.titleFr}</span>
+                    <span data-lang="zh">{d.category.titleZh}</span>
+                    <span data-lang="es">{d.category.titleEs}</span>
+                    <span data-lang="hi">{d.category.titleHi}</span>
                   </span>
                 )}
                 <span class="reading-time">
                   ⏱ <span data-lang="en" class="active">{d.minutesEn} min</span>
                   <span data-lang="fr">{d.minutesFr} min</span>
+                  <span data-lang="zh">{d.minutesZh} 分钟</span>
+                  <span data-lang="es">{d.minutesEs} min</span>
+                  <span data-lang="hi">{d.minutesHi} min</span>
                 </span>
               </div>
 
@@ -144,17 +201,26 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
                 <span class="card-icon" aria-hidden="true">{d.meta.icon}</span>
                 <span data-lang="en" class="active">{d.meta.titleEn}</span>
                 <span data-lang="fr">{d.meta.titleFr}</span>
+                <span data-lang="zh">{d.meta.titleZh}</span>
+                <span data-lang="es">{d.meta.titleEs}</span>
+                <span data-lang="hi">{d.meta.titleHi}</span>
               </h3>
 
               <p class="card-desc">
                 <span data-lang="en" class="active">{d.meta.descEn}</span>
                 <span data-lang="fr">{d.meta.descFr}</span>
+                <span data-lang="zh">{d.meta.descZh}</span>
+                <span data-lang="es">{d.meta.descEs}</span>
+                <span data-lang="hi">{d.meta.descHi}</span>
               </p>
 
               <div class="card-footer">
                 <span class="card-cta">
                   <span data-lang="en" class="active">Open the dossier</span>
                   <span data-lang="fr">Ouvrir le dossier</span>
+                  <span data-lang="zh">打开专题</span>
+                  <span data-lang="es">Abrir el dosier</span>
+                  <span data-lang="hi">saṅgraha kholiye</span>
                   <svg class="cta-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </span>
               </div>
@@ -175,19 +241,26 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
               <span class={`badge ${cat.badgeClass}`}>
                 <span data-lang="en" class="active">{cat.titleEn}</span>
                 <span data-lang="fr">{cat.titleFr}</span>
+                <span data-lang="zh">{cat.titleZh}</span>
               </span>
               <span class="category-count">{articles.length}</span>
             </div>
             <p class="category-desc">
               <span data-lang="en" class="active">{cat.descEn}</span>
               <span data-lang="fr">{cat.descFr}</span>
+              <span data-lang="zh">{cat.descZh}</span>
+              <span data-lang="es">{cat.descEs}</span>
+              <span data-lang="hi">{cat.descHi}</span>
             </p>
           </div>
 
           <div class="card-grid">
             {articles.map(article => {
               const fr = frOf(article.data.pair);
-              const searchKeywords = `${article.data.title} ${fr?.data.title || ''} ${article.data.description || ''} ${fr?.data.description || ''}`.toLowerCase();
+              const zh = zhOf(article.data.pair);
+              const es = esOf(article.data.pair);
+              const hi = hiOf(article.data.pair);
+              const searchKeywords = `${article.data.title} ${fr?.data.title || ''} ${zh?.data.title || ''} ${es?.data.title || ''} ${hi?.data.title || ''} ${article.data.description || ''} ${fr?.data.description || ''} ${zh?.data.description || ''} ${es?.data.description || ''} ${hi?.data.description || ''}`.toLowerCase();
               return (
                 <article class="article-card" data-searchable={searchKeywords} data-category={cat.id}>
                   <a href={`${base}articles/${article.data.pair}/`} class="card-inner">
@@ -195,27 +268,40 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
                       <span class={`badge ${cat.badgeClass}`}>
                         <span data-lang="en" class="active">{cat.titleEn}</span>
                         <span data-lang="fr">{cat.titleFr}</span>
+                        <span data-lang="zh">{cat.titleZh}</span>
                       </span>
                       <span class="reading-time">
                         ⏱ <span data-lang="en" class="active">{readingTime(article.body)} min read</span>
                         <span data-lang="fr">{readingTime(fr?.body)} min de lecture</span>
+                        <span data-lang="zh">{readingTime(zh?.body)} 分钟阅读</span>
+                        <span data-lang="es">{readingTime(es?.body)} min de lectura</span>
+                        <span data-lang="hi">{readingTime(hi?.body)} min paṛhiye</span>
                       </span>
                     </div>
 
                     <h3 class="card-title">
                       <span data-lang="en" class="active">{article.data.title}</span>
                       <span data-lang="fr">{fr?.data.title || article.data.title}</span>
+                      <span data-lang="zh">{zh?.data.title || article.data.title}</span>
+                      <span data-lang="es">{es?.data.title || article.data.title}</span>
+                      <span data-lang="hi">{hi?.data.title || article.data.title}</span>
                     </h3>
 
                     <p class="card-desc">
                       <span data-lang="en" class="active">{article.data.description}</span>
                       <span data-lang="fr">{fr?.data.description || ''}</span>
+                      <span data-lang="zh">{zh?.data.description || article.data.description || ''}</span>
+                      <span data-lang="es">{es?.data.description || article.data.description || ''}</span>
+                      <span data-lang="hi">{hi?.data.description || article.data.description || ''}</span>
                     </p>
 
                     <div class="card-footer">
                       <span class="card-cta">
                         <span data-lang="en" class="active">Read the essay</span>
                         <span data-lang="fr">Lire l'essai</span>
+                        <span data-lang="zh">阅读文章</span>
+                        <span data-lang="es">Leer el ensayo</span>
+                        <span data-lang="hi">nibandh paṛhiye</span>
                         <svg class="cta-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                       </span>
                     </div>
@@ -233,14 +319,23 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
       <h3>
         <span data-lang="en" class="active">No essays found</span>
         <span data-lang="fr">Aucun essai trouvé</span>
+        <span data-lang="zh">未找到文章</span>
+        <span data-lang="es">No se encontraron ensayos</span>
+        <span data-lang="hi">koī nibandh nahīṁ milā</span>
       </h3>
       <p>
         <span data-lang="en" class="active">Try another search term or category filter.</span>
         <span data-lang="fr">Essayez un autre terme ou un autre filtre.</span>
+        <span data-lang="zh">请尝试其他搜索词或分类筛选。</span>
+        <span data-lang="es">Prueba con otro término de búsqueda u otro filtro.</span>
+        <span data-lang="hi">kripayā anya khoj śabd yā anya philṭar āzmāyeṁ.</span>
       </p>
       <button type="button" id="reset-search-btn" class="reset-search-btn">
         <span data-lang="en" class="active">Reset search</span>
         <span data-lang="fr">Réinitialiser la recherche</span>
+        <span data-lang="zh">重置搜索</span>
+        <span data-lang="es">Restablecer búsqueda</span>
+        <span data-lang="hi">khoj rīseṭ kareṁ</span>
       </button>
     </div>
   </section>
@@ -309,8 +404,18 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
     });
   }
 
-  document.addEventListener('astro:page-load', initSearchAndFilters);
+  // Search placeholder follows the active language
+  const searchInput = document.getElementById('article-search') as HTMLInputElement | null;
+  function updatePlaceholder() {
+    if (!searchInput) return;
+    const lang = document.documentElement.getAttribute('data-lang') || 'fr';
+    const ph = searchInput.getAttribute(`data-placeholder-${lang}`);
+    if (ph) searchInput.placeholder = ph;
+  }
+  document.addEventListener('midrash:lang', updatePlaceholder);
+  document.addEventListener('astro:page-load', () => { initSearchAndFilters(); updatePlaceholder(); });
   initSearchAndFilters();
+  updatePlaceholder();
 </script>
 
 <style>
