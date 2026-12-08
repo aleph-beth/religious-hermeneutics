@@ -95,6 +95,10 @@ Un dossier regroupe plusieurs volets. Il est déclaré une fois dans `src/data/d
 
 Un long dossier peut être découpé en actes : dans `src/data/dossiers.ts`, la clé `acts` liste des plages de volets (`{ from: 4, to: 7, titleEn, titleFr, titleZh, titleEs, titleHi }`). La page du dossier affiche alors un intertitre au début de chaque acte.
 
+## Page d'accueil
+
+L'accueil se compose de quatre blocs : « À la une », « Par où commencer ? », la bibliothèque filtrable et « Repères & outils ». Les choix éditoriaux sont dans `src/data/home.ts` : la pièce à la une (`featured`, un dossier ou un article) et les trois parcours guidés (`readingPaths`, trois ou quatre articles chacun). Le reste se calcule à partir du frontmatter : un article `format: tool` va dans « Repères & outils », un dossier d'un seul volet s'affiche comme « Enquête en cours », et les filtres par catégorie et par tradition s'appliquent aux essais comme aux dossiers.
+
 ## Vérifier avant de publier
 
 ```bash

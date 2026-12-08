@@ -139,7 +139,17 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
           <span data-lang="hi">{catInfo.labelHi}</span>
         </span>
 
-        {dossierId && dossierMeta && (
+        {dossierId && dossierMeta && siblings.length === 1 && (
+          <a href={`${base}dossiers/${dossierId}/`} class="badge badge-dossier badge-link">
+            <span data-lang="en" class="active">Ongoing investigation · Part 1</span>
+            <span data-lang="fr">Enquête en cours · Volet 1</span>
+            <span data-lang="zh">进行中的调查 · 第 1 篇</span>
+            <span data-lang="es">Investigación en curso · Parte 1</span>
+            <span data-lang="hi">jārī anveṣaṇ · bhāg 1</span>
+          </a>
+        )}
+
+        {dossierId && dossierMeta && siblings.length > 1 && (
           <a href={`${base}dossiers/${dossierId}/`} class="badge badge-dossier badge-link">
             <span data-lang="en" class="active">Dossier · Part {position + 1} of {siblings.length}</span>
             <span data-lang="fr">Dossier · Volet {position + 1} sur {siblings.length}</span>
