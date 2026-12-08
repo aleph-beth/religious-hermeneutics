@@ -1,0 +1,363 @@
+---
+/**
+ * Global search: a button in the header and a dialog opened with Cmd+K / Ctrl+K (or "/").
+ * The index (/search-index.json) is generated at build time and fetched on first opening.
+ */
+import Icon from './Icon.astro';
+import L from './L.astro';
+
+const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+---
+
+<button class="search-trigger" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog"
+  aria-label="Rechercher / Search (Ctrl+K)">
+  <Icon name="search" size={15} />
+  <span class="search-trigger-label"><L en="Search" fr="Rechercher" zh="搜索" es="Buscar" hi="खोजें" /></span>
+  <kbd class="search-kbd" id="search-kbd">Ctrl K</kbd>
+</button>
+
+<dialog class="search-dialog" id="search-dialog" aria-labelledby="search-dialog-title" data-base={base}>
+  <div class="search-panel">
+    <h2 class="visually-hidden" id="search-dialog-title">
+      <L en="Search the site" fr="Rechercher dans le site" zh="站内搜索" es="Buscar en el sitio" hi="साइट में खोजें" />
+    </h2>
+    <div class="search-field">
+      <Icon name="search" size={18} />
+      <input id="search-input" type="search" autocomplete="off" spellcheck="false"
+        role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list"
+        placeholder="Titre, racine, auteur, tradition…" />
+      <button class="search-close" id="search-close" type="button" aria-label="Fermer / Close">
+        <Icon name="close" size={16} />
+      </button>
+    </div>
+    <ul class="search-results" id="search-results" role="listbox" aria-label="Résultats / Results"></ul>
+    <p class="search-status" id="search-status" aria-live="polite"></p>
+    <footer class="search-footer" aria-hidden="true">
+      <span><kbd>↑</kbd><kbd>↓</kbd> <L en="navigate" fr="naviguer" zh="移动" es="navegar" hi="चुनें" /></span>
+      <span><kbd>↵</kbd> <L en="open" fr="ouvrir" zh="打开" es="abrir" hi="खोलें" /></span>
+      <span><kbd>Esc</kbd> <L en="close" fr="fermer" zh="关闭" es="cerrar" hi="बंद करें" /></span>
+    </footer>
+  </div>
+</dialog>
+
+<script>
+  type Texts = { en: string; fr: string };
+  type Heading = { t: string; id?: string };
+  type Entry = {
+    type: 'article' | 'dossier';
+    url: string;
+    title: Texts;
+    desc: Texts;
+    h2: { en: Heading[]; fr: Heading[] };
+    dossier: ({ id: string } & Texts) | null;
+    category: string | null;
+    format: string;
+    traditions: string[];
+    tags: string[];
+  };
+  type Hit = { e: Entry; score: number; heading?: Heading };
+
+  const UI: Record<string, { placeholder: string; empty: string; hint: string; loading: string; error: string; dossier: string; tool: string; count: (n: number) => string }> = {
+    fr: { placeholder: 'Titre, racine, auteur, tradition…', empty: 'Aucun résultat.', hint: 'Tapez au moins deux lettres.', loading: 'Chargement de l’index…', error: 'Index de recherche indisponible.', dossier: 'Dossier', tool: 'Outil', count: n => `${n} résultat${n > 1 ? 's' : ''}` },
+    en: { placeholder: 'Title, root, author, tradition…', empty: 'No results.', hint: 'Type at least two letters.', loading: 'Loading the index…', error: 'Search index unavailable.', dossier: 'Dossier', tool: 'Tool', count: n => `${n} result${n > 1 ? 's' : ''}` },
+    zh: { placeholder: '标题、词根、作者、传统…', empty: '没有结果。', hint: '请至少输入两个字母。', loading: '正在加载索引…', error: '搜索索引不可用。', dossier: '专题', tool: '工具', count: n => `${n} 个结果` },
+    es: { placeholder: 'Título, raíz, autor, tradición…', empty: 'Sin resultados.', hint: 'Escriba al menos dos letras.', loading: 'Cargando el índice…', error: 'Índice de búsqueda no disponible.', dossier: 'Dosier', tool: 'Herramienta', count: n => `${n} resultado${n > 1 ? 's' : ''}` },
+    hi: { placeholder: 'शीर्षक, मूल, लेखक, परंपरा…', empty: 'कोई परिणाम नहीं।', hint: 'कम से कम दो अक्षर लिखें।', loading: 'सूची लोड हो रही है…', error: 'खोज सूची उपलब्ध नहीं।', dossier: 'संग्रह', tool: 'उपकरण', count: n => `${n} परिणाम` },
+  };
+
+  /** Lower case, no diacritics, no hyphens or transliteration marks: "K-P-R", "kpr" and "Kāfir" match "kpr" and "kafir". */
+  const norm = (s: string) =>
+    s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[-‐‑ʿʾ'’·.]/g, '');
+
+  let index: Entry[] | null = null;
+  let loading: Promise<Entry[]> | null = null;
+  let hits: Hit[] = [];
+  let active = -1;
+
+  const uiLang = () => document.documentElement.getAttribute('data-lang') || 'fr';
+  const textLang = () => (uiLang() === 'fr' ? 'fr' : 'en') as 'fr' | 'en';
+
+  function loadIndex(base: string) {
+    if (index) return Promise.resolve(index);
+    loading ??= fetch(`${base}search-index.json`)
+      .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then((data: Entry[]) => (index = data))
+      .catch(err => { loading = null; throw err; });
+    return loading;
+  }
+
+  /** Every word of the query must appear somewhere (either language); the title weighs most. */
+  function search(q: string): Hit[] {
+    const words = q.split(/\s+/).map(norm).filter(Boolean);
+    if (!index || !words.length) return [];
+    const out: Hit[] = [];
+    for (const e of index) {
+      const fields: [string, number][] = [
+        [norm(`${e.title.fr} ${e.title.en}`), 10],
+        [norm(e.tags.join(' ')), 6],
+        [norm(e.dossier ? `${e.dossier.fr} ${e.dossier.en}` : ''), 4],
+        [norm([...e.h2.fr, ...e.h2.en].map(h => h.t).join(' ')), 3],
+        [norm(e.traditions.join(' ')), 2],
+        [norm(`${e.desc.fr} ${e.desc.en}`), 2],
+      ];
+      let score = 0;
+      let all = true;
+      for (const w of words) {
+        let best = 0;
+        for (const [text, weight] of fields) {
+          const i = text.indexOf(w);
+          if (i < 0) continue;
+          const wordStart = i === 0 || /\s|[^a-z0-9]/.test(text[i - 1]);
+          best = Math.max(best, weight * (wordStart ? 1.5 : 1));
+        }
+        if (!best) { all = false; break; }
+        score += best;
+      }
+      if (!all) continue;
+      if (e.type === 'dossier') score += 2;
+      // The section whose heading matches the most words, to link straight to it.
+      let heading: Heading | undefined;
+      let headingWords = 0;
+      for (const h of e.h2[textLang()].length ? e.h2[textLang()] : e.h2.en) {
+        const t = norm(h.t);
+        const n = words.filter(w => t.includes(w)).length;
+        if (n > headingWords) { headingWords = n; heading = h; }
+      }
+      out.push({ e, score, heading });
+    }
+    return out.sort((a, b) => b.score - a.score).slice(0, 12);
+  }
+
+  function escapeHtml(s: string) {
+    return s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
+  }
+
+  function href(base: string, h: Hit) {
+    return `${base}${h.e.url}${h.heading?.id ? `#${encodeURIComponent(h.heading.id)}` : ''}`;
+  }
+
+  function render(base: string, q: string) {
+    const list = document.getElementById('search-results')!;
+    const status = document.getElementById('search-status')!;
+    const input = document.getElementById('search-input') as HTMLInputElement;
+    const ui = UI[uiLang()] ?? UI.en;
+    const tl = textLang();
+    active = hits.length ? 0 : -1;
+    list.innerHTML = hits.map((h, i) => {
+      const kind = h.e.type === 'dossier' ? ui.dossier : h.e.format === 'tool' ? ui.tool : h.e.dossier ? h.e.dossier[tl] : '';
+      return `<li role="option" id="search-opt-${i}" aria-selected="${i === active}">
+        <a href="${escapeHtml(href(base, h))}" tabindex="-1">
+          <span class="sr-kind${h.e.type === 'dossier' ? ' is-dossier' : ''}">${escapeHtml(kind)}</span>
+          <span class="sr-title">${escapeHtml(h.e.title[tl])}</span>
+          ${h.heading ? `<span class="sr-heading">§ ${escapeHtml(h.heading.t)}</span>` : ''}
+          <span class="sr-desc">${escapeHtml(h.e.desc[tl])}</span>
+          ${h.e.tags.length ? `<span class="sr-tags">${h.e.tags.slice(0, 4).map(t => `<span>${escapeHtml(t)}</span>`).join('')}</span>` : ''}
+        </a></li>`;
+    }).join('');
+    input.setAttribute('aria-expanded', String(hits.length > 0));
+    input.setAttribute('aria-activedescendant', active >= 0 ? `search-opt-${active}` : '');
+    status.textContent = q.trim().length < 2 ? ui.hint : hits.length ? ui.count(hits.length) : ui.empty;
+  }
+
+  function setActive(i: number) {
+    const opts = Array.from(document.querySelectorAll('#search-results [role="option"]'));
+    if (!opts.length) return;
+    active = (i + opts.length) % opts.length;
+    opts.forEach((o, j) => o.setAttribute('aria-selected', String(j === active)));
+    opts[active].scrollIntoView({ block: 'nearest' });
+    document.getElementById('search-input')!.setAttribute('aria-activedescendant', `search-opt-${active}`);
+  }
+
+  function initSearch() {
+    const dialog = document.getElementById('search-dialog') as HTMLDialogElement | null;
+    if (!dialog || dialog.dataset.ready) return;
+    dialog.dataset.ready = '1';
+    const base = dialog.dataset.base || '/';
+    const input = document.getElementById('search-input') as HTMLInputElement;
+    const status = document.getElementById('search-status')!;
+
+    if (/Mac|iPhone|iPad/.test(navigator.platform)) document.getElementById('search-kbd')!.textContent = '⌘ K';
+
+    const run = () => {
+      const q = input.value;
+      if (q.trim().length < 2) { hits = []; render(base, q); return; }
+      if (!index) {
+        status.textContent = (UI[uiLang()] ?? UI.en).loading;
+        loadIndex(base).then(() => { hits = search(input.value); render(base, input.value); })
+          .catch(() => { status.textContent = (UI[uiLang()] ?? UI.en).error; });
+        return;
+      }
+      hits = search(q);
+      render(base, q);
+    };
+
+    const open = () => {
+      if (dialog.open) return;
+      input.placeholder = (UI[uiLang()] ?? UI.en).placeholder;
+      dialog.showModal();
+      input.focus();
+      input.select();
+      run();
+      loadIndex(base).catch(() => {});
+    };
+
+    document.getElementById('search-trigger')?.addEventListener('click', open);
+    document.getElementById('search-close')?.addEventListener('click', () => dialog.close());
+    // A click on the backdrop (outside the panel) closes the dialog.
+    dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+    input.addEventListener('input', run);
+    input.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown') { e.preventDefault(); setActive(active + 1); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(active - 1); }
+      else if (e.key === 'Enter' && active >= 0 && hits[active]) {
+        e.preventDefault();
+        const url = href(base, hits[active]);
+        dialog.close();
+        location.href = url;
+      }
+    });
+    document.getElementById('search-results')?.addEventListener('click', () => dialog.close());
+
+    document.addEventListener('keydown', e => {
+      const typing = e.target instanceof HTMLElement && (e.target.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName));
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); dialog.open ? dialog.close() : open(); }
+      else if (e.key === '/' && !typing && !dialog.open) { e.preventDefault(); open(); }
+    });
+  }
+
+  document.addEventListener('astro:page-load', initSearch);
+  initSearch();
+</script>
+
+<style>
+  .search-trigger {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    height: 34px;
+    padding: 0 0.6rem;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text-muted);
+    font-family: var(--font-body);
+    font-size: 0.78rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .search-trigger:hover { color: var(--text); border-color: var(--text-secondary); background: var(--bg-muted); }
+  .search-trigger-label, .search-kbd { display: none; }
+  @media (min-width: 1100px) {
+    .search-trigger-label { display: inline; }
+    .search-kbd { display: inline-block; }
+  }
+
+  kbd {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    padding: 0.05rem 0.35rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: var(--bg);
+    color: var(--text-muted);
+  }
+
+  .search-dialog {
+    width: min(640px, calc(100vw - 2rem));
+    max-height: min(70vh, 640px);
+    margin: 12vh auto auto;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    background: var(--bg-surface);
+    color: var(--text);
+    box-shadow: var(--shadow-lg);
+  }
+  .search-dialog::backdrop { background: rgb(0 0 0 / 0.35); backdrop-filter: blur(2px); }
+  .search-panel { display: flex; flex-direction: column; max-height: min(70vh, 640px); }
+
+  .search-field {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.85rem 1rem;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-muted);
+  }
+  .search-field input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 1.05rem;
+  }
+  .search-field input::-webkit-search-cancel-button { display: none; }
+  .search-close {
+    display: inline-flex;
+    padding: 0.3rem;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--text-muted);
+    cursor: pointer;
+  }
+  .search-close:hover { color: var(--text); background: var(--bg-muted); }
+
+  .search-results { list-style: none; margin: 0; padding: 0.4rem; overflow-y: auto; }
+  .search-results :global([role="option"] a) {
+    display: grid;
+    gap: 0.15rem;
+    padding: 0.6rem 0.75rem;
+    border-radius: var(--radius-md);
+    color: inherit;
+    text-decoration: none;
+  }
+  .search-results :global([role="option"][aria-selected="true"] a),
+  .search-results :global([role="option"] a:hover) { background: var(--accent-soft); }
+  .search-results :global(.sr-kind) { font-size: 0.7rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-muted); }
+  .search-results :global(.sr-kind.is-dossier) { color: var(--accent); font-weight: 600; }
+  .search-results :global(.sr-kind:empty) { display: none; }
+  .search-results :global(.sr-title) { font-family: var(--font-heading); font-weight: 600; font-size: 0.98rem; }
+  .search-results :global(.sr-heading) { font-size: 0.82rem; color: var(--accent); }
+  .search-results :global(.sr-desc) {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .search-results :global(.sr-tags) { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.15rem; }
+  .search-results :global(.sr-tags span) {
+    font-size: 0.68rem;
+    padding: 0.05rem 0.45rem;
+    border-radius: 999px;
+    background: var(--bg-muted);
+    color: var(--text-muted);
+  }
+
+  .search-status { margin: 0; padding: 0.4rem 1rem; font-size: 0.78rem; color: var(--text-muted); }
+  .search-status:empty { display: none; }
+  .search-footer {
+    display: flex;
+    gap: 1rem;
+    padding: 0.55rem 1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.72rem;
+    color: var(--text-muted);
+  }
+  .search-footer kbd { margin-right: 0.15rem; }
+  @media (max-width: 600px) { .search-footer { display: none; } .search-dialog { margin-top: 1rem; } }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+</style>

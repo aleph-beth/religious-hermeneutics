@@ -12,6 +12,8 @@
     "readme": "node scripts/update-readme.mjs"
   },
   "dependencies": {
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
     "astro": "^5.7.10"
   },
   "devDependencies": {
