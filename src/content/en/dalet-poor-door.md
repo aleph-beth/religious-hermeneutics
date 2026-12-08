@@ -3,9 +3,10 @@ title: "The Dalet: The Poor and the Door"
 lang: en
 pair: dalet-poor-door
 category: etymology
+dossier: lettres-racines
 description: "One letter, the dalet, holds together dal, the poor, and delet, the door: the poor is the door. A matrix shared from the Tanakh to the Gospels and the Qur'an."
 order: 1
-format: essay
+format: dossier-part
 traditions: [judaism, christianity, islam]
 tags: ["Dalet", "Lettres hébraïques", "Pauvreté", "Racines"]
 date: 2026-05-09

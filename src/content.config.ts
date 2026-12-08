@@ -2,7 +2,7 @@ import { defineCollection, z } from 'astro:content';
 
 /** Shared with scripts/check-content.mjs: keep both lists in sync. */
 export const FORMATS = ['essay', 'dossier-part', 'tool'] as const;
-export const TRADITIONS = ['judaism', 'christianity', 'islam', 'mesopotamia', 'modernity'] as const;
+export const TRADITIONS = ['judaism', 'christianity', 'islam', 'mesopotamia', 'antiquity', 'modernity'] as const;
 
 const articles = defineCollection({
   type: 'content',

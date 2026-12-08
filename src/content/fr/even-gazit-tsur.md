@@ -3,9 +3,10 @@ title: "La pierre, la taille et le rocher"
 lang: fr
 pair: even-gazit-tsur
 category: etymology
+dossier: lettres-racines
 description: "Even, gazit, tsur : trois régimes de la pierre, l'interdit du fer sur l'autel, et le sacré comme retrait de la main."
 order: 4
-format: essay
+format: dossier-part
 traditions: [judaism]
 tags: ["Pierre", "Autel", "Racines", "Sacré"]
 date: 2026-07-28

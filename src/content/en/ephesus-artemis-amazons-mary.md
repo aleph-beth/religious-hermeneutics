@@ -6,7 +6,7 @@ category: cultural
 dossier: ephese
 order: 3
 format: dossier-part
-traditions: [christianity]
+traditions: [antiquity, christianity]
 tags: ["Éphèse", "Artémis", "Amazones", "Marie", "Féminin"]
 date: 2026-10-05
 description: "Artemis nourishes, the Amazons found, Mary bears God: at Ephesus the feminine is never subordinate to the masculine and survives every cultural transition."

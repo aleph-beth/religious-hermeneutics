@@ -3,9 +3,10 @@ title: "Shalom: The Broken Letter"
 lang: en
 pair: shalom-shillem
 category: etymology
+dossier: lettres-racines
 description: "Sh-L-M: to be whole, to settle an account, to hand over. Why 'peace' and 'vengeance' are the same word — from the brit shalom of Phinehas to the very name of Islam."
 order: 5
-format: essay
+format: dossier-part
 traditions: [judaism, islam]
 tags: ["S-L-M", "Shalom", "Phinées"]
 date: 2026-08-06

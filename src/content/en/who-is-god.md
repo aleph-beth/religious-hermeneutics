@@ -4,7 +4,6 @@ lang: en
 pair: who-is-god
 category: hermeneutics
 description: "Six axes, from the ontology of God to the mode of interpretation, to compare the thought structures of religious and philosophical traditions without ranking them."
-order: 3
 format: essay
 traditions: [judaism, christianity, islam, modernity]
 tags: ["Dieu", "Raison", "Médiation"]

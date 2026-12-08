@@ -4,7 +4,6 @@ lang: fr
 pair: laicite-mutazilisme
 category: philosophy
 description: "Le mutazilisme partage le socle épistémologique de la laïcité ; le sunnisme orthodoxe s'est construit contre lui. Pourquoi l'argument mutazilite se retourne."
-order: 5
 format: essay
 traditions: [islam, modernity]
 tags: ["Laïcité", "Mutazilisme", "Sunnisme"]

@@ -3,9 +3,10 @@ title: "Nabu, the God Who Writes the World"
 lang: en
 pair: nabu
 category: etymology
+dossier: lettres-racines
 description: "Babylon's scribe-god, the prophet and Nebuchadnezzar share one root: to proclaim, to inscribe. How writing, born to count barley, ended up counting souls."
 order: 2
-format: essay
+format: dossier-part
 traditions: [mesopotamia, judaism]
 tags: ["Nabu", "N-B-ʾ", "Écriture", "Nabuchodonosor"]
 date: 2026-06-15

@@ -6,7 +6,7 @@ category: cultural
 dossier: ephese
 order: 2
 format: dossier-part
-traditions: []
+traditions: [antiquity]
 tags: ["Éphèse", "Artémis", "Empereurs", "Féminin"]
 date: 2026-10-05
 description: "At Ephesus the emperor does not descend from the goddess as in Rome: he allies himself with Artemis, and his sovereignty settles under the guardianship of an older maternal power."

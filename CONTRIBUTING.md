@@ -24,7 +24,7 @@ category: hermeneutics        # hermeneutics | etymology | philosophy | cultural
 dossier: cordoue-lumieres     # facultatif : identifiant déclaré dans src/data/dossiers.ts
 order: 3                      # obligatoire dans un dossier, unique par dossier ; à omettre hors dossier
 format: dossier-part          # essay | dossier-part | tool
-traditions: [judaism, islam]  # parmi judaism, christianity, islam, mesopotamia, modernity ; [] si aucune
+traditions: [judaism, islam]  # parmi judaism, christianity, islam, mesopotamia, antiquity, modernity ; [] si aucune
 tags: ["K-P-R", "Maïmonide"]  # concepts, racines et noms transversaux, sous leur forme française
 hasVisuals: true              # facultatif : l'article contient une frise ou un schéma SVG
 draft: true                   # facultatif : brouillon, masqué du build de production

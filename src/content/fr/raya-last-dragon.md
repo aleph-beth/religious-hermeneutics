@@ -4,7 +4,6 @@ lang: fr
 pair: raya-last-dragon
 category: cultural
 description: "Dans le Kumandra brisé de Disney, la confiance n'est pas une vertu naïve mais un acte risqué et politique, seul capable de refonder le lien collectif après la peur."
-order: 1
 format: essay
 traditions: [modernity]
 tags: ["Disney", "Confiance", "Mythe"]

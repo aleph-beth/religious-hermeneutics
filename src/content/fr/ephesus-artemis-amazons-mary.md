@@ -6,7 +6,7 @@ category: cultural
 dossier: ephese
 order: 3
 format: dossier-part
-traditions: [christianity]
+traditions: [antiquity, christianity]
 tags: ["Éphèse", "Artémis", "Amazones", "Marie", "Féminin"]
 date: 2026-10-05
 description: "Artémis nourrit, les Amazones fondent, Marie enfante Dieu : à Éphèse, le féminin n'est jamais subordonné à l'homme et survit à toutes les transitions culturelles."

@@ -3,9 +3,10 @@ title: "Nabu, le dieu qui écrit le monde"
 lang: fr
 pair: nabu
 category: etymology
+dossier: lettres-racines
 description: "Le dieu-scribe de Babylone, le prophète et Nabuchodonosor partagent une racine : proclamer, inscrire. Comment l'écriture, née pour compter l'orge, finit par compter les âmes."
 order: 2
-format: essay
+format: dossier-part
 traditions: [mesopotamia, judaism]
 tags: ["Nabu", "N-B-ʾ", "Écriture", "Nabuchodonosor"]
 date: 2026-06-15

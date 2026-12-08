@@ -4,7 +4,6 @@ lang: fr
 pair: hillel-shammai-gospels
 category: hermeneutics
 description: "Les Évangiles ne sont pas seulement midrashiques par leur forme : les disputes entre Hillel et Shammaï en structurent la pensée, jusque dans les paroles attribuées à Jésus."
-order: 5
 format: essay
 traditions: [judaism, christianity]
 tags: ["Hillel", "Shammai", "Jésus", "Évangiles", "Midrash"]

@@ -13,7 +13,7 @@ const LANGS = ['en', 'fr'];
 const CATEGORIES = new Set(['hermeneutics', 'philosophy', 'cultural', 'etymology']);
 // Same lists as src/content.config.ts (FORMATS, TRADITIONS)
 const FORMATS = new Set(['essay', 'dossier-part', 'tool']);
-const TRADITIONS = new Set(['judaism', 'christianity', 'islam', 'mesopotamia', 'modernity']);
+const TRADITIONS = new Set(['judaism', 'christianity', 'islam', 'mesopotamia', 'antiquity', 'modernity']);
 const MIN_WORDS = 50;
 const DESC_MIN = 100;
 const DESC_MAX = 180;

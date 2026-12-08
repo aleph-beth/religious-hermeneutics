@@ -3,9 +3,10 @@ title: "The Stone, the Hewing, and the Rock"
 lang: en
 pair: even-gazit-tsur
 category: etymology
+dossier: lettres-racines
 description: "Even, gazit, tsur: three regimes of stone, the ban on iron at the altar, and the sacred as a withdrawal of the hand."
 order: 4
-format: essay
+format: dossier-part
 traditions: [judaism]
 tags: ["Pierre", "Autel", "Racines", "Sacré"]
 date: 2026-07-28

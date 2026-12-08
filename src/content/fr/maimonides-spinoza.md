@@ -4,7 +4,6 @@ lang: fr
 pair: maimonides-spinoza
 category: philosophy
 description: "Pourquoi réclamer un Spinoza au monde musulman ? Maïmonide en a tenu la fonction dès le XIIe siècle ; c'est la bifurcation qui a suivi qu'il faut expliquer."
-order: 2
 format: essay
 traditions: [judaism, islam, modernity]
 tags: ["Maïmonide", "Spinoza", "Raison"]

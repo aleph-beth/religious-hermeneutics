@@ -4,7 +4,6 @@ lang: en
 pair: midrash-water
 category: hermeneutics
 description: "One Hebrew word names both the well and the explanation; Torah, sharīʿa and halakha are words of water. Hermeneutics as hydrology across the three traditions."
-order: 1
 format: essay
 traditions: [judaism, christianity, islam]
 tags: ["Midrash", "Eau", "Torah", "Charia", "Halakha"]
