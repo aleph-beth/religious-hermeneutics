@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import remarkCustomHeadingId from 'remark-custom-heading-id';
+import rehypeSemitic from './src/lib/rehype-semitic.mjs';
 
 export default defineConfig({
   site: 'https://aleph-beth.github.io',
@@ -11,5 +12,6 @@ export default defineConfig({
   },
   markdown: {
     remarkPlugins: [remarkCustomHeadingId],
+    rehypePlugins: [rehypeSemitic],
   },
 });

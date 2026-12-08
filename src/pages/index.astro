@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import L from '../components/L.astro';
+import Icon from '../components/Icon.astro';
 import { dossiers, categories, readingTime, dossierCategories } from '../data/dossiers';
 import { featured, readingPaths, traditionFilters, ESSAYS_SHOWN } from '../data/home';
 import { loadArticles, type Article } from '../lib/articles';
@@ -50,11 +51,19 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
   const minutes = sumMinutes(parts.map(p => texts(p).minutes));
   const title = { en: meta.titleEn, fr: meta.titleFr, zh: meta.titleZh, es: meta.titleEs, hi: meta.titleHi };
   const desc = { en: meta.descEn, fr: meta.descFr, zh: meta.descZh, es: meta.descEs, hi: meta.descHi };
-  return { id, meta, title, desc, parts, cats, traditions, latest, searchable, minutes };
+  const preview = parts.slice(0, 3).map(p => texts(p).title);
+  return { id, meta, title, desc, parts, cats, traditions, latest, searchable, minutes, preview };
 }).filter(d => d.parts.length > 0).sort((a, b) => b.latest.localeCompare(a.latest));
 
 const multiPart = dossierCards.filter(d => d.parts.length > 1);
 const investigations = dossierCards.filter(d => d.parts.length === 1);
+
+/** Kind of illustration an article carries: a timeline for tools and chronologies, a diagram otherwise. */
+const visualKind = (a: Article) => (a.data.format === 'tool' ? 'timeline' : 'diagram') as 'timeline' | 'diagram';
+const visualLabel = {
+  timeline: { en: 'Timeline', fr: 'Frise', zh: '时间轴', es: 'Cronograma', hi: 'samay-rekhā' },
+  diagram: { en: 'Diagram', fr: 'Schéma', zh: '图示', es: 'Esquema', hi: 'ārekh' },
+};
 
 // ---- Essays (standalone) and tools
 const essays = enArticles
@@ -75,6 +84,7 @@ type LibItem = {
   traditions: string[];
   date: string;
   searchable: string;
+  visual?: 'timeline' | 'diagram';
 };
 const libItems: LibItem[] = [
   ...essays.map(a => {
@@ -83,6 +93,7 @@ const libItems: LibItem[] = [
       kind: 'essay' as const, href: `${base}articles/${a.data.pair}/`, ...t,
       cats: categories.filter(c => c.id === a.data.category), traditions: a.data.traditions || [],
       date: a.data.date || '', searchable: searchText(a).toLowerCase(),
+      visual: a.data.hasVisuals ? visualKind(a) : undefined,
     };
   }),
   ...investigations.map(d => ({
@@ -157,10 +168,10 @@ const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data
             </span>
           )}
           {featuredData.cats.map(c => <span class={`badge ${c.badgeClass}`}><L {...catTitle(c)} /></span>)}
-          <span class="reading-time">⏱ <L {...minLabel(featuredData.minutes)} /></span>
+          <span class="reading-time"><Icon name="clock" size={12} /> <L {...minLabel(featuredData.minutes)} /></span>
         </div>
         <h2 class="featured-title" id="featured-title">
-          {featuredData.icon && <span class="card-icon" aria-hidden="true">{featuredData.icon}</span>}
+          {featuredData.icon && <span class="card-icon glyph" aria-hidden="true">{featuredData.icon}</span>}
           <L {...featuredData.title} />
         </h2>
         <p class="featured-desc"><L {...featuredData.desc} /></p>
@@ -186,14 +197,14 @@ const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data
     <div class="paths-grid">
       {paths.map(p => (
         <article class="path-card">
-          <h3 class="path-title"><span class="card-icon" aria-hidden="true">{p.icon}</span><L {...p.title} /></h3>
+          <h3 class="path-title"><span class="card-icon glyph" aria-hidden="true">{p.icon}</span><L {...p.title} /></h3>
           <p class="path-desc"><L {...p.desc} /></p>
           <ol class="path-steps">
             {p.articles.map(a => (
               <li><a href={`${base}articles/${a.pair}/`}><L {...a.title as any} /></a></li>
             ))}
           </ol>
-          <p class="path-meta">⏱ <L {...minLabel(pathMinutes(p))} /></p>
+          <p class="path-meta"><Icon name="clock" size={12} /> <L {...minLabel(pathMinutes(p))} /></p>
         </article>
       ))}
     </div>
@@ -206,10 +217,7 @@ const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data
 
     <div class="search-box-wrapper">
       <div class="search-input-group">
-        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <circle cx="11" cy="11" r="8"></circle>
-          <path d="m21 21-4.3-4.3"></path>
-        </svg>
+        <Icon name="search" size={18} class="search-icon" />
         <input
           type="text"
           id="article-search"
@@ -222,7 +230,7 @@ const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data
           data-placeholder-hi="lekh, mūl yā avadhāṇā khojiye (jaise: Spinoza, Kafir, Madīnā…)"
           aria-label="Rechercher des articles"
         />
-        <button type="button" id="search-clear" class="search-clear-btn" aria-label="Effacer" style="display:none;">✕</button>
+        <button type="button" id="search-clear" class="search-clear-btn" aria-label="Effacer" style="display:none;"><Icon name="close" size={14} /></button>
       </div>
 
       <div class="filter-row">
@@ -269,14 +277,23 @@ const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data
               <div class="card-meta">
                 <span class="badge badge-dossier"><L en={`${d.parts.length} parts`} fr={`${d.parts.length} volets`} zh={`${d.parts.length} 篇`} es={`${d.parts.length} partes`} hi={`${d.parts.length} bhāg`} /></span>
                 {d.cats.map(c => <span class={`badge ${c.badgeClass}`}><L {...catTitle(c)} /></span>)}
-                <span class="reading-time">⏱ <L {...minLabel(d.minutes)} /></span>
+                <span class="reading-time"><Icon name="clock" size={12} /> <L {...minLabel(d.minutes)} /></span>
               </div>
-              <h4 class="card-title"><span class="card-icon" aria-hidden="true">{d.meta.icon}</span><L {...d.title} /></h4>
+              <h4 class="card-title"><span class="card-icon glyph" aria-hidden="true">{d.meta.icon}</span><L {...d.title} /></h4>
               <p class="card-desc"><L {...d.desc} /></p>
+              <ol class="card-preview">
+                {d.preview.map(t => <li><L {...t as any} /></li>)}
+                {d.parts.length > 3 && (
+                  <li class="card-preview-more">
+                    <L en={`and ${d.parts.length - 3} more parts`} fr={`et ${d.parts.length - 3} autres volets`} zh={`另有 ${d.parts.length - 3} 篇`} es={`y ${d.parts.length - 3} partes más`} hi={`aur ${d.parts.length - 3} bhāg`} />
+                    {d.meta.acts && <> · <L en={`${d.meta.acts.length} acts`} fr={`${d.meta.acts.length} actes`} zh={`${d.meta.acts.length} 幕`} es={`${d.meta.acts.length} actos`} hi={`${d.meta.acts.length} aṅk`} /></>}
+                  </li>
+                )}
+              </ol>
               <div class="card-footer">
                 <span class="card-cta">
                   <L en="Open the dossier" fr="Ouvrir le dossier" zh="打开专题" es="Abrir el dosier" hi="saṅgraha kholiye" />
-                  <svg class="cta-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  <Icon name="arrow-right" class="cta-arrow" />
                 </span>
               </div>
             </a>
@@ -305,7 +322,8 @@ const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data
                   <span class="badge badge-investigation"><L en="Ongoing investigation · Part 1" fr="Enquête en cours · Volet 1" zh="进行中的调查 · 第 1 篇" es="Investigación en curso · Parte 1" hi="jārī anveṣaṇ · bhāg 1" /></span>
                 )}
                 {item.cats.map(c => <span class={`badge ${c.badgeClass}`}><L {...catTitle(c)} /></span>)}
-                <span class="reading-time">⏱ <L {...minLabel(item.minutes)} /></span>
+                {item.visual && <span class="badge badge-visual"><Icon name={item.visual} size={12} /> <L {...visualLabel[item.visual]} /></span>}
+                <span class="reading-time"><Icon name="clock" size={12} /> <L {...minLabel(item.minutes)} /></span>
               </div>
               <h4 class="card-title"><L {...item.title as any} /></h4>
               <p class="card-desc"><L {...item.desc as any} /></p>
@@ -314,7 +332,7 @@ const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data
                   {item.kind === 'investigation'
                     ? <L en="Open the investigation" fr="Ouvrir l'enquête" zh="打开调查" es="Abrir la investigación" hi="anveṣaṇ kholiye" />
                     : <L en="Read the essay" fr="Lire l'essai" zh="阅读文章" es="Leer el ensayo" hi="nibandh paṛhiye" />}
-                  <svg class="cta-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  <Icon name="arrow-right" class="cta-arrow" />
                 </span>
               </div>
             </a>
@@ -330,7 +348,7 @@ const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data
     </div>
 
     <div id="empty-search" class="empty-search-box" style="display:none;">
-      <div class="empty-search-icon">🔍</div>
+      <div class="empty-search-icon"><Icon name="search" size={32} /></div>
       <h3><L en="No essays found" fr="Aucun essai trouvé" zh="未找到文章" es="No se encontraron ensayos" hi="koī nibandh nahīṁ milā" /></h3>
       <p><L en="Try another search term or filter." fr="Essayez un autre terme ou un autre filtre." zh="请尝试其他搜索词或筛选。" es="Prueba con otro término de búsqueda u otro filtro." hi="kripayā anya khoj śabd yā anya philṭar āzmāyeṁ." /></p>
       <button type="button" id="reset-search-btn" class="reset-search-btn"><L en="Reset search" fr="Réinitialiser la recherche" zh="重置搜索" es="Restablecer búsqueda" hi="khoj rīseṭ kareṁ" /></button>
@@ -349,7 +367,7 @@ const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data
           <a class="tool-card" href={`${base}articles/${a.data.pair}/`}>
             <span class="tool-title"><L {...t.title as any} /></span>
             <span class="tool-desc"><L {...t.desc as any} /></span>
-            <span class="tool-meta">⏱ <L {...minLabel(t.minutes)} />{a.data.hasVisuals && <> · <L en="timeline" fr="frise" zh="时间轴" es="cronograma" hi="samay-rekhā" /></>}</span>
+            <span class="tool-meta"><Icon name="clock" size={12} /> <L {...minLabel(t.minutes)} />{a.data.hasVisuals && <> · <Icon name={visualKind(a)} size={12} /> <L {...visualLabel[visualKind(a)]} /></>}</span>
           </a>
         );
       })}
@@ -567,7 +585,7 @@ const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data
     width: 100%;
   }
 
-  .search-icon {
+  .search-input-group :global(.search-icon) {
     position: absolute;
     left: 1rem;
     color: var(--text-muted);
@@ -708,7 +726,26 @@ const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data
     line-height: 1.3;
     margin-bottom: var(--space-sm);
   }
-  .card-icon { margin-right: 0.4rem; }
+  .card-icon { margin-right: 0.45rem; }
+  .card-icon.glyph { font-size: 0.95em; }
+  .card-preview {
+    margin: 0 0 var(--space-md);
+    padding-left: 1.1rem;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.45;
+  }
+  .card-preview li { margin-bottom: 0.2rem; }
+  .card-preview-more { list-style: none; margin-left: -1.1rem; color: var(--text-muted); font-style: italic; }
+  .badge-visual {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: transparent;
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .reading-time, .path-meta, .tool-meta { display: inline-flex; align-items: center; gap: 0.3rem; flex-wrap: wrap; }
 
   .card-desc {
     font-size: 0.92rem;
@@ -728,15 +765,15 @@ const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data
     font-weight: 600;
     color: var(--accent);
   }
-  .cta-arrow { transition: transform 0.2s ease; }
-  .article-card:hover .cta-arrow { transform: translateX(3px); }
+  .card-cta :global(.cta-arrow) { transition: transform 0.2s ease; }
+  .article-card:hover :global(.cta-arrow) { transform: translateX(3px); }
 
   .empty-search-box {
     text-align: center;
     padding: var(--space-2xl) var(--space-lg);
     color: var(--text-secondary);
   }
-  .empty-search-icon { font-size: 2rem; margin-bottom: var(--space-md); }
+  .empty-search-icon { color: var(--text-muted); margin-bottom: var(--space-md); }
 
   .reset-search-btn {
     margin-top: var(--space-md);

@@ -2,7 +2,10 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { render } from 'astro:content';
 import FallbackNotice from '../../components/FallbackNotice.astro';
-import { dossiers, categoryBadges, readingTime } from '../../data/dossiers';
+import Icon from '../../components/Icon.astro';
+import L from '../../components/L.astro';
+import { dossiers, categoryBadges, readingTime, actOf } from '../../data/dossiers';
+import { relatedArticles } from '../../lib/articles';
 import { loadArticles, fallbackNotice } from '../../lib/articles';
 
 export async function getStaticPaths() {
@@ -47,6 +50,25 @@ const siblings = dossierId
       .sort((a, b) => (a.data.date || '').localeCompare(b.data.date || ''));
 
 const position = siblings.findIndex(a => a.data.pair === pair);
+const titleIn = (a: typeof enArticle) => ({
+  en: a.data.title, fr: frOf(a)?.data.title, zh: zhOf(a)?.data.title, es: esOf(a)?.data.title, hi: hiOf(a)?.data.title,
+});
+const descIn = (a: typeof enArticle) => ({
+  en: a.data.description || '', fr: frOf(a)?.data.description, zh: zhOf(a)?.data.description, es: esOf(a)?.data.description, hi: hiOf(a)?.data.description,
+});
+
+// ---- Dossier navigator (sidebar): every part, grouped by act when the dossier has acts
+const dossierNav = dossierId && dossierMeta && siblings.length > 1
+  ? siblings.map((a, i) => {
+      const act = actOf(dossierMeta, a.data.order);
+      const startsAct = act && act !== actOf(dossierMeta, siblings[i - 1]?.data.order) ? act : undefined;
+      return { pair: a.data.pair, n: i + 1, title: titleIn(a), current: a.data.pair === pair, startsAct };
+    })
+  : [];
+
+// ---- "Further reading": closest articles by shared tags and traditions, outside this dossier
+const related = relatedArticles(enArticle, enArticles, 3);
+const visualKind = enArticle.data.hasVisuals ? (enArticle.data.format === 'tool' ? 'timeline' : 'diagram') : undefined;
 const prevEn = position > 0 ? siblings[position - 1] : null;
 const nextEn = position >= 0 && position < siblings.length - 1 ? siblings[position + 1] : null;
 const prevFr = prevEn ? frOf(prevEn) : null;
@@ -159,8 +181,17 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
           </a>
         )}
 
+        {visualKind && (
+          <span class="badge badge-visual">
+            <Icon name={visualKind} size={12} />
+            {visualKind === 'timeline'
+              ? <L en="Timeline" fr="Frise" zh="时间轴" es="Cronograma" hi="samay-rekhā" />
+              : <L en="Diagram" fr="Schéma" zh="图示" es="Esquema" hi="ārekh" />}
+          </span>
+        )}
+
         <span class="meta-item">
-          ⏱ <span data-lang="en" class="active">{readingTimeEn} min read</span>
+          <Icon name="clock" size={12} /> <span data-lang="en" class="active">{readingTimeEn} min read</span>
           <span data-lang="fr">{readingTimeFr} min de lecture</span>
           <span data-lang="zh">{readingTimeZh} 分钟阅读</span>
           <span data-lang="es">{readingTimeEs} min de lectura</span>
@@ -181,6 +212,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
       {dossierId && dossierMeta && (
         <p class="dossier-context">
           <a href={`${base}dossiers/${dossierId}/`}>
+            <span class="glyph" aria-hidden="true">{dossierMeta.icon}</span>
             <span data-lang="en" class="active">{dossierMeta.titleEn}</span>
             <span data-lang="fr">{dossierMeta.titleFr}</span>
             <span data-lang="zh">{dossierMeta.titleZh}</span>
@@ -249,6 +281,29 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
             </ol>
           </nav>
         </details>
+
+        {dossierNav.length > 0 && dossierMeta && (
+          <details class="article-toc dossier-nav" id="dossier-nav" open>
+            <summary>
+              <L en="Parts of the dossier" fr="Volets du dossier" zh="专题各篇" es="Partes del dosier" hi="saṅgraha ke bhāg" />
+              <span class="toc-count">{dossierNav.length}</span>
+            </summary>
+            <nav aria-label="Dossier">
+              <ol class="toc-list dossier-nav-list">
+                {dossierNav.map(item => (
+                  <>
+                    {item.startsAct && <li class="dossier-nav-act"><L en={item.startsAct.titleEn} fr={item.startsAct.titleFr} zh={item.startsAct.titleZh} es={item.startsAct.titleEs} hi={item.startsAct.titleHi} /></li>}
+                    <li>
+                      <a href={`${base}articles/${item.pair}/`} class={item.current ? 'active' : undefined} aria-current={item.current ? 'page' : undefined}>
+                        <span class="dossier-nav-n">{item.n}</span> <L {...item.title as any} />
+                      </a>
+                    </li>
+                  </>
+                ))}
+              </ol>
+            </nav>
+          </details>
+        )}
       </aside>
 
       <main class="article-main" id="article-main-body">
@@ -272,6 +327,21 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 
     <!-- Pagination -->
     <footer class="article-footer-nav">
+      {related.length > 0 && (
+        <section class="related" aria-labelledby="related-title">
+          <h2 class="related-title" id="related-title"><L en="Further reading" fr="Pour prolonger" zh="延伸阅读" es="Para seguir leyendo" hi="āge paṛhiye" /></h2>
+          <div class="related-grid">
+            {related.map(a => (
+              <a class="related-card" href={`${base}articles/${a.data.pair}/`}>
+                <span class="related-card-title"><L {...titleIn(a) as any} /></span>
+                <span class="related-card-desc"><L {...descIn(a) as any} /></span>
+                {a.data.tags && <span class="related-card-tags">{a.data.tags.slice(0, 3).join(' · ')}</span>}
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
       <div class="pagination-grid">
         {prevEn ? (
           <a href={`${base}articles/${prevEn.data.pair}/`} class="pagination-card prev-card">
@@ -380,8 +450,10 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 
     // Collapse the table of contents by default on narrow screens
     const toc = document.getElementById('article-toc') as HTMLDetailsElement | null;
-    if (toc && window.matchMedia('(max-width: 1099px)').matches) {
-      toc.open = false;
+    const dossierNavEl = document.getElementById('dossier-nav') as HTMLDetailsElement | null;
+    if (window.matchMedia('(max-width: 1099px)').matches) {
+      if (toc) toc.open = false;
+      if (dossierNavEl) dossierNavEl.open = false;
     }
 
     // Font scaler
@@ -422,11 +494,11 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         const originalZh = zhEl?.textContent;
         const originalEs = esEl?.textContent;
         const originalHi = hiEl?.textContent;
-        if (frEl) frEl.textContent = 'Lien copié ✓';
-        if (enEl) enEl.textContent = 'Copied ✓';
-        if (zhEl) zhEl.textContent = '已复制 ✓';
-        if (esEl) esEl.textContent = 'Enlace copiado ✓';
-        if (hiEl) hiEl.textContent = 'liṅk kopi ho gayā ✓';
+        if (frEl) frEl.textContent = 'Lien copié';
+        if (enEl) enEl.textContent = 'Copied';
+        if (zhEl) zhEl.textContent = '已复制';
+        if (esEl) esEl.textContent = 'Enlace copiado';
+        if (hiEl) hiEl.textContent = 'liṅk kopi ho gayā';
         setTimeout(() => {
           if (frEl && originalFr) frEl.textContent = originalFr;
           if (enEl && originalEn) enEl.textContent = originalEn;
@@ -552,6 +624,62 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
   }
 
   .badge-link { text-decoration: none; }
+  .badge-visual {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: transparent;
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .meta-item { display: inline-flex; align-items: center; gap: 0.3rem; }
+  .dossier-context .glyph { margin-right: 0.4rem; }
+
+  /* Dossier navigator in the sidebar */
+  .dossier-nav { margin-top: var(--space-md); }
+  .dossier-nav-list a { display: flex; gap: 0.45rem; align-items: baseline; }
+  .dossier-nav-n {
+    flex-shrink: 0;
+    min-width: 1.3rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-align: right;
+  }
+  .dossier-nav-act {
+    margin: var(--space-sm) 0 0.2rem;
+    padding-left: 0.5rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+  }
+
+  /* Further reading */
+  .related { margin-bottom: var(--space-xl); }
+  .related-title { font-size: 1.25rem; margin-bottom: var(--space-md); }
+  .related-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    gap: var(--space-md);
+  }
+  .related-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: var(--space-md);
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.2s ease;
+  }
+  .related-card:hover { border-color: var(--accent); }
+  .related-card-title { font-family: var(--font-heading); font-weight: 600; line-height: 1.3; }
+  .related-card-desc { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5; }
+  .related-card-tags { margin-top: auto; font-size: 0.7rem; color: var(--text-muted); letter-spacing: 0.02em; }
   .badge-link:hover { filter: brightness(0.95); }
 
   .dossier-context {

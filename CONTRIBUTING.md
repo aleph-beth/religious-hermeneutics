@@ -87,6 +87,8 @@ Dans cet ordre, quand elles existent :
 
 ## Figures
 
+**Citations en hébreu, araméen ou arabe.** Le texte original va seul dans une citation (`> …`), la traduction en italique dans le paragraphe qui suit immédiatement (`*« … »* (référence)`). Au build, une citation majoritairement en écriture sémitique passe en lecture de droite à gauche avec la police adaptée, et la traduction qui la suit est mise en forme avec elle. Dans le corps du texte, les mots hébreux ou arabes sont isolés automatiquement (`<bdi>`) : rien à baliser à la main.
+
 Les schémas sont des SVG en ligne dans une `<figure class="article-figure">` avec une `<figcaption>`. Textes et traits utilisent `currentColor` pour rester lisibles en mode sombre ; les identifiants internes (`<marker id>`) sont suffixés par la langue pour éviter les doublons entre les deux versions.
 
 ## Dossiers

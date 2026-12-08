@@ -1,4 +1,5 @@
 ---
+import Icon from './Icon.astro';
 /**
  * Discreet banner, one per language, shown when content falls back to English.
  * `messages` maps a language to its text; languages without a message render nothing.
@@ -11,7 +12,7 @@ const { messages } = Astro.props;
 
 {Object.entries(messages).map(([lang, text]) => text && (
   <p data-lang={lang} class="fallback-notice" role="note">
-    <span class="fallback-icon" aria-hidden="true">ⓘ</span> {text}
+    <Icon name="info" size={14} class="fallback-icon" /> {text}
   </p>
 ))}
 
@@ -25,5 +26,5 @@ const { messages } = Astro.props;
     border: 1px dashed var(--border);
     border-radius: var(--radius-sm);
   }
-  .fallback-icon { color: var(--accent); margin-right: 0.25rem; }
+  .fallback-notice :global(.fallback-icon) { color: var(--accent); margin-right: 0.25rem; }
 </style>
