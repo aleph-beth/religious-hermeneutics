@@ -4,308 +4,304 @@ lang: hi
 pair: kpr-kfr-recouvrement
 category: etymology
 dossier: kafir-kippour
-description: "एक जड़, एक gestos : ढकना। नूह की Supporting.(नाव) के बिटूमेन से *kofer* जो एकomu jaan bachata hai aur *kāfir* jo beej dhakta hai — सेमितिक matrice jise aadhunik upyog ne ghataya."
+description: "एक जड़, एक हाथ : ढकन। नूह की नाव के बिटूम से लेकर *kofer* जो एक जीवन रचात है और *kāfir* जो बीज ढकत है, सेमितिक मूल जिसे आधुनिक उपयोग ने एकला विवादक रजिस्तर मेइन कम कर दिया"
 order: 1
 date: 2026-05-09
 ---
 
 ---
 
-## 1. परिचय : ek jaड़, saat dhuv {#s1}
+## 1. परिचय : एक जड़, सात ध्रुव {#s1}
 
-Is article ki parikalpana yah hai ki ek hi samanya semitî jř — **k-p-r / כ־פ־ר / ك-ف-ر** — ek ananya gestuel noyau — *ek parat lagana, dhakna* — ko lekar chalti hai, jo prachin Levant ke fonds se virasat me milne wali kai paramparaaon me kai pratiyogi rajistar me phail gaya. Noa ki naav ko calfate karne wala bitumen, Sanduk par sunehra dhakkan, altar par chhidka gaya rakt jo *kapper* karta hai, mukti-dhan (*kofer*) jo ek jaan bachata hai, kisan (*kāfir*) jo beej dhakta hai, dhanyavaadheen jo prapt uphaar ko *dhakta* hai, inkaar karne wala jo satya ko dhak deta hai — ye sab ek hi jř ko mobilize karte hain aur ek hi bhautik gebaar.
+इस लेख की परिकल्पना यह है कि एक ही सेमितिक जड़ — **k-p-r / כ־פ־ר / ك-ف-ر** — एक ही हस्तगत मूल धारन कर्ती है, लेप लगाना, ढकना — ढकन — जो लेवान्ट के प्राचीन फाँड़ की परम्पराओन मेइन कै प्रतियोगी रजिस्तर मेइन प्रसारित हुई.
 
-Yah anekarthakata koi leksikal durghatna nahi hai. Yah *aavaran ki maanav-vaigyaanik sthiti par ek semitî vichaar* ki abhivyakti hai. Gebaar apni bhautikta me tatastha hai; yah do viparit arthavyavasthaaon me badalta hai is aadhar par ki haath kya chaahata hai: ki kuchh *uthe* (beej, mitaaya gaya dosh, band kiya gaya naav) ya ki kuchh *chup ho* (bahaa gaya rakt, inkaar kiya gaya nishaan, kritaghnata jo uphaar ki yaad mita de).
+नूह की आरक का बिटूम जो कल्फात कर्ता है, सन्दूक द'अल्लिअन्चे पर सोने का ढकन, अल्तर पर छिडका गया *kapper* रक्त, रान्षम (*kofer*) जो एक जीवन रचात है, किसान (*kāfir*) जो बीज ढकत है, ढकने वाला (*recouvre*) जो प्राप्त उपहार को ढकत है, नकारकार जो सत्य को ढकत है — ये सब हस्तगतएं उसि एक जड़ को प्रयोग कर्ती हैं और एक ही सात ध्रुवीय हस्तगत.
 
-Is article ka karyakram is jř ko uske sabse purane pramaanon se lekar — Atrahasis ka mahaakavya, Gilgamesh ka mahaakavya — Tanakh, Evanjelon, Quran aur klasik islaami fiqh ki vidhi- sambandhi, kathan aur vidhi staron tak — anveshan karna hai. Uddeshya yah pramaanit karna nahi hai ki ek rekheeya prasaaran hai (tithiyaan saralikaran ko rok deti hain), balki ek *saajha saarvajanik arthaatmak sanchaalak* ko ujagar karna hai, jiske kai dhuvon ko har parampara ne ek saath rakha — jabki aadhunik prachalit upyog, jaisa ki hum dekhenge, us samriddhi ko ek hi polemical rajistar tak ghat dega.
+ये बहुवचन एक शब्द-कोश दुर्घटना नही है। ये एक सेमितिक विचार का प्रक्टीकरण है, जो ढकने की नाइतिक स्थिति पर है। हस्तगत अपने सात ध्रुवीय स्वभाव मेइन तथ्य है; ये दो विरोधि अर्थव्यवस्थाओन मेइन बदल जाता है, इसि पर निर्भर कि हाथ को क्य चाहिए: कि कोई चीज उगा ए (बीज, दोष मिता गया, आरक शक्त) य कि कोई चीज चुपा दे (रक्त बहा हुआ, चिन्ह नकारा गया, क्ऱ़तग्हना जो उपहार की स्म्ऱ्ति मिता दे)।
+
+इस लेख का कार्यक्रम इस जड़ को उसकी सब्से प्राचीन प्रमाणोन से लेकर जाने वाला है — आत्राहसिस का महाकाव्य, गिल्गमेश का महाकाव्य — तानख, एवन्जिल, कुरान और इस्लामी न्यायविधि की आनुश्थानिक, कथाआत्मक और कानूनी स्थितियोन तक्। उद्देश्य यह प्रमाणित करना नही है कि एक रेखिय़ प्रसारण हुई (तारीखेइन सरलिकरण को रोक्टी हैं), बल्की एक साबजनिक अर्थोपायोगि परिक्रमण को उजाग्र करन है, जिस्में हर परम्परा ने कै ध्रुवोन को साथ रख — जब्कि आधुनिक प्रचलित उपयोग, जैस कि हुम देखेन्गे, सम्ऱ्द्धि को एक अकेला विवादक रजिस्तर मेइन कम कर देग।
 
 ---
 
-## 2. bhautik parat : *kupru* aur *kofer* {#s2}
+## 2. सात ध्रुवीय स्तर : *kupru* और *kofer* {#s2}
 
-### 1 Atrahasis aur Gilgamesh
+### 1 आट्ऱहासिस और गिल्गमेश
 
-Atrahasis ka babyloniya mahaakavya (purana-babyloniya sanskaran, lagbhag 18vii shatabdi AEC) purv-diluvian veer dvaara bitumen se naav ke nirmaan ka varnan karta hai:
+बाबिलोन का आत्राहसिस महाकाव्य (प्राचीन बाबिलोन सन्स्करण, लगभग १८वी शताब्दी इ।पू।) अन्तर्धान वीर द्वारा आरक का निर्माण बिटूम की सहायता से वर्णित कर्ता है :
 
 > *kupru qadu šassūru ibašši* … *šaman ʿuṣiyatti ibakkir*
 >
-> « bitumen (*kupru*) aur maatrica yahan the… vah sedar ka tel baha raha tha. » (Atrahasis III ii 9-13, sanpa. Lambert-Millard 1969)
+> "बिटूम (*kupru*) मूल के साथ थे… वह सेदर क तेल बहा रहा थ।" (Atrahasis III ii 9-13, éd. Lambert-Millard 1969)
 
-Gilgamesh ka mahaakavya (maanak sanskaran, lagbhag 1200 AEC) bilkul wahi takneek apnata hai:
+गिल्गमेश का महाकाव्य (मानक सन्स्करण, लगभग १२०० इ।पू।) बिल्कुल वहि तकनीक अप्नाता है :
 
-> *iḫ Gand ina qerbiša ina kuprim apzuq*
+> *iḫrî ina qerbiša ina kuprim apzuq*
 >
-> « andar, maine use bitumen (*kupru*) se lipta. » (Gilgamesh XI 53-58, sanpa. George 2003)
+> "अन्दरूनी, मैन्ने उसे बिटूम (*kupru*) से लिपा।" (Gilgamesh XI 53-58, éd. George 2003)
 
-Akkadiya kriyaa *kapāru* (« ponchhna, ragadna, vidhi- sankaar dvaara shuddh karna ») aur sankshya *kupru* (« bitumen ») ek hi jř se sambandhit hain. Gebaar *takneeki* hai, *naitik* hone se pehle: ek parat lagakar jal-rodhak banate hain, shuddh karte hain, paar karate hain.
+अक्काद भाशा का क्रिया पद *kapāru* ("पोंछना, रगड़ना, आनुश्थानिक शुद्धिकरण") और संग्य़ा पद *kupru* ("बिटूम") एक ही जड़ से सम्बन्धित हैं। हस्तगत तकनीकी है, नाइतिक होने से पहले: हुम एक परत लगाते हैं, जलापरण करने के लिए, शुद्ध करने के लिए, पार करने के लिए।
 
-### 2 Genèse 6, 14 : naav ka hibrevi calfat
+### 2 जनेसिस ६, १४ : आरक का इब्रि śउद्धिकरण कल्फात
 
-Vishvaplav ka hibrevi kathan misropaataamiyaan formula ko bina tod ke doharata hai:
+महाजला का इब्रि कथा मेसोपोतामिया सूत्र को बिन खण्डन के दोहराति है :
 
 > וַעֲשֵׂה לְךָ תֵּבַת עֲצֵי־גֹפֶר ; קִנִּים תַּעֲשֶׂה אֶת־הַתֵּבָה ; **וְכָפַרְתָּ אֹתָהּ מִבַּיִת וּמִחוּץ בַּכֹּפֶר**.
 >
-> « apne liye gopher ki lakdi ka ek sanduk banao ; usme khaane banao ; aur use (*kafarta*) andar aur baahar se bitumen (*kofer*) se lipto. » (Gn 6, 14)
+> "गोफर की लक्ड्।ई का एक आरक बनाओ; उसमें कोशाएन बनाओ; उसे अन्दर और बाहर से बिटूम (*kofer*) से लिपाओ" (*kafarta*).  (Gn ६, १४)
 
-Jř is aayaat me do baar aati hai: kriyaa (*kafarta*) aur sankshya (*kofer*). Akkadiya-hibrevi sambandh sakht hai; hibrevi kathan naav ke vidhi-sambandhi calfat ki misropaataamiyaan formula ko doharata hai.
+जड़ इस श्लोक मेइन दो बार दिखाइती है: क्रिया (*kafarta*) और संग्य़ा (*kofer*). अक्काद-इब्रि सन्ग्या संबधि कथोर है; इब्रि कथा आरक के आनुश्थानिक कल्फात की मेसोपोतामिया सूत्र को दोहराति है।
 
-### 3 Genèse 11, 3 : Babel aur leksikal sthaantar
+### 3 जनेसिस ११, ३ : बाबेल और शाब्दिक परिवर्तन
 
-Babel me, usi bitumen ko doosra naam milta hai:
+बाबेल मेइन, वहि बिटूम एक अन्य नाम पाता है :
 
 > וַתְּהִי לָהֶם הַלְּבֵנָה לְאָבֶן ; וְהַחֵמָר הָיָה לָהֶם לַחֹמֶר.
 >
-> « unhe eent pathar ke roop me upyog aaya, aur bitumen (*ḥemar*) unhe choone ke roop me. » (Gn 11, 3)
+> "और इन्ती उन्हे पत्थर बन गयी, और बिटूम (*ḥemar*) उन्हे गारा बन गया।" (Gn 11, 3)
 
-Yahan shabd *kofer* nahi, balcony *ḥemar* hai — aramaaya-akkadiya rin (akk. *ḫemāru*), usi padarth ko nirdharit karta hai. Leksikal sthaantar mahatvapoorn hai: *naav *kofer* hai (dhaarmik jř), Babel *ḥemar* hai (sirf bhautik padarth)*. Wahi bitumen aavaran ki do dharm-vigyaanon ko alag karta hai. Noa ki naav dhakne dvaara bachti hai; Babel ka minar isliye fail hota hai kyonki uska dhakna Ishvar se sambandhit nahi hai. Bhaasha pehle se hi bachane wale mohar aur pramaithvision mohar me antar karti hai.
+यहन शब्द *kofer* नही है बल्की *ḥemar* — अरामी-अक्काद ऱिन (अक्क्। *ḫemāru*), जो अुसि पदार्थ को निर्धारित कर्त है. शब्दिक् परिवर्तन् बहुत् महत्वपुर्न है: अार्क *kofer* है (सान्स्क्रितिक् जद्), बाबेल *hemar* है (केवल् सात ध्रुविय् पदार्थ). वही बिटुम धकने कि दो अिश्वरविधि को अलग् कर्त है. नोअोह क अार्क धकने से बचत है; बाबेल कि मिनार् असफल् हो जाति है क्योन्कि अिस्क धकन अिश्वर् से सम्बन्धित् नहिन् है. भाश पहले हि, बचावकर् मोहर् को प्रमेथिय् मोहर् से अलग् कर्ति है.
 
 ---
 
-## 3. dhaarmik parat : *kapporet*, *kippur*, rakt {#s3}
+## 3. सन्स्कारिक स्तर : *kapporet*, *kippur*, rakt {#s3}
 
-### 1 pavitra-sthal ka *kapporet*
+### 1  पवित्र स्थल की *kapporet*
 
-Badi hibrevi navachaar yah hai ki *kpr* ko purohit-vargi yajna-pranaali ka kendriya sanchaalak banaya jaaye. Levitique 1-7, 16, 17 poori praayashchit liturgi ko *kipper* kriya ke aas-paas vyavasthit karte hain. **kapporet** (Ex 25, 17-22 ; Lv 16, 2) sunehra dhakkan hai jo Sanduk par rakha jaata hai, *Tabernacle ki sabse pavitra vastu*. Septuaginta (LXX) ise ἱλαστήριον — « praayashchit-sthal » — anuvadit karti hai, shabd jise Paul Romiyon 3, 25 me Masih ke liye prayog karega.
+इब्रि महान उद्भव ये है कि *kpr* को याजकी बलिदान प्राणाली का केन्द्रीय परिक्रमण बनाया। लेवी १-७, १६, १७ क्रिया *kipper* के चारोन ओर आनुश्थानिक प्रायश्चित को व्यवस्थित कर्ती है। **kapporet** (Ex २५, १७-२२ ; Lv १६, २) सोने का ढकन है जो सन्दूक द'अल्लिअन्चे के ऊपर है, *मन्दिर का सब्से पवित्र वस्तु*. saptaMta (LXX) use ἱλαστήριον mein anuvAdata kartI hai — "प्रायश्चित वस्तु" —, shabda jise pAula romA 3, 25 mein masih ko yogya banAne ke lie prayoga karenge.
 
-Levitique 16, 14 Yom Kippur ki kendriya vidhi ka varnan karta hai:
+लेवी १६, १४ योम किप्पुर का केन्द्रीय आनुश्थान वर्णित कर्ता है :
 
 > וְלָקַח מִדַּם הַפָּר ; וְהִזָּה בְאֶצְבָּעוֹ עַל־פְּנֵי הַכַּפֹּרֶת קֵדְמָה.
 >
-> « vah bail ka rakt lega, aur apni ungli se *kapporet* ke saamne, poorv ki or chhidkega. »
+> "वह बैल का रक्त लेण्ā, और अपनी उन्ग्ली से *kapporet* के सामने भाग, पूर्व की ओर छि डका दे।"
 
-Gebaar sateek hai: rakt *kapporet* par chhidka jaata hai. Kriyaa *kipper* tab arth deta hai *ek parat madhyasth karna* dosh aur divya drishti ke beech. Purohit dharm-vigyaan ek *pavitra ki bhautikee* maanata hai: dosh ek bhautik nishaan chhodta hai jo pavitra-sthal ko dhooshit karta hai; ek aisa karm chahiye jo us nishaan ko *dhak de*.
+हस्तगत स्पश्ट है: रक्त को *kapporet* के ऊपर छि डका जाता है। क्रिया *kipper* क अर्थ तब होत है *ek parata sthApan karana* दोष और ईश्वरीय द्ऱ्ष्टि के बीच मेइन्। याजकी ईश्वरविधि एक पवित्र भोउतिकी विग्यान कि कल्पना कर्ती है: दोष एक सात ध्रुवीय चिह्न छोड जाता है जो पवित्र स्थल को दूषित कर्ता है; एक क्रिया कि जरूरत है जो उस चिह्न को ढक दे।
 
-### 2 Levitique 17, 11 : rakt jo *kapper* karta hai
+### 2 लेवी १७, ११ : रक्त जो *kapper* कर्ते है
 
 > כִּי נֶפֶשׁ הַבָּשָׂר בַּדָּם הִוא ; וַאֲנִי נְתַתִּיו לָכֶם עַל־הַמִּזְבֵּחַ **לְכַפֵּר** עַל־נַפְשֹׁתֵיכֶם ; כִּי־הַדָּם הוּא בַּנֶּפֶשׁ יְכַפֵּר.
 >
-> « kyonki shareer ki jaan rakt me hai, aur maine use aapko altar par diya hai taaki aapki jaanon par *kapper* kiya jaaye ; kyonki rakt hi jaan ke dvaara *kapper* karta hai. »
+> "क्योन्कि माम्स का प्राण रक्त मेइन है, और मैन्ने उसे तुम्हे वेदी पर दे दिया है, ताकि तुम्हरि आत्माओन पर *kapper* हो सके ; क्योन्कि रक्त हि प्राण के द्वारा *kapper* कर्ता है।"
 
-Aayat purohit dharm-vigyaan ki sabse gahri aayaton me se ek hai. Rakt apni bhautik mahatta se nahi, balki us jaan (*nefesh*) se kaam karta hai jise vah le jaata hai. *kpr* yahan ek jaan ka altar par *sthaantar* hai — maanav dosh aur divya pavitrata ke beech ek pashu ki jaan ki madhyasthata.
+ये श्लोक याजकी ईश्वरविधि के सब्से गहन श्लोकोन मेइन से एक है। रक्त अपने सात ध्रुवीय मूल्य से नही, बल्की उस प्राण (*nefesh*) से काम कर्ता है जो वह धारन कर्ता है। *kpr* यहन वेदी पर एक प्राण का स्थान्तर्ण है — मनुश्य दोष और ईश्वरीय पवित्रत के बीच मेइन पशु प्राण का स्थापन्।
 
-### 3 Exode 30, 12 : *kofer* rançon ke roop me
+### 3 एक्षोदुस ३०, १२ : *kofer* रान्षम के रूप मेइन
 
 > וְנָתְנוּ אִישׁ **כֹּפֶר נַפְשׁוֹ** לַיהוָה … וְלֹא־יִהְיֶה בָהֶם נֶגֶף בִּפְקֹד אֹתָם.
 >
-> « har koi apni jaan ka mukti-dhan (*kofer*) YHWH ko dega… aur unka ganana karte samay un par koi aapada nahi aayegi. »
+> "हर व्यक्ति अपनी आत्मा का रान्षम (*kofer*) यहोवा को दे… और उनमें कोई उपद्रव नही होगा जब उन्हे गिना जाएग।"
 
-Wahi shabd — dhakkan, praayashchit, rançon — ek hi gebaar tak lauta hai: *vishay aur dand ke beech ek pratinidhi madhyasth karna*. Vidhi-sambandhi dhuv ki vyakaran wahi hai jo dhaarmik dhuv ki hai. *Kofer-nefesh* : ek uphaar dvaara bachai gayi jaan jo uski jagah leti hai.
+वहि शब्द — ढकन, प्रायश्चित, रान्षम — एक ही हस्तगत मेइन सीमित: विशय और दण्ड के बीच मेइन एक प्रतिनिधि स्थापन करन। कानूनी ध्रुव सन्स्क्रित ध्रुव की व्याकरण सान्ज्णा कर्त है। *Kofer-nefesh* : एक उपहार द्वारा रचा गया प्राण जो उसका स्तान ले लेता है।
 
 ---
 
-## 4. krishi parat : Isaac boata hai, Lazarus kaatata hai {#s4}
+## 4. क्र्षि स्तर : इसाक बीजत है, लाजर कात है {#s4}
 
-### 1 Genèse 26, 12 : sau-guna
+### 1 जनेसिस २६, १२ : शतगुण
 
 > וַיִּזְרַע יִצְחָק בָּאָרֶץ הַהִוא ; וַיִּמְצָא בַּשָּׁנָה הַהִוא **מֵאָה שְׁעָרִים** ; וַיְבָרֲכֵהוּ יְהוָה.
 >
-> « Isaac ne is zameen me boya, aur us saal sau-guna (*meʾah sheʿarim*) praapt kiya ; aur YHWH ne use aashirvaad diya. » (Gn 26, 12)
+> "इसाक ने इस भूमि मेइन बीज बोय, और उस वाऱ्ष शतगुण (*meʾah sheʿarim*) मिला ; और यहोवा ने उसे आशीर वाद दिया।" (Gn 26, 12)
 
-« boya » ke liye hibrevi kriyaa *zaraʿ* hai, *kafar* nahi. lekin krishi gebaar — *beej ko dhakna taaki vah ug aaye* — arthaatmak roop se *dhakne* ke nikat hai: boene wala zameen ki ek parat beej par lagata hai taaki vah ankure. Yah ek *kpr* krishi hai *kaaryaanvayan* me, yadi leksikal me nahi. Isaaak sambandhi aayat *dhakne-se-ugne* ki mool bhoomika nirdharit karti hai.
+"बीज बोये" के लिए इब्रि क्रिया *zaraʿ* है, *kafar* नही। लेकिन क्र्षि हस्तगत — *beej ko dhakana taaki vah ug sake* — अर्थपूर्ण रूप से ढकने से सम्बन्धित है: बीज बोणे वाला बीज पर उगाने के लिए मित्ट्।ई की एक परत लगात है। ये एक क्र्षि *kpr* है, कार्यरूप मेइन, या शब्द मेइन नही। इसाकी श्लोक ढकने-के-लिए-उगाने का मूल तत्त्व स्थापित कर्ता है।
 
-### 2 Ps 126 aur Osée 10 : vilambhit mukti ke boene wale
+### 2 प्सल्म १२६ और होशे १० : विलम्बित मुक्ति के बीज बोणे वाले
 
 > הַזֹּרְעִים בְּדִמְעָה בְּרִנָּה יִקְצֹרוּ ; הָלוֹךְ יֵלֵךְ וּבָכֹה נֹשֵׂא מֶשֶׁךְ־הַזָּרַע ; בֹּא־יָבוֹא בְרִנָּה נֹשֵׂא אֲלֻמֹּתָיו.
 >
-> « jo aansuon me bote hain, gaane gaate kaat te hain ; vah rota hua jaata hai, boej ki dorr le jaata hai ; vah gaata hua aata hai, apni gaddiyaan le jaata hai. » (Ps 126, 5-6)
+> "जो आन्सुओन मेइन बीज बोते हैं, वे गीतोन मेइन काते जाएन्गे ; वह रोते हुए जाता है, बीज की पीचे ले जाते हुए ; वह गीतोन मेइन लौता है, अपने बन्दले उथाये हुए।" (Ps 126, 5-6)
 
-Osée 10, 12 : « זִרְעוּ לָכֶם לִצְדָקָה » — « apne liye nyaya ke saath boo. »
+होशे १०, १२ : *« זִרְעוּ לָכֶם לִצְדָקָה »* — "तुम अपने लिए न्याय के अनुसार बीज बू।"
 
-Krishi gebaar aashirvaad aur *vilambhit mukti* ka prateek ban jaata hai. Yah samaroop upamaa aur archaic arth of *kāfir* arabe ko sanrachnaatmak roop se taiyaar karta hai.
+क्र्षि हस्तगत आशीर वाद और विलम्बित मुक्ति का प्रतिक बन जाता है। ये सन्यौक्तिक रूप से समवर्ती पराभा का बीज बोणे वाला और अरबी *kāfir* के प्राचीन अर्थ को तैयार कर्ता है।
 
-### 3. boene wale ki samaroop upamaa (Mt 13, 3-9)
+### ३ समवर्ती पराभा क बीज बोणे वाला (Mt 13, 3-9)
 
 > ἰδοὺ ἐξῆλθεν ὁ σπείρων τοῦ σπείρειν · καὶ ἐν τῷ σπείρειν αὐτὸν ἃ μὲν ἔπεσεν παρὰ τὴν ὁδόν, καὶ ἐλθόντα τὰ πετεινὰ κατέφαγεν αὐτά … ἄλλα δὲ ἔπεσεν ἐπὶ τὰ πετρώδη … ἄλλα δὲ ἔπεσεν ἐπὶ τὰς ἀκάνθας … ἄλλα δὲ ἔπεσεν ἐπὶ τὴν γῆν τὴν καλὴν, καὶ ἐδίδου καρπόν, ὃ μὲν ἑκατόν, ὃ δὲ ἑξήκοντα, ὃ δὲ τριάκοντα.
 >
-> « dekho, boene wala boota jaane nikla ; aur jab vah bo raha tha, kuchh raaste ke kinare gira, aur pakshi aaye aur use kha gaye… kuchh pathar par gira… kuchh kaanton me gira… kuchh achchi zameen par gira, aur phal diya, koi sau, koi saath, koi tees. »
+> "देखो, बीज बोणे वाला बूने निक्ला ; और जैसे वह बो रहा था, कुछ रास्ते के किनारे गिर, और चिद्।ईयाएन आकर उसे खा गयी… कुछ पत्थरोन पर गिर… कुछ काण्टोन में… कुछ अच्छी भूमि पर गिर, और फल दिया, कोई सौ, कोई साथ, कोई तीस।"
 
-Sau-guna (ἑκατόν) spasht roop se Gn 26, 12 (*meʾah sheʿarim*) ka udhaaran deta hai. lekin sanrachnaatmak roop se nirnayak tatv kahin aur hai: **buraai teen an-grahan ki aakrtiyon me kendrit hai** — pakshi jo na dhke beej ko kha jaata hai, pathar jo jad pakadne se rokta hai, kaanta jo paudhe ko daboch deta hai. **Boene wala, khud, kisi bhi dosh se mukt hai.** Vah udaar man se boota hai, bina kisi sharat ke.
+शतगुण (ἑκατόν) स्पश्ट रूप से Gn २६, १२ को चिते कर्ता है (*meʾah sheʿarim*). लेकिन निर्णायक तत्त्व कही और है: बुरे को तीन नोन-é की प्रतिकोन में केन्द्रित किया गया है। बीज बोणे वाला, खुद, किसि भि दोश से मुक्त है।
 
-Yah leksikal roop se siddh hone wala tathya, jaise ki hum dossier ke antim bhaag me dekhenge, poore dossier ka nirnayak tark-pivot hoga.
+ये शाब्दिक तथ्य पूरे दोस्सिएर का निर्णायक तर्क होगा।
 
-### 4 Jean 12, 24 : marne wala beej
+### ४ योहन्ना १२, २४ : गेहुन क दाना जो मर्ता है
 
 > ἀμὴν ἀμὴν λέγω ὑμῖν, ἐὰν μὴ ὁ κόκκος τοῦ σίτου πεσὼν εἰς τὴν γῆν ἀποθάνῃ, αὐτὸς μόνος μένει · ἐὰν δὲ ἀποθάνῃ, πολὺν καρπὸν φέρει.
 >
-> « sach sach, main tumse kehta hoon: yadi gahun ka daana zameen me gir kar na mare, to vah akela rah jaata hai ; lekin yadi vah mar jaaye, to bahut phal lata hai. » (Jn 12, 24)
+> "सच सच, मैन तुम्से कहता हूँ: यदि गेहुन क दाना गिर्कर भूमि में न मरे तो वह अकेला रह्ता है ; लेकिन यदि वह मर जाये तो बहुत फल लाता है।"
 
-Nirnayak yohannaan sthaantar: Masih ab boene wala nahi, vah *beej* hai. Purana *kpr* gebaar (ugne ke liye dhakna) mrityu-punarjeewan ki masih-vigyaanik chhavi ban jaata hai. Joseph d'Arimathie (Mt 27, 60 ; Jn 19, 38-42), jo shareer ko kapde me lapet kar kabr ke saamne pathar lapet kar deta hai, sanrachnaatmak roop se *kāfir*-kisan ka gebaar karta hai: vah beej ko dhakta hai taaki vah ug aaye. Kabbr ke saamne lapeti gayi pathar, is vyakaran me, ek *kapporet ulata hua* hai — ek dhakkan jo, khulne par, punarutthaan ko mukt karega.
+निर्णायक योहन्नी परिवर्तन: मासीह अब बीज बोणे वाला नही, वह खुद बीज है। प्राचीन *kpr* म्ऱ्त्यु-पुनरुत्थान की ईश्वरीय छवि बन जाता है।
 
----
+## 5. इस्लाम-पूर्व अरबी स्तर : *al-kāfir* बहु-अर्थ {#s5}
 
-## 5. prachin-islaami arabi parat : bahuarthi *al-kāfir* {#s5}
+### 1 *ंउʿअल्लक़्āत्* की कविता
 
-### 1. *Muʿallaqāt* ki kavita
+कुरान-पूर्व अरबी मेइन *k-f-r* जड़ को उन अर्थोन मेइन जानता है जिनमें धार्मिक दुर्भावन उपस्थित नही है। छवी शताब्दी की कै काव्य रचनाएन इस तथ्य अर्थ को प्रमाणित कर्ती हैं :
 
-Koran-puurv arabi *k-f-r* jř ko un arthon me jaanti hai jahaan dhaarmik niraakaran absent hai. Chhutti shatabdi ki kai kavyātmak udahaaranon se yah tatastha arth pramaanit hota hai:
+- *al-kāfir* = रात् (जो दिन् को *dhakta* है) — Labīd, *Muʿallaqa* ; Imruʾ al-Qays, *Muʿallaqa* ;
+- *al-kāfir* = काल बादल् (वर्श क वाहक्) — Tarafa, *Muʿallaqa* ;
+- *al-kāfir* = समुद्र (जो सब् कुच् *dhakta* है) — al-Aṣmaʿī, *Aṣmaʿiyyāt* ;
+- *al-kāfir* = kavacha, ghaina — ʿAntara, *Muʿallaqa* ;
+- *al-kāfir* = बेअेज् बोने वल (जो बेअेज् धकत है) — शब्दकोश मेइन सन्रक्षित अर्थ और Q ५७, २० द्वारा प्रमाणित (cf. § 6).
 
-- *al-kāfir* = raat (jo din ko *dhak deti hai*) — Labīd, *Muʿallaqa* ; Imruʾ al-Qays, *Muʿallaqa* ;
-- *al-kāfir* = kaala baadal (baarish laane wala) — Tarafa, *Muʿallaqa* ;
-- *al-kāfir* = samandar (jo sab kuchh dhak deta hai) — al-Aṣmaʿī, *Aṣmaʿiyyāt* ;
-- *al-kāfir* = coraassa, vag (dhaal) — ʿAntara, *Muʿallaqa* ;
-- *al-kāfir* = boene wala (jo beej dhakta hai) — klasik leksikografi me sanrakshit arth aur Q 57, 20 dvaara pramaanit (cf. § 6).
+### 2 शास्त्रीय शब्दकोश
 
-### 2. klasik leksikografi
+इब्न मेंज़ूर ने अपने *Lisān al-ʿArab* मेइन (१३वी शताब्दी के अन्त मेइन रचित, लेकिन पूर्वाधिकारियोन का संग्रह), इन अर्थोन को *kafara* प्र्लेच्छ्ह के नीचे एकत्र कर्ता है :
 
-Ibn Manẓūr, apne *Lisān al-ʿArab* me (13vii shatabdi ke ant me rachit, lekin purv ke adhikaariyon ka sankalan), in arthon ko *kafara* pravishti ke neeche ikattha karta hai:
+> "अल-क्āफ़िर : अल-लय्ल अल-मुẓलिम (कालि रात्) ; *al-kāfir : al-baḥr* (samudra) ; *al-kāfir : al-saḥāb al-muẓlim* (काल बादल्) ; *al-kāfir : al-zāriʿ* (बेअेज् बोने वल) ; *al-kāfir : al-darʿ* (कवच्) ; *al-kāfir : kullu mā ghaṭṭā shayʾan* (कोअि भि चेअेज् जो किसि को धक्त है). "
 
-> « al-kāfir : al-layl al-muẓlim (andhkaar bhari raat) ; al-kāfir : al-baḥr (samandar) ; al-kāfir : al-saḥāb al-muẓlim (kaala baadal) ; al-kāfir : al-zāriʿ (boene wala) ; al-kāfir : al-darʿ (coraassa) ; al-kāfir : kullu mā ghaṭṭā shayʾan (har cheez jo kisi cheez ko dhakti hai). »
+E. W. Lane ने अपने *Arabic-English Lexicon* (vol. VII, p. 2620-2622) मेअिन् अिन् सभि अर्थोन् कि पुश्ति कर्त है.
 
-E. W. Lane, apne *Arabic-English Lexicon* (khand VII, prishth 2620-2622) me, in sab arthon ki pushti karta hai.
-
-**Leksikal nirnaya.** Koran-puurv arabi samaaj *k-f-r* jř ko bade paimaane par varnanaatmak aur takneeki upyogon me jaanta tha. Dhaarmik nikaaraatmak arth — « vidharmî » — *pratham* arth nahi hai: yah ek *visheshikaran* hai jo Quran ki updesh-vidhi me hota hai, Qurayshi murti-pujakon ke saath polemical mahal me. **Nirnaya philologique.**
+**शाब्दिक निष्करष।** कुरान-पूर्व अरब समाज *k-f-r* जड़ को व्यापक रूप से जानता थ, वर्णनात्मक और तकनीकी प्रयोगोन मेइन्। धार्मिक निन्दक अर्थ — *मेक्रान्त्* — प्राथमिक अर्थ नही है: ये एक विशेशीकरण है जो कुरान की प्रवचन मेइन होती है, कुरय्शी मूर्तिपूजकोन के साथ विवादक पृष्ठभूमि पर्।
 
 ---
 
-## 6. koran parat : sanrakshit teen-dhruviyata {#s6}
+## 6. कुरानीय स्तर : सन्रक्शित त्रि-ध्रुवीयात {#s6}
 
-### 1 Q 57, 20 : shabdik jeevashm
+### 1 Q ५७, २० : शाब्दिक जीवाश्म
 
 > ٱعۡلَمُوٓاْ أَنَّمَا ٱلۡحَيَوٰةُ ٱلدُّنۡيَا لَعِبٞ وَلَهۡوٞ … كَمَثَلِ غَيۡثٍ أَعۡجَبَ **ٱلۡكُفَّارَ** نَبَاتُهُۥ ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصۡفَرّٗا ثُمَّ يَكُونُ حُطَٰمٗا.
 >
-> « jaano ki duniya ki yeh zindegi sirf khel aur tamasha hai… jaise baarish jiske ugne se *kuffār* (boene wale) hairan ho jaate hain, phir vah sukh jaata hai, aur tum use peela padta dekho, phir vah choora ban jaata hai. » (Q 57, 20)
+> "जानो कि इस दुनिया का जीवन केवल खेल और मनोरन जन है… जैसे एक वर्शा जिस्में वनस्पती *kuffār* (बीज बोणे वालों) को अचम्भित करे, फिर वह सूख जाति है, और तुम उसे पीला होते हुए देखते हो, फिर वह तुक्डे हो जाती है।" (Q 57, 20)
 
-Tabarī, Zamakhsharī, Rāzī ekmat hain: yahan *al-kuffār* = *al-zurrāʿ*, kisan, ve jo *dhakte* hain. Koi bhi klasik pathak isme galat nahi hua. Yah udahaaran ek *jeevashm* hai: yah, khud kanoon ke hriday me, pramaanit karta hai ki shabd ka arth *kisan* bhi ho sakta hai. Yeh pavitra granth me jř ke purane avastha ki yaad sanrakshit karta hai.
+टबर्ī, जमखशरीī, ऱ्āज़्ī एकमत हैं : यहन *al-kuffār* = *al-zurrāʿ*, खेत काने वाले, वे जो बीज ढकते हैं। कोई भि शास्त्रीय पथक इसमें गलती नही कि। ये उपस्थिति एक जीवाश्म है: ये प्रमाणित कर्ती है, कुरआन के ह्रीदय मेइन ही, कि शब्द क अर्थ कीसान हो सकता है। ये पवित्र ग्रन्थ मेइन जड़ के पूर्ववस्था की स्म्ऱ्ति सन्रक्षित कर्ती है।
 
-### 2 Q 14, 7 : badi virodhata *shukr / kufr*
+### 2 Q १४, ७ : महान विरोध *shukr / kufr*
 
 > لَئِن شَكَرۡتُمۡ لَأَزِيدَنَّكُمۡ ; وَلَئِن **كَفَرۡتُمۡ** إِنَّ عَذَابِي لَشَدِيدٞ.
 >
-> « yadi tum shukriya ada karoge, to main tumhe badhaata hoon ; aur yadi tumne *dhak diya*, to mera azaab kathor hai. » (Q 14, 7)
+> "यदि तुम क्ऱ़तग्हना व्यक्त करोगे तो मैन तुम्हे बधा दूँगा ; और यदि तुम्ने *Dhaka liyA* तो मेर द्ण्ड कथोर है।"
 
-Yahan *kufr* *mool kritaghnata* hai — jo prapt uphaar ko *dhak deta hai* taaki use dobara na maange. Viprit: *shākir* jo kritagyata *prakat* karta hai. Joda *shukr/kufr* Makka ki updesh-vidhi ki pehli badi virodhata hai. Anatheme ka shabd hone se pehle, *kufr* ek maanav-vaigyaanik kami hai: uphaar ko bhool jaana.
+यहन *kufr* मूल क्ऱ़तग्हना है — जो प्राप्त उपहार को *DhakatA* है ताकि उसे और ऱिन न रहे। विरोधी: *shākir* जो क्रितग्यता प्रकट कर्ता है। *shukr/kufr* युगल मेक्का की प्रवचन की प्रथम महान विरोध है। निन्दा शब्द होने से पहले, *kufr* एक मानवीय दोश है: उपहार को भूल जान।
 
-### 3 Q 2, 7 : dhakne ki tārā-mandal
+### 3 Q २, ७ : ढकने का तारा मण्डल
 
 > **خَتَمَ ٱللَّهُ** عَلَىٰ قُلُوبِهِمۡ وَعَلَىٰ سَمۡعِهِمۡ ; وَعَلَىٰٓ أَبۡصَٰرِهِمۡ غِشَٰوَةٞ.
 >
-> « Ishvar ne unke dil aur kaan par *mohar* (*khatama*) lagayi ; aur unki aankhon par ek *parda* (*ghishāwa*) hai. » (Q 2, 7)
+> "ईश्वर ने उनके ह्रीदयोन और कानोन पर मोहर लगाया ; और उनकी आन्खों पर एक पर्द है" (*ghishāwa*).
 
-Yahan *kufr* dhakne ki poori leksikal tārā-mandali se sambandhit hai: *khatm* (mohar), *ghishāwa* (parda), *labbasa* (pahanna, Q 2, 42), *katama* (dabana, Q 2, 42), *ḥijāb* (parda, Q 17, 45). Quran ke *kufr* ki vyakaran tarkik niraakaran ki nahi, balki *chhupane* ki hai.
+यहन *kufr* ढकने की पूरि शाब्दावली से सम्बन्धित है : *khatm* (मोहर्), *ghishāwa* (पर्द), *labbasa* (पह्नान, Q 2, 42), *katama* (दबाना, Q 2, 42), *hijaab* (पर्द, Q 17, 45). कुर्'अानि *kufr* कि व्याकरन् तर्क नकार् कि नहिन्, लेकिन छुपे हुअे होने कि है.
 
-### 4 Q 5, 65 : divya *takfīr*
+### 4 Q ५, ६५ : ईश्वरीय *takfīr*
 
 > وَلَوۡ أَنَّ أَهۡلَ ٱلۡكِتَٰبِ ءَامَنُواْ وَٱتَّقَوۡاْ **لَكَفَّرۡنَا** عَنۡهُمۡ سَيِّـَٔاتِهِمۡ.
 >
-> « yadi Kitāb ke logimaan imaan laate aur darte, to *humne unki buraiyaan dhak di hoti*. » (Q 5, 65)
+> "यदि ग्रन्थ का लोग ईमान लाते और दरते तो हम्ने उनका बुरे काम *Dhaka diya hota*।"
 
-Nirnayak aayat. Yahan kriyaa *kaffara* ka kartaa *Ishvar* hai, aur iska arth hai « dhak kar mita dena ». Jř ka praayashchit dhuv — *hibrevi *kipper* ka sakht samaan* — is prakaar Quran kanoon me sanrakshit hai, aur spasht roop se Ishvar ko nisht attributed hai. *Takfīr*, Quran me, ek *divya aur dayaalu karm* hai. Yah tathya dossier ke baaki hisse ke liye sarvochch mahatva ka hoga.
+बहुत महत्वपूर्ण श्लोक्। यहन, क्रिया *kaffara* क कर्ता ईश्वर है, और इसका अर्थ है "धक कर् मित देन"। जड़ का प्रायश्चित ध्रुव — **ibri* क कथोर् समानर्थि — कुर्'अान् के ह्रिदय् मेअिन् सन्रक्षित् है, अौर् स्पश्त् रूप् से अिश्वर् को निर्धारित् कर्त है. कुर्'अान् मेअिन्, *takfiir* अिश्वरिय अौर् दयालु क्रिय है. यह् तथ्य अिस् दस्तवेज् कि अग्लि कदियोन् के लिये सर्वधिक् महत्व क होग.
 
-### 5 Q 5, 89 : vidhi-sambandhi *kaffāra*
+### 5 Q ५, ८९ : आनुश्थानिक *kaffāra*
 
 > فَكَفَّـٰرَتُهُۥٓ إِطۡعَامُ عَشَرَةِ مَسَٰكِينَ.
 >
-> « uski praayashchit (*kaffāra*) das gareebon ko khilana hai. » (Q 5, 89)
+> "उसका प्रायश्चित (*kaffāra*) दस गरीबोन को खाना खिलाना है।"
 
-Tooti hui qasam ki vidhi-sambandhi praayashchit — *kaffārat al-yamīn* — jř ke sakaaraatmak dhuv ka vidhi-sambandhi upyog hai. Klasik *fiqh* *kaffārāt* (praayashchiton) ko poore adhyaay samarpit karega: tooti qasam, anichchhik hatya (Q 4, 92), *ẓihār* (Q 58, 3-4), upvaas todne ka. Sab hibrevi *kpr* ke maudul par kaam karte hain: ek karm (adaan, upvaas, mukti) madhyasth karna jo dosh ko *dhak de*.
+टूति हुई प्रतिग्या का आनुश्थानिक प्रायश्चित — *kaffārat al-yamīn* — जड़ के सकार ध्रुव का कानूनी प्रयोग है। शास्त्रीय *fiqh* प्रायश्चितोन (कफ़्फ़्āर्āत) को समर्पित अध्याय देग : तूति प्रतिग्या से, अनीछीय हत्या से (Q ४, ९२), *ẓihār* से (Q ५८, ३-४), उपवास तोडने से। सब इब्रि *kpr* के मॉडल पर काम कर्ती हैं : एक क्रिया स्थापन करन (दान, उपवास, मुक्ति) जो दोष को ढक दे।
 
-### 6. saaransh
+### 6 सारंश
 
-Ek hi jř, Quran ki arabi me, is prakaar *teen ek saath gebaaron* ko nirdharit karti hai:
-- *kufr* ka maanav nikaaraatmak gebaar — sach, uphaar, nishaan ko dhakna ;
-- *takfīr* ka divya sakaaraatmak gebaar — dosh ko dhakna, yaani use mita dena ;
-- praayashchit ka vidhi-karm (*kaffāra*) — hibrevi *kapparah* ka sakht samaan.
+तो कुरानीय अरबी मेइन वहि जड़ तीन समकालिक हस्तगतोन को निर्धारित कर्ती है :
+- मनुश्य क नकारात्मक हस्तगत *kufr* — सत्य, उपहार, चिन्ह को ढकता ;
+- ईश्वरीय सकारात्मक हस्तगत *takfīr* — दोष को ढकता, अर्थात मिता देना ;
+- प्रायश्चित का आनुश्थानिक कार्य (*kaffāra*) — इब्रि *kapparah* क कथोर् समानर्थि.
 
-Is prakaar Quran ka kanoon, *khud me*, jř ki teen-dhruviyata ko sanrakshit karta hai. Isliye baad ke (post-coran) upyog hi is teen ko ek hi dhuv tak ghatayega.
+तो कुरान कुरआन अपने आप मेइन जड़ की त्रि-ध्रुवीयात को सन्रक्षित कर्ता है। ये कुरान-पश्चात उपयोग है जो इस त्रि- ध्रुव को एक अकेला ध्रुव मेइन कम कर देग।
 
 ---
 
-## 7. arthaatmak joda : achchha aur bura dhakna {#s7}
+## 7. द्वि-अर्थ युगल : अच्छा और बुरा ढकन {#s7}
 
-Jř ke har rajistar me, gebaar do viparit arthavyavasthaaon me badal sakta hai: *jeene ke liye dhakna* (naav ko band karna, beej ki raksha, dosh ki praayashchit, jaan ki rançon) ; *gayab karne ke liye dhakna* (hatya chhupana, nishaan chhupana, sach chhupana, dil par mohar). Yahi *gebaar* hai, lekin viparit lakshya ke saath.
+जड़ के हर रजिस्तर मेइन, हस्तगत दो विरोधि अर्थव्यवस्थाओन मेइन बदल सकता है: *dhaka kar jiwan dena* (आरक को शक्त करन, बीज की रक्षा करन, दोष क प्रायश्चित करन, जीवन रचाना) ; *dhaka kar gayaab kar dena* (हत्या छिपे हुए, चिन्ह छिपे हुए, सत्य दबा देन, ह्रीदय क मोहर)। *वहि हस्तगत* है, लेकिन विप्रित अन्त मेइन समाप्त्।
 
-| Dhuv | Achchha dhakna | Bura dhakna |
+| ध्रुव | अच्छा ढकन | बुरा ढकन |
 |---|---|---|
-| Bhautik | Naav ka *kofer* (Gn 6, 14) | Babel ka *Ḥemar* (Gn 11, 3) |
-| Dhaarmik | *Kapporet* (Lv 16) | Abel ka na dhka gaya rakt (Gn 4, 10-11) |
-| Vidhi-sambandhi | *Kofer-nefesh* (Ex 30, 12) | Jhoothi bhugtan, jhoothi qasam |
-| Krishi | Boene wala (Gn 26 ; Mt 13) | Pakshi, pathar, kaanta (Mt 13) |
-| Naitik | *Shukr* (kritagyata) | *Kufr* / kritaghnata (Q 14, 7) |
-| Dharm-vigyaan | Shahāda (gavāhi) | Nishaan ka inkaar (Q 6, 27) |
-| Rahasyavaadi | Ego ka mitaana | Dharmi ekta ka daawaa (Hallāj, Ibn ʿArabī) |
+| सात ध्रुवीय | आरक का *Kofer* (Gn 6, 14) | बाबेल का *Ḥemar* (Gn 11, 3) |
+| सन्स्कारिक | *Kapporet* (Lv 16) | आबल का अधका रक्त (Gn 4, 10-11) |
+| कानूनी | *Kofer-nefesh* (Ex 30, 12) | झूथा भुगतान, झूथा शपथ |
+| क्र्षि | बीज बोणे वाला (Gn 26 ; Mt 13) | चिद्।ईया, पत्थर, काण्ट (Mt 13) |
+| नाइतिक | *Shukr* (क्रितग्यता) | *Kufr* / क्ऱ़तग्हना (Q 14, 7) |
+| ईश्वरीय | शहादा | चिन्ह से इन्कार (Q 6, 27) |
+| रहस्य | अहन्कार मिताना | पर्दा का दआवा (Hallāj, Ibn ʿArabī) |
 
-Jř ka maanav-vaigyaanik natak is dvibhajan me hai. Bhautik gebaar bilkul ek samaan hai; sab kuchh is par nirbhar karta hai ki haath kya chaahata hai (ugna ya khamoshi).
+जड़ का मानवीय नाटक इस द्वि-विधात है। सात ध्रुवीय हस्तगत कथोर समान है; सब कुच इस पर निर्भर है कि हाथ को क्य चाहिए (उगाने य चुपी)।
 
-**Caïn sambandh.** Quran ka nikaaraatmak *kufr* sanrachnaatmak roop se Gn 4, 10-11 me Caïn ka gebaar hai: bhai ke rakt ko zameen se dhakna — aisa dhakna *jo nahi tikta*, kyonki zameen, beej ke viparit, rakt ko *chhupati nahi* : *vah use cheekhkar batati hai*. « Tera bhai ke khoon ki aawaaz zameen se mujhe pukaar rahi hai ! » Quran ka nikaaraatmak *kāfir*, apne niraakaran arth me, jř ka *bhaashik Caïn* hai: vah jo bure dhakne ka abhyaas karta hai, aisa dhakna jo gayab karne ke liye hota hai. Yah kathan dossier ke baad ke articleon ke liye kendriya hoga.
+**कईयन सम्बन्ध।** कुरानी नकारात्मक *kufr* सन्रचन-विसे ग्न ४, १०-११ मेइन कईअन का हस्तगत है: भै के रक्त को मित्ट्।ई से ढकता — *dhakana jo tikata nahin* , क्योन्कि मित्ट्।ई, बीज के विपरीत, रक्त को *chhupe nahin*  कर्ती: *वह उसे चीखा मर्ती है*. "तुम्हरे भै के रक्त् कि अावाज् अद्मह् से पुकार् रहि है!" कुर्'अानि *kaafir*, अप्ने निन्दक् अर्थ् मेअिन्, जद् क *bhaasha-vigyaanik* सिद्धान्त् है: वह् जो बुरे धकने क अभ्यास् कर्त है, धकन-जो-छिपे-कर्ने-के-लिअे. यह् व्याख्य दस्तवेज् के अगले लेखोन् मेअिन् केन्द्रिय होग.
 
 ---
 
-## 8. paulinik masih-vigyaan : Romiyon 3, 25 {#s8}
+## 8. पौलीनी ईश्वरीय-वाद परिवर्तन : romA 3, 25 {#s8}
 
-Romiyon 3, 25 Naye Niyam ki sabse hairatangej hermenautik operations me se ek hai:
+रोमा ३, २५ नये करार्नामा की सब्से प्रभावशाली व्याख्याओन मेइन से एक है :
 
 > ὃν προέθετο ὁ θεὸς ἱλαστήριον διὰ πίστεως ἐν τῷ αὐτοῦ αἵματι.
 >
-> « [Masih] jise Ishvar ne vishvaas ke dvaara apne rakt me propitiatoire (*hilastērion*) ke roop me nirdharit kiya. » (Rm 3, 25)
+> "[मासीह] जिसे ईश्वर ने विश्वास द्वारा अपने रक्त मेइन प्रोपितिअतोइरे (*hilastērion*) के रूप मेइन निर्धारित किया।"
 
-Shabd ἱλαστήριον bilkul wahi hai jo LXX ne *kapporet* ke liye kaha. Paul is prakaar *kapporet* ka Masih ke shareer par ek *christologique anuvad* karta hai. Masih ka rakt wahi ban jaata hai jo bail aur bakre ka rakt *kapporet* par karta tha: kendriya *kpr* gebaar, lekin ab ek baar me poori tarah sampann.
+शब्द ἱλαστήριον बिल्कुल सप्तंत द्वारा *kapporet* के लिए अनुवाद है। पाउल इसि प्रकार *kapporet* क मासीह के शरीर पर च्रिस्तीय अनुवादत करता है। मासीह क रक्त वहि बन जाता है जो बैल और बक्रे क रक्त *kapporet* पर कर्ता थ: केन्द्रीय *kpr* हस्तगत, लेकिन अब एक बार के लिए सम्पूर्ण।
 
-Hebreux 9, 5-12 is anuvad ko doharaata hai aur vyakhyā karta hai. Boyarin (*The Jewish Gospels*, 2012), Bauckham (*Jesus and the God of Israel*, 2008), Witztum (*Syriac Milieu*, 2011) ke liye, yah anuvad sachait aur midrashik hai. Origène, apni *Homélies sur le Lévitique* IX me, Lv 16 ko « mukti ka chhupa hua rahasya » (*sacramentum reconditum*) ke roop me padhhta hai.
-
-Joseph d'Arimathie, is vyakaran me, Paassion ka sirf ek gaun vyakti nahi: vah *dhakne wala purohit* hai jo kabr-khaanche ka *kpr* karta hai. Uska lapeti hui kafan, uski lapeti hui pathar — har gebaar ek *kapparah* hai. Masih-vigyaan is prakaar *kpr* ko apne hriday me shaamil karta hai, « ugne ke liye dhakne » ko Paques ka aadarsh banakar.
+बोयारिन (*ठे ज़ेविश ग़ोस्पेल्स्*, २०१२), बॉखम (*ज़ेसुस अन्द थे ग़ोद ओफ़ ईस्रएल्*, २००८), विटज्टम (*ष्य्रिअच ंइलिएउ*, २०११) के अनुसार, ये अनुवादत सचेतन और मिद्रशी है। ओरिजेन, अपने *Homélies sur le Lévitique* IX मेइन, Lv १६ को "मुक्ति क छिप हुअ रहस्य" (*सच्रमेन्तुम रेचोन्दितुम्*) के रूप मेइन पढत है — इब्रि *kpr* को "parda" के रूप मेइन जिसके नीचे मासीह का सन्दर्भ मिलता है। सन्रचन मेइन बिल्कुल राबानी प्रक्रम।
 
 ---
 
-## 9. leksikal pakad : boene wala ban gaya vidharmî {#s9}
+## 9. शाब्दिक ग्रिहीत करन : बीज बोणे वाला अपवादी बन जाता है {#s9}
 
-Jř ke arabi vikaas par ek antim remark ki zaroorat hai jo dossier ke sabse hairatangej gathbandhanon me se ek hai.
+अरबी जड़ के विकस की अन्तिम टीपपणी इस दोस्सिएर के सब्से प्रभावशाली ग्रन्थोन मेइन से एक है।
 
-Koran-puurv arabi me, *al-kāfir* anya cheezon ke saath *boene wala* hai — jiski haath beej ki *raksha* karta hai. Q 57, 20 kanoon me is upyog ko sanrakshit rakhta hai. lekin baad ka vikaas dheere-dheere sabhi anya dhuvon ko dhaarmik-polemical dhuv ke neeche kuchal diya: *kāfir*, adhiktar bolne walon ke liye, lagbhag ek hi arth ka shabd ban gaya hai « vidharmî », jo ek sthir aur nakaaraatmak polemical charges ke saath.
+कुरान-पूर्व अरबी मेइन, *al-kāfir* उनमें से एक *beej bone wala* है — जिस्का हस्तगत बीज के प्रति रक्शक है। Q ५७, २० कुरआन मेइन इस उपयोग को सन्रक्षित कर्ता है। लेकिन कुरान-पश्चात विकस ने धीरे-धीरे सभि अन्य ध्रुवोन को ईश्वरीय-विवादक ध्रुव के नीचे कुछल दिया: *kāfir* अधिकान्श वक्ताओन के लिए *मेक्रान्त्* अर्थ वल एक लगभग एकार्थी शब्द बन गया, जिसका स्थिर निन्दक भार है।
 
-**lekin — sambhav hai ki yah philological roop se hairatangej hai — samaroop upamaa ka boene wala (Mt 13) bure ko *boene wale gebaar me nahi, balki an-grahan ki aakrtiyon me* rakhta hai**: pakshi, pathar, kaanta. Boene wala, khud, *beej ka mitr* hai.**
+**लेकिन — सका चोइन्चिदेन्चे शाब्दिक रूप से चकित कर देने वाला है — समवर्ती पराभा का बीज बोणे वाला (ंत १३) बुरे को हस्तगत बीज बोणे वालों मेइन नही, बल्की *नोन्-नोनरेसेप्शन* रखत है: चिद्।ईया, पत्थर, काण्ट। बीज बोणे वाला, खुद, बीज क मित्र है।**
 
-Asambhav parinaam: *kāfir* ke samakaaleen polemical upyog ne, arthaatmak pakad dvaara, *us pakshi ko boene wale ka naam de diya jo beej kha jaata hai*. Jo shabd *haath ko dhakne ke liye jeene* ko nirdharit karta tha, use *use dhakne ke liye jo khamosh kare* ke liye punah taiyaar kiya gaya. Yahi bhautik karm (dhakna), lekin do viparit lakshyon (jeevan / mrityu) me. Bhaasha khud virodh karti hai: Q 57, 20 pramaanit karta hai ki kanoon me ek *anya* *kāfir* maujood hai.
-
-Yahi ulat-fel dossier ke article 5 ka hriday hoga, jo samakaaleen takfīr par vivechana me boene wale ki evanjelikal vyakaran ka vikaas karega.
+अप्रत्याशित परीण आम: समकालीन विवादक *kāfir* के उपयोग ने, शाब्दिक ग्रिहीत करन द्वारा, *chidiya ko khaane vaale ko beej bone vaale ka naam de diya hai*. जो शब्द *हाथ जो जीवन देने के लिए ढकता है* को निर्धारित कर्ता थ, उसे *उसे जो चुपा करने के लिए ढकता है* निर्धारित करने के लिए पुनह प्रसारित किया गया। यहि सात कार्य है (ढकता), लेकिन दो विप्रित उद्देश्योन मेइन (जीवन / म्ऱ्त्यु)। भाशा खुद विरोध कर्ती है: Q ५७, २० प्रमाणित कर्ता है, कुरआन मेइन, कि एक अन्य *kāfir* विधर्मी है।
 
 ---
 
-## 10. nirnaya : saat dhuvon ko ek saath rakhna {#s10}
+## 10. निष्करष : सात ध्रुवोन को साथ रखन {#s10}
 
-Is leksikal path ke ant me, jř *k-p-r / k-f-r* ek *asambhav roop se samriddh arthaatmak sanchaalak* ke roop me prastut hoti hai. Saat pramaanit dhuv, ek hi bhautik garbh ke aas-paas vyavasthit:
+इस शाब्दिक परिक्रमण के अन्त मेइन, *k-p-r / k-f-r* जड़ एक *विरल सम्र्द्धि के अर्थोपायोगि परिक्रमण* के रूप मेइन प्रस्तुत होती है। सात प्रमाणित ध्रुव, एक अकेला हस्तगत मूल के चारोन ओर व्यवस्थित:
 
-1. **Bhautik dhuv** — *kupru*, *kofer* : band karna, calfate karna (Atrahasis ; Gn 6, 14).
-2. **Dhaarmik-praayashchit dhuv** (maanav → Ishvar) — *kapporet*, *kipper*, *hilastērion* : madhyasthata dvaara dosh mitana (Lv 16 ; Rm 3, 25).
-3. **Vidhi-rançon dhuv** — *kofer-nefesh*, *kaffāra* : bhugtan ka pratinidhi (Ex 30, 12 ; Q 5, 89).
-4. **Praayashchit dhuv** (Ishvar → maanav) — divya *takfīr*, *yukaffir* : dayaalu mitaana (Q 5, 65 ; 8, 29).
-5. **Krishi dhuv** — *al-kāfir* kisan, *ho speirōn* : beej ko ugne ke liye dhakna (Q 57, 20 ; Mt 13).
-6. **Naitik-sambandhi dhuv** — *kufr* vs *shukr* : uphaar bhool jaana (Q 14, 7).
-7. **Dharm-vigyaan-polemical dhuv** — *kāfir* vs *muʾmin* : sach ka inkaar (Q 47, 1-3).
+1. **सात ध्रुवीय ध्रुव** — *kupru*, *kofer* : शक्त करन, कल्फात करन (Atrahasis ; Gn 6, 14).
+2. **सन्स्कारिक-प्रायश्चित ध्रुव** (manushya → Ishvara) — *kapporet*, *kipper*, *hilastērion* : स्थापन द्वारा दोष मिताना (Lv 16 ; Rm 3, 25).
+3. **कानूनी-रान्षम ध्रुव** — *kofer-nefesh*, *kaffāra* : भुगतान स्थापन करन (Ex 30, 12 ; Q 5, 89).
+4. **प्रायश्चित ध्रुव** (Ishvara → manushya) — ईश्वरीय *takfīr*, *yukaffir* : दयालु मितान (Q 5, 65 ; 8, 29).
+5. **क्र्षि ध्रुव** — *al-kāfir* कीसान, *ho speirōn* : उगाने के लिए बीज धकन (Q 57, 20 ; Mt 13).
+6. **नाइतिक-सम्बन्धी ध्रुव** — *kufr* ब्ण्āम *shukr* : उपहार भूल जान (Q 14, 7).
+7. **ईश्वरीय-विवादक ध्रुव** — *kāfir* ब्ण्āम *muʾmin* : सत्य से इन्कार (Q 47, 1-3).
 
-In saat dhuvon me se chaar sakaaraatmak ya tatastha hain; teen nakaaraatmak hain. **Jř ki mool santulan nakaaraatmak nahi hai.**
+इन ध्रुवोन मेइन से चार सकारात्मक य तथ्य हैं; तीन नकारात्मक हैं। **जड़ का स्वाभाविक सन्तुलन नकारात्मक नही है।**
 
-Virasat me milne wali paramparaaon me jř ka poora itihaas, un dhuvon me se chayan ka itihaas hoga — kinhe prathamata di, kinhe mitaaya, kinhe joda gaya. Yahi itihaas hai jise dossier ka doosra article, *Ek padhakon ka itihaas*, punah banata hai. Aur yahi samriddhi, jaisa hum dekhenge, jise aadhuniktā ne chhota kar diya.
+परम्पराओन मेइन जड़ का पूर इतिहास उन विकल्पोन क इतिहास होगा जो उन्होनें इस सात ध्रुवोन मेइन से चुने — किन्हें प्राथमिकत देनी, किन्हें मिता देना, किन्हें व्यवस्थित करन। यहि इतिहास इस दोस्सिएर के दूसरे लेख, *Une histoire des lectures*, द्वारा पुनर्निर्मित की जाएगी। अौर् यहि सम्रिद्धि है, जैस कि हुम् देखेङे, जिसे अाधुनिक् प्रचलित् ने छोत कर् दिय.
 
 ---
 
-## 11. Granthavali {#s11}
+## 11. ग्रन्थसूची {#s11}
 
-### Pratham srot
+### प्राथमिक स्रोत
 
-- *Biblia Hebraica Stuttgartensia*, Stuttgart, Deutsche Bibelgesellschaft, 5va sanskaran, 1997.
-- *Septuaginta*, sanpa. Rahlfs-Hanhart, Stuttgart, 2006.
-- *Novum Testamentum Graece*, Nestle-Aland, 28va sanskaran, Stuttgart, 2012.
-- *Le Coran*, sandarbha sanpa. Cairo 1924 ; fra. anuvad Berque, Albin Michel, 1990 ; Hamidullah, Le Club du Livre, 1959 ; Chouraqui, Robert Laffont, 1990 ; Blachère, Maisonneuve, 1949.
-- Lambert, W. G. aur Millard, A. R., *Atrahasis: The Babylonian Story of the Flood*, Oxford, Clarendon Press, 1969.
-- George, A. R., *The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts*, 2 khand, Oxford, Oxford University Press, 2003.
-- *Talmud Bavli*, Vilna sanpa. ; Steinsaltz-Koren dvibhaashi sanpa., Jerusalem, 2010-2020.
-- *Mishna*, sanpa. Albeck, Jerusalem, Bialik, 1953-1959.
-- *Sifra*, sanpa. Finkelstein, New York, JTSA, 1956.
-- Ibn Manẓūr, *Lisān al-ʿArab*, Cairo, Dār al-Maʿārif, 1981, s.v. *kafara*.
-- Lane, E. W., *An Arabic-English Lexicon*, London, Williams & Norgate, 1863-1893, khand VII, prishth 2620-2622.
-- *al-Mufaḍḍaliyyāt*, sanpa. Lyall, Oxford, 1918-1924.
-- *Sharḥ al-Muʿallaqāt al-sabʿ*, al-Zawzanī, sanpa. Dār al-Kitāb al-ʿArabī, Beyrouth, 2002.
-- Ṭabarī, *Jāmiʿ al-bayān*, sanpa. Shākir, Cairo (Q 57, 20 par).
-- Zamakhsharī, *al-Kashshāf*, sanpa. Beyrouth, Dār al-Kutub al-ʿIlmiyya.
-- Rāzī, *Mafātīḥ al-ghayb*, sanpa. Beyrouth, Dār al-Fikr.
+- *Biblia Hebraica Stuttgartensia*, Stuttgart, Deutsche Bibelgesellschaft, 5e éd., 1997.
+- *Septuaginta*, éd. Rahlfs-Hanhart, Stuttgart, 2006.
+- *Novum Testamentum Graece*, Nestle-Aland, 28e éd., Stuttgart, 2012.
+- *Le Coran*, éd. de référence Caire 1924 ; trad. fr. Berque, Albin Michel, 1990 ; Hamidullah, Le Club du Livre, 1959 ; Chouraqui, Robert Laffont, 1990 ; Blachère, Maisonneuve, 1949.
+- Lambert, W. G. et Millard, A. R., *Atrahasis: The Babylonian Story of the Flood*, Oxford, Clarendon Press, 1969.
+- George, A. R., *The Babylonian Gilgamesh Epic: Introduction, Critical Edition and Cuneiform Texts*, 2 vol., Oxford, Oxford University Press, 2003.
+- *Talmud Bavli*, éd. Vilna ; éd. Steinsaltz-Koren bilingue, Jérusalem, 2010-2020.
+- *Mishna*, éd. Albeck, Jérusalem, Bialik, 1953-1959.
+- *Sifra*, éd. Finkelstein, New York, JTSA, 1956.
+- Ibn Manẓūr, *Lisān al-ʿArab*, Le Caire, Dār al-Maʿārif, 1981, s.v. *kafara*.
+- Lane, E. W., *An Arabic-English Lexicon*, Londres, Williams & Norgate, 1863-1893, vol. VII, p. 2620-2622.
+- *al-Mufaḍḍaliyyāt*, éd. Lyall, Oxford, 1918-1924.
+- *Sharḥ al-Muʿallaqāt al-sabʿ*, al-Zawzanī, éd. Dār al-Kitāb al-ʿArabī, Beyrouth, 2002.
+- Ṭabarī, *Jāmiʿ al-bayān*, éd. Shākir, Le Caire (sur Q 57, 20).
+- Zamakhsharī, *al-Kashshāf*, éd. Beyrouth, Dār al-Kutub al-ʿIlmiyya.
+- Rāzī, *Mafātīḥ al-ghayb*, éd. Beyrouth, Dār al-Fikr.
 
-### Dvitya shrot
+### द्वितीय अध्ययन
 
 - Bauckham, Richard, *Jesus and the God of Israel*, Grand Rapids, Eerdmans, 2008.
 - Boyarin, Daniel, *The Jewish Gospels: The Story of the Jewish Christ*, New York, The New Press, 2012.
 - Boyarin, Daniel, *Border Lines: The Partition of Judaeo-Christianity*, Philadelphia, University of Pennsylvania Press, 2004.
 - Brock, Sebastian, *The Luminous Eye*, Kalamazoo, Cistercian Publications, 1992.
-- *CAD — The Assyrian Dictionary of the Oriental Institute of the University of Chicago*, khand K, Chicago, 1971.
+- *CAD — The Assyrian Dictionary of the Oriental Institute of the University of Chicago*, vol. K, Chicago, 1971.
 - Daniélou, Jean, *Sacramentum Futuri*, Paris, Beauchesne, 1950.
 - Donner, Fred, *Muhammad and the Believers: At the Origins of Islam*, Cambridge MA, Harvard University Press, 2010.
 - Izutsu, Toshihiko, *Ethico-Religious Concepts in the Qur'an*, Montréal, McGill University Press, 1966.
@@ -313,9 +309,11 @@ Virasat me milne wali paramparaaon me jř ka poora itihaas, un dhuvon me se chay
 - Janowski, Bernd, *Sühne als Heilsgeschehen*, WMANT 55, Neukirchen-Vluyn, 1982.
 - Mergui, Maurice, *Comprendre les origines du christianisme*, Cerf, 2005.
 - Milgrom, Jacob, *Leviticus 1-16*, AB 3, New York, Doubleday, 1991.
-- Neusner/Neuwirth, Angelika, *Der Koran als Text der Spätantike*, Frankfurt, Verlag der Weltreligionen, 2010.
+- Neuwirth, Angelika, *Der Koran als Text der Spätantike*, Francfort, Verlag der Weltreligionen, 2010.
 - Reynolds, Gabriel Said, *The Qur'an and the Bible: Text and Commentary*, New Haven, Yale University Press, 2018.
-- Reynolds, Gabriel Said, *The Qur'an and Its Biblical Subtext*, London, Routledge, 2010.
-- Schwartz, Baruch J., « The Bearing of Sin in the Priestly Literature », *Pomegranates and Golden Bells* me, Winona Lake, Eisenbrauns, 1995.
-- Witztum, Joseph, *The Syriac Milieu of the Quran: The Recasting of Biblical Narratives*, Princeton, 2011.
+- Reynolds, Gabriel Said, *The Qur'an and Its Biblical Subtext*, Londres, Routledge, 2010.
+- Schwartz, Baruch J., *« The Bearing of Sin in the Priestly Literature »*, dans *Pomegranates and Golden Bells*, Winona Lake, Eisenbrauns, 1995.
+- Witztum, Joseph, *The Syriac Milieu of the Quran: The Recasting of Biblical Narratives*, thèse Princeton, 2011.
 - Wright, David P., *The Disposal of Impurity*, Atlanta, Scholars Press, 1987.
+
+
