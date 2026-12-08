@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Al-Zahrawi invents systematic surgery, Ibn Zuhr founds experimental clinical medicine — European textbooks for five centuries"
 order: 8
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["al-Andalus", "Médecine", "Al-Zahrawi", "Ibn Zuhr", "Transmission"]
 date: 2026-08-28
 ---
 

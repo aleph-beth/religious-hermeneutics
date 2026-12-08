@@ -3,6 +3,9 @@ title: "From La Fontaine's Animals to the Gospel Miracles: Telling the Truth ben
 lang: en
 pair: lafontaine-gospel-miracles
 category: hermeneutics
+format: essay
+traditions: [christianity, modernity]
+tags: ["La Fontaine", "Miracles", "Évangiles", "Midrash"]
 date: 2026-10-22
 description: "Like La Fontaine's animals, some gospel miracles may be teachings in narrative form, whose meaning unfolds through Scripture, symbol and their first context."
 ---

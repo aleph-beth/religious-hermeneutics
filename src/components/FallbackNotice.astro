@@ -1,0 +1,29 @@
+---
+/**
+ * Discreet banner, one per language, shown when content falls back to English.
+ * `messages` maps a language to its text; languages without a message render nothing.
+ */
+interface Props {
+  messages: Partial<Record<'zh' | 'es' | 'hi', string>>;
+}
+const { messages } = Astro.props;
+---
+
+{Object.entries(messages).map(([lang, text]) => text && (
+  <p data-lang={lang} class="fallback-notice" role="note">
+    <span class="fallback-icon" aria-hidden="true">ⓘ</span> {text}
+  </p>
+))}
+
+<style>
+  .fallback-notice {
+    margin: 0 0 var(--space-md);
+    padding: 0.45rem 0.8rem;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    background: var(--bg-soft);
+    border: 1px dashed var(--border);
+    border-radius: var(--radius-sm);
+  }
+  .fallback-icon { color: var(--accent); margin-right: 0.25rem; }
+</style>

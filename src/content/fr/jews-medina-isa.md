@@ -4,7 +4,9 @@ lang: fr
 pair: jews-medina-isa
 category: hermeneutics
 description: "Si les juifs de Médine attendaient un prophète après Israël, la logique coranique implique qu'ils avaient reconnu Jésus : une perméabilité judéo-chrétienne oubliée."
-order: 4
+format: essay
+traditions: [judaism, christianity, islam]
+tags: ["Médine", "Jésus", "Coran", "Judéo-christianisme"]
 date: 2026-04-07
 ---
 

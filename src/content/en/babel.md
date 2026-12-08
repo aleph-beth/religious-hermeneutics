@@ -3,8 +3,12 @@ title: "Babel — The Kernel, Technology, and Scientia Dei"
 lang: en
 pair: babel
 category: etymology
+dossier: lettres-racines
 description: "בבל is the consonantal mirror of לבב: read the kernel backwards and you get the tower. On science as a tower of Babel — and its redemption."
 order: 3
+format: dossier-part
+traditions: [mesopotamia, judaism, modernity]
+tags: ["Babel", "L-B-B", "Racines", "Science"]
 date: 2026-06-17
 ---
 

@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Deux royaumes pauvres de la périphérie européenne deviennent les maîtres du monde grâce au butin intellectuel d'Al-Andalus"
 order: 13
+format: dossier-part
+traditions: [islam, christianity, modernity]
+tags: ["al-Andalus", "Navigation", "Grandes découvertes"]
 date: 2026-08-28
 ---
 

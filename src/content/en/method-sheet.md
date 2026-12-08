@@ -4,6 +4,9 @@ lang: en
 pair: method-sheet
 category: hermeneutics
 description: "Purpose, statement regimes, sources, philological checks and limits: how Midrash Academy keeps its comparative readings verifiable."
+format: tool
+traditions: [judaism, christianity, islam]
+tags: ["Méthode", "Philologie"]
 date: 2026-10-08
 ---
 

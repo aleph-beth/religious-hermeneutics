@@ -6,6 +6,9 @@ category: philosophy
 dossier: eschatologie-islam
 description: "L'expansion de l'islam n'a pas vaincu ses divisions internes : elle en fut le moteur, en absorbant les ennemis et leurs conflits, faute de procédure de succession reconnue."
 order: 3
+format: dossier-part
+traditions: [islam]
+tags: ["Expansion", "Fitna", "Succession"]
 date: 2026-11-20
 ---
 

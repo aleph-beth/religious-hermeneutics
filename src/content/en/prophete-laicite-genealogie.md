@@ -4,6 +4,9 @@ lang: en
 pair: prophete-laicite-genealogie
 category: philosophy
 description: "Secularism is a universal norm reached by each monotheistic tradition; its French justification remains particularist and manufactures the enemy it claims to fight."
+format: essay
+traditions: [judaism, christianity, islam, modernity]
+tags: ["Laïcité", "Prophète", "Généalogie des concepts"]
 date: 2026-12-02
 ---
 

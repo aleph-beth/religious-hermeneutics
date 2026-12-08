@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "Leviticus prescribes the rite without narrating it; rabbinic memory makes it the anniversary of the first forgiveness, from the Golden Calf to the second Tablets."
 order: 6
+format: dossier-part
+traditions: [judaism]
+tags: ["K-P-R", "Kippour", "Lévitique", "Veau d'or"]
 date: 2026-05-09
 ---
 

@@ -6,6 +6,9 @@ category: philosophy
 dossier: charte-medine
 description: "Les tribus juives comme partenaires constitutifs du pacte, avec leur loi et leurs usages — et le glissement lexical de umma à dhimma"
 order: 1
+format: dossier-part
+traditions: [islam, judaism]
+tags: ["Charte de Médine", "Umma", "Dhimma"]
 date: 2026-07-13
 ---
 

@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Courtly love, the lute and the lyric song were born in Cordoba: Ziryab's refinements and the Andalusian muwashshah migrate to Provence and become the troubadours' art."
 order: 11
+format: dossier-part
+traditions: [islam, christianity]
+tags: ["Ziryab", "Troubadours", "Musique", "Muwashshah"]
 date: 2026-08-28
 ---
 

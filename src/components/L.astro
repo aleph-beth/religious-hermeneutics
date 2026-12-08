@@ -1,0 +1,11 @@
+---
+/**
+ * The same text in the five languages, as the five `data-lang` spans the language toggle expects.
+ * Missing languages fall back to English.
+ */
+export type Texts = { en: string; fr?: string; zh?: string; es?: string; hi?: string };
+type Props = Texts;
+const { en, fr, zh, es, hi } = Astro.props;
+---
+
+<span data-lang="en" class="active">{en}</span><span data-lang="fr">{fr ?? en}</span><span data-lang="zh">{zh ?? en}</span><span data-lang="es">{es ?? en}</span><span data-lang="hi">{hi ?? en}</span>

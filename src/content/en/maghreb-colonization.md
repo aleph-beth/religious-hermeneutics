@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "In the nineteenth century France colonizes the lands where the Moriscos expelled from Spain had taken refuge, with tools inherited from al-Andalus: Europe's return in arms."
 order: 16
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Colonisation", "Maghreb", "Morisques", "al-Andalus"]
 date: 2026-08-28
 ---
 

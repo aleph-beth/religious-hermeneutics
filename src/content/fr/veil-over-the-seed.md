@@ -4,6 +4,9 @@ lang: fr
 pair: veil-over-the-seed
 category: philosophy
 description: "Kāfir, le semeur qui recouvre la graine : des courants ont recouvert la justice et le choix individuel, fondements de l'islam des origines, sous une haine communautaire."
+format: essay
+traditions: [islam, modernity]
+tags: ["K-P-R", "Kāfir", "Justice"]
 date: 2026-10-29
 ---
 

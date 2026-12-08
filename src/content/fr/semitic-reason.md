@@ -4,7 +4,9 @@ lang: fr
 pair: semitic-reason
 category: philosophy
 description: "Al-Fārābī fait de l'ange une figure de la raison, les Évangiles réécrivent l'Écriture en midrash : deux rationalités sémites que la laïcité française ignore."
-order: 1
+format: essay
+traditions: [judaism, christianity, islam, modernity]
+tags: ["Farabi", "Laïcité", "Raison", "Midrash"]
 date: 2026-02-11
 ---
 

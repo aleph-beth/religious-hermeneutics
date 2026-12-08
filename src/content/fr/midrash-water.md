@@ -4,7 +4,9 @@ lang: fr
 pair: midrash-water
 category: hermeneutics
 description: "Un même mot hébreu dit le puits et l'explication ; Torah, sharīʿa et halakha sont des mots d'eau. L'herméneutique comme hydrologie, à travers les trois traditions."
-order: 1
+format: essay
+traditions: [judaism, christianity, islam]
+tags: ["Midrash", "Eau", "Torah", "Charia", "Halakha"]
 date: 2026-03-21
 ---
 

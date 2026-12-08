@@ -6,6 +6,9 @@ category: hermeneutics
 dossier: evangiles-midrash-histoire
 description: "Carried from a Semitic language into Greek, the Gospels passed from midrash to chronicle: the miraculous is born of this change of language and regime of truth."
 order: 1
+format: dossier-part
+traditions: [judaism, christianity]
+tags: ["Évangiles", "Midrash", "Miracles", "Grec"]
 date: 2026-11-18
 ---
 

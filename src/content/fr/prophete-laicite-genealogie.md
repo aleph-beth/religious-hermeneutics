@@ -4,6 +4,9 @@ lang: fr
 pair: prophete-laicite-genealogie
 category: philosophy
 description: "La laïcité est une norme universelle atteinte par chaque tradition monothéiste ; sa justification française reste particulariste et fabrique l'ennemi qu'elle prétend combattre."
+format: essay
+traditions: [judaism, christianity, islam, modernity]
+tags: ["Laïcité", "Prophète", "Généalogie des concepts"]
 date: 2026-12-02
 ---
 

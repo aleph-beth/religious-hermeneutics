@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "The cosmological structure of the founding work of European literature derives from the Islamic imagination of the Miraj"
 order: 7
+format: dossier-part
+traditions: [islam, christianity]
+tags: ["Dante", "Miʿraj", "Transmission"]
 date: 2026-08-28
 ---
 

@@ -5,6 +5,9 @@ pair: hadith-as-mishna
 category: hermeneutics
 dossier: origine-litteraire-hadith
 order: 1
+format: dossier-part
+traditions: [judaism, islam]
+tags: ["Hadith", "Mishna", "Isnad", "Transmission"]
 date: 2026-09-10
 description: "Ni archive ni forgerie : seize cas montrent que le hadith réagence des savoirs antiques sous un garant nouveau et occupe dans l'islam la place de la Mishna."
 ---

@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Irrigation, rice, sugar, cotton, saffron: the Islamic green revolution transforms Europe's landscape and economy"
 order: 10
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["al-Andalus", "Agriculture", "Transmission"]
 date: 2026-08-28
 ---
 

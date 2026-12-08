@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getCollection } from 'astro:content';
-import { dossiers, categoryBadges, readingTime } from '../../data/dossiers';
+import FallbackNotice from '../../components/FallbackNotice.astro';
+import { dossiers, readingTime, dossierCategories, actOf } from '../../data/dossiers';
+import { loadArticles, dossierFallbackNotice, FALLBACK_LANGS } from '../../lib/articles';
 
 export async function getStaticPaths() {
   return Object.keys(dossiers).map(id => ({ params: { id }, props: { id } }));
@@ -10,11 +11,7 @@ export async function getStaticPaths() {
 const { id } = Astro.props;
 const meta = dossiers[id];
 
-const enArticles = await getCollection('en');
-const frArticles = await getCollection('fr');
-const zhArticles = await getCollection('zh');
-const esArticles = await getCollection('es');
-const hiArticles = await getCollection('hi');
+const { en: enArticles, fr: frArticles, zh: zhArticles, es: esArticles, hi: hiArticles } = await loadArticles();
 
 const parts = enArticles
   .filter(a => a.data.dossier === id)
@@ -24,7 +21,12 @@ const zhOf = (pair: string) => zhArticles.find(z => z.data.pair === pair);
 const esOf = (pair: string) => esArticles.find(e => e.data.pair === pair);
 const hiOf = (pair: string) => hiArticles.find(h => h.data.pair === pair);
 
-const category = parts[0] ? categoryBadges[parts[0].data.category] : null;
+const cats = dossierCategories(parts);
+const translatedIn = { zh: zhOf, es: esOf, hi: hiOf };
+const fallbackMessages = Object.fromEntries(FALLBACK_LANGS.map(lang => {
+  const missing = parts.filter(a => !translatedIn[lang](a.data.pair)).length;
+  return [lang, missing ? dossierFallbackNotice(lang, missing, parts.length) : undefined];
+}));
 const totalMinutesEn = parts.reduce((sum, a) => sum + readingTime(a.body), 0);
 const totalMinutesFr = parts.reduce((sum, a) => sum + readingTime(frOf(a.data.pair)?.body), 0);
 const totalMinutesZh = parts.reduce((sum, a) => sum + readingTime(zhOf(a.data.pair)?.body), 0);
@@ -36,7 +38,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 <BaseLayout title={`${meta.titleEn} – Midrash`} description={meta.descEn}>
   <div class="dossier-page container-article">
     <nav class="dossier-toolbar">
-      <a href={`${base}#dossiers`} class="back-link">
+      <a href={`${base}#library`} class="back-link">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
         <span data-lang="en" class="active">All dossiers</span>
         <span data-lang="fr">Tous les dossiers</span>
@@ -48,29 +50,32 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 
     <header class="dossier-header">
       <div class="meta-row">
-        <span class="badge badge-dossier">
-          <span data-lang="en" class="active">Dossier · {parts.length} parts</span>
-          <span data-lang="fr">Dossier · {parts.length} volets</span>
-          <span data-lang="zh">专题 · {parts.length} 篇</span>
-          <span data-lang="es">Dosier · {parts.length} partes</span>
-          <span data-lang="hi">saṅgraha · {parts.length} bhāg</span>
-        </span>
-        {category && (
-          <span class={`badge ${category.badgeClass}`}>
-            <span data-lang="en" class="active">{category.labelEn}</span>
-            <span data-lang="fr">{category.labelFr}</span>
-            <span data-lang="zh">{category.labelZh}</span>
-            <span data-lang="es">{category.labelEs}</span>
-            <span data-lang="hi">{category.labelHi}</span>
+        {parts.length === 1 ? (
+          <span class="badge badge-dossier">
+            <span data-lang="en" class="active">Ongoing investigation · Part 1</span>
+            <span data-lang="fr">Enquête en cours · Volet 1</span>
+            <span data-lang="zh">进行中的调查 · 第 1 篇</span>
+            <span data-lang="es">Investigación en curso · Parte 1</span>
+            <span data-lang="hi">jārī anveṣaṇ · bhāg 1</span>
+          </span>
+        ) : (
+          <span class="badge badge-dossier">
+            <span data-lang="en" class="active">Dossier · {parts.length} parts</span>
+            <span data-lang="fr">Dossier · {parts.length} volets</span>
+            <span data-lang="zh">专题 · {parts.length} 篇</span>
+            <span data-lang="es">Dosier · {parts.length} partes</span>
+            <span data-lang="hi">saṅgraha · {parts.length} bhāg</span>
           </span>
         )}
-        <span class="meta-item">
-          ⏱ <span data-lang="en" class="active">{totalMinutesEn} min in total</span>
-          <span data-lang="fr">{totalMinutesFr} min au total</span>
-          <span data-lang="zh">{totalMinutesZh} 分钟（总计）</span>
-          <span data-lang="es">{totalMinutesEs} min en total</span>
-          <span data-lang="hi">{totalMinutesHi} min kul</span>
-        </span>
+        {cats.map(c => (
+          <span class={`badge ${c.badgeClass}`}>
+            <span data-lang="en" class="active">{c.titleEn}</span>
+            <span data-lang="fr">{c.titleFr}</span>
+            <span data-lang="zh">{c.titleZh}</span>
+            <span data-lang="es">{c.titleEs}</span>
+            <span data-lang="hi">{c.titleHi}</span>
+          </span>
+        ))}
       </div>
       <h1 class="dossier-title">
         <span class="dossier-icon" aria-hidden="true">{meta.icon}</span>
@@ -80,6 +85,17 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         <span data-lang="es">{meta.titleEs}</span>
         <span data-lang="hi">{meta.titleHi}</span>
       </h1>
+      <FallbackNotice messages={fallbackMessages} />
+    </header>
+
+    <section class="dossier-summary" aria-label="Synthèse">
+      <p class="summary-label">
+        <span data-lang="en" class="active">Central thesis</span>
+        <span data-lang="fr">Thèse centrale</span>
+        <span data-lang="zh">核心论点</span>
+        <span data-lang="es">Tesis central</span>
+        <span data-lang="hi">kendrīya thīsis</span>
+      </p>
       <p class="dossier-desc">
         <span data-lang="en" class="active">{meta.descEn}</span>
         <span data-lang="fr">{meta.descFr}</span>
@@ -87,7 +103,39 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         <span data-lang="es">{meta.descEs}</span>
         <span data-lang="hi">{meta.descHi}</span>
       </p>
-    </header>
+      <dl class="summary-stats">
+        <div>
+          <dt><span data-lang="en" class="active">Parts</span><span data-lang="fr">Volets</span><span data-lang="zh">篇数</span><span data-lang="es">Partes</span><span data-lang="hi">bhāg</span></dt>
+          <dd>{parts.length}</dd>
+        </div>
+        {meta.acts && (
+          <div>
+            <dt><span data-lang="en" class="active">Acts</span><span data-lang="fr">Actes</span><span data-lang="zh">幕</span><span data-lang="es">Actos</span><span data-lang="hi">aṅk</span></dt>
+            <dd>{meta.acts.length}</dd>
+          </div>
+        )}
+        <div>
+          <dt><span data-lang="en" class="active">Reading time</span><span data-lang="fr">Temps de lecture</span><span data-lang="zh">阅读时长</span><span data-lang="es">Tiempo de lectura</span><span data-lang="hi">paṭhan samay</span></dt>
+          <dd>
+            <span data-lang="en" class="active">{totalMinutesEn} min</span>
+            <span data-lang="fr">{totalMinutesFr} min</span>
+            <span data-lang="zh">{totalMinutesZh} 分钟</span>
+            <span data-lang="es">{totalMinutesEs} min</span>
+            <span data-lang="hi">{totalMinutesHi} min</span>
+          </dd>
+        </div>
+      </dl>
+      {parts[0] && (
+        <a class="start-btn" href={`${base}articles/${parts[0].data.pair}/`}>
+          <span data-lang="en" class="active">Start with part 1</span>
+          <span data-lang="fr">Commencer au volet 1</span>
+          <span data-lang="zh">从第 1 篇开始</span>
+          <span data-lang="es">Empezar por la parte 1</span>
+          <span data-lang="hi">bhāg 1 se śurū kareṁ</span>
+          →
+        </a>
+      )}
+    </section>
 
     <ol class="parts-list">
       {parts.map((a, i) => {
@@ -95,7 +143,19 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         const zh = zhOf(a.data.pair);
         const es = esOf(a.data.pair);
         const hi = hiOf(a.data.pair);
+        const act = actOf(meta, a.data.order);
+        const startsAct = act && act !== actOf(meta, parts[i - 1]?.data.order);
         return (
+          <>
+          {startsAct && (
+            <li class="act-heading">
+              <span data-lang="en" class="active">{act.titleEn}</span>
+              <span data-lang="fr">{act.titleFr}</span>
+              <span data-lang="zh">{act.titleZh}</span>
+              <span data-lang="es">{act.titleEs}</span>
+              <span data-lang="hi">{act.titleHi}</span>
+            </li>
+          )}
           <li class="part-item">
             <a href={`${base}articles/${a.data.pair}/`} class="part-link">
               <span class="part-number">{i + 1}</span>
@@ -120,10 +180,14 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
                   <span data-lang="zh">{readingTime(zh?.body)} 分钟阅读</span>
                   <span data-lang="es">{readingTime(es?.body)} min de lectura</span>
                   <span data-lang="hi">{readingTime(hi?.body)} min paṛhiye</span>
+                  {!zh && <span data-lang="zh" class="fallback-tag" title="以英文显示">EN</span>}
+                  {!es && <span data-lang="es" class="fallback-tag" title="Se muestra en inglés">EN</span>}
+                  {!hi && <span data-lang="hi" class="fallback-tag" title="अंग्रेज़ी में">EN</span>}
                 </span>
               </span>
             </a>
           </li>
+          </>
         );
       })}
     </ol>
@@ -131,6 +195,71 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 </BaseLayout>
 
 <style>
+  .dossier-summary {
+    margin-bottom: var(--space-xl);
+    padding: var(--space-lg);
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius-md);
+  }
+  .summary-label {
+    margin: 0 0 var(--space-xs);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
+  .dossier-summary .dossier-desc { margin-bottom: var(--space-md); }
+  .summary-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-lg);
+    margin: 0 0 var(--space-md);
+  }
+  .summary-stats dt {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .summary-stats dd { margin: 0; font-size: 1.15rem; font-weight: 600; font-family: var(--font-heading); }
+  .start-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.55rem 1.1rem;
+    border-radius: 9999px;
+    background: var(--text);
+    color: var(--bg);
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .start-btn:hover { background: var(--accent); }
+
+  .act-heading {
+    list-style: none;
+    margin: var(--space-lg) 0 var(--space-xs);
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    letter-spacing: 0.01em;
+  }
+  .act-heading:first-child { margin-top: 0; }
+
+  .fallback-tag {
+    margin-left: 0.4rem;
+    padding: 0 0.35rem;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+  }
+
   .dossier-page {
     padding-top: var(--space-xl);
     padding-bottom: var(--space-2xl);

@@ -4,8 +4,11 @@ lang: fr
 pair: slm-dominate-then-die
 category: etymology
 dossier: eschatologie-islam
-description: "Deux définitions du même mot, deux destins : l'institution islamique (frontière, califat) meurt de sa victoire totale — mais la voie S-L-M, elle, s'accomplit à la fin des temps, comme le noyau qui fend et donne un nouvel arbre."
+description: "Un mot, deux destins : l'institution islamique meurt de sa victoire totale ; la voie S-L-M s'accomplit à la fin des temps, comme le noyau qui fend et donne un arbre."
 order: 2
+format: dossier-part
+traditions: [islam]
+tags: ["S-L-M", "Califat", "Eschatologie"]
 date: 2026-11-18
 ---
 

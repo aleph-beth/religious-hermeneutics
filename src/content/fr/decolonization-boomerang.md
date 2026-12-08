@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "La décolonisation reproduit le mécanisme de la colonisation en sens inverse : les colonisés se libèrent avec les outils reçus du colonisateur, État-nation, droit, imprimerie."
 order: 18
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Décolonisation", "Colonisation", "État-nation"]
 date: 2026-08-28
 ---
 

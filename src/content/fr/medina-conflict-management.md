@@ -6,6 +6,9 @@ category: philosophy
 dossier: charte-medine
 description: "L'angle mort de la Charte : aucun mécanisme de résolution des conflits entre communautés — et les questions qu'un pacte pluriel doit se poser"
 order: 2
+format: dossier-part
+traditions: [islam, judaism]
+tags: ["Charte de Médine", "Pluralisme", "Justice"]
 date: 2026-07-13
 ---
 

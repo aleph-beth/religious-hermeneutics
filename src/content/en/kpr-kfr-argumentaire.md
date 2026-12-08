@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "Reducing kāfir to 'unbeliever' is a modern, minority rupture: seven philological theses to give the word back the plurality that every tradition preserved."
 order: 5
+format: dossier-part
+traditions: [judaism, christianity, islam]
+tags: ["K-P-R", "Kāfir", "Philologie"]
 date: 2026-05-09
 ---
 

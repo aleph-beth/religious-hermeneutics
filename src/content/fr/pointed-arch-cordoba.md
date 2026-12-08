@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "L'arc brisé est à Cordoue trois siècles avant les cathédrales gothiques : une transmission débattue, des convergences trop systématiques pour être fortuites."
 order: 12
+format: dossier-part
+traditions: [islam, christianity]
+tags: ["Arc brisé", "Architecture", "Gothique", "al-Andalus"]
 date: 2026-08-28
 ---
 

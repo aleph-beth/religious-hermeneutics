@@ -1,46 +1,121 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getCollection } from 'astro:content';
-import { dossiers, categories, readingTime } from '../data/dossiers';
+import L from '../components/L.astro';
+import { dossiers, categories, readingTime, dossierCategories } from '../data/dossiers';
+import { featured, readingPaths, traditionFilters, ESSAYS_SHOWN } from '../data/home';
+import { loadArticles, type Article } from '../lib/articles';
 
-const enArticles = await getCollection('en');
-const frArticles = await getCollection('fr');
-const zhArticles = await getCollection('zh');
-const esArticles = await getCollection('es');
-const hiArticles = await getCollection('hi');
+const { en: enArticles, fr: frArticles, zh: zhArticles, es: esArticles, hi: hiArticles } = await loadArticles();
 const frOf = (pair: string) => frArticles.find(a => a.data.pair === pair);
 const zhOf = (pair: string) => zhArticles.find(a => a.data.pair === pair);
 const esOf = (pair: string) => esArticles.find(a => a.data.pair === pair);
 const hiOf = (pair: string) => hiArticles.find(a => a.data.pair === pair);
+const enOf = (pair: string) => enArticles.find(a => a.data.pair === pair);
 
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 const totalArticlesCount = enArticles.length;
 
-// Standalone essays per category, newest first
-function standaloneFor(cat: string) {
-  return enArticles
-    .filter(a => a.data.category === cat && !a.data.dossier)
-    .sort((a, b) => (b.data.date || '').localeCompare(a.data.date || ''));
+/** Title, description, reading time in the five languages (EN when not translated). */
+function texts(a: Article) {
+  const p = a.data.pair;
+  const tr = { fr: frOf(p), zh: zhOf(p), es: esOf(p), hi: hiOf(p) };
+  return {
+    title: { en: a.data.title, fr: tr.fr?.data.title, zh: tr.zh?.data.title, es: tr.es?.data.title, hi: tr.hi?.data.title },
+    desc: { en: a.data.description || '', fr: tr.fr?.data.description, zh: tr.zh?.data.description, es: tr.es?.data.description, hi: tr.hi?.data.description },
+    minutes: {
+      en: readingTime(a.body), fr: readingTime((tr.fr || a).body), zh: readingTime((tr.zh || a).body),
+      es: readingTime((tr.es || a).body), hi: readingTime((tr.hi || a).body),
+    },
+  };
 }
+const searchText = (a: Article) => {
+  const t = texts(a);
+  return [...Object.values(t.title), ...Object.values(t.desc), ...(a.data.tags || [])].filter(Boolean).join(' ');
+};
+const sumMinutes = (ms: ReturnType<typeof texts>['minutes'][]) => ({
+  en: ms.reduce((s, m) => s + m.en, 0), fr: ms.reduce((s, m) => s + m.fr, 0), zh: ms.reduce((s, m) => s + m.zh, 0),
+  es: ms.reduce((s, m) => s + m.es, 0), hi: ms.reduce((s, m) => s + m.hi, 0),
+});
 
-// One card per dossier, with its parts in order
+// ---- Dossiers: several parts; investigations: a dossier with a single part so far
 const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
   const parts = enArticles
     .filter(a => a.data.dossier === id)
     .sort((a, b) => (a.data.order || 0) - (b.data.order || 0));
-  const category = categories.find(c => c.id === parts[0]?.data.category);
+  const cats = dossierCategories(parts);
+  const traditions = [...new Set(parts.flatMap(p => p.data.traditions || []))];
   const latest = parts.reduce((d, a) => ((a.data.date || '') > d ? a.data.date || '' : d), '');
-  const searchable = [
-    meta.titleEn, meta.titleFr, meta.titleZh, meta.titleEs, meta.titleHi, meta.descEn, meta.descFr, meta.descZh, meta.descEs, meta.descHi,
-    ...parts.flatMap(a => [a.data.title, a.data.description || '', frOf(a.data.pair)?.data.title || '', frOf(a.data.pair)?.data.description || '', zhOf(a.data.pair)?.data.title || '', zhOf(a.data.pair)?.data.description || '', esOf(a.data.pair)?.data.title || '', esOf(a.data.pair)?.data.description || '', hiOf(a.data.pair)?.data.title || '', hiOf(a.data.pair)?.data.description || '']),
-  ].join(' ').toLowerCase();
-  const minutesEn = parts.reduce((s, a) => s + readingTime(a.body), 0);
-  const minutesFr = parts.reduce((s, a) => s + readingTime(frOf(a.data.pair)?.body), 0);
-  const minutesZh = parts.reduce((s, a) => s + readingTime(zhOf(a.data.pair)?.body), 0);
-  const minutesEs = parts.reduce((s, a) => s + readingTime(esOf(a.data.pair)?.body), 0);
-  const minutesHi = parts.reduce((s, a) => s + readingTime(hiOf(a.data.pair)?.body), 0);
-  return { id, meta, parts, category, latest, searchable, minutesEn, minutesFr, minutesZh, minutesEs, minutesHi };
-}).sort((a, b) => b.latest.localeCompare(a.latest));
+  const searchable = [meta.titleEn, meta.titleFr, meta.titleZh, meta.titleEs, meta.titleHi, meta.descEn, meta.descFr, meta.descZh, meta.descEs, meta.descHi, ...parts.map(searchText)]
+    .join(' ').toLowerCase();
+  const minutes = sumMinutes(parts.map(p => texts(p).minutes));
+  const title = { en: meta.titleEn, fr: meta.titleFr, zh: meta.titleZh, es: meta.titleEs, hi: meta.titleHi };
+  const desc = { en: meta.descEn, fr: meta.descFr, zh: meta.descZh, es: meta.descEs, hi: meta.descHi };
+  return { id, meta, title, desc, parts, cats, traditions, latest, searchable, minutes };
+}).filter(d => d.parts.length > 0).sort((a, b) => b.latest.localeCompare(a.latest));
+
+const multiPart = dossierCards.filter(d => d.parts.length > 1);
+const investigations = dossierCards.filter(d => d.parts.length === 1);
+
+// ---- Essays (standalone) and tools
+const essays = enArticles
+  .filter(a => !a.data.dossier && a.data.format !== 'tool')
+  .sort((a, b) => (b.data.date || '').localeCompare(a.data.date || ''));
+const tools = enArticles
+  .filter(a => a.data.format === 'tool')
+  .sort((a, b) => (a.data.title).localeCompare(b.data.title));
+
+/** One entry of the essays grid: an essay, or an investigation shown as its first part. */
+type LibItem = {
+  kind: 'essay' | 'investigation';
+  href: string;
+  title: Record<string, string | undefined>;
+  desc: Record<string, string | undefined>;
+  minutes: Record<string, number>;
+  cats: typeof categories;
+  traditions: string[];
+  date: string;
+  searchable: string;
+};
+const libItems: LibItem[] = [
+  ...essays.map(a => {
+    const t = texts(a);
+    return {
+      kind: 'essay' as const, href: `${base}articles/${a.data.pair}/`, ...t,
+      cats: categories.filter(c => c.id === a.data.category), traditions: a.data.traditions || [],
+      date: a.data.date || '', searchable: searchText(a).toLowerCase(),
+    };
+  }),
+  ...investigations.map(d => ({
+    kind: 'investigation' as const, href: `${base}dossiers/${d.id}/`, title: d.title, desc: d.desc, minutes: d.minutes,
+    cats: d.cats, traditions: d.traditions, date: d.latest, searchable: d.searchable,
+  })),
+].sort((a, b) => b.date.localeCompare(a.date));
+
+// ---- Featured piece and reading paths
+const featuredDossier = featured.kind === 'dossier' ? dossierCards.find(d => d.id === featured.id) : undefined;
+const featuredArticle = featured.kind === 'article' ? enOf(featured.id) : undefined;
+const featuredData = featuredDossier
+  ? {
+      title: featuredDossier.title, desc: featuredDossier.desc, minutes: featuredDossier.minutes, cats: featuredDossier.cats,
+      icon: featuredDossier.meta.icon, parts: featuredDossier.parts.length,
+      href: `${base}dossiers/${featuredDossier.id}/`, start: `${base}articles/${featuredDossier.parts[0].data.pair}/`,
+    }
+  : featuredArticle
+    ? {
+        ...texts(featuredArticle), cats: categories.filter(c => c.id === featuredArticle.data.category), icon: '', parts: 0,
+        href: `${base}articles/${featuredArticle.data.pair}/`, start: `${base}articles/${featuredArticle.data.pair}/`,
+      }
+    : undefined;
+
+const paths = readingPaths.map(p => ({
+  ...p,
+  articles: p.steps.map(enOf).filter((a): a is Article => Boolean(a)).map(a => ({ pair: a.data.pair, ...texts(a) })),
+}));
+const pathMinutes = (p: (typeof paths)[number]) => sumMinutes(p.articles.map(a => a.minutes));
+
+const catTitle = (c: (typeof categories)[number]) => ({ en: c.titleEn, fr: c.titleFr, zh: c.titleZh, es: c.titleEs, hi: c.titleHi });
+const minLabel = (m: Record<string, number>) => ({ en: `${m.en} min`, fr: `${m.fr} min`, zh: `${m.zh} 分钟`, es: `${m.es} min`, hi: `${m.hi} min` });
+const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data-min-fr': m.fr, 'data-min-zh': m.zh, 'data-min-es': m.es, 'data-min-hi': m.hi });
 ---
 
 <BaseLayout title="Midrash – Herméneutique comparée & Philosophie">
@@ -48,179 +123,159 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
     <div class="hero-content">
       <div class="hero-badge-pill">
         <span class="pulse-dot"></span>
-        <span data-lang="en" class="active">{totalArticlesCount} essays · {dossierCards.length} dossiers · EN/FR/中文</span>
-        <span data-lang="fr">{totalArticlesCount} essais · {dossierCards.length} dossiers · FR/EN/中文</span>
-        <span data-lang="zh">{totalArticlesCount} 篇文章 · {dossierCards.length} 个专题 · 中文/FR/EN</span>
-        <span data-lang="es">{totalArticlesCount} ensayos · {dossierCards.length} dosieres · ES/FR/EN/中文</span>
-        <span data-lang="hi">{totalArticlesCount} nibandh · {dossierCards.length} saṅgraha · HI/ES/FR/EN/中文</span>
+        <span data-lang="en" class="active">{totalArticlesCount} essays · {dossierCards.length} dossiers · EN/FR/中文/ES/HI</span>
+        <span data-lang="fr">{totalArticlesCount} essais · {dossierCards.length} dossiers · FR/EN/中文/ES/HI</span>
+        <span data-lang="zh">{totalArticlesCount} 篇文章 · {dossierCards.length} 个专题 · 中文/EN/FR/ES/HI</span>
+        <span data-lang="es">{totalArticlesCount} ensayos · {dossierCards.length} dosieres · ES/EN/FR/中文/HI</span>
+        <span data-lang="hi">{totalArticlesCount} nibandh · {dossierCards.length} saṅgraha · HI/EN/FR/中文/ES</span>
       </div>
 
       <h1 class="hero-title">
-        <span data-lang="en" class="active">Hermeneutics, Myth & Semitic Reason</span>
-        <span data-lang="fr">Herméneutique, Mythe & Raison Sémitique</span>
-        <span data-lang="zh">阐释学、神话与闪米特理性</span>
-        <span data-lang="es">Hermenéutica, mito y razón semítica</span>
-        <span data-lang="hi">vyākhyā, mithak aur semītik tark</span>
+        <L en="Hermeneutics, Myth & Semitic Reason" fr="Herméneutique, Mythe & Raison Sémitique" zh="阐释学、神话与闪米特理性" es="Hermenéutica, mito y razón semítica" hi="vyākhyā, mithak aur semītik tark" />
       </h1>
 
       <p class="hero-desc">
-        <span data-lang="en" class="active">
-          Comparative readings across Jewish, Christian, and Islamic traditions.
-          Myth as mechanism, text as structure, hermeneutics as method.
-        </span>
-        <span data-lang="fr">
-          Lectures comparées à travers les traditions juive, chrétienne et islamique.
-          Le mythe comme mécanisme, le texte comme structure, l'herméneutique comme méthode.
-        </span>
-        <span data-lang="zh">
-        <span data-lang="es">
-          Lecturas comparadas a través de las tradiciones judía, cristiana e islámica.
-          El mito como mecanismo, el texto como estructura, la hermenéutica como método.
-        </span></span>
-        <span data-lang="hi">
-          yahūdī, īsāī aur islāmī paramparāõ meṁ tulnātmak paṭhan.
-          mithak prakriyā ke rūp meṁ, pāṭh saṃrachanā ke rūp meṁ, vyākhyā vidhi ke rūp meṁ.
-        </span></span>
-          跨犹太、基督教与伊斯兰传统的比较研究。
-          神话作为机制，文本作为结构，阐释学作为方法。
-        </span>
+        <L
+          en="Comparative readings across Jewish, Christian, and Islamic traditions. Myth as mechanism, text as structure, hermeneutics as method."
+          fr="Lectures comparées à travers les traditions juive, chrétienne et islamique. Le mythe comme mécanisme, le texte comme structure, l'herméneutique comme méthode."
+          zh="跨犹太、基督教与伊斯兰传统的比较研究。神话作为机制，文本作为结构，阐释学作为方法。"
+          es="Lecturas comparadas a través de las tradiciones judía, cristiana e islámica. El mito como mecanismo, el texto como estructura, la hermenéutica como método."
+          hi="yahūdī, īsāī aur islāmī paramparāõ meṁ tulnātmak paṭhan. mithak prakriyā ke rūp meṁ, pāṭh saṃrachanā ke rūp meṁ, vyākhyā vidhi ke rūp meṁ."
+        />
       </p>
-
-      <p class="hero-method">
-        <a href={`${base}articles/method-sheet/`}>
-          <span data-lang="en" class="active">How we work: read the method sheet →</span>
-          <span data-lang="fr">Comment nous travaillons : lire la fiche méthode →</span>
-          <span data-lang="zh">我们的工作方法：阅读方法页 →</span>
-          <span data-lang="es">Cómo trabajamos: leer la hoja metodológica →</span>
-          <span data-lang="hi">hamārī vidhi: vidhi patra paṛhiye →</span>
-        </a>
-      </p>
-
-      <div class="search-box-wrapper">
-        <div class="search-input-group">
-          <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8"></circle>
-            <path d="m21 21-4.3-4.3"></path>
-          </svg>
-          <input
-            type="text"
-            id="article-search"
-            class="search-input"
-            placeholder="Rechercher un article, une racine, un concept (ex : Spinoza, Kafir, Médine…)"
-            data-placeholder-en="Search an article, a root, a concept (e.g. Spinoza, Kafir, Medina…)"
-            data-placeholder-fr="Rechercher un article, une racine, un concept (ex : Spinoza, Kafir, Médine…)"
-            data-placeholder-zh="搜索文章、词根或概念（例如：斯宾诺莎、Kafir、麦地那……）"
-            data-placeholder-es="Buscar un artículo, una raíz, un concepto (ej.: Spinoza, Kafir, Medina…)"
-            data-placeholder-hi="lekh, mūl yā avadhāṇā khojiye (jaise: Spinoza, Kafir, Madīnā…)"
-            aria-label="Rechercher des articles"
-          />
-          <button type="button" id="search-clear" class="search-clear-btn" aria-label="Effacer" style="display:none;">✕</button>
-        </div>
-
-        <div class="filter-tabs" id="filter-tabs">
-          <button type="button" class="filter-tab active" data-filter="all">
-            <span data-lang="en" class="active">All</span>
-            <span data-lang="fr">Tout</span>
-            <span data-lang="zh">全部</span>
-            <span data-lang="es">Todo</span>
-            <span data-lang="hi">sab</span>
-          </button>
-          <button type="button" class="filter-tab" data-filter="dossiers">
-            <span data-lang="en" class="active">Dossiers</span>
-            <span data-lang="fr">Dossiers</span>
-            <span data-lang="zh">专题</span>
-            <span data-lang="es">Dosieres</span>
-            <span data-lang="hi">saṅgraha</span>
-          </button>
-          {categories.map(cat => (
-            <button type="button" class="filter-tab" data-filter={cat.id}>
-              <span data-lang="en" class="active">{cat.titleEn}</span>
-              <span data-lang="fr">{cat.titleFr}</span>
-              <span data-lang="zh">{cat.titleZh}</span>
-              <span data-lang="es">{cat.titleEs}</span>
-              <span data-lang="hi">{cat.titleHi}</span>
-            </button>
-          ))}
-        </div>
-      </div>
     </div>
   </section>
 
-  <section class="articles container" id="articles-section">
-    <!-- Dossiers: one card each -->
-    <div class="category-section" id="dossiers" data-category="dossiers">
-      <div class="category-header">
-        <div class="category-title-group">
-          <span class="badge badge-dossier">
-            <span data-lang="en" class="active">Dossiers</span>
-            <span data-lang="fr">Dossiers</span>
-            <span data-lang="zh">专题</span>
-          </span>
-          <span class="category-count">{dossierCards.length}</span>
+  {featuredData && (
+    <section class="featured container" aria-labelledby="featured-title">
+      <div class="featured-card">
+        <p class="section-kicker"><L en="Featured" fr="À la une" zh="重点推荐" es="Destacado" hi="mukhya" /></p>
+        <div class="card-meta">
+          {featuredData.parts > 1 && (
+            <span class="badge badge-dossier">
+              <L en={`Dossier · ${featuredData.parts} parts`} fr={`Dossier · ${featuredData.parts} volets`} zh={`专题 · ${featuredData.parts} 篇`} es={`Dosier · ${featuredData.parts} partes`} hi={`saṅgraha · ${featuredData.parts} bhāg`} />
+            </span>
+          )}
+          {featuredData.cats.map(c => <span class={`badge ${c.badgeClass}`}><L {...catTitle(c)} /></span>)}
+          <span class="reading-time">⏱ <L {...minLabel(featuredData.minutes)} /></span>
         </div>
-        <p class="category-desc">
-          <span data-lang="en" class="active">Multi-part investigations, to be read in order.</span>
-          <span data-lang="fr">Enquêtes en plusieurs volets, à lire dans l'ordre.</span>
-          <span data-lang="zh">分多篇展开的专题调查，请按顺序阅读。</span>
-          <span data-lang="es"> Investigaciones en varios capítulos, para leer en orden.</span>
-          <span data-lang="hi">kai bhāgon meṁ vibhājit jomatic jōm, kram meṁ paṛhiye.</span>
-        </p>
+        <h2 class="featured-title" id="featured-title">
+          {featuredData.icon && <span class="card-icon" aria-hidden="true">{featuredData.icon}</span>}
+          <L {...featuredData.title} />
+        </h2>
+        <p class="featured-desc"><L {...featuredData.desc} /></p>
+        <div class="featured-actions">
+          <a class="btn-primary" href={featuredData.start}>
+            <L en="Start with part 1" fr="Commencer au volet 1" zh="从第 1 篇开始" es="Empezar por la parte 1" hi="bhāg 1 se śurū kareṁ" /> →
+          </a>
+          {featuredData.parts > 1 && (
+            <a class="btn-secondary" href={featuredData.href}>
+              <L en="See the dossier" fr="Voir le dossier" zh="查看专题" es="Ver el dosier" hi="saṅgraha dekhiye" />
+            </a>
+          )}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="paths container" id="start" aria-labelledby="paths-title">
+    <header class="section-header">
+      <h2 class="section-title" id="paths-title"><L en="Where to start?" fr="Par où commencer ?" zh="从哪里开始？" es="¿Por dónde empezar?" hi="kahāṁ se śurū kareṁ?" /></h2>
+      <p class="category-desc"><L en="Three guided paths, three to four texts each." fr="Trois parcours guidés, de trois à quatre textes chacun." zh="三条导读路线，每条三到四篇。" es="Tres recorridos guiados, de tres a cuatro textos cada uno." hi="tīn nirdeśit mārg, har ek meṁ tīn se chār pāṭh." /></p>
+    </header>
+    <div class="paths-grid">
+      {paths.map(p => (
+        <article class="path-card">
+          <h3 class="path-title"><span class="card-icon" aria-hidden="true">{p.icon}</span><L {...p.title} /></h3>
+          <p class="path-desc"><L {...p.desc} /></p>
+          <ol class="path-steps">
+            {p.articles.map(a => (
+              <li><a href={`${base}articles/${a.pair}/`}><L {...a.title as any} /></a></li>
+            ))}
+          </ol>
+          <p class="path-meta">⏱ <L {...minLabel(pathMinutes(p))} /></p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="articles container" id="library" aria-labelledby="library-title">
+    <header class="section-header">
+      <h2 class="section-title" id="library-title"><L en="The library" fr="La bibliothèque" zh="文库" es="La biblioteca" hi="pustakālay" /></h2>
+    </header>
+
+    <div class="search-box-wrapper">
+      <div class="search-input-group">
+        <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input
+          type="text"
+          id="article-search"
+          class="search-input"
+          placeholder="Rechercher un article, une racine, un concept (ex : Spinoza, Kafir, Médine…)"
+          data-placeholder-en="Search an article, a root, a concept (e.g. Spinoza, Kafir, Medina…)"
+          data-placeholder-fr="Rechercher un article, une racine, un concept (ex : Spinoza, Kafir, Médine…)"
+          data-placeholder-zh="搜索文章、词根或概念（例如：斯宾诺莎、Kafir、麦地那……）"
+          data-placeholder-es="Buscar un artículo, una raíz, un concepto (ej.: Spinoza, Kafir, Medina…)"
+          data-placeholder-hi="lekh, mūl yā avadhāṇā khojiye (jaise: Spinoza, Kafir, Madīnā…)"
+          aria-label="Rechercher des articles"
+        />
+        <button type="button" id="search-clear" class="search-clear-btn" aria-label="Effacer" style="display:none;">✕</button>
       </div>
 
-      <div class="card-grid">
-        {dossierCards.map(d => (
-          <article class="article-card dossier-card-item" data-searchable={d.searchable} data-category="dossiers">
+      <div class="filter-row">
+        <div class="filter-tabs" id="filter-tabs" role="group" aria-label="Catégorie">
+          <button type="button" class="filter-tab active" data-filter="all"><L en="All" fr="Tout" zh="全部" es="Todo" hi="sab" /></button>
+          <button type="button" class="filter-tab" data-filter="dossiers"><L en="Dossiers" fr="Dossiers" zh="专题" es="Dosieres" hi="saṅgraha" /></button>
+          {categories.map(cat => (
+            <button type="button" class="filter-tab" data-filter={cat.id}><L {...catTitle(cat)} /></button>
+          ))}
+        </div>
+      </div>
+      <div class="filter-row">
+        <div class="filter-tabs filter-tabs-secondary" id="tradition-tabs" role="group" aria-label="Tradition">
+          <button type="button" class="filter-tab active" data-tradition="all"><L en="All traditions" fr="Toutes traditions" zh="全部传统" es="Todas las tradiciones" hi="sabhī paramparāeṁ" /></button>
+          {traditionFilters.map(t => (
+            <button type="button" class="filter-tab" data-tradition={t.id}><L {...t.title} /></button>
+          ))}
+        </div>
+        <label class="sort-control">
+          <span class="visually-hidden">Sort</span>
+          <select id="sort-select" class="sort-select" aria-label="Trier">
+            <option value="recent" data-label-en="Most recent" data-label-fr="Plus récents" data-label-zh="最新" data-label-es="Más recientes" data-label-hi="navīnatam">Plus récents</option>
+            <option value="time" data-label-en="Reading time" data-label-fr="Temps de lecture" data-label-zh="阅读时长" data-label-es="Tiempo de lectura" data-label-hi="paṭhan samay">Temps de lecture</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <!-- Multi-part dossiers -->
+    <div class="category-section" id="dossiers" data-block="dossiers">
+      <div class="category-header">
+        <div class="category-title-group">
+          <h3 class="block-title"><L en="Dossiers" fr="Dossiers" zh="专题" es="Dosieres" hi="saṅgraha" /></h3>
+          <span class="category-count" data-count>{multiPart.length}</span>
+        </div>
+        <p class="category-desc"><L en="Multi-part investigations, to be read in order." fr="Enquêtes en plusieurs volets, à lire dans l'ordre." zh="分多篇展开的专题调查，请按顺序阅读。" es="Investigaciones en varios capítulos, para leer en orden." hi="kai bhāgoṁ meṁ vibhājit anveṣaṇ, kram se paṛhiye." /></p>
+      </div>
+
+      <div class="card-grid" data-grid>
+        {multiPart.map(d => (
+          <article class="article-card dossier-card-item lib-card" data-kind="dossier" data-searchable={d.searchable}
+            data-cats={d.cats.map(c => c.id).join(' ')} data-trads={d.traditions.join(' ')} data-date={d.latest} {...dataMinutes(d.minutes)}>
             <a href={`${base}dossiers/${d.id}/`} class="card-inner">
               <div class="card-meta">
-                <span class="badge badge-dossier">
-                  <span data-lang="en" class="active">{d.parts.length} parts</span>
-                  <span data-lang="fr">{d.parts.length} volets</span>
-                  <span data-lang="zh">{d.parts.length} 篇</span>
-                  <span data-lang="es">{d.parts.length} partes</span>
-                  <span data-lang="hi">{d.parts.length} bhāg</span>
-                </span>
-                {d.category && (
-                  <span class={`badge ${d.category.badgeClass}`}>
-                    <span data-lang="en" class="active">{d.category.titleEn}</span>
-                    <span data-lang="fr">{d.category.titleFr}</span>
-                    <span data-lang="zh">{d.category.titleZh}</span>
-                    <span data-lang="es">{d.category.titleEs}</span>
-                    <span data-lang="hi">{d.category.titleHi}</span>
-                  </span>
-                )}
-                <span class="reading-time">
-                  ⏱ <span data-lang="en" class="active">{d.minutesEn} min</span>
-                  <span data-lang="fr">{d.minutesFr} min</span>
-                  <span data-lang="zh">{d.minutesZh} 分钟</span>
-                  <span data-lang="es">{d.minutesEs} min</span>
-                  <span data-lang="hi">{d.minutesHi} min</span>
-                </span>
+                <span class="badge badge-dossier"><L en={`${d.parts.length} parts`} fr={`${d.parts.length} volets`} zh={`${d.parts.length} 篇`} es={`${d.parts.length} partes`} hi={`${d.parts.length} bhāg`} /></span>
+                {d.cats.map(c => <span class={`badge ${c.badgeClass}`}><L {...catTitle(c)} /></span>)}
+                <span class="reading-time">⏱ <L {...minLabel(d.minutes)} /></span>
               </div>
-
-              <h3 class="card-title">
-                <span class="card-icon" aria-hidden="true">{d.meta.icon}</span>
-                <span data-lang="en" class="active">{d.meta.titleEn}</span>
-                <span data-lang="fr">{d.meta.titleFr}</span>
-                <span data-lang="zh">{d.meta.titleZh}</span>
-                <span data-lang="es">{d.meta.titleEs}</span>
-                <span data-lang="hi">{d.meta.titleHi}</span>
-              </h3>
-
-              <p class="card-desc">
-                <span data-lang="en" class="active">{d.meta.descEn}</span>
-                <span data-lang="fr">{d.meta.descFr}</span>
-                <span data-lang="zh">{d.meta.descZh}</span>
-                <span data-lang="es">{d.meta.descEs}</span>
-                <span data-lang="hi">{d.meta.descHi}</span>
-              </p>
-
+              <h4 class="card-title"><span class="card-icon" aria-hidden="true">{d.meta.icon}</span><L {...d.title} /></h4>
+              <p class="card-desc"><L {...d.desc} /></p>
               <div class="card-footer">
                 <span class="card-cta">
-                  <span data-lang="en" class="active">Open the dossier</span>
-                  <span data-lang="fr">Ouvrir le dossier</span>
-                  <span data-lang="zh">打开专题</span>
-                  <span data-lang="es">Abrir el dosier</span>
-                  <span data-lang="hi">saṅgraha kholiye</span>
+                  <L en="Open the dossier" fr="Ouvrir le dossier" zh="打开专题" es="Abrir el dosier" hi="saṅgraha kholiye" />
                   <svg class="cta-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </span>
               </div>
@@ -230,192 +285,207 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
       </div>
     </div>
 
-    <!-- Standalone essays by category -->
-    {categories.map(cat => {
-      const articles = standaloneFor(cat.id);
-      if (articles.length === 0) return null;
-      return (
-        <div class="category-section" id={cat.id} data-category={cat.id}>
-          <div class="category-header">
-            <div class="category-title-group">
-              <span class={`badge ${cat.badgeClass}`}>
-                <span data-lang="en" class="active">{cat.titleEn}</span>
-                <span data-lang="fr">{cat.titleFr}</span>
-                <span data-lang="zh">{cat.titleZh}</span>
-              </span>
-              <span class="category-count">{articles.length}</span>
-            </div>
-            <p class="category-desc">
-              <span data-lang="en" class="active">{cat.descEn}</span>
-              <span data-lang="fr">{cat.descFr}</span>
-              <span data-lang="zh">{cat.descZh}</span>
-              <span data-lang="es">{cat.descEs}</span>
-              <span data-lang="hi">{cat.descHi}</span>
-            </p>
-          </div>
-
-          <div class="card-grid">
-            {articles.map(article => {
-              const fr = frOf(article.data.pair);
-              const zh = zhOf(article.data.pair);
-              const es = esOf(article.data.pair);
-              const hi = hiOf(article.data.pair);
-              const searchKeywords = `${article.data.title} ${fr?.data.title || ''} ${zh?.data.title || ''} ${es?.data.title || ''} ${hi?.data.title || ''} ${article.data.description || ''} ${fr?.data.description || ''} ${zh?.data.description || ''} ${es?.data.description || ''} ${hi?.data.description || ''}`.toLowerCase();
-              return (
-                <article class="article-card" data-searchable={searchKeywords} data-category={cat.id}>
-                  <a href={`${base}articles/${article.data.pair}/`} class="card-inner">
-                    <div class="card-meta">
-                      <span class={`badge ${cat.badgeClass}`}>
-                        <span data-lang="en" class="active">{cat.titleEn}</span>
-                        <span data-lang="fr">{cat.titleFr}</span>
-                        <span data-lang="zh">{cat.titleZh}</span>
-                      </span>
-                      <span class="reading-time">
-                        ⏱ <span data-lang="en" class="active">{readingTime(article.body)} min read</span>
-                        <span data-lang="fr">{readingTime(fr?.body)} min de lecture</span>
-                        <span data-lang="zh">{readingTime(zh?.body)} 分钟阅读</span>
-                        <span data-lang="es">{readingTime(es?.body)} min de lectura</span>
-                        <span data-lang="hi">{readingTime(hi?.body)} min paṛhiye</span>
-                      </span>
-                    </div>
-
-                    <h3 class="card-title">
-                      <span data-lang="en" class="active">{article.data.title}</span>
-                      <span data-lang="fr">{fr?.data.title || article.data.title}</span>
-                      <span data-lang="zh">{zh?.data.title || article.data.title}</span>
-                      <span data-lang="es">{es?.data.title || article.data.title}</span>
-                      <span data-lang="hi">{hi?.data.title || article.data.title}</span>
-                    </h3>
-
-                    <p class="card-desc">
-                      <span data-lang="en" class="active">{article.data.description}</span>
-                      <span data-lang="fr">{fr?.data.description || ''}</span>
-                      <span data-lang="zh">{zh?.data.description || article.data.description || ''}</span>
-                      <span data-lang="es">{es?.data.description || article.data.description || ''}</span>
-                      <span data-lang="hi">{hi?.data.description || article.data.description || ''}</span>
-                    </p>
-
-                    <div class="card-footer">
-                      <span class="card-cta">
-                        <span data-lang="en" class="active">Read the essay</span>
-                        <span data-lang="fr">Lire l'essai</span>
-                        <span data-lang="zh">阅读文章</span>
-                        <span data-lang="es">Leer el ensayo</span>
-                        <span data-lang="hi">nibandh paṛhiye</span>
-                        <svg class="cta-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                      </span>
-                    </div>
-                  </a>
-                </article>
-              );
-            })}
-          </div>
+    <!-- Essays and investigations -->
+    <div class="category-section" id="essays" data-block="essays">
+      <div class="category-header">
+        <div class="category-title-group">
+          <h3 class="block-title"><L en="Essays and investigations" fr="Essais et enquêtes" zh="文章与专题调查" es="Ensayos e investigaciones" hi="nibandh aur anveṣaṇ" /></h3>
+          <span class="category-count" data-count>{libItems.length}</span>
         </div>
-      );
-    })}
+        <p class="category-desc"><L en="Standalone essays, and investigations whose first part is out." fr="Essais autonomes, et enquêtes dont le premier volet est paru." zh="独立文章，以及已发表第一篇的专题调查。" es="Ensayos independientes e investigaciones cuya primera parte ya se publicó." hi="svatantra nibandh, aur ve anveṣaṇ jinkā pahlā bhāg prakāśit ho chukā hai." /></p>
+      </div>
+
+      <div class="card-grid" data-grid data-limit={ESSAYS_SHOWN}>
+        {libItems.map((item, i) => (
+          <article hidden={i >= ESSAYS_SHOWN} class={`article-card lib-card${item.kind === 'investigation' ? ' investigation-card' : ''}`} data-kind={item.kind} data-searchable={item.searchable}
+            data-cats={item.cats.map(c => c.id).join(' ')} data-trads={item.traditions.join(' ')} data-date={item.date} {...dataMinutes(item.minutes)}>
+            <a href={item.href} class="card-inner">
+              <div class="card-meta">
+                {item.kind === 'investigation' && (
+                  <span class="badge badge-investigation"><L en="Ongoing investigation · Part 1" fr="Enquête en cours · Volet 1" zh="进行中的调查 · 第 1 篇" es="Investigación en curso · Parte 1" hi="jārī anveṣaṇ · bhāg 1" /></span>
+                )}
+                {item.cats.map(c => <span class={`badge ${c.badgeClass}`}><L {...catTitle(c)} /></span>)}
+                <span class="reading-time">⏱ <L {...minLabel(item.minutes)} /></span>
+              </div>
+              <h4 class="card-title"><L {...item.title as any} /></h4>
+              <p class="card-desc"><L {...item.desc as any} /></p>
+              <div class="card-footer">
+                <span class="card-cta">
+                  {item.kind === 'investigation'
+                    ? <L en="Open the investigation" fr="Ouvrir l'enquête" zh="打开调查" es="Abrir la investigación" hi="anveṣaṇ kholiye" />
+                    : <L en="Read the essay" fr="Lire l'essai" zh="阅读文章" es="Leer el ensayo" hi="nibandh paṛhiye" />}
+                  <svg class="cta-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </span>
+              </div>
+            </a>
+          </article>
+        ))}
+      </div>
+      <div class="show-more-wrapper">
+        <button type="button" class="show-more-btn" data-show-more aria-expanded="false">
+          <span class="show-more-label"><L en="Show all" fr="Tout afficher" zh="显示全部" es="Mostrar todo" hi="sab dikhāeṁ" /> (<span data-total></span>)</span>
+          <span class="show-less-label"><L en="Show less" fr="Réduire" zh="收起" es="Mostrar menos" hi="kam dikhāeṁ" /></span>
+        </button>
+      </div>
+    </div>
 
     <div id="empty-search" class="empty-search-box" style="display:none;">
       <div class="empty-search-icon">🔍</div>
-      <h3>
-        <span data-lang="en" class="active">No essays found</span>
-        <span data-lang="fr">Aucun essai trouvé</span>
-        <span data-lang="zh">未找到文章</span>
-        <span data-lang="es">No se encontraron ensayos</span>
-        <span data-lang="hi">koī nibandh nahīṁ milā</span>
-      </h3>
-      <p>
-        <span data-lang="en" class="active">Try another search term or category filter.</span>
-        <span data-lang="fr">Essayez un autre terme ou un autre filtre.</span>
-        <span data-lang="zh">请尝试其他搜索词或分类筛选。</span>
-        <span data-lang="es">Prueba con otro término de búsqueda u otro filtro.</span>
-        <span data-lang="hi">kripayā anya khoj śabd yā anya philṭar āzmāyeṁ.</span>
-      </p>
-      <button type="button" id="reset-search-btn" class="reset-search-btn">
-        <span data-lang="en" class="active">Reset search</span>
-        <span data-lang="fr">Réinitialiser la recherche</span>
-        <span data-lang="zh">重置搜索</span>
-        <span data-lang="es">Restablecer búsqueda</span>
-        <span data-lang="hi">khoj rīseṭ kareṁ</span>
-      </button>
+      <h3><L en="No essays found" fr="Aucun essai trouvé" zh="未找到文章" es="No se encontraron ensayos" hi="koī nibandh nahīṁ milā" /></h3>
+      <p><L en="Try another search term or filter." fr="Essayez un autre terme ou un autre filtre." zh="请尝试其他搜索词或筛选。" es="Prueba con otro término de búsqueda u otro filtro." hi="kripayā anya khoj śabd yā anya philṭar āzmāyeṁ." /></p>
+      <button type="button" id="reset-search-btn" class="reset-search-btn"><L en="Reset search" fr="Réinitialiser la recherche" zh="重置搜索" es="Restablecer búsqueda" hi="khoj rīseṭ kareṁ" /></button>
+    </div>
+  </section>
+
+  <section class="tools container" id="tools" aria-labelledby="tools-title">
+    <header class="section-header">
+      <h2 class="section-title" id="tools-title"><L en="Reference & tools" fr="Repères & outils" zh="参考与工具" es="Referencias y herramientas" hi="sandarbh aur upkaraṇ" /></h2>
+      <p class="category-desc"><L en="Method sheet, chronologies and bibliography: to keep at hand while reading." fr="Fiche méthode, chronologies et bibliographie : à garder sous la main pendant la lecture." zh="方法页、年表与书目：阅读时随手可查。" es="Hoja metodológica, cronologías y bibliografía: para tener a mano durante la lectura." hi="vidhi patra, kālakram aur granthasūchī: paṛhte samay pās rakhiye." /></p>
+    </header>
+    <div class="tools-grid">
+      {tools.map(a => {
+        const t = texts(a);
+        return (
+          <a class="tool-card" href={`${base}articles/${a.data.pair}/`}>
+            <span class="tool-title"><L {...t.title as any} /></span>
+            <span class="tool-desc"><L {...t.desc as any} /></span>
+            <span class="tool-meta">⏱ <L {...minLabel(t.minutes)} />{a.data.hasVisuals && <> · <L en="timeline" fr="frise" zh="时间轴" es="cronograma" hi="samay-rekhā" /></>}</span>
+          </a>
+        );
+      })}
     </div>
   </section>
 </BaseLayout>
 
 <script>
-  function initSearchAndFilters() {
+  const CATEGORY_HASHES = ['hermeneutics', 'etymology', 'philosophy', 'cultural', 'dossiers'];
+
+  function initLibrary() {
+    const library = document.getElementById('library');
+    if (!library || library.dataset.ready) return;
+    library.dataset.ready = '1';
     const searchInput = document.getElementById('article-search') as HTMLInputElement | null;
     const clearBtn = document.getElementById('search-clear');
-    const filterTabs = document.querySelectorAll('.filter-tab');
-    const cards = document.querySelectorAll('.article-card');
-    const sections = document.querySelectorAll('.category-section');
+    const catTabs = library.querySelectorAll<HTMLElement>('[data-filter]');
+    const tradTabs = library.querySelectorAll<HTMLElement>('[data-tradition]');
+    const sortSelect = document.getElementById('sort-select') as HTMLSelectElement | null;
+    const blocks = library.querySelectorAll<HTMLElement>('[data-block]');
     const emptyState = document.getElementById('empty-search');
     const resetBtn = document.getElementById('reset-search-btn');
 
-    let currentFilter = 'all';
-    let searchQuery = '';
+    const state = { cat: 'all', trad: 'all', q: '', sort: 'recent', expanded: false };
+    const lang = () => document.documentElement.getAttribute('data-lang') || 'fr';
 
-    function apply() {
-      let visibleCount = 0;
-      cards.forEach(card => {
-        const el = card as HTMLElement;
-        const searchable = el.getAttribute('data-searchable') || '';
-        const cat = el.getAttribute('data-category') || '';
-        const matchesQuery = !searchQuery || searchable.includes(searchQuery);
-        const matchesFilter = currentFilter === 'all' || cat === currentFilter;
-        const show = matchesQuery && matchesFilter;
-        el.hidden = !show;
-        if (show) visibleCount++;
-      });
-      sections.forEach(sec => {
-        const el = sec as HTMLElement;
-        el.hidden = el.querySelectorAll('.article-card:not([hidden])').length === 0;
-      });
-      if (emptyState) emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
-      if (clearBtn) clearBtn.style.display = searchQuery ? 'inline-flex' : 'none';
+    function matches(card: HTMLElement) {
+      const kind = card.dataset.kind;
+      const cats = (card.dataset.cats || '').split(' ');
+      const trads = (card.dataset.trads || '').split(' ');
+      if (state.q && !(card.dataset.searchable || '').includes(state.q)) return false;
+      if (state.cat === 'dossiers' && kind === 'essay') return false;
+      if (state.cat !== 'all' && state.cat !== 'dossiers' && !cats.includes(state.cat)) return false;
+      if (state.trad !== 'all' && !trads.includes(state.trad)) return false;
+      return true;
     }
 
-    searchInput?.addEventListener('input', (e) => {
-      searchQuery = (e.target as HTMLInputElement).value.toLowerCase().trim();
-      apply();
-    });
+    function sortGrid(grid: HTMLElement) {
+      const cards = Array.from(grid.querySelectorAll<HTMLElement>('.lib-card'));
+      const l = lang();
+      cards.sort((a, b) => state.sort === 'time'
+        ? Number(a.getAttribute(`data-min-${l}`)) - Number(b.getAttribute(`data-min-${l}`))
+        : (b.dataset.date || '').localeCompare(a.dataset.date || ''));
+      cards.forEach(c => grid.appendChild(c));
+    }
 
-    clearBtn?.addEventListener('click', () => {
-      if (searchInput) searchInput.value = '';
-      searchQuery = '';
-      apply();
-    });
+    function apply() {
+      let visibleTotal = 0;
+      blocks.forEach(block => {
+        const grid = block.querySelector<HTMLElement>('[data-grid]')!;
+        sortGrid(grid);
+        const limit = Number(grid.dataset.limit || 0);
+        let n = 0;
+        grid.querySelectorAll<HTMLElement>('.lib-card').forEach(card => {
+          const ok = matches(card);
+          if (ok) n++;
+          card.hidden = !ok || (limit > 0 && !state.expanded && n > limit);
+        });
+        visibleTotal += n;
+        block.hidden = n === 0;
+        const count = block.querySelector('[data-count]');
+        if (count) count.textContent = String(n);
+        const more = block.querySelector<HTMLElement>('[data-show-more]');
+        if (more) {
+          more.parentElement!.hidden = !(limit > 0 && n > limit);
+          more.setAttribute('aria-expanded', String(state.expanded));
+          more.classList.toggle('expanded', state.expanded);
+          const total = more.querySelector('[data-total]');
+          if (total) total.textContent = String(n);
+        }
+      });
+      if (emptyState) emptyState.style.display = visibleTotal === 0 ? 'block' : 'none';
+      if (clearBtn) clearBtn.style.display = state.q ? 'inline-flex' : 'none';
+    }
 
+    function setTab(tabs: NodeListOf<HTMLElement>, attr: string, value: string) {
+      tabs.forEach(t => t.classList.toggle('active', t.getAttribute(attr) === value));
+    }
+
+    searchInput?.addEventListener('input', () => { state.q = searchInput.value.toLowerCase().trim(); apply(); });
+    clearBtn?.addEventListener('click', () => { if (searchInput) searchInput.value = ''; state.q = ''; apply(); });
     resetBtn?.addEventListener('click', () => {
       if (searchInput) searchInput.value = '';
-      searchQuery = '';
-      currentFilter = 'all';
-      filterTabs.forEach(t => t.classList.remove('active'));
-      document.querySelector('.filter-tab[data-filter="all"]')?.classList.add('active');
+      Object.assign(state, { cat: 'all', trad: 'all', q: '' });
+      setTab(catTabs, 'data-filter', 'all');
+      setTab(tradTabs, 'data-tradition', 'all');
       apply();
     });
+    catTabs.forEach(tab => tab.addEventListener('click', () => {
+      state.cat = tab.getAttribute('data-filter') || 'all';
+      setTab(catTabs, 'data-filter', state.cat);
+      apply();
+    }));
+    tradTabs.forEach(tab => tab.addEventListener('click', () => {
+      state.trad = tab.getAttribute('data-tradition') || 'all';
+      setTab(tradTabs, 'data-tradition', state.trad);
+      apply();
+    }));
+    sortSelect?.addEventListener('change', () => { state.sort = sortSelect.value; apply(); });
+    library.querySelectorAll('[data-show-more]').forEach(btn => btn.addEventListener('click', () => {
+      state.expanded = !state.expanded;
+      apply();
+    }));
 
-    filterTabs.forEach(tab => {
-      tab.addEventListener('click', () => {
-        filterTabs.forEach(t => t.classList.remove('active'));
-        tab.classList.add('active');
-        currentFilter = tab.getAttribute('data-filter') || 'all';
-        apply();
-      });
-    });
+    // Links such as /#etymology (header, footer) open the library filtered on that category
+    function fromHash() {
+      const h = decodeURIComponent(location.hash.slice(1));
+      if (!h) return;
+      if (!CATEGORY_HASHES.includes(h)) {
+        // Cards were just collapsed: scroll again to the anchor (e.g. #tools)
+        document.getElementById(h)?.scrollIntoView({ block: 'start' });
+        return;
+      }
+      state.cat = h;
+      setTab(catTabs, 'data-filter', h);
+      apply();
+      library!.scrollIntoView({ block: 'start' });
+    }
+    window.addEventListener('hashchange', fromHash);
+
+    // Labels of the sort menu follow the active language
+    function localize() {
+      const l = lang();
+      sortSelect?.querySelectorAll('option').forEach(o => { o.textContent = o.getAttribute(`data-label-${l}`) || o.textContent; });
+      if (searchInput) searchInput.placeholder = searchInput.getAttribute(`data-placeholder-${l}`) || searchInput.placeholder;
+      if (state.sort === 'time') apply();
+    }
+    document.addEventListener('midrash:lang', localize);
+
+    apply();
+    localize();
+    fromHash();
   }
 
-  // Search placeholder follows the active language
-  const searchInput = document.getElementById('article-search') as HTMLInputElement | null;
-  function updatePlaceholder() {
-    if (!searchInput) return;
-    const lang = document.documentElement.getAttribute('data-lang') || 'fr';
-    const ph = searchInput.getAttribute(`data-placeholder-${lang}`);
-    if (ph) searchInput.placeholder = ph;
-  }
-  document.addEventListener('midrash:lang', updatePlaceholder);
-  document.addEventListener('astro:page-load', () => { initSearchAndFilters(); updatePlaceholder(); });
-  initSearchAndFilters();
-  updatePlaceholder();
+  document.addEventListener('astro:page-load', initLibrary);
+  initLibrary();
 </script>
 
 <style>
@@ -684,5 +754,165 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
   @media (max-width: 640px) {
     .hero-title { font-size: 2rem; }
     .card-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ---- Sections */
+  .section-header { margin-bottom: var(--space-lg); }
+  .section-title {
+    font-size: 1.6rem;
+    margin-bottom: var(--space-2xs);
+  }
+  .section-kicker {
+    margin: 0 0 var(--space-sm);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
+  .block-title { font-size: 1.15rem; margin: 0; }
+  .visually-hidden {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+
+  /* ---- Featured */
+  .featured { padding-bottom: var(--space-2xl); }
+  .featured-card {
+    padding: var(--space-xl);
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+  }
+  .featured-title { font-size: 2rem; line-height: 1.2; margin-bottom: var(--space-sm); }
+  .featured-desc {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    font-family: var(--font-heading);
+    font-style: italic;
+    line-height: 1.65;
+    max-width: 48rem;
+    margin-bottom: var(--space-lg);
+  }
+  .featured-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .btn-primary, .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.55rem 1.1rem;
+    border-radius: 9999px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .btn-primary { background: var(--text); color: var(--bg); }
+  .btn-primary:hover { background: var(--accent); }
+  .btn-secondary { border: 1px solid var(--border); color: var(--text); }
+  .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ---- Reading paths */
+  .paths { padding-bottom: var(--space-2xl); }
+  .paths-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: var(--space-lg);
+  }
+  .path-card {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-lg);
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+  }
+  .path-title { font-size: 1.15rem; margin-bottom: var(--space-xs); }
+  .path-desc { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.55; margin-bottom: var(--space-md); }
+  .path-steps {
+    margin: 0 0 var(--space-md);
+    padding-left: 1.2rem;
+    font-size: 0.92rem;
+    line-height: 1.45;
+    flex-grow: 1;
+  }
+  .path-steps li { margin-bottom: 0.45rem; }
+  .path-steps a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border); }
+  .path-steps a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  .path-meta { margin: 0; font-size: 0.75rem; color: var(--text-muted); }
+
+  /* ---- Library filters */
+  .search-box-wrapper { margin-top: 0; margin-bottom: var(--space-xl); }
+  .filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+  .filter-tabs-secondary .filter-tab { font-size: 0.75rem; padding: 0.3rem 0.75rem; }
+  .sort-select {
+    padding: 0.35rem 0.7rem;
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    color: var(--text);
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+
+  .investigation-card { border-style: dashed; }
+  .badge-investigation {
+    background: var(--bg-soft);
+    color: var(--text-secondary);
+    border: 1px dashed var(--border);
+  }
+
+  .show-more-wrapper { display: flex; justify-content: center; margin-top: var(--space-lg); }
+  .show-more-wrapper[hidden] { display: none; }
+  .show-more-btn {
+    padding: 0.5rem 1.1rem;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 9999px;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+  }
+  .show-more-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .show-less-label { display: none; }
+  .show-more-btn.expanded .show-more-label { display: none; }
+  .show-more-btn.expanded .show-less-label { display: inline; }
+
+  /* ---- Tools */
+  .tools { padding-bottom: var(--space-2xl); }
+  .tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: var(--space-md);
+  }
+  .tool-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: var(--space-md) var(--space-lg);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--text-muted);
+    border-radius: var(--radius-sm);
+    background: var(--bg-surface);
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.2s ease;
+  }
+  .tool-card:hover { border-color: var(--accent); }
+  .tool-title { font-family: var(--font-heading); font-weight: 600; font-size: 1rem; }
+  .tool-desc { font-size: 0.84rem; color: var(--text-secondary); line-height: 1.5; }
+  .tool-meta { font-size: 0.72rem; color: var(--text-muted); }
+
+  @media (max-width: 640px) {
+    .featured-card { padding: var(--space-lg); }
+    .featured-title { font-size: 1.5rem; }
   }
 </style>

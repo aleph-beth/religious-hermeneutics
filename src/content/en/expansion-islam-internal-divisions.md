@@ -6,6 +6,9 @@ category: philosophy
 dossier: eschatologie-islam
 description: "Islam's expansion did not heal its internal divisions but fueled them: absorbing the enemy imports his conflicts, settled only by arms without a recognized succession procedure."
 order: 3
+format: dossier-part
+traditions: [islam]
+tags: ["Expansion", "Fitna", "Succession"]
 date: 2026-11-20
 ---
 

@@ -45,6 +45,13 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         <span data-lang="hi">दर्शन</span>
         <span data-lang="zh">哲学</span>
       </a>
+      <a href={`${base}#cultural`} class="nav-link">
+        <span data-lang="en" class="active">Cultural Analysis</span>
+        <span data-lang="fr">Analyse culturelle</span>
+        <span data-lang="es">Análisis cultural</span>
+        <span data-lang="hi">सांस्कृतिक विश्लेषण</span>
+        <span data-lang="zh">文化分析</span>
+      </a>
       <a href={`${base}#dossiers`} class="nav-link nav-highlight">
         <span data-lang="en" class="active">Dossiers</span>
         <span data-lang="fr">Dossiers</span>
@@ -52,12 +59,12 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         <span data-lang="hi">संग्रह</span>
         <span data-lang="zh">专题</span>
       </a>
-      <a href={`${base}articles/method-sheet/`} class="nav-link">
-        <span data-lang="en" class="active">Method</span>
-        <span data-lang="fr">Méthode</span>
-        <span data-lang="es">Método</span>
-        <span data-lang="hi">विधि</span>
-        <span data-lang="zh">方法</span>
+      <a href={`${base}#tools`} class="nav-link">
+        <span data-lang="en" class="active">Tools</span>
+        <span data-lang="fr">Outils</span>
+        <span data-lang="es">Herramientas</span>
+        <span data-lang="hi">उपकरण</span>
+        <span data-lang="zh">工具</span>
       </a>
     </nav>
 
@@ -180,6 +187,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
   }
 
   .nav-link {
+    white-space: nowrap;
     font-size: 0.85rem;
     font-weight: 500;
     color: var(--text-secondary);

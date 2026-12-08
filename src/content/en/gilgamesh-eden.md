@@ -4,7 +4,9 @@ lang: en
 pair: gilgamesh-eden
 category: hermeneutics
 description: "Two narratives, Babylonian and Hebrew, in which eternity is always carried by a deceiving voice, and death — counted time — founds the very possibility of justice."
-order: 6
+format: essay
+traditions: [mesopotamia, judaism]
+tags: ["Gilgamesh", "Éden", "Mort", "Immortalité"]
 date: 2026-07-02
 ---
 

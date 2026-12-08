@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Le luth, l'amour courtois, le service à table : la culture raffinée européenne est un héritage de Cordoue"
 order: 11
+format: dossier-part
+traditions: [islam, christianity]
+tags: ["Ziryab", "Troubadours", "Musique", "Muwashshah"]
 date: 2026-08-28
 ---
 

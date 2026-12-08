@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "Une racine, un geste : recouvrir. Du bitume de l'arche au kofer qui rachète une vie et au kāfir qui enfouit la graine, la matrice sémitique que l'usage moderne a réduite."
 order: 1
+format: dossier-part
+traditions: [mesopotamia, judaism, islam]
+tags: ["K-P-R", "Kofer", "Kāfir", "Kippour"]
 date: 2026-05-09
 ---
 

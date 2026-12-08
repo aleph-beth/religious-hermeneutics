@@ -3,6 +3,9 @@ title: "Outils et bibliographie de la philosophie arabe et islamique"
 lang: fr
 pair: arabic-philosophy-bibliography
 category: philosophy
+format: tool
+traditions: [islam]
+tags: ["Falsafa", "Bibliographie"]
 date: 2026-11-30
 description: "De Shamela à la Stanford Encyclopedia : bibliothèques numériques, encyclopédies, collections, revues et auteurs clés pour travailler la philosophie arabe et islamique."
 ---

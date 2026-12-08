@@ -3,8 +3,12 @@ title: "Babel — Le noyau, la technique et la scientia Dei"
 lang: fr
 pair: babel
 category: etymology
+dossier: lettres-racines
 description: "בבל est le miroir consonantique de לבב : le noyau lu à l'envers donne la tour. La science comme tour de Babel — et son rachat."
 order: 3
+format: dossier-part
+traditions: [mesopotamia, judaism, modernity]
+tags: ["Babel", "L-B-B", "Racines", "Science"]
 date: 2026-06-17
 ---
 

@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Al-Zahrawi invente la chirurgie systématique, Ibn Zuhr fonde la clinique expérimentale — manuels européens pendant cinq siècles"
 order: 8
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["al-Andalus", "Médecine", "Al-Zahrawi", "Ibn Zuhr", "Transmission"]
 date: 2026-08-28
 ---
 

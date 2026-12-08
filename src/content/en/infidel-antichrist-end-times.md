@@ -6,6 +6,9 @@ category: philosophy
 dossier: eschatologie-islam
 order: 5
 description: "'Infidel' was not the first crusaders' word: lexicon, law, the genealogy of peoples and eschatology, the mechanisms that forged the vocabulary of the crusade."
+format: dossier-part
+traditions: [christianity, islam]
+tags: ["Croisades", "Infidèle", "Antéchrist", "Eschatologie"]
 date: 2026-11-27
 ---
 

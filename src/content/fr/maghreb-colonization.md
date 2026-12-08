@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "La France colonise au XIXe siècle les terres où s'étaient réfugiés les Morisques expulsés d'Espagne, avec des outils hérités d'al-Andalus : le retour en armes de l'Europe."
 order: 16
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Colonisation", "Maghreb", "Morisques", "al-Andalus"]
 date: 2026-08-28
 ---
 

@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "Réduire kāfir à « mécréant » est une rupture moderne et minoritaire : sept thèses philologiques pour rendre au mot la pluralité que toutes les traditions lui ont gardée."
 order: 5
+format: dossier-part
+traditions: [judaism, christianity, islam]
+tags: ["K-P-R", "Kāfir", "Philologie"]
 date: 2026-05-09
 ---
 

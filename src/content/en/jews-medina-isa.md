@@ -4,7 +4,9 @@ lang: en
 pair: jews-medina-isa
 category: hermeneutics
 description: "If the Jews of Medina awaited a prophet after Israel, Qur'anic logic implies they had recognized Jesus: a forgotten Judeo-Christian permeability."
-order: 4
+format: essay
+traditions: [judaism, christianity, islam]
+tags: ["Médine", "Jésus", "Coran", "Judéo-christianisme"]
 date: 2026-04-07
 ---
 

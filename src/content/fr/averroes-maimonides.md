@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Autonomie de la raison, critique biblique, séparation du savoir et de la foi : tout naît à Cordoue au XIIe siècle, chez Averroès et Maïmonide, avant Spinoza et Kant."
 order: 4
+format: dossier-part
+traditions: [judaism, islam, modernity]
+tags: ["Averroès", "Maïmonide", "Spinoza", "al-Andalus", "Lumières"]
 date: 2026-08-28
 ---
 

@@ -3,6 +3,9 @@ title: "Des animaux de La Fontaine aux miracles des évangiles : dire la vérit�
 lang: fr
 pair: lafontaine-gospel-miracles
 category: hermeneutics
+format: essay
+traditions: [christianity, modernity]
+tags: ["La Fontaine", "Miracles", "Évangiles", "Midrash"]
 date: 2026-10-22
 description: "Comme les animaux de La Fontaine, certains miracles évangéliques seraient des enseignements en récit, dont le sens se dévoile par les Écritures et le contexte."
 ---

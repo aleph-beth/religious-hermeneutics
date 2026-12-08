@@ -3,6 +3,9 @@ title: "Working Tools and Bibliography of Arabic and Islamic Philosophy"
 lang: en
 pair: arabic-philosophy-bibliography
 category: philosophy
+format: tool
+traditions: [islam]
+tags: ["Falsafa", "Bibliographie"]
 date: 2026-11-30
 description: "From Shamela to the Stanford Encyclopedia: digital libraries, encyclopedias, collections, journals and key authors for working on Arabic and Islamic philosophy."
 ---

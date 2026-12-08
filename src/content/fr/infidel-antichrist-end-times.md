@@ -6,6 +6,9 @@ category: philosophy
 dossier: eschatologie-islam
 order: 5
 description: "« Infidèle » n'est pas le mot des premiers croisés : lexique, droit, généalogie des peuples et eschatologie, les mécanismes qui ont fabriqué le vocabulaire de la croisade."
+format: dossier-part
+traditions: [christianity, islam]
+tags: ["Croisades", "Infidèle", "Antéchrist", "Eschatologie"]
 date: 2026-11-27
 ---
 

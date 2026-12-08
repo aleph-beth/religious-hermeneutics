@@ -4,7 +4,9 @@ lang: en
 pair: laicite-mutazilisme
 category: philosophy
 description: "Mutazilism shares the epistemological ground of secularism; orthodox Sunnism was built against it. Why the Mutazilite argument turns on those who use it."
-order: 5
+format: essay
+traditions: [islam, modernity]
+tags: ["Laïcité", "Mutazilisme", "Sunnisme"]
 date: 2026-04-11
 ---
 

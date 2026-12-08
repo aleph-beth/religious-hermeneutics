@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Vers 1020, le Traité d'optique d'Ibn al-Haytham fonde la méthode expérimentale ; traduit en latin, il nourrit Roger Bacon, Kepler et Newton six siècles avant Francis Bacon."
 order: 6
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Ibn al-Haytham", "Optique", "Méthode expérimentale", "Roger Bacon"]
 date: 2026-08-28
 ---
 

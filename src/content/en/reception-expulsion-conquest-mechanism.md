@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "The three-phase pattern that structures the Europe-Islam relationship from the 12th to the 20th century"
 order: 2
+format: dossier-part
+traditions: [islam, christianity, modernity]
+tags: ["Mécanisme", "Réception", "Expulsion", "Conquête"]
 date: 2026-08-28
 ---
 

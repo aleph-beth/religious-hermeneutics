@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Two poor kingdoms on Europe's periphery become masters of the world thanks to the intellectual spoils of Al-Andalus"
 order: 13
+format: dossier-part
+traditions: [islam, christianity, modernity]
+tags: ["al-Andalus", "Navigation", "Grandes découvertes"]
 date: 2026-08-28
 ---
 

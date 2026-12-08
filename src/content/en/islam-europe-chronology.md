@@ -4,7 +4,9 @@ lang: en
 pair: islam-europe-chronology
 category: philosophy
 description: "From Cordoba to Baghdad — how Crusades, Reconquista, and Mongol invasions reshaped the intellectual world"
-order: 5
+format: tool
+traditions: [islam, christianity]
+tags: ["Chronologie", "Croisades", "Reconquista", "Mongols"]
 date: 2026-04-15
 ---
 

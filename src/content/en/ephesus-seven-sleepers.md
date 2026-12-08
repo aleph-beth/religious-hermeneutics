@@ -5,6 +5,9 @@ pair: ephesus-seven-sleepers
 category: cultural
 dossier: ephese
 order: 4
+format: dossier-part
+traditions: [christianity, islam]
+tags: ["Éphèse", "Sept Dormants", "Féminin", "Coran"]
 date: 2026-10-05
 description: "In a story where every hero is a man, the cave, the baker-woman, the healer and the dog at the threshold carry all the saving power, and it is feminine."
 ---

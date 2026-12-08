@@ -4,6 +4,9 @@ lang: fr
 pair: kafir-dajjal-october-7
 category: etymology
 description: "Kāfir, le semeur qui recouvre la graine, a été mal traduit ; dajjāl, celui qui recouvre d'or, nomme avec justesse la violence parée de gloire du 7 octobre."
+format: essay
+traditions: [islam, judaism, modernity]
+tags: ["K-P-R", "Kāfir", "Dajjāl", "7 octobre"]
 date: 2026-10-08
 ---
 
