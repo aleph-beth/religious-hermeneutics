@@ -1,10 +1,12 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getCollection, render } from 'astro:content';
+import { render } from 'astro:content';
+import FallbackNotice from '../../components/FallbackNotice.astro';
 import { dossiers, categoryBadges, readingTime } from '../../data/dossiers';
+import { loadArticles, fallbackNotice } from '../../lib/articles';
 
 export async function getStaticPaths() {
-  const enArticles = await getCollection('en');
+  const { en: enArticles } = await loadArticles();
   return enArticles.map(article => ({
     params: { slug: article.data.pair },
     props: { pair: article.data.pair },
@@ -13,11 +15,7 @@ export async function getStaticPaths() {
 
 const { pair } = Astro.props;
 
-const enArticles = await getCollection('en');
-const frArticles = await getCollection('fr');
-const zhArticles = await getCollection('zh');
-const esArticles = await getCollection('es');
-const hiArticles = await getCollection('hi');
+const { en: enArticles, fr: frArticles, zh: zhArticles, es: esArticles, hi: hiArticles } = await loadArticles();
 
 const enArticle = enArticles.find(a => a.data.pair === pair)!;
 const frArticle = frArticles.find(a => a.data.pair === pair)!;
@@ -25,6 +23,12 @@ const frArticle = frArticles.find(a => a.data.pair === pair)!;
 const zhArticle = zhArticles.find(a => a.data.pair === pair) || enArticle;
 const esArticle = esArticles.find(a => a.data.pair === pair) || enArticle;
 const hiArticle = hiArticles.find(a => a.data.pair === pair) || enArticle;
+const isFallback = { zh: zhArticle === enArticle, es: esArticle === enArticle, hi: hiArticle === enArticle };
+const fallbackMessages = {
+  zh: isFallback.zh ? fallbackNotice.zh : undefined,
+  es: isFallback.es ? fallbackNotice.es : undefined,
+  hi: isFallback.hi ? fallbackNotice.hi : undefined,
+};
 const frOf = (a: typeof enArticle) => frArticles.find(f => f.data.pair === a.data.pair);
 const zhOf = (a: typeof enArticle) => zhArticles.find(z => z.data.pair === a.data.pair);
 const esOf = (a: typeof enArticle) => esArticles.find(e => e.data.pair === a.data.pair);
@@ -120,8 +124,6 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
           <span id="share-text-zh" data-lang="zh">复制链接</span>
           <span id="share-text-es" data-lang="es">Copiar enlace</span>
           <span id="share-text-hi" data-lang="hi">लिंक कॉपी करें</span>
-          <span data-lang="es">Copiar enlace</span>
-          <span data-lang="hi">liṅk kopi kareṁ</span>
         </button>
       </div>
     </nav>
@@ -193,6 +195,8 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         <span data-lang="es">{esArticle.data.description}</span>
         <span data-lang="hi">{hiArticle.data.description}</span>
       </p>
+
+      <FallbackNotice messages={fallbackMessages} />
     </header>
 
     <!-- Body grid: table of contents + text -->
@@ -244,13 +248,13 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         <div data-lang="fr" class="article-content">
           <FrContent />
         </div>
-        <div data-lang="zh" class="article-content">
+        <div data-lang="zh" class="article-content" lang={isFallback.zh ? 'en' : 'zh'}>
           <ZhContent />
         </div>
-        <div data-lang="es" class="article-content">
+        <div data-lang="es" class="article-content" lang={isFallback.es ? 'en' : 'es'}>
           <EsContent />
         </div>
-        <div data-lang="hi" class="article-content">
+        <div data-lang="hi" class="article-content" lang={isFallback.hi ? 'en' : 'hi'}>
           <HiContent />
         </div>
       </main>
@@ -283,9 +287,9 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
             <span class="pagination-label">
               <span data-lang="en" class="active">{dossierId ? 'Next part' : 'Next essay'}</span>
               <span data-lang="fr">{dossierId ? 'Volet suivant' : 'Essai suivant'}</span>
-              <span data-lang="zh">{dossierId ? '下一篇' : '下一篇文章'}</span> →
+              <span data-lang="zh">{dossierId ? '下一篇' : '下一篇文章'}</span>
               <span data-lang="es">{dossierId ? 'Parte siguiente' : 'Ensayo siguiente'}</span>
-              <span data-lang="hi">{dossierId ? 'aglā bhāg' : 'aglā nibandh'}</span>
+              <span data-lang="hi">{dossierId ? 'aglā bhāg' : 'aglā nibandh'}</span> →
             </span>
             <span class="pagination-title">
               <span data-lang="en" class="active">{nextEn.data.title}</span>

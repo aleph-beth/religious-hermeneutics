@@ -4,7 +4,7 @@ lang: en
 pair: slm-dominate-then-die
 category: etymology
 dossier: eschatologie-islam
-description: "Two definitions of the same word, two destinies: the Islamic institution (border, caliphate) dies of its total victory — but the S-L-M path itself is fulfilled at the end of time, like the kernel that splits and gives a new tree."
+description: "One word, two destinies: the Islamic institution dies of its total victory, while the S-L-M path is fulfilled at the end of time, like a kernel splitting into a tree."
 order: 2
 date: 2026-11-18
 ---

@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getCollection } from 'astro:content';
+import FallbackNotice from '../../components/FallbackNotice.astro';
 import { dossiers, categoryBadges, readingTime } from '../../data/dossiers';
+import { loadArticles, dossierFallbackNotice, FALLBACK_LANGS } from '../../lib/articles';
 
 export async function getStaticPaths() {
   return Object.keys(dossiers).map(id => ({ params: { id }, props: { id } }));
@@ -10,11 +11,7 @@ export async function getStaticPaths() {
 const { id } = Astro.props;
 const meta = dossiers[id];
 
-const enArticles = await getCollection('en');
-const frArticles = await getCollection('fr');
-const zhArticles = await getCollection('zh');
-const esArticles = await getCollection('es');
-const hiArticles = await getCollection('hi');
+const { en: enArticles, fr: frArticles, zh: zhArticles, es: esArticles, hi: hiArticles } = await loadArticles();
 
 const parts = enArticles
   .filter(a => a.data.dossier === id)
@@ -25,6 +22,11 @@ const esOf = (pair: string) => esArticles.find(e => e.data.pair === pair);
 const hiOf = (pair: string) => hiArticles.find(h => h.data.pair === pair);
 
 const category = parts[0] ? categoryBadges[parts[0].data.category] : null;
+const translatedIn = { zh: zhOf, es: esOf, hi: hiOf };
+const fallbackMessages = Object.fromEntries(FALLBACK_LANGS.map(lang => {
+  const missing = parts.filter(a => !translatedIn[lang](a.data.pair)).length;
+  return [lang, missing ? dossierFallbackNotice(lang, missing, parts.length) : undefined];
+}));
 const totalMinutesEn = parts.reduce((sum, a) => sum + readingTime(a.body), 0);
 const totalMinutesFr = parts.reduce((sum, a) => sum + readingTime(frOf(a.data.pair)?.body), 0);
 const totalMinutesZh = parts.reduce((sum, a) => sum + readingTime(zhOf(a.data.pair)?.body), 0);
@@ -87,6 +89,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         <span data-lang="es">{meta.descEs}</span>
         <span data-lang="hi">{meta.descHi}</span>
       </p>
+      <FallbackNotice messages={fallbackMessages} />
     </header>
 
     <ol class="parts-list">
@@ -120,6 +123,9 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
                   <span data-lang="zh">{readingTime(zh?.body)} 分钟阅读</span>
                   <span data-lang="es">{readingTime(es?.body)} min de lectura</span>
                   <span data-lang="hi">{readingTime(hi?.body)} min paṛhiye</span>
+                  {!zh && <span data-lang="zh" class="fallback-tag" title="以英文显示">EN</span>}
+                  {!es && <span data-lang="es" class="fallback-tag" title="Se muestra en inglés">EN</span>}
+                  {!hi && <span data-lang="hi" class="fallback-tag" title="अंग्रेज़ी में">EN</span>}
                 </span>
               </span>
             </a>
@@ -131,6 +137,16 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 </BaseLayout>
 
 <style>
+  .fallback-tag {
+    margin-left: 0.4rem;
+    padding: 0 0.35rem;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+  }
+
   .dossier-page {
     padding-top: var(--space-xl);
     padding-bottom: var(--space-2xl);

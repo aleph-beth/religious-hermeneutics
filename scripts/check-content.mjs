@@ -86,6 +86,12 @@ for (const f of files.en) {
   const h2en = checkBody(`en/${f}`, en.body);
   const h2fr = checkBody(`fr/${f}`, fr.body);
   if (h2en.length !== h2fr.length) errors.push(`${f} : ${h2en.length} sections H2 en EN contre ${h2fr.length} en FR`);
+  if (en.fm.draft !== 'true') {
+    for (const [lang, a] of [['en', en], ['fr', fr]]) {
+      const words = a.body.trim().split(/\s+/).filter(Boolean).length;
+      if (words < 50) errors.push(`${lang}/${f} : corps d'article quasi vide (${words} mots)`);
+    }
+  }
 
   if (en.fm.dossier) {
     byDossier[en.fm.dossier] = byDossier[en.fm.dossier] || [];
