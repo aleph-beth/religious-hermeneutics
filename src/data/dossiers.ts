@@ -10,6 +10,18 @@ export interface DossierMeta {
   descEs: string;
   descHi: string;
   icon: string;
+  /** Optional grouping of the parts into acts, by `order` range (inclusive). */
+  acts?: DossierAct[];
+}
+
+export interface DossierAct {
+  from: number;
+  to: number;
+  titleEn: string;
+  titleFr: string;
+  titleZh: string;
+  titleEs: string;
+  titleHi: string;
 }
 
 export const dossiers: Record<string, DossierMeta> = {
@@ -51,6 +63,12 @@ export const dossiers: Record<string, DossierMeta> = {
     descEs: 'Recepción, expulsión, conquista: cómo al-Ándalus construyó la modernidad europea (filosofía, óptica, medicina, papel, música) antes de ser borrada de su relato.',
     descHi: 'ग्रहण, निष्कासन, विजय: अल-अंदलुस ने यूरोपीय आधुनिकता (दर्शन, प्रकाशिकी, चिकित्सा, काग़ज़, संगीत) का निर्माण कैसे किया, और फिर उसकी कथा से कैसे मिटा दिया गया।',
     icon: '🕌',
+    acts: [
+      { from: 1, to: 3, titleEn: 'Act I. The mechanism', titleFr: 'Acte I. Le mécanisme', titleZh: '第一幕：机制', titleEs: 'Acto I. El mecanismo', titleHi: 'अंक I. प्रणाली' },
+      { from: 4, to: 7, titleEn: 'Act II. Thought: philosophy, mysticism, science', titleFr: 'Acte II. La pensée : philosophie, mystique, science', titleZh: '第二幕：思想——哲学、神秘主义、科学', titleEs: 'Acto II. El pensamiento: filosofía, mística, ciencia', titleHi: 'अंक II. चिंतन: दर्शन, रहस्यवाद, विज्ञान' },
+      { from: 8, to: 12, titleEn: 'Act III. Knowledge and arts handed down', titleFr: 'Acte III. Les savoirs et les arts transmis', titleZh: '第三幕：传承的知识与技艺', titleEs: 'Acto III. Los saberes y las artes transmitidos', titleHi: 'अंक III. हस्तांतरित ज्ञान और कलाएँ' },
+      { from: 13, to: 18, titleEn: 'Act IV. The reversal: conquest and erasure', titleFr: 'Acte IV. Le retournement : conquête et effacement', titleZh: '第四幕：逆转——征服与抹除', titleEs: 'Acto IV. El vuelco: conquista y borrado', titleHi: 'अंक IV. उलटफेर: विजय और विलोपन' },
+    ],
   },
   'origine-litteraire-hadith': {
     titleEn: 'The literary origins of the hadith',
@@ -168,6 +186,18 @@ export const categories = [
 export const categoryBadges: Record<string, { labelEn: string; labelFr: string; labelZh: string; labelEs: string; labelHi: string; badgeClass: string }> = Object.fromEntries(
   categories.map(c => [c.id, { labelEn: c.titleEn, labelFr: c.titleFr, labelZh: c.titleZh, labelEs: c.titleEs, labelHi: c.titleHi, badgeClass: c.badgeClass }])
 );
+
+/** Every category represented in a dossier, in the order of `categories`. */
+export function dossierCategories(parts: { data: { category: string } }[]) {
+  const ids = new Set(parts.map(p => p.data.category));
+  return categories.filter(c => ids.has(c.id));
+}
+
+/** The act a part belongs to, if the dossier is divided into acts. */
+export function actOf(meta: DossierMeta, order: number | undefined): DossierAct | undefined {
+  if (!meta.acts || order === undefined) return undefined;
+  return meta.acts.find(a => order >= a.from && order <= a.to);
+}
 
 export function readingTime(bodyText: string | undefined): number {
   if (!bodyText) return 4;

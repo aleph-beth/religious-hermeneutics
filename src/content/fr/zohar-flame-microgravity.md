@@ -5,6 +5,10 @@ pair: zohar-flame-microgravity
 category: hermeneutics
 description: "Une flamme en orbite devient une sphère bleue qui s'étouffe dans ses propres gaz. Relecture midrashique du Zohar : l'origine n'alimente pas, elle oriente."
 order: 7
+format: essay
+traditions: [judaism, modernity]
+tags: ["Zohar", "Midrash", "Flamme", "Physique"]
+hasVisuals: true
 date: 2026-09-06
 ---
 

@@ -5,6 +5,9 @@ pair: islam-europe-chronology
 category: philosophy
 description: "De Cordoue a Baghdad — comment croisades, Reconquista et invasions mongoles ont refaconne le monde intellectuel"
 order: 5
+format: tool
+traditions: [islam, christianity]
+tags: ["Chronologie", "Croisades", "Reconquista", "Mongols"]
 date: 2026-04-15
 ---
 

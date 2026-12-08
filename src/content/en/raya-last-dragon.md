@@ -5,6 +5,9 @@ pair: raya-last-dragon
 category: cultural
 description: "In Disney's fractured Kumandra, trust is not a naive virtue but a risky political act, the only one able to rebuild a shared world after fear."
 order: 1
+format: essay
+traditions: [modernity]
+tags: ["Disney", "Confiance", "Mythe"]
 date: 2026-01-29
 ---
 

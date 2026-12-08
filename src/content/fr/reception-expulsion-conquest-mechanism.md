@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Du XIIe au XXe siècle, la relation Europe-Islam suit un schéma invariant en trois temps : réception du savoir, expulsion des transmetteurs, conquête avec les outils reçus."
 order: 2
+format: dossier-part
+traditions: [islam, christianity, modernity]
+tags: ["Mécanisme", "Réception", "Expulsion", "Conquête"]
 date: 2026-08-28
 ---
 

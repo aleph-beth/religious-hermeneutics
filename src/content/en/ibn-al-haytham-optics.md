@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Around 1020, Ibn al-Haytham's Book of Optics founds the experimental method; translated into Latin, it feeds Roger Bacon, Kepler and Newton six centuries before Francis Bacon."
 order: 6
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Ibn al-Haytham", "Optique", "Méthode expérimentale", "Roger Bacon"]
 date: 2026-08-28
 ---
 

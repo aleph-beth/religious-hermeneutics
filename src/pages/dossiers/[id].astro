@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FallbackNotice from '../../components/FallbackNotice.astro';
-import { dossiers, categoryBadges, readingTime } from '../../data/dossiers';
+import { dossiers, readingTime, dossierCategories, actOf } from '../../data/dossiers';
 import { loadArticles, dossierFallbackNotice, FALLBACK_LANGS } from '../../lib/articles';
 
 export async function getStaticPaths() {
@@ -21,7 +21,7 @@ const zhOf = (pair: string) => zhArticles.find(z => z.data.pair === pair);
 const esOf = (pair: string) => esArticles.find(e => e.data.pair === pair);
 const hiOf = (pair: string) => hiArticles.find(h => h.data.pair === pair);
 
-const category = parts[0] ? categoryBadges[parts[0].data.category] : null;
+const cats = dossierCategories(parts);
 const translatedIn = { zh: zhOf, es: esOf, hi: hiOf };
 const fallbackMessages = Object.fromEntries(FALLBACK_LANGS.map(lang => {
   const missing = parts.filter(a => !translatedIn[lang](a.data.pair)).length;
@@ -57,15 +57,15 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
           <span data-lang="es">Dosier · {parts.length} partes</span>
           <span data-lang="hi">saṅgraha · {parts.length} bhāg</span>
         </span>
-        {category && (
-          <span class={`badge ${category.badgeClass}`}>
-            <span data-lang="en" class="active">{category.labelEn}</span>
-            <span data-lang="fr">{category.labelFr}</span>
-            <span data-lang="zh">{category.labelZh}</span>
-            <span data-lang="es">{category.labelEs}</span>
-            <span data-lang="hi">{category.labelHi}</span>
+        {cats.map(c => (
+          <span class={`badge ${c.badgeClass}`}>
+            <span data-lang="en" class="active">{c.titleEn}</span>
+            <span data-lang="fr">{c.titleFr}</span>
+            <span data-lang="zh">{c.titleZh}</span>
+            <span data-lang="es">{c.titleEs}</span>
+            <span data-lang="hi">{c.titleHi}</span>
           </span>
-        )}
+        ))}
         <span class="meta-item">
           ⏱ <span data-lang="en" class="active">{totalMinutesEn} min in total</span>
           <span data-lang="fr">{totalMinutesFr} min au total</span>
@@ -98,7 +98,19 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         const zh = zhOf(a.data.pair);
         const es = esOf(a.data.pair);
         const hi = hiOf(a.data.pair);
+        const act = actOf(meta, a.data.order);
+        const startsAct = act && act !== actOf(meta, parts[i - 1]?.data.order);
         return (
+          <>
+          {startsAct && (
+            <li class="act-heading">
+              <span data-lang="en" class="active">{act.titleEn}</span>
+              <span data-lang="fr">{act.titleFr}</span>
+              <span data-lang="zh">{act.titleZh}</span>
+              <span data-lang="es">{act.titleEs}</span>
+              <span data-lang="hi">{act.titleHi}</span>
+            </li>
+          )}
           <li class="part-item">
             <a href={`${base}articles/${a.data.pair}/`} class="part-link">
               <span class="part-number">{i + 1}</span>
@@ -130,6 +142,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
               </span>
             </a>
           </li>
+          </>
         );
       })}
     </ol>
@@ -137,6 +150,17 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 </BaseLayout>
 
 <style>
+  .act-heading {
+    list-style: none;
+    margin: var(--space-lg) 0 var(--space-xs);
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    letter-spacing: 0.01em;
+  }
+  .act-heading:first-child { margin-top: 0; }
+
   .fallback-tag {
     margin-left: 0.4rem;
     padding: 0 0.35rem;

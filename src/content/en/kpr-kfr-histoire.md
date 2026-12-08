@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "Layer by layer, from Akkadian to the eighteenth century, how each tradition received and redeployed the root K-P-R without ever reducing it to a single pole."
 order: 2
+format: dossier-part
+traditions: [mesopotamia, judaism, christianity, islam]
+tags: ["K-P-R", "Kāfir", "Akkadien", "Réception"]
 date: 2026-05-09
 ---
 

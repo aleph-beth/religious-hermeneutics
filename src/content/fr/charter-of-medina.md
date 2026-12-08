@@ -6,6 +6,9 @@ category: philosophy
 dossier: charte-medine
 description: "Médine en 622 est une cité largement juive ; la Charte y fonde une umma plurielle. Comment ce pacte politique s'est refermé en orthodoxie impériale sous les Omeyyades."
 order: 3
+format: dossier-part
+traditions: [islam, judaism]
+tags: ["Charte de Médine", "Umma", "Omeyyades", "Pluralisme"]
 date: 2026-01-26
 ---
 

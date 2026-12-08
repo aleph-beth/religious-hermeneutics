@@ -6,6 +6,9 @@ category: etymology
 dossier: eschatologie-islam
 description: "La racine S-L-M ne signifie ni « paix » ni « guerre » mais la totalité : la guerre et la paix n'en sont pas deux sens opposés, mais deux mains vers le même but."
 order: 1
+format: dossier-part
+traditions: [islam]
+tags: ["S-L-M", "Guerre", "Paix"]
 date: 2026-11-18
 ---
 

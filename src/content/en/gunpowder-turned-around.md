@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Gunpowder, invented in China, perfected by Arab engineers and transmitted through al-Andalus, comes back against the Muslim world as colonial artillery."
 order: 14
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Poudre à canon", "Hasan al-Rammah", "Colonisation"]
 date: 2026-08-28
 ---
 

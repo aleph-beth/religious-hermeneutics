@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { dossiers, categories, readingTime } from '../data/dossiers';
+import { dossiers, categories, readingTime, dossierCategories } from '../data/dossiers';
 import { loadArticles } from '../lib/articles';
 
 const { en: enArticles, fr: frArticles, zh: zhArticles, es: esArticles, hi: hiArticles } = await loadArticles();
@@ -24,7 +24,7 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
   const parts = enArticles
     .filter(a => a.data.dossier === id)
     .sort((a, b) => (a.data.order || 0) - (b.data.order || 0));
-  const category = categories.find(c => c.id === parts[0]?.data.category);
+  const cats = dossierCategories(parts);
   const latest = parts.reduce((d, a) => ((a.data.date || '') > d ? a.data.date || '' : d), '');
   const searchable = [
     meta.titleEn, meta.titleFr, meta.titleZh, meta.titleEs, meta.titleHi, meta.descEn, meta.descFr, meta.descZh, meta.descEs, meta.descHi,
@@ -35,7 +35,7 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
   const minutesZh = parts.reduce((s, a) => s + readingTime(zhOf(a.data.pair)?.body), 0);
   const minutesEs = parts.reduce((s, a) => s + readingTime(esOf(a.data.pair)?.body), 0);
   const minutesHi = parts.reduce((s, a) => s + readingTime(hiOf(a.data.pair)?.body), 0);
-  return { id, meta, parts, category, latest, searchable, minutesEn, minutesFr, minutesZh, minutesEs, minutesHi };
+  return { id, meta, parts, cats, latest, searchable, minutesEn, minutesFr, minutesZh, minutesEs, minutesHi };
 }).sort((a, b) => b.latest.localeCompare(a.latest));
 ---
 
@@ -177,15 +177,15 @@ const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
                   <span data-lang="es">{d.parts.length} partes</span>
                   <span data-lang="hi">{d.parts.length} bhāg</span>
                 </span>
-                {d.category && (
-                  <span class={`badge ${d.category.badgeClass}`}>
-                    <span data-lang="en" class="active">{d.category.titleEn}</span>
-                    <span data-lang="fr">{d.category.titleFr}</span>
-                    <span data-lang="zh">{d.category.titleZh}</span>
-                    <span data-lang="es">{d.category.titleEs}</span>
-                    <span data-lang="hi">{d.category.titleHi}</span>
+                {d.cats.map(c => (
+                  <span class={`badge ${c.badgeClass}`}>
+                    <span data-lang="en" class="active">{c.titleEn}</span>
+                    <span data-lang="fr">{c.titleFr}</span>
+                    <span data-lang="zh">{c.titleZh}</span>
+                    <span data-lang="es">{c.titleEs}</span>
+                    <span data-lang="hi">{c.titleHi}</span>
                   </span>
-                )}
+                ))}
                 <span class="reading-time">
                   ⏱ <span data-lang="en" class="active">{d.minutesEn} min</span>
                   <span data-lang="fr">{d.minutesFr} min</span>

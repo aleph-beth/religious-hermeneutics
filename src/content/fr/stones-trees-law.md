@@ -5,6 +5,9 @@ pair: stones-trees-law
 category: hermeneutics
 description: "Le hadith des pierres et des arbres relu comme une construction midrashique du Proche-Orient tardif, de sa transmission à ses usages contemporains."
 order: 2
+format: essay
+traditions: [judaism, islam]
+tags: ["Hadith", "Midrash", "Gharqad", "Abu Hurayra", "Eschatologie"]
 date: 2026-03-08
 ---
 

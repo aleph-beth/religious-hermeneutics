@@ -5,6 +5,9 @@ pair: semitic-reason
 category: philosophy
 description: "Al-Farabi makes the angel a figure of reason, the Gospels rewrite Scripture as midrash: two Semitic rationalities that French secularism has never read."
 order: 1
+format: essay
+traditions: [judaism, christianity, islam, modernity]
+tags: ["Farabi", "Laïcité", "Raison", "Midrash"]
 date: 2026-02-11
 ---
 

@@ -5,6 +5,9 @@ pair: hillel-shammai-gospels
 category: hermeneutics
 description: "The Gospels are not only midrashic in form: the disputes between Hillel and Shammai structure their thought, down to the sayings attributed to Jesus."
 order: 5
+format: essay
+traditions: [judaism, christianity]
+tags: ["Hillel", "Shammai", "Jésus", "Évangiles", "Midrash"]
 date: 2026-04-26
 ---
 

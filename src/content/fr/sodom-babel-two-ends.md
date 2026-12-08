@@ -6,6 +6,9 @@ category: hermeneutics
 dossier: eschatologie-islam
 order: 4
 description: "Sodome, Babel et le Dajjal relèvent d'une même racine, le ga'on : fermeture horizontale, montée verticale, usurpation finale — lues à travers le sang, la porte et l'argent."
+format: dossier-part
+traditions: [judaism, christianity, islam]
+tags: ["Sodome", "Babel", "Dajjāl", "Eschatologie"]
 date: 2026-11-24
 ---
 

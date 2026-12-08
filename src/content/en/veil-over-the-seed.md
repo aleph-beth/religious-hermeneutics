@@ -4,6 +4,9 @@ lang: en
 pair: veil-over-the-seed
 category: philosophy
 description: "Kāfir, the sower who covers the seed, names in outline the currents that bury the justice and individual choice at the foundation of early Islam under a layer of communal hatred."
+format: essay
+traditions: [islam, modernity]
+tags: ["K-P-R", "Kāfir", "Justice"]
 date: 2026-10-29
 ---
 

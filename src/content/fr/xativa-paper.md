@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Sans le papier andalou, pas d'imprimerie, pas de Réforme, pas de Lumières. La première papeterie d'Europe est islamique"
 order: 9
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Papier", "Xàtiva", "Imprimerie", "al-Andalus"]
 date: 2026-08-28
 ---
 

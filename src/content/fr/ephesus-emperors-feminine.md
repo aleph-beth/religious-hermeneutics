@@ -5,6 +5,9 @@ pair: ephesus-emperors-feminine
 category: cultural
 dossier: ephese
 order: 2
+format: dossier-part
+traditions: []
+tags: ["Éphèse", "Artémis", "Empereurs", "Féminin"]
 date: 2026-10-05
 description: "À Éphèse, l'empereur ne descend pas de la déesse comme à Rome : il s'allie à Artémis, et sa souveraineté s'installe sous la tutelle d'une puissance maternelle plus ancienne."
 ---

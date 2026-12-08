@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "Luc 11,47-48 accuse ceux qui bâtissent les tombeaux des prophètes : le monument qui prétend expier recouvre la vérité — la racine K-F-R nomme les deux gestes."
 order: 7
+format: dossier-part
+traditions: [judaism, christianity]
+tags: ["K-P-R", "Évangile de Luc", "Tombeaux des prophètes"]
 date: 2026-12-01
 ---
 

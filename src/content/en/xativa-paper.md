@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Without Andalusian paper, no printing press, no Reformation, no Enlightenment. Europe's first paper mill is Islamic"
 order: 9
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Papier", "Xàtiva", "Imprimerie", "al-Andalus"]
 date: 2026-08-28
 ---
 

@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "The autonomy of reason, biblical criticism, the separation of knowledge and faith: it all begins in twelfth-century Cordoba, with Averroes and Maimonides, before Spinoza and Kant."
 order: 4
+format: dossier-part
+traditions: [judaism, islam, modernity]
+tags: ["Averroès", "Maïmonide", "Spinoza", "al-Andalus", "Lumières"]
 date: 2026-08-28
 ---
 

@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "The pointed arch appears in the Great Mosque of Cordoba three centuries before the Gothic cathedrals. A debated transmission, convergences too systematic to be chance."
 order: 12
+format: dossier-part
+traditions: [islam, christianity]
+tags: ["Arc brisé", "Architecture", "Gothique", "al-Andalus"]
 date: 2026-08-28
 ---
 

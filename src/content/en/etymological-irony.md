@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "The technical vocabulary of European power, maritime, military, scientific and commercial, is massively of Arabic origin: each word is a fossil trace of the debt."
 order: 3
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Emprunts à l'arabe", "Étymologie", "Dette"]
 date: 2026-08-28
 ---
 

@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Ouverture du dossier : ce que l'Europe des Lumières doit à al-Andalus, et pourquoi elle l'a effacé de son récit"
 order: 1
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["al-Andalus", "Lumières", "Dette"]
 date: 2026-08-28
 ---
 

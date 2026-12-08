@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "The Egyptian expedition concentrates the colonial irony: Bonaparte conquers the heart of the Islamic world with a science born in Baghdad and guns descended from Arab gunpowder."
 order: 15
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Napoléon", "Égypte", "Colonisation"]
 date: 2026-08-28
 ---
 

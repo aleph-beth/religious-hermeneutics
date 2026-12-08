@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "From the 13th century (Roger Bacon honors Islam) to the 19th (Renan reduces Islam to a passive librarian)"
 order: 17
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Dette", "Renan", "Roger Bacon", "Historiographie"]
 date: 2026-08-28
 ---
 

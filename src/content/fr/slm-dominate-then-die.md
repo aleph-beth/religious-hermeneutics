@@ -6,6 +6,9 @@ category: etymology
 dossier: eschatologie-islam
 description: "Un mot, deux destins : l'institution islamique meurt de sa victoire totale ; la voie S-L-M s'accomplit à la fin des temps, comme le noyau qui fend et donne un arbre."
 order: 2
+format: dossier-part
+traditions: [islam]
+tags: ["S-L-M", "Califat", "Eschatologie"]
 date: 2026-11-18
 ---
 

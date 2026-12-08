@@ -6,6 +6,9 @@ category: hermeneutics
 dossier: eschatologie-islam
 order: 4
 description: "Sodom, Babel and the Dajjal share a single root, the ga'on: horizontal closure, vertical ascent, final usurpation — read through blood, the door and money."
+format: dossier-part
+traditions: [judaism, christianity, islam]
+tags: ["Sodome", "Babel", "Dajjāl", "Eschatologie"]
 date: 2026-11-24
 ---
 

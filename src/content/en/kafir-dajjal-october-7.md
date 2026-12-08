@@ -4,6 +4,9 @@ lang: en
 pair: kafir-dajjal-october-7
 category: etymology
 description: "Kāfir, the sower who covers the seed, has been mistranslated; dajjāl, the one who covers with gold, aptly names the glory-clad violence of October 7."
+format: essay
+traditions: [islam, judaism, modernity]
+tags: ["K-P-R", "Kāfir", "Dajjāl", "7 octobre"]
 date: 2026-10-08
 ---
 

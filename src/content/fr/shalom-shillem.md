@@ -5,6 +5,9 @@ pair: shalom-shillem
 category: etymology
 description: "Sh-L-M : être entier, solder un compte, livrer. Pourquoi « paix » et « vengeance » sont le même mot — de la brit shalom de Pinḥas au nom même de l'islam."
 order: 5
+format: essay
+traditions: [judaism, islam]
+tags: ["S-L-M", "Shalom", "Phinées"]
 date: 2026-08-06
 ---
 

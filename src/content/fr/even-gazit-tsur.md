@@ -5,6 +5,9 @@ pair: even-gazit-tsur
 category: etymology
 description: "Even, gazit, tsur : trois régimes de la pierre, l'interdit du fer sur l'autel, et le sacré comme retrait de la main."
 order: 4
+format: essay
+traditions: [judaism]
+tags: ["Pierre", "Autel", "Racines", "Sacré"]
 date: 2026-07-28
 ---
 

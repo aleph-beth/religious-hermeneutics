@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "Le Lévitique prescrit le rite sans le raconter ; la mémoire rabbinique en fait l'anniversaire du premier pardon, du Veau d'or aux secondes Tables, le 10 Tishri."
 order: 6
+format: dossier-part
+traditions: [judaism]
+tags: ["K-P-R", "Kippour", "Lévitique", "Veau d'or"]
 date: 2026-05-09
 ---
 

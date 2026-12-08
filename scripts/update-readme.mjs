@@ -44,18 +44,21 @@ for (const f of readdirSync(enDir).filter(f => f.endsWith('.md')).sort()) {
   rows.push({ slug, en, fr });
 }
 
+const tags = fm => (fm.tags || '').replace(/^\[|\]$/g, '').split(',').map(t => t.trim().replace(/^"(.*)"$/, '$1')).filter(Boolean).join(', ');
+const FORMAT_LABELS = { essay: 'Essai', 'dossier-part': 'Volet', tool: 'Outil' };
+
 const lines = [];
 const standalone = rows.filter(r => !r.en.dossier).sort((a, b) => (b.en.date || '').localeCompare(a.en.date || ''));
-lines.push('### Essais / Essays', '', '| Date | FR | EN | Catégorie |', '|---|---|---|---|');
+lines.push('### Essais / Essays', '', '| Date | FR | EN | Catégorie | Format | Tags |', '|---|---|---|---|---|---|');
 for (const r of standalone) {
-  lines.push(`| ${r.en.date || ''} | [${r.fr.title}](${SITE}articles/${r.slug}/) | [${r.en.title}](${SITE}articles/${r.slug}/) | ${categoryTitles[r.en.category] || r.en.category} |`);
+  lines.push(`| ${r.en.date || ''} | [${r.fr.title}](${SITE}articles/${r.slug}/) | [${r.en.title}](${SITE}articles/${r.slug}/) | ${categoryTitles[r.en.category] || r.en.category} | ${FORMAT_LABELS[r.en.format || 'essay'] || r.en.format} | ${tags(r.en)} |`);
 }
 for (const [id, title] of Object.entries(dossierTitles)) {
   const parts = rows.filter(r => r.en.dossier === id).sort((a, b) => Number(a.en.order) - Number(b.en.order));
   if (parts.length === 0) continue;
-  lines.push('', `### Dossier — ${title}`, '', `[${SITE}dossiers/${id}/](${SITE}dossiers/${id}/)`, '', '| Volet | FR | EN |', '|---|---|---|');
+  lines.push('', `### Dossier — ${title}`, '', `[${SITE}dossiers/${id}/](${SITE}dossiers/${id}/)`, '', '| Volet | FR | EN | Tags |', '|---|---|---|---|');
   for (const r of parts) {
-    lines.push(`| ${r.en.order} | [${r.fr.title}](${SITE}articles/${r.slug}/) | [${r.en.title}](${SITE}articles/${r.slug}/) |`);
+    lines.push(`| ${r.en.order} | [${r.fr.title}](${SITE}articles/${r.slug}/) | [${r.en.title}](${SITE}articles/${r.slug}/) | ${tags(r.en)} |`);
   }
 }
 

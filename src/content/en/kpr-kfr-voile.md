@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "The Qur'anic khimār is a gesture of protection and dignity; the contemporary niqāb is its capture. A philological and theological reading of the veil."
 order: 4
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["K-P-R", "Voile", "Khimār", "Niqāb"]
 date: 2026-05-09
 ---
 

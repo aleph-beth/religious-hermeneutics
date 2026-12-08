@@ -3,6 +3,10 @@ title: "Falsafa et Califat : une chronologie parallèle de la pensée arabe"
 lang: fr
 pair: falsafa-caliphate
 category: philosophy
+format: tool
+traditions: [islam]
+tags: ["Falsafa", "Califat", "Chronologie"]
+hasVisuals: true
 date: 2026-09-06
 description: "Quatorze siècles d'événements et de penseurs mis face à face : la pensée arabe ne commente pas l'histoire de l'islam, elle se produit dedans."
 ---

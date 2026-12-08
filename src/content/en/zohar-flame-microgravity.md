@@ -5,6 +5,10 @@ pair: zohar-flame-microgravity
 category: hermeneutics
 description: "A flame in orbit becomes a blue sphere that suffocates in its own gases. A midrashic rereading of the Zohar: origin does not feed, it orients."
 order: 7
+format: essay
+traditions: [judaism, modernity]
+tags: ["Zohar", "Midrash", "Flamme", "Physique"]
+hasVisuals: true
 date: 2026-09-06
 ---
 

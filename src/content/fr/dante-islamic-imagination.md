@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "La structure cosmologique de l'oeuvre fondatrice de la littérature européenne dérive de l'imaginaire islamique du Miraj"
 order: 7
+format: dossier-part
+traditions: [islam, christianity]
+tags: ["Dante", "Miʿraj", "Transmission"]
 date: 2026-08-28
 ---
 

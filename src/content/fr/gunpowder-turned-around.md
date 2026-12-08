@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "La poudre, inventée en Chine, perfectionnée par les ingénieurs arabes et transmise par al-Andalus, revient contre le monde musulman sous forme d'artillerie coloniale."
 order: 14
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Poudre à canon", "Hasan al-Rammah", "Colonisation"]
 date: 2026-08-28
 ---
 

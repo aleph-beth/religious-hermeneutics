@@ -22,13 +22,24 @@ lang: fr                      # en | fr
 pair: <slug>                  # identique au nom du fichier
 category: hermeneutics        # hermeneutics | etymology | philosophy | cultural
 dossier: cordoue-lumieres     # facultatif : identifiant déclaré dans src/data/dossiers.ts
-order: 3                      # obligatoire dans un dossier, unique par dossier
+order: 3                      # obligatoire dans un dossier, unique par dossier ; à omettre hors dossier
+format: dossier-part          # essay | dossier-part | tool
+traditions: [judaism, islam]  # parmi judaism, christianity, islam, mesopotamia, modernity ; [] si aucune
+tags: ["K-P-R", "Maïmonide"]  # concepts, racines et noms transversaux, sous leur forme française
+hasVisuals: true              # facultatif : l'article contient une frise ou un schéma SVG
+draft: true                   # facultatif : brouillon, masqué du build de production
 date: 2026-09-06              # date de publication, AAAA-MM-JJ
 description: "Une phrase de 100 à 180 caractères qui énonce la thèse."
 ---
 ```
 
-`category`, `dossier`, `order` et `date` doivent être identiques dans les deux langues. La description est affichée sous le titre et sur les cartes de l'accueil : une seule phrase, la thèse, sans point d'exclamation.
+`category`, `dossier`, `order`, `date`, `format`, `traditions`, `tags`, `hasVisuals` et `draft` doivent être identiques dans les deux langues. La description est affichée sous le titre et sur les cartes de l'accueil : une seule phrase, la thèse, sans point d'exclamation.
+
+**Format.** `essay` pour un essai autonome (valeur par défaut), `dossier-part` pour un volet de dossier (obligatoire dès que `dossier` est renseigné), `tool` pour un outil de travail : chronologie, bibliographie, fiche méthode.
+
+**Traditions et tags.** Les traditions sont une liste fermée, vérifiée par `npm run check`. Les tags sont libres mais partagés : avant d'en créer un, chercher s'il existe déjà sous une autre graphie (`grep -h "^tags:" src/content/fr/*.md`). Les racines s'écrivent en capitales séparées par des tirets (`K-P-R`, `S-L-M`), les noms propres sous leur forme française (`Maïmonide`, `Averroès`). Les listes s'écrivent sur une seule ligne, entre crochets.
+
+**Brouillon.** Un article en `draft: true` reste visible avec `npm run dev` mais n'est pas publié. Hors brouillon, un corps de moins de 50 mots est refusé par `npm run check`.
 
 ## Corps de l'article
 
@@ -80,7 +91,9 @@ Les schémas sont des SVG en ligne dans une `<figure class="article-figure">` av
 
 ## Dossiers
 
-Un dossier regroupe plusieurs volets. Il est déclaré une fois dans `src/data/dossiers.ts` (titres, description, icône), puis chaque volet porte `dossier:` et `order:`. Le volet 1 est l'introduction du dossier. La page `/dossiers/<id>/` et la navigation « volet précédent / suivant » sont générées automatiquement.
+Un dossier regroupe plusieurs volets. Il est déclaré une fois dans `src/data/dossiers.ts` (titres, description, icône), puis chaque volet porte `dossier:`, `order:` et `format: dossier-part`. Le volet 1 est l'introduction du dossier. La page `/dossiers/<id>/` et la navigation « volet précédent / suivant » sont générées automatiquement. Les catégories affichées pour un dossier sont celles de tous ses volets.
+
+Un long dossier peut être découpé en actes : dans `src/data/dossiers.ts`, la clé `acts` liste des plages de volets (`{ from: 4, to: 7, titleEn, titleFr, titleZh, titleEs, titleHi }`). La page du dossier affiche alors un intertitre au début de chaque acte.
 
 ## Vérifier avant de publier
 

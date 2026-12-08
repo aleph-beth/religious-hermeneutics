@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Composed in Castile around 1280, the Zohar is Cordoba's third legacy to Europe: through the Christian Kabbalah of the Renaissance it shakes the Church's theological monopoly."
 order: 5
+format: dossier-part
+traditions: [judaism, christianity]
+tags: ["Zohar", "Kabbale", "Renaissance"]
 date: 2026-08-28
 ---
 

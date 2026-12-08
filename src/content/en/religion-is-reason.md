@@ -4,6 +4,9 @@ lang: en
 pair: religion-is-reason
 category: philosophy
 description: "In their observable structures, the Abrahamic traditions are rational systems: dīn is the mathematician's way, and the irrational a human covering."
+format: essay
+traditions: [judaism, christianity, islam]
+tags: ["Dīn", "Raison", "Calcul"]
 date: 2026-12-01
 ---
 

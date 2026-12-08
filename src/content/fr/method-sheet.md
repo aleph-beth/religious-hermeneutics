@@ -4,6 +4,9 @@ lang: fr
 pair: method-sheet
 category: hermeneutics
 description: "Finalité, régimes d'énoncé, sources, contrôles philologiques et limites : comment Midrash Academy rend ses lectures comparées vérifiables."
+format: tool
+traditions: [judaism, christianity, islam]
+tags: ["Méthode", "Philologie"]
 date: 2026-10-08
 ---
 

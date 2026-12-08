@@ -4,6 +4,9 @@ lang: fr
 pair: religion-is-reason
 category: philosophy
 description: "Dans leurs structures observables, les traditions abrahamiques sont des systèmes rationnels : le dīn est la voie du mathématicien, et l'irrationnel un recouvrement humain."
+format: essay
+traditions: [judaism, christianity, islam]
+tags: ["Dīn", "Raison", "Calcul"]
 date: 2026-12-01
 ---
 

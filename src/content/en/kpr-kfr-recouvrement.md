@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "One root, one gesture: to cover. From the ark's bitumen to the kofer that redeems a life and the kāfir who buries the seed, a Semitic matrix that modern usage narrowed."
 order: 1
+format: dossier-part
+traditions: [mesopotamia, judaism, islam]
+tags: ["K-P-R", "Kofer", "Kāfir", "Kippour"]
 date: 2026-05-09
 ---
 

@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "L'expédition d'Égypte concentre l'ironie coloniale : Bonaparte conquiert le centre du monde islamique avec une science issue de Bagdad et une artillerie née de la poudre arabe."
 order: 15
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Napoléon", "Égypte", "Colonisation"]
 date: 2026-08-28
 ---
 

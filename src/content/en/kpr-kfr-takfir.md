@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "A short history, from the fourteenth to the twenty-first century, of how kāfir shrank into anathema: a doctrinal minority captured the public use of a plural root."
 order: 3
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["K-P-R", "Kāfir", "Takfir"]
 date: 2026-05-09
 ---
 

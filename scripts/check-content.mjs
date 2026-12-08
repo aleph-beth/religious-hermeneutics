@@ -11,6 +11,10 @@ const ROOT = new URL('..', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '
 const CONTENT = join(ROOT, 'src', 'content');
 const LANGS = ['en', 'fr'];
 const CATEGORIES = new Set(['hermeneutics', 'philosophy', 'cultural', 'etymology']);
+// Same lists as src/content.config.ts (FORMATS, TRADITIONS)
+const FORMATS = new Set(['essay', 'dossier-part', 'tool']);
+const TRADITIONS = new Set(['judaism', 'christianity', 'islam', 'mesopotamia', 'modernity']);
+const MIN_WORDS = 50;
 const DESC_MIN = 100;
 const DESC_MAX = 180;
 
@@ -27,6 +31,14 @@ function parse(file) {
     if (kv) fm[kv[1]] = kv[2].replace(/^"(.*)"$/, '$1').trim();
   }
   return { fm, body: m[2] };
+}
+
+/** Reads an inline YAML list (`[a, "b"]`) as an array of strings; undefined if absent. */
+function list(value) {
+  if (value === undefined || value === '') return undefined;
+  const m = value.match(/^\[(.*)\]$/);
+  if (!m) return null;
+  return m[1].split(',').map(s => s.trim().replace(/^(["'])(.*)\1$/, '$2')).filter(Boolean);
 }
 
 function checkBody(label, body) {
@@ -60,6 +72,7 @@ for (const f of files.en) if (!files.fr.has(f)) errors.push(`fr/${f} manquant (p
 for (const f of files.fr) if (!files.en.has(f)) errors.push(`en/${f} manquant (paire incomplète)`);
 
 const byDossier = {};
+const untagged = [];
 for (const f of files.en) {
   if (!files.fr.has(f)) continue;
   const en = parse(join(CONTENT, 'en', f));
@@ -74,14 +87,30 @@ for (const f of files.en) {
     if (a.fm.pair !== slug) errors.push(`${label} : pair="${a.fm.pair}" ne correspond pas au nom du fichier`);
     if (!CATEGORIES.has(a.fm.category)) errors.push(`${label} : category inconnue "${a.fm.category}"`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(a.fm.date || '')) errors.push(`${label} : date manquante ou invalide (AAAA-MM-JJ)`);
+    if (a.fm.format !== undefined && !FORMATS.has(a.fm.format)) errors.push(`${label} : format inconnu "${a.fm.format}"`);
+    const trads = list(a.fm.traditions);
+    if (trads === null) errors.push(`${label} : traditions doit être une liste [a, b]`);
+    else for (const t of trads || []) if (!TRADITIONS.has(t)) errors.push(`${label} : tradition inconnue "${t}"`);
+    if (list(a.fm.tags) === null) errors.push(`${label} : tags doit être une liste [a, b]`);
+    if (a.fm.hasVisuals !== undefined && !['true', 'false'].includes(a.fm.hasVisuals)) errors.push(`${label} : hasVisuals doit valoir true ou false`);
+    if (a.fm.draft !== undefined && !['true', 'false'].includes(a.fm.draft)) errors.push(`${label} : draft doit valoir true ou false`);
     if (!a.fm.description) errors.push(`${label} : description manquante`);
     else if (a.fm.description.length < DESC_MIN || a.fm.description.length > DESC_MAX) {
       warnings.push(`${label} : description de ${a.fm.description.length} caractères (recommandé ${DESC_MIN}-${DESC_MAX})`);
     }
   }
-  for (const key of ['category', 'dossier', 'order', 'date']) {
+  for (const key of ['category', 'dossier', 'order', 'date', 'format', 'hasVisuals', 'draft']) {
     if ((en.fm[key] || '') !== (fr.fm[key] || '')) errors.push(`${f} : ${key} différent entre EN (${en.fm[key]}) et FR (${fr.fm[key]})`);
   }
+  for (const key of ['traditions', 'tags']) {
+    const a = JSON.stringify((list(en.fm[key]) || []).slice().sort());
+    const b = JSON.stringify((list(fr.fm[key]) || []).slice().sort());
+    if (a !== b) errors.push(`${f} : ${key} différent entre EN ${a} et FR ${b}`);
+  }
+  const format = en.fm.format || 'essay';
+  if (en.fm.dossier && format !== 'dossier-part') errors.push(`${f} : dans le dossier ${en.fm.dossier}, format doit valoir dossier-part (trouvé ${format})`);
+  if (!en.fm.dossier && format === 'dossier-part') errors.push(`${f} : format dossier-part sans dossier`);
+  if (!en.fm.dossier && en.fm.order) warnings.push(`${f} : order ${en.fm.order} sans dossier (sans effet sur le site)`);
 
   const h2en = checkBody(`en/${f}`, en.body);
   const h2fr = checkBody(`fr/${f}`, fr.body);
@@ -89,8 +118,11 @@ for (const f of files.en) {
   if (en.fm.draft !== 'true') {
     for (const [lang, a] of [['en', en], ['fr', fr]]) {
       const words = a.body.trim().split(/\s+/).filter(Boolean).length;
-      if (words < 50) errors.push(`${lang}/${f} : corps d'article quasi vide (${words} mots)`);
+      if (words < MIN_WORDS) errors.push(`${lang}/${f} : corps d'article quasi vide (${words} mots, minimum ${MIN_WORDS} hors draft: true)`);
     }
+  }
+  if (!en.fm.format || !en.fm.traditions || !en.fm.tags) {
+    untagged.push(f);
   }
 
   if (en.fm.dossier) {
@@ -107,6 +139,8 @@ for (const [d, parts] of Object.entries(byDossier)) {
     else seen.set(p.order, p.slug);
   }
 }
+
+if (untagged.length) warnings.push(`${untagged.length} paire(s) sans format, traditions ou tags : ${untagged.join(', ')}`);
 
 for (const w of warnings) console.warn('AVERTISSEMENT ' + w);
 for (const e of errors) console.error('ERREUR ' + e);

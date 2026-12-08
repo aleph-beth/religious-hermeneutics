@@ -5,6 +5,9 @@ pair: myth-mechanism
 category: philosophy
 description: "La religion entretient une croyance, le mythe raconte une structure. De Caïn à Rome, lire les mythes comme des mécanismes contre le bruit de l'information."
 order: 4
+format: essay
+traditions: [judaism, modernity]
+tags: ["Mythe", "Caïn", "Rome"]
 date: 2026-04-06
 ---
 

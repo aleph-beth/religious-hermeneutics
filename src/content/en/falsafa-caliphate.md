@@ -3,6 +3,10 @@ title: "Falsafa and Caliphate: A Parallel Chronology of Arab Thought"
 lang: en
 pair: falsafa-caliphate
 category: philosophy
+format: tool
+traditions: [islam]
+tags: ["Falsafa", "Califat", "Chronologie"]
+hasVisuals: true
 date: 2026-09-06
 description: "Fourteen centuries of events and thinkers set side by side: Arab thought does not comment on the history of Islam, it takes place inside it."
 ---

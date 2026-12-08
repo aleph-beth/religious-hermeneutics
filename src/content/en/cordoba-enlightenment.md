@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Opening the dossier: what Enlightenment Europe owes al-Andalus, and why it erased the debt from its own account"
 order: 1
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["al-Andalus", "Lumières", "Dette"]
 date: 2026-08-28
 ---
 

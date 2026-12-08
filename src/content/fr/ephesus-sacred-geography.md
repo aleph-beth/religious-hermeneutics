@@ -5,6 +5,9 @@ pair: ephesus-sacred-geography
 category: cultural
 dossier: ephese
 order: 1
+format: dossier-part
+traditions: [christianity, islam]
+tags: ["Éphèse", "Géographie sacrée", "Sept Dormants", "Marie"]
 date: 2026-10-05
 description: "Entre le mont Pion et le Coressos, Éphèse superpose le culte civique de la déesse, le refuge des Dormants et la demeure de Marie : une topographie sacrée à trois niveaux."
 ---

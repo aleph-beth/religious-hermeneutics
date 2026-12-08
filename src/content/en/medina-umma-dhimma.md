@@ -6,6 +6,9 @@ category: philosophy
 dossier: charte-medine
 description: "The Jewish tribes as constitutive partners of the pact, with their own law and customs — and the lexical slide from umma to dhimma"
 order: 1
+format: dossier-part
+traditions: [islam, judaism]
+tags: ["Charte de Médine", "Umma", "Dhimma"]
 date: 2026-07-13
 ---
 

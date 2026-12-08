@@ -6,6 +6,9 @@ category: philosophy
 dossier: charte-medine
 description: "Medina in 622 was a largely Jewish city; the Charter founded a plural umma there. How that political pact closed into imperial orthodoxy under the Umayyads."
 order: 3
+format: dossier-part
+traditions: [islam, judaism]
+tags: ["Charte de Médine", "Umma", "Omeyyades", "Pluralisme"]
 date: 2026-01-26
 ---
 

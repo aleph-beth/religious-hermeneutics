@@ -6,6 +6,9 @@ category: hermeneutics
 dossier: evangiles-midrash-histoire
 description: "Passés d'une langue sémitique au grec, les Évangiles sont passés du midrash à la chronique : le miraculeux naît de ce changement de langue et de régime de vérité."
 order: 1
+format: dossier-part
+traditions: [judaism, christianity]
+tags: ["Évangiles", "Midrash", "Miracles", "Grec"]
 date: 2026-11-18
 ---
 

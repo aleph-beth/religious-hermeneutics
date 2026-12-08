@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Irrigation, riz, sucre, coton, safran : la révolution verte islamique transforme le paysage et l'économie de l'Europe"
 order: 10
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["al-Andalus", "Agriculture", "Transmission"]
 date: 2026-08-28
 ---
 

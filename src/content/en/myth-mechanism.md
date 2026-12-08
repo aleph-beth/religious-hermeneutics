@@ -5,6 +5,9 @@ pair: myth-mechanism
 category: philosophy
 description: "Religion maintains a belief; myth tells a structure. From Cain to Rome, reading myths as mechanisms against the noise of information."
 order: 4
+format: essay
+traditions: [judaism, modernity]
+tags: ["Mythe", "Caïn", "Rome"]
 date: 2026-04-06
 ---
 

@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Decolonization reproduces the mechanism of colonization in reverse: the colonized free themselves with the tools received from the colonizer, nation-state, law, printing."
 order: 18
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["Décolonisation", "Colonisation", "État-nation"]
 date: 2026-08-28
 ---
 

@@ -5,6 +5,9 @@ pair: dalet-poor-door
 category: etymology
 description: "Une seule lettre, la dalet, tient ensemble dal, le pauvre, et delet, la porte : le pauvre est la porte. Une matrice partagée du Tanakh aux Évangiles et au Coran."
 order: 1
+format: essay
+traditions: [judaism, christianity, islam]
+tags: ["Dalet", "Lettres hébraïques", "Pauvreté", "Racines"]
 date: 2026-05-09
 ---
 

@@ -6,6 +6,9 @@ category: etymology
 dossier: eschatologie-islam
 description: "The root S-L-M means neither peace nor war but wholeness: war and peace are not two opposite meanings of it, but two hands toward the same end."
 order: 1
+format: dossier-part
+traditions: [islam]
+tags: ["S-L-M", "Guerre", "Paix"]
 date: 2026-11-18
 ---
 

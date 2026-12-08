@@ -6,6 +6,9 @@ category: etymology
 dossier: eschatologie-islam
 description: "One word, two destinies: the Islamic institution dies of its total victory, while the S-L-M path is fulfilled at the end of time, like a kernel splitting into a tree."
 order: 2
+format: dossier-part
+traditions: [islam]
+tags: ["S-L-M", "Califat", "Eschatologie"]
 date: 2026-11-18
 ---
 

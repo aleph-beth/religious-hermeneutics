@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "Luke 11:47-48 charges the builders of the prophets' tombs: the monument that claims to atone covers over the truth — the root K-F-R names both gestures."
 order: 7
+format: dossier-part
+traditions: [judaism, christianity]
+tags: ["K-P-R", "Évangile de Luc", "Tombeaux des prophètes"]
 date: 2026-12-01
 ---
 

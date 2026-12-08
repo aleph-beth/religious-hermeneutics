@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "Le khimār coranique est un geste de protection et de dignité ; le niqāb contemporain en est la captation. Une lecture philologique et théologique du voile."
 order: 4
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["K-P-R", "Voile", "Khimār", "Niqāb"]
 date: 2026-05-09
 ---
 

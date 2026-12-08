@@ -3,6 +3,9 @@ title: "Morris « Two-Gun » Cohen, la Chine et Esther"
 lang: fr
 pair: morris-cohen-esther
 category: cultural
+format: essay
+traditions: [judaism, modernity]
+tags: ["Esther", "Morris Cohen", "Chine"]
 date: 2026-10-22
 description: "Morris « Two-Gun » Cohen a-t-il fait basculer le vote chinois de 1947 ? L'archive dit non ; sa légende, lue avec Esther, révèle l'imaginaire juif du sauveur."
 ---

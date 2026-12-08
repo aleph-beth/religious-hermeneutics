@@ -6,6 +6,9 @@ category: philosophy
 dossier: cordoue-lumieres
 description: "Composé en Castille vers 1280, le Zohar est le troisième legs de Cordoue à l'Europe : par la Kabbale chrétienne de la Renaissance, il ébranle le monopole théologique de l'Église."
 order: 5
+format: dossier-part
+traditions: [judaism, christianity]
+tags: ["Zohar", "Kabbale", "Renaissance"]
 date: 2026-08-28
 ---
 

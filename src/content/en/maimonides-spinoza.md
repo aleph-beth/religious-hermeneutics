@@ -5,6 +5,9 @@ pair: maimonides-spinoza
 category: philosophy
 description: "Why demand a Spinoza of the Muslim world? Maimonides already held that function in the twelfth century; what needs explaining is the bifurcation that followed."
 order: 2
+format: essay
+traditions: [judaism, islam, modernity]
+tags: ["Maïmonide", "Spinoza", "Raison"]
 date: 2026-01-27
 ---
 

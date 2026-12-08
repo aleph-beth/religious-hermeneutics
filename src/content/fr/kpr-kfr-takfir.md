@@ -6,6 +6,9 @@ category: etymology
 dossier: kafir-kippour
 description: "Histoire courte, du XIVe au XXIe siècle, de la réduction de kāfir à l'anathème : comment une minorité doctrinale a capté l'usage public d'une racine plurielle."
 order: 3
+format: dossier-part
+traditions: [islam, modernity]
+tags: ["K-P-R", "Kāfir", "Takfir"]
 date: 2026-05-09
 ---
 
