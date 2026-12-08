@@ -46,6 +46,7 @@
   function setLanguage(lang: string) {
     localStorage.setItem('midrash-lang', lang);
     document.documentElement.setAttribute('data-lang', lang);
+    document.documentElement.lang = lang;
     document.dispatchEvent(new CustomEvent('midrash:lang', { detail: lang }));
 
     document.querySelectorAll('[data-lang]').forEach(el => {
@@ -105,5 +106,13 @@
 
   .lang-separator {
     opacity: 0.35;
+  }
+</style>
+
+<style>
+  /* Narrow phones: the header also holds the search and theme buttons. */
+  @media (max-width: 480px) {
+    .lang-toggle { gap: 0.25rem; padding: 0.35rem 0.45rem; }
+    .globe-icon { display: none; }
   }
 </style>

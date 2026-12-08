@@ -101,6 +101,10 @@ Un long dossier peut être découpé en actes : dans `src/data/dossiers.ts`, la 
 
 L'accueil se compose de quatre blocs : « À la une », « Par où commencer ? », la bibliothèque filtrable et « Repères & outils ». Les choix éditoriaux sont dans `src/data/home.ts` : la pièce à la une (`featured`, un dossier ou un article) et les trois parcours guidés (`readingPaths`, trois ou quatre articles chacun). Le reste se calcule à partir du frontmatter : un article `format: tool` va dans « Repères & outils », un dossier d'un seul volet s'affiche comme « Enquête en cours », et les filtres par catégorie et par tradition s'appliquent aux essais comme aux dossiers.
 
+## Recherche, flux et référencement
+
+Rien à faire à la main : au build, `/search-index.json` (recherche Cmd+K / Ctrl+K), `/rss.xml` (flux en français, anglais à défaut) et `/sitemap-index.xml` sont régénérés à partir du frontmatter. La recherche lit le titre, la description, les `tags`, les `traditions`, le dossier et les titres `##` en français et en anglais : un titre de section avec un `{#id}` permet d'y renvoyer directement. Le champ `date` fixe l'ordre du flux RSS.
+
 ## Vérifier avant de publier
 
 ```bash

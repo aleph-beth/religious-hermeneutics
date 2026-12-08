@@ -107,7 +107,7 @@ const catInfo = categoryBadges[enArticle.data.category] || { labelEn: 'Essay', l
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
 ---
 
-<BaseLayout title={`${enArticle.data.title} – Midrash`} description={enArticle.data.description}>
+<BaseLayout title={`${enArticle.data.title} – Midrash`} description={enArticle.data.description} type="article" published={enArticle.data.date}>
   <div class="article-layout container-article">
     <!-- Top Reading Toolbar -->
     <nav class="reading-toolbar">
@@ -329,7 +329,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
     <footer class="article-footer-nav">
       {related.length > 0 && (
         <section class="related" aria-labelledby="related-title">
-          <h2 class="related-title" id="related-title"><L en="Further reading" fr="Pour prolonger" zh="延伸阅读" es="Para seguir leyendo" hi="āge paṛhiye" /></h2>
+          <h2 class="related-title" id="related-title"><L en="Further reading" fr="Pour prolonger" zh="延伸阅读" es="Para seguir leyendo" hi="आगे पढ़िए" /></h2>
           <div class="related-grid">
             {related.map(a => (
               <a class="related-card" href={`${base}articles/${a.data.pair}/`}>
@@ -418,6 +418,19 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         }
       });
     });
+
+    // Arriving with a #section (e.g. from the search): the same id exists in every language block,
+    // so scroll to the one in the active block rather than the first, possibly hidden, match.
+    if (location.hash.length > 1) {
+      const id = decodeURIComponent(location.hash.slice(1));
+      // After load (fonts and images settle the layout); 'instant' because the page has smooth scrolling.
+      const go = () => {
+        const target = document.querySelector('.article-content.active')?.querySelector(`#${CSS.escape(id)}`);
+        if (target) window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - headerOffset(), behavior: 'instant' });
+      };
+      if (document.readyState === 'complete') setTimeout(go, 0);
+      else window.addEventListener('load', () => setTimeout(go, 0), { once: true });
+    }
 
     // Highlight the current section in the table of contents
     const tocLinks = Array.from(document.querySelectorAll('.article-toc a[data-target]')) as HTMLAnchorElement[];
