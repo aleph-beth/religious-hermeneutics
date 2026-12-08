@@ -20,7 +20,7 @@ export interface ReadingPath {
 export const readingPaths: ReadingPath[] = [
   {
     id: 'method-midrash',
-    icon: '🧭',
+    icon: '𐤃𐤓𐤔', // D-R-Sh, the root of midrash
     title: { en: 'Method & Midrash', fr: 'Méthode & Midrash', zh: '方法与米德拉什', es: 'Método y midrash', hi: 'विधि और मिद्राश' },
     desc: {
       en: 'How to read: the method sheet, then midrash as a way of thinking, from the rabbis to the Gospels.',
@@ -33,7 +33,7 @@ export const readingPaths: ReadingPath[] = [
   },
   {
     id: 'semitic-roots',
-    icon: '🌱',
+    icon: '𐤔𐤓𐤔', // Sh-R-Sh, root
     title: { en: 'Semitic roots', fr: 'Racines sémitiques', zh: '闪米特词根', es: 'Raíces semíticas', hi: 'सामी मूल' },
     desc: {
       en: 'One word, one root, several traditions: K-P-R, S-L-M, the dalet and Babel.',
@@ -46,7 +46,7 @@ export const readingPaths: ReadingPath[] = [
   },
   {
     id: 'history-of-reason',
-    icon: '💡',
+    icon: '𐤇𐤊𐤌', // Ḥ-K-M, wisdom
     title: { en: 'A history of reason', fr: 'Histoire de la raison', zh: '理性史', es: 'Historia de la razón', hi: 'तर्क का इतिहास' },
     desc: {
       en: 'From Farabi to Spinoza by way of Cordoba: Semitic reason and its forks.',

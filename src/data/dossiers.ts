@@ -9,6 +9,7 @@ export interface DossierMeta {
   descZh: string;
   descEs: string;
   descHi: string;
+  /** A Phoenician letter, in the style of the logo's 𐤀 (rendered with the .glyph class). */
   icon: string;
   /** Optional grouping of the parts into acts, by `order` range (inclusive). */
   acts?: DossierAct[];
@@ -36,7 +37,7 @@ export const dossiers: Record<string, DossierMeta> = {
     descZh: '一个共同的闪米特词根（K-P-R / K-F-R），一个动作：覆盖。从方舟的沥青，到赎命的 kofer，再到埋下种子的 kāfir。七个面向，三种传统，以及把 kāfir 缩减为诅咒的现代断裂。',
     descEs: 'Una raíz semítica común (K-P-R / K-F-R), un solo gesto, cubrir: del betún del arca al kofer que rescata una vida y al kāfir que entierra la semilla. Siete polos, tres tradiciones y la ruptura moderna que redujo kāfir a anatema.',
     descHi: 'एक साझा सामी मूल (K-P-R / K-F-R), एक ही क्रिया — ढकना: नौका के डामर से लेकर जीवन छुड़ाने वाले कोफ़र और बीज दबाने वाले काफ़िर तक। सात ध्रुव, तीन परंपराएँ, और वह आधुनिक विच्छेद जिसने काफ़िर को शाप-वचन तक सीमित कर दिया।',
-    icon: '🌱',
+    icon: '𐤊',
   },
   'charte-medine': {
     titleEn: 'The Charter of Medina: the plural pact',
@@ -49,7 +50,7 @@ export const dossiers: Record<string, DossierMeta> = {
     descZh: '622年的麦地那：一份契约使犹太部落成为乌玛的成员，并保有各自的律法。三篇文章追踪这份多元契约、它的盲点（没有共同法庭的裁决），以及它在倭马亚王朝下收缩为帝国正统的过程。',
     descEs: 'Medina, 622: un pacto que hace de las tribus judías miembros de la umma, con su propia ley. Tres partes siguen este pacto plural, su punto ciego (juzgar sin tribunal común) y su cierre en ortodoxia imperial bajo los omeyas.',
     descHi: 'मदीना, 622: एक संधि जो यहूदी क़बीलों को उनकी अपनी विधि के साथ उम्मा का सदस्य बनाती है। तीन भाग इस बहुल संधि, उसके अंधे बिंदु (साझा न्यायालय के बिना न्याय) और उमय्या शासन में शाही रूढ़िवाद में उसके सिमट जाने का अनुसरण करते हैं।',
-    icon: '📜',
+    icon: '𐤌',
   },
   'cordoue-lumieres': {
     titleEn: 'Cordoba and the Enlightenment: what Europe owes the Arab world',
@@ -62,7 +63,7 @@ export const dossiers: Record<string, DossierMeta> = {
     descZh: '接纳、驱逐、征服：安达卢西亚如何建构了欧洲的现代性（哲学、光学、医学、造纸、音乐），又如何从欧洲的叙述中被抹去。十八篇，分为四幕：从阿维罗伊与迈蒙尼德，到殖民火炮与去殖民化。',
     descEs: 'Recepción, expulsión, conquista: cómo al-Ándalus construyó la modernidad europea (filosofía, óptica, medicina, papel, música) antes de ser borrada de su relato. Dieciocho partes en cuatro actos, de Averroes y Maimónides a los cañones coloniales y la descolonización.',
     descHi: 'ग्रहण, निष्कासन, विजय: अल-अंदलुस ने यूरोपीय आधुनिकता (दर्शन, प्रकाशिकी, चिकित्सा, काग़ज़, संगीत) का निर्माण कैसे किया, और फिर उसकी कथा से कैसे मिटा दिया गया। चार अंकों में अठारह भाग, इब्न रुश्द और मैमोनिडीज़ से लेकर औपनिवेशिक तोपों और विउपनिवेशीकरण तक।',
-    icon: '🕌',
+    icon: '𐤒',
     acts: [
       { from: 1, to: 3, titleEn: 'Act I. The mechanism', titleFr: 'Acte I. Le mécanisme', titleZh: '第一幕：机制', titleEs: 'Acto I. El mecanismo', titleHi: 'अंक I. प्रणाली' },
       { from: 4, to: 7, titleEn: 'Act II. Thought: philosophy, mysticism, science', titleFr: 'Acte II. La pensée : philosophie, mystique, science', titleZh: '第二幕：思想——哲学、神秘主义、科学', titleEs: 'Acto II. El pensamiento: filosofía, mística, ciencia', titleHi: 'अंक II. चिंतन: दर्शन, रहस्यवाद, विज्ञान' },
@@ -81,7 +82,7 @@ export const dossiers: Record<string, DossierMeta> = {
     descZh: '作为文学阅读的圣训：古老材料在新的担保人之下被重新编排，真理的担保人从经文转向传述链。第一篇以十六个案例说明：圣训在伊斯兰中占据了密西拿的位置。',
     descEs: 'El hadiz leído como literatura: materiales antiguos reordenados bajo un nuevo garante y la migración del garante de la verdad del versículo a la cadena. Una primera parte, apoyada en dieciséis casos, muestra el hadiz ocupando en el islam el lugar de la Mishná.',
     descHi: 'साहित्य के रूप में पढ़ी गई हदीस: एक नए प्रमाणकर्ता के अधीन पुनर्व्यवस्थित प्राचीन सामग्री, और सत्य के प्रमाण का आयत से वर्णन-शृंखला (इस्नाद) की ओर प्रवास। सोलह उदाहरणों पर आधारित पहला भाग दिखाता है कि इस्लाम में हदीस वही स्थान रखती है जो यहूदी परंपरा में मिश्ना।',
-    icon: '🔗',
+    icon: '𐤇',
   },
   'ephese': {
     titleEn: 'Ephesus: the feminine and the sacred',
@@ -94,7 +95,7 @@ export const dossiers: Record<string, DossierMeta> = {
     descZh: '一座山谷，两座山，和一个持久的女性形象：从阿耳忒弥斯与亚马逊人，到玛利亚与七睡者，历经诸帝。四篇：神圣地理、皇帝、阿耳忒弥斯与玛利亚、七睡者。',
     descEs: 'Un valle, dos montañas y un femenino persistente: de Artemisa y las Amazonas a María y los Siete Durmientes, pasando por los emperadores. Cuatro partes: la geografía sagrada, los emperadores, Artemisa y María, los Siete Durmientes.',
     descHi: 'एक घाटी, दो पर्वत और एक स्थायी स्त्रीत्व: आर्टेमिस और अमेज़नों से मरियम और सात सोने वालों तक, सम्राटों के युग से होते हुए। चार भाग: पवित्र भूगोल, सम्राट, आर्टेमिस और मरियम, सात सोने वाले।',
-    icon: '🏛️',
+    icon: '𐤐',
   },
   'eschatologie-islam': {
     titleEn: 'The Eschatology of Islam: the root S-L-M',
@@ -107,7 +108,7 @@ export const dossiers: Record<string, DossierMeta> = {
     descZh: '五个部分论述末世论及其机制：战争与和平作为同一整体性诉求的双手，一个化为帝国之名后以死亡完成自身的名字，扩张制造内部裂痕的机制，以及通过血、门与金来解读的所多玛、巴别与时间的两端，还有十字军的词汇——异教徒、敌基督、末世——被解读为词汇、法律与末世论机制的档案。',
     descEs: 'Cinco partes sobre escatología y sus mecanismos: la guerra y la paz como dos manos de una misma exigencia de totalidad, la muerte por cumplimiento de un nombre convertido en imperio, el mecanismo por el que la expansión fabricó divisiones internas, Sodoma, Babel y los dos fines de los tiempos leídos a través de la sangre, la puerta y el dinero, y el vocabulario de la cruzada — infiel, Anticristo, fin de los tiempos — leído como archivo de mecanismos léxicos, jurídicos y escatológicos.',
     descHi: 'युगांत-शास्त्र और उसकी प्रणालियों पर पाँच भाग: युद्ध और शांति, पूर्णता की एक ही माँग के दो हाथ; साम्राज्य बन चुके एक नाम की पूर्णता द्वारा मृत्यु; वह प्रणाली जिससे विस्तार ने आंतरिक विभाजन रचे; रक्त, द्वार और धन के माध्यम से पढ़े गए सदोम, बाबेल और समय के दो अंत; और धर्मयुद्ध की शब्दावली — काफ़िर, मसीह-विरोधी, क़यामत — शाब्दिक, विधिक और युगांतिक प्रणालियों के अभिलेख के रूप में।',
-    icon: '⏳',
+    icon: '𐤔',
   },
   'lettres-racines': {
     titleEn: 'Letters and roots',
@@ -120,7 +121,7 @@ export const dossiers: Record<string, DossierMeta> = {
     descZh: '五个闪米特字母与词根，作为意义的母体来阅读：达列特与门、书写之神那波、巴别与心、凿石，以及平安与清偿。每篇从一个字母或词根出发，追踪同一母题从巴比伦与塔纳赫到福音书与古兰经的流转。',
     descEs: 'Cinco letras y raíces semíticas leídas como matrices de sentido: la dalet y la puerta, Nabu el escriba, Babel y el corazón, la piedra tallada, el shalom y la saldación. Cada ensayo parte de una letra o una raíz y sigue un mismo motivo de Babilonia y el Tanaj a los Evangelios y el Corán.',
     descHi: 'पाँच सामी अक्षर और मूल, अर्थ के साँचों के रूप में पढ़े गए: दालेत और द्वार, लेखक देवता नबू, बाबेल और हृदय, तराशा हुआ पत्थर, शालोम और ऋण-चुकौती। हर निबंध एक अक्षर या मूल से शुरू होकर एक ही विषय को बाबुल और तनख़ से सुसमाचारों और क़ुरआन तक ले जाता है।',
-    icon: '✒️',
+    icon: '𐤃',
   },
   'evangiles-midrash-histoire': {
     titleEn: 'The Gospels: Midrash Text or Historical Account?',
@@ -133,7 +134,7 @@ export const dossiers: Record<string, DossierMeta> = {
     descZh: '同一部文献，两种真理体制：当承载其文类的语言被另一种语言取代时，文本会发生什么？从闪米特语言转入希腊语，福音书由米德拉什滑向编年叙事，神迹正诞生于这一转变。',
     descEs: 'Un mismo corpus, dos regímenes de verdad: qué le ocurre a un texto cuando el idioma que portaba su género es reemplazado por otro. Pasados de una lengua semítica al griego, los Evangelios se deslizan del midrash a la crónica, y lo milagroso nace de ese cambio.',
     descHi: 'एक ही ग्रंथ-संग्रह, सत्य की दो व्यवस्थाएँ: जब किसी पाठ की विधा को वहन करने वाली भाषा की जगह दूसरी भाषा ले लेती है, तब उस पाठ का क्या होता है। एक सामी भाषा से यूनानी में आकर सुसमाचार मिद्राश से इतिवृत्त की ओर खिसकते हैं, और चमत्कार इसी परिवर्तन से जन्म लेता है।',
-    icon: '📖',
+    icon: '𐤁',
   },
 };
 

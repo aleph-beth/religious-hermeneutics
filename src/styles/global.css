@@ -2,7 +2,7 @@
    Midrash – Editorial Modern Hermeneutics
    ======================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Phoenician&family=Noto+Serif+Hebrew:wght@400;600&family=Noto+Naskh+Arabic:wght@400;600&display=swap');
 
 :root {
   /* Light Editorial Palette (Warm Papyrus / Cream) */
@@ -38,6 +38,9 @@
   --font-heading: 'Newsreader', Georgia, serif;
   --font-body:    'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono:    'JetBrains Mono', monospace;
+  --font-glyph:   'Noto Sans Phoenician', 'Segoe UI Historic', serif;
+  --font-hebrew:  'Noto Serif Hebrew', 'SBL Hebrew', 'Times New Roman', serif;
+  --font-arabic:  'Noto Naskh Arabic', 'Amiri', 'Geeza Pro', serif;
 
   /* Spacing */
   --space-3xs: 0.125rem;
@@ -525,3 +528,45 @@ div[data-lang-block].active {
 @media (max-width: 480px) {
   .article-content .timeline-list li { grid-template-columns: 3.9rem minmax(0, 1fr); }
 }
+
+/* ---- Phoenician glyphs (dossier and path marks, in the style of the logo) ---- */
+.glyph {
+  font-family: var(--font-glyph);
+  font-style: normal;
+  font-weight: 400;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  unicode-bidi: isolate;
+  direction: rtl;
+}
+
+/* ---- Semitic scripts inside the articles ---- */
+:lang(he), :lang(arc) { font-family: var(--font-hebrew); font-style: normal; }
+:lang(ar) { font-family: var(--font-arabic); font-style: normal; }
+.article-content bdi.sem { font-size: 1.08em; line-height: 1; }
+.article-content bdi.sem:lang(ar) { font-size: 1.15em; }
+
+/* Bilingual quotations: original (blockquote in Hebrew or Arabic) followed by its translation */
+.article-content blockquote.quote-original {
+  border-left: none;
+  border-right: 3px solid var(--accent);
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+  text-align: right;
+  font-style: normal;
+  font-size: 1.2rem;
+  line-height: 1.9;
+  margin-bottom: var(--space-xs);
+}
+.article-content blockquote.quote-original:lang(ar) { font-size: 1.3rem; }
+.article-content p.quote-translation {
+  margin-top: 0;
+  padding: 0 var(--space-lg);
+  font-family: var(--font-heading);
+  font-size: 0.98rem;
+  color: var(--text-secondary);
+}
+
+/* Comparative tables (roots, lexicons) */
+.article-content th { text-align: left; white-space: nowrap; }
+.article-content tbody tr:nth-child(even) td { background: var(--bg-soft); }
+.article-content td bdi.sem { font-size: 1.2em; }

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FallbackNotice from '../../components/FallbackNotice.astro';
+import Icon from '../../components/Icon.astro';
 import { dossiers, readingTime, dossierCategories, actOf } from '../../data/dossiers';
 import { loadArticles, dossierFallbackNotice, FALLBACK_LANGS } from '../../lib/articles';
 
@@ -78,7 +79,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
         ))}
       </div>
       <h1 class="dossier-title">
-        <span class="dossier-icon" aria-hidden="true">{meta.icon}</span>
+        <span class="dossier-icon glyph" aria-hidden="true">{meta.icon}</span>
         <span data-lang="en" class="active">{meta.titleEn}</span>
         <span data-lang="fr">{meta.titleFr}</span>
         <span data-lang="zh">{meta.titleZh}</span>
@@ -175,7 +176,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
                   <span data-lang="hi">{hi?.data.description || a.data.description || ''}</span>
                 </span>
                 <span class="part-meta">
-                  ⏱ <span data-lang="en" class="active">{readingTime(a.body)} min read</span>
+                  <Icon name="clock" size={12} /> <span data-lang="en" class="active">{readingTime(a.body)} min read</span>
                   <span data-lang="fr">{readingTime(fr?.body)} min de lecture</span>
                   <span data-lang="zh">{readingTime(zh?.body)} 分钟阅读</span>
                   <span data-lang="es">{readingTime(es?.body)} min de lectura</span>

@@ -38,3 +38,26 @@ export function dossierFallbackNotice(lang: FallbackLang, n: number, total: numb
   if (lang === 'es') return `${n} de ${total} partes aún no traducidas — se muestran en inglés.`;
   return `${total} में से ${n} भाग अभी अनूदित नहीं हैं — अंग्रेज़ी में दिखाए जा रहे हैं।`;
 }
+
+/**
+ * Articles closest to `article`: two points per shared tag, one per shared tradition, half a point
+ * for the same category. Parts of the same dossier and tools are left out (the dossier has its own
+ * navigation); ties go to the most recent.
+ */
+export function relatedArticles(article: Article, all: Article[], n = 3): Article[] {
+  const tags = new Set(article.data.tags || []);
+  const trads = new Set(article.data.traditions || []);
+  return all
+    .filter(a => a.data.pair !== article.data.pair && a.data.format !== 'tool')
+    .filter(a => !article.data.dossier || a.data.dossier !== article.data.dossier)
+    .map(a => {
+      const t = (a.data.tags || []).filter(x => tags.has(x)).length;
+      const d = (a.data.traditions || []).filter(x => trads.has(x)).length;
+      const c = a.data.category === article.data.category ? 0.5 : 0;
+      return { a, t, score: 2 * t + d + c };
+    })
+    .filter(x => x.t > 0 || x.score >= 1.5)
+    .sort((x, y) => y.score - x.score || (y.a.data.date || '').localeCompare(x.a.data.date || ''))
+    .slice(0, n)
+    .map(x => x.a);
+}
