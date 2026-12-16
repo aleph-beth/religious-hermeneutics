@@ -1,16 +1,16 @@
 ---
-title: "Prophet, Secularism and the Genealogy of Concepts"
+title: "Secularism, Prophecy and Translation: A Universal Norm with Particular Justifications"
 lang: en
 pair: prophete-laicite-genealogie
 category: philosophy
-description: "Secularism is a universal norm reached by each monotheistic tradition; its French justification remains particularist and manufactures the enemy it claims to fight."
+description: "A universal norm, a particular story: secularism exists in every monotheism, but its French justification, built on impoverished translations, invents the enemy it claims to fight."
 format: essay
 traditions: [judaism, christianity, islam, modernity]
-tags: ["Laïcité", "Prophète", "Généalogie des concepts"]
+tags: ["Laïcité", "Prophétie", "Traduction", "Monothéisme"]
 date: 2026-12-02
 ---
 
-> **Abstract.** Europe believes it invented secularism; it has only forgotten its genealogies. This article argues that secularism is a universal norm, at least across the monotheistic bloc — each tradition reaches it through its own resources — and that only its justification is particularist. The demonstration distinguishes the norm from its posture, shows that monotheism knows two regimes of unity (by assembly and by exclusion), defines the prophet as the conjunction of vision and call, reads the seal of prophecy as the closing of one book and the opening of a second, and finally analyses the loss through translation that produces the invented enemy and the European parricide.
+> **Abstract.** Secularism is not a French invention: the neutrality of the state among confessions and the separation of power from critical speech find equivalents in every monotheistic tradition — the Charter of Medina, the king/prophet dualism, the doctrine of the two powers. What is particular is the justification given by French secularism: a narrative drawn from a single history (1789-1905), resting on translated and impoverished Semitic concepts (*nabi*, *khatm*, *Elohim*), which manufactures the enemy it claims to fight. The article distinguishes two regimes of divine unity (by assembly and by exclusion), defines the prophet as the conjunction of vision and call, reads the seal of prophecy as the closing of one book and the opening of the world, and shows that the loss through translation grounds the European parricide.
 
 **Keywords:** secularism, neutrality, separation, Charter of Medina, *Elohim*, *Allah*, prophet, *nabi*, Gabriel, *khatm*, translation, Talal Asad.
 
