@@ -6,7 +6,7 @@
 type Texts = { en: string; fr: string; zh: string; es: string; hi: string };
 
 /** Featured piece, shown full width: a dossier id (src/data/dossiers.ts) or an article pair. */
-export const featured: { kind: 'dossier' | 'article'; id: string } = { kind: 'dossier', id: 'kafir-kippour' };
+export const featured: { kind: 'dossier' | 'article'; id: string } = { kind: 'article', id: 'ibn-khaldoun' };
 
 export interface ReadingPath {
   id: string;
