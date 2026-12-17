@@ -6,7 +6,7 @@
 type Texts = { en: string; fr: string; zh: string; es: string; hi: string };
 
 /** Featured piece, shown full width: a dossier id (src/data/dossiers.ts) or an article pair. */
-export const featured: { kind: 'dossier' | 'article'; id: string } = { kind: 'dossier', id: 'kafir-kippour' };
+export const featured: { kind: 'dossier' | 'article'; id: string } = { kind: 'article', id: 'ibn-khaldoun' };
 
 export interface ReadingPath {
   id: string;
@@ -56,6 +56,19 @@ export const readingPaths: ReadingPath[] = [
       hi: 'फ़ाराबी से कोर्दोबा होते हुए स्पिनोज़ा तक: सामी तर्क और उसकी शाखाएँ।',
     },
     steps: ['semitic-reason', 'averroes-maimonides', 'maimonides-spinoza', 'laicite-mutazilisme'],
+  },
+  {
+    id: 'truth-and-power',
+    icon: '𐤀𐤌𐤕', // A-M-T, the root of ʾemet, truth
+    title: { en: 'Truth and power', fr: 'Vérité et pouvoir', zh: '真理与权力', es: 'Verdad y poder', hi: 'सत्य और सत्ता' },
+    desc: {
+      en: 'What the status of truth before God implies for politics: laïcité and Islam, the map of the three monotheisms, and the aporia of the rights of man.',
+      fr: 'Ce que le statut de la vérité face à Dieu implique pour le politique : la laïcité et l’islam, la cartographie des trois monothéismes, l’aporie des droits de l’homme.',
+      zh: '真理在上帝面前的地位对政治的含义：政教分离与伊斯兰、三大一神教的图谱，以及人权的悖论。',
+      es: 'Lo que el estatuto de la verdad ante Dios implica para lo político: la laicidad y el islam, el mapa de los tres monoteísmos y la aporía de los derechos del hombre.',
+      hi: 'धर्मनिरपेक्षता और इस्लाम, तीनों एकेश्वरादों का नक्शा, मानवअधिकारों का द्वन्दव',
+    },
+    steps: ['laicite-mutazilisme', 'truth-before-god', 'no-god-no-majority'],
   },
 ];
 
