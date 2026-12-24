@@ -60,7 +60,7 @@ It is Cain's answer. Questioned about his brother, he first says "I do not know"
 
 ## 5. Françafrique: contempt after independence {#s5}
 
- Independence did not put an end to this relationship. We called Françafrique this mixture of military presence, networks and support for friendly regimes.
+Independence did not put an end to this relationship. We called Françafrique this mixture of military presence, networks and support for friendly regimes.
 
 In Cameroon, France waged a war against independence movements, and pursued it after 1960 alongside the new power. It was long absent from French memory. Emmanuel Macron only officially recognized it in August 2025, after the report of a commission of historians.
 

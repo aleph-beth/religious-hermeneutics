@@ -12,13 +12,13 @@ date: 2026-12-24
 
 **Resumen**
 
-En 1962, hombres que habían llevado el uniforme francés debieron firmar una declaración ante un juez para volver a ser franceses. Se les llamaba harkis. Hoy, en algunos patios de escuela, su nombre es una insult. Uno se indigna de que la bandera francesa sea despreciada, y se busca la causa del lado de quienes no la aman lo suficiente. Hay que buscarla también del lado del Estado que despreció a quienes lo habían servido. El desamor es primero una respuesta: una lealtad que queda sin retorno termina por callar, o por volverse.
+En 1962, hombres que habían llevado el uniforme francés debieron firmar una declaración ante un juez para volver a ser franceses. Se les llamaba harkis. Hoy, en algunos patios de escuela, su nombre es un insulto. Uno se indigna de que la bandera francesa sea despreciada, y se busca la causa del lado de quienes no la aman lo suficiente. Hay que buscarla también del lado del Estado que despreció a quienes lo habían servido. El desamor es primero una respuesta: una lealtad que queda sin retorno termina por callar, o por volverse.
 
 **Plan.** I. Los harkis: la elección de Francia, castigada dos veces. II. Los soldados coloniales: la soldada, el silencio y las balas. III. Métodos de tipo mafioso. IV. La Françafrique: el desprecio después de las independencias. V. Los sepulcros de los profetas. VI. La fractura: amar un país que no te ve. VII. Lo que se objetará. VIII. ¿Quién morirá por esta bandera?
 
 ## 1. Introducción {#s1}
 
-En 1962, hombres que habían llevado el uniforme francés debieron firmar una declaración ante un juez para volver a ser franceses. Se les llamaba harkis. Hoy, en algunos patios de escuela, su nombre es una insult.
+En 1962, hombres que habían llevado el uniforme francés debieron firmar una declaración ante un juez para volver a ser franceses. Se les llamaba harkis. Hoy, en algunos patios de escuela, su nombre es un insulto.
 
 Uno se indigna de que la bandera francesa sea despreciada, y se busca la causa del lado de quienes no la aman lo suficiente. Hay que buscarla también del lado del Estado que despreció a quienes lo habían servido. El desamor es primero una respuesta: una lealtad que queda sin retorno termina por callar, o por volverse.
 
