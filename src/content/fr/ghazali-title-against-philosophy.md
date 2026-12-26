@@ -6,7 +6,7 @@ category: philosophy
 format: essay
 traditions: [islam]
 tags: ["Ghazali", "Falsafa", "Takfir", "K-F-R", "Kāfir", "Mongols", "Sunnisme", "Midrash", "Histoire", "Polysémie"]
-draft: true
+draft: false
 author: "Gregory L."
 date: 2026-12-26
 description: "Le titre du Tahāfut d'Al-Ghazali condamne toute la philosophie et le mot kāfir en exclut les philosophes : après 1258, le monde sunnite ferme une porte que l'Europe rouvre."
