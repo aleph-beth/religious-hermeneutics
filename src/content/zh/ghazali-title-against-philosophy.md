@@ -6,7 +6,7 @@ category: philosophy
 format: essay
 traditions: [islam]
 tags: ["Ghazali", "Falsafa", "Takfir", "K-F-R", "Kāfir", "Mongols", "Sunnisme", "Midrash", "Histoire", "Polysémie"]
-draft: true
+draft: false
 author: "Gregory L."
 date: 2026-12-26
 description: "安萨里《哲学家的矛盾》的书名谴责全部哲学，而「卡菲尔」一词将哲学家排除在外：1258年之后，逊尼派世界关上了一扇欧洲重新打开的门。"

@@ -6,7 +6,7 @@ category: philosophy
 format: essay
 traditions: [islam]
 tags: ["Ghazali", "Falsafa", "Takfir", "K-F-R", "Kāfir", "Mongols", "Sunnisme", "Midrash", "Histoire", "Polysémie"]
-draft: true
+draft: false
 author: "Gregory L."
 date: 2026-12-26
 description: "Al-Ghazālī ki Tahāfut ka title poori falsafa ki nindā karta hai aur kāfir shabd falsafa ke logon ko dīn se khārj karta hai: 1258 ke baad sunnī duniyā ek darvāza band kartī hai jise Europe dobāra kholta hai."
