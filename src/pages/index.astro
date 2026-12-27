@@ -129,7 +129,14 @@ const minLabel = (m: Record<string, number>) => ({ en: `${m.en} min`, fr: `${m.f
 const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data-min-fr': m.fr, 'data-min-zh': m.zh, 'data-min-es': m.es, 'data-min-hi': m.hi });
 ---
 
-<BaseLayout title="Midrash – Herméneutique comparée & Philosophie">
+<BaseLayout title="Midrash – Herméneutique comparée & Philosophie" jsonLd={{
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Midrash',
+  description: 'Comparative readings across Semitic traditions',
+  inLanguage: ['en', 'fr', 'zh', 'es', 'hi'],
+  url: new URL(Astro.url.pathname, Astro.site).href,
+}}>
   <section class="hero container">
     <div class="hero-content">
       <div class="hero-badge-pill">
