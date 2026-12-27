@@ -28,7 +28,7 @@ Cette donnée est cruciale pour comprendre la rupture moderne, dont l'article 3 
 
 ### 1 Le geste matériel
 
-En akkadien, la racine *k-p-r* déploie deux verbes liés : *kapāru* (*« essuyer, frotter, purifier rituellement »*) et le substantif *kupru* (*« bitume »*). Les deux sont attestés dès l'akkadien ancien. La pratique est concrète : on enduit, on essuie, on fait disparaître par recouvrement. Le geste est *technique* avant d'être *moral*.
+En akkadien, la racine *[k-p-r](../kpr-kfr-recouvrement/)* déploie deux verbes liés : *kapāru* (*« essuyer, frotter, purifier rituellement »*) et le substantif *kupru* (*« bitume »*). Les deux sont attestés dès l'akkadien ancien. La pratique est concrète : on enduit, on essuie, on fait disparaître par recouvrement. Le geste est *technique* avant d'être *moral*.
 
 ### 2 Le geste rituel
 
@@ -48,7 +48,7 @@ Genèse 6, 14 reprend l'akkadien sans rupture : *« kafarta otah ba-kofer »*. L
 
 ### 2 Le geste rituel central
 
-La grande innovation hébraïque est de faire de *kpr* l'opérateur central du système sacrificiel sacerdotal. Lévitique 1-7, 16, 17 articulent toute la liturgie expiatoire autour du verbe *kipper*. Le sang versé sur l'autel ou aspergé sur la *kapporet* (Lv 16, 14) accomplit le *kpr*. Le système suppose une *physique du sacré* : la faute laisse une trace matérielle qui contamine le sanctuaire ; il faut une couche (le sang, le couvercle d'or) qui *interpose* entre la trace et le regard divin.
+La grande innovation hébraïque est de faire de *kpr* l'opérateur central du système sacrificiel sacerdotal. Lévitique 1-7, 16, 17 articulent toute la liturgie expiatoire autour du verbe *kipper*. Le sang versé sur l'autel ou aspergé sur la *[kapporet](../kpr-kfr-yom-kippour/)* (Lv 16, 14) accomplit le *kpr*. Le système suppose une *physique du sacré* : la faute laisse une trace matérielle qui contamine le sanctuaire ; il faut une couche (le sang, le couvercle d'or) qui *interpose* entre la trace et le regard divin.
 
 ### 3 Le sens de rançon
 
@@ -90,7 +90,7 @@ Sanhédrin 99a introduit la catégorie du *kofer ba-ʿiqqar* (*« qui nie le pri
 
 ### 6 Le mot et la lettre
 
-La spéculation sur la lettre *kaf* (כ) — palme ouverte, paume qui *recouvre* — apparaît dans les *Otiyot de Rabbi Akiva* et dans le *Zohar* (II, 152a). Le *kaf* est la lettre de la *kapporet* et de la prière (paumes ouvertes vers le haut). Le geste de bénédiction sacerdotale (*Birkat Kohanim*) est lui-même une opération *kpr*.
+La spéculation sur la lettre *kaf* (כ) — palme ouverte, paume qui *recouvre* — apparaît dans les *Otiyot de Rabbi Akiva* et dans le *[Zohar](../zohar-cordoba-mysticism/)* (II, 152a). Le *kaf* est la lettre de la *kapporet* et de la prière (paumes ouvertes vers le haut). Le geste de bénédiction sacerdotale (*Birkat Kohanim*) est lui-même une opération *kpr*.
 
 ---
 
@@ -160,7 +160,7 @@ Le statut théologique du *kāfir* devient l'enjeu central des premières contro
 
 ### 1 Khārijites (à partir de la *fitna* de 656)
 
-Position extrémiste : tout musulman qui commet un grand péché (*kabīra*) est *kāfir* et donc à exclure de la communauté. Le *takfīr* est *facile et étendu*. Les Khārijites pratiquent l'anathème inter-musulman et la guerre civile. **Position numériquement minoritaire mais matrice de tous les retours ultérieurs au *takfīr* étendu.**
+Position extrémiste : tout musulman qui commet un grand péché (*kabīra*) est *kāfir* et donc à exclure de la communauté. Le *takfīr* est *facile et étendu*. Les Khārijites pratiquent l'anathème inter-musulman et la guerre civile. **Position numériquement minoritaire mais matrice de tous les retours ultérieurs au *[takfīr](../kpr-kfr-takfir/)* étendu.**
 
 ### 2 Murjiʾa (fin du Ier siècle hégire)
 
@@ -198,7 +198,7 @@ Ibn Rushd (m. 1198), dans son *Faṣl al-Maqāl*, défend explicitement que *le 
 
 ### 3 Maïmonide
 
-Mūsā ibn Maymūn (m. 1204), dans son *Guide des Égarés* I, 50 et III, 27-28, opère pour le judaïsme la même opération qu'Averroès pour l'islam : *le philosophe lecteur de la Torah allégoriquement n'est pas *kofer**. Il distingue *opinions vraies* (philosophiquement démontrées) et *opinions nécessaires* (politiquement utiles aux masses).
+Mūsā ibn Maymūn (m. 1204), dans son *Guide des Égarés* I, 50 et III, 27-28, opère pour le judaïsme la même opération qu'[Averroès](../averroes-maimonides/) pour l'islam : *le philosophe lecteur de la Torah allégoriquement n'est pas *kofer**. Il distingue *opinions vraies* (philosophiquement démontrées) et *opinions nécessaires* (politiquement utiles aux masses).
 
 ### 4 Ce que cela montre
 

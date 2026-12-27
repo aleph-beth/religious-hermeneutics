@@ -52,7 +52,7 @@ L'islamisation fut cependant lente et diverse. Selon les estimations de Richard 
 
 Chez les Francs du XIe siècle, cette antériorité chrétienne n'est pas tant oubliée qu'inconnue. Le mot *infidelis* ne procède pas d'un effacement délibéré, mais il entérine une ignorance et la rend durable. Il pose le musulman comme un extérieur total.
 
-Deux lectures de l'islam ont coexisté. Jean de Damas (VIIIe siècle), vivant sous domination musulmane, le range parmi les hérésies, sous le nom d'« hérésie des Ismaélites »⁷. Les premiers croisés, eux, y voient des païens. On pourrait croire que la distance géographique départage ces lectures. Mais Pierre le Vénérable, abbé de Cluny, très loin de l'Orient, qualifie lui aussi l'islam d'hérésie, et Dante range Mahomet parmi les semeurs de schisme⁸.
+Deux lectures de l'islam ont coexisté. Jean de Damas (VIIIe siècle), vivant sous domination musulmane, le range parmi les hérésies, sous le nom d'« hérésie des Ismaélites »⁷. Les premiers croisés, eux, y voient des païens. On pourrait croire que la distance géographique départage ces lectures. Mais Pierre le Vénérable, abbé de Cluny, très loin de l'Orient, qualifie lui aussi l'islam d'hérésie, et [Dante](../dante-islamic-imagination/) range Mahomet parmi les semeurs de schisme⁸.
 
 Le critère décisif est donc moins la distance que la connaissance des textes. Pierre le Vénérable fait traduire le Coran en latin en 1143⁹ ; dès lors qu'on le lit, on y reconnaît une déformation du christianisme. L'hérésie est la lecture de ceux qui savent ; le paganisme, celle de ceux qui ignorent.
 
@@ -116,7 +116,7 @@ Il ne faut pas pour autant réduire la croisade à cette lecture. L'indulgence d
 
 Le mot « infidèle », examiné de près, est une archive de mécanismes. C'est un terme tardif, qui remplace le lexique ethnique des premiers croisés. C'est une catégorie scolastique qui hésite entre absence et refus de la foi. Il entérine une ignorance de la généalogie chrétienne des peuples islamisés. Il s'inscrit dans une grille de la loi et de la foi où l'islam n'a pas de case propre. Il repose sur un syllogisme johannique qui fait du musulman le négateur du Père et du Fils. Enfin, une lecture eschatologique, présente sans être universelle, lui donne son urgence. Chaque couche est cohérente en elle-même ; c'est leur empilement qui produit la violence du vocabulaire.
 
-La comparaison avec l'arabe *kāfir* ouvre une dernière perspective. La racine *k-f-r* évoque le fait de couvrir, de dissimuler²². Le *kāfir* coranique est celui qui recouvre un signe déjà reçu, ou une disposition innée à reconnaître Dieu. L'*infidelis* latin, au contraire, désigne celui qui n'aurait jamais reçu le don. Les deux mots nient chacun, par construction, l'antériorité de l'autre.
+La comparaison avec l'arabe *[kāfir](../kpr-kfr-recouvrement/)* ouvre une dernière perspective. La racine *k-f-r* évoque le fait de couvrir, de dissimuler²². Le *kāfir* coranique est celui qui recouvre un signe déjà reçu, ou une disposition innée à reconnaître Dieu. L'*infidelis* latin, au contraire, désigne celui qui n'aurait jamais reçu le don. Les deux mots nient chacun, par construction, l'antériorité de l'autre.
 
 Une question reste ouverte. Une réconciliation est-elle possible sans demander à l'un des deux systèmes de renier son axiome, c'est-à-dire ce que chacun définit comme le reniement même ? Ici, l'historien sort de son rôle pour proposer une piste : le travail ne commence peut-être pas par la théologie, mais par la restitution de l'histoire partagée que les deux vocabulaires ont tenue à l'écart.
 

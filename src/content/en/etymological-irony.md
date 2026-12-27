@@ -78,7 +78,7 @@ The very infrastructure of European commercial capitalism — customs, tariff, m
 | **Artichoke** | al-kharshuf | *al-kharshuf* | Artichoke |
 | **Spinach** | isbanakh | *isbanakh* | From Persian via Arabic |
 
-European agriculture itself bears the mark of Al-Andalus: the Arabs introduced irrigation, citrus fruits, cotton, rice, and sugarcane to Iberia.
+European agriculture itself bears the mark of [Al-Andalus](../cordoba-enlightenment/): the Arabs introduced irrigation, citrus fruits, cotton, rice, and [sugarcane](../andalusian-agricultural-revolution/) to Iberia.
 
 ## 6. The finding {#s6}
 

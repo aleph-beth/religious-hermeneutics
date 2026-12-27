@@ -32,7 +32,7 @@ According to Pausanias, Callimachus and local legends, the Amazons founded Ephes
 
 ## 3. Mary: the virginity that bears God {#s3}
 
-The continuity is striking: tradition places Mary at Ephesus, on the flank of Coressos, because the city was already, in the imagination, the city of the Mother.
+The continuity is striking: tradition places Mary at [Ephesus](../ephesus-sacred-geography/), on the flank of Coressos, because the city was already, in the imagination, the city of the Mother.
 
 - The Council of Ephesus (431), held in the church of the Mother of God, proclaims Mary *Theotokos*, "she who bears God", against Nestorius, who wished to call her only the mother of the human Christ. The crowd greeted the decision with torches and songs in the streets, echoing the old processions of Artemis.
 - The dogma takes up the function of the mother goddess: bringing the divine into the world. The city that cried "Great is Artemis" now acclaims "Holy Mary, Mother of God": same enthusiasm, same function.

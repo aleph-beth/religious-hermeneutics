@@ -78,7 +78,7 @@ The Qur'an itself articulates *kufr* and textile-architectural imagery, as artic
 - **Q 2:42**: *"do not *labbasa* (lit.: *clothe*) the truth with falsehood"*. The verb *labasa* (to clothe) serves to describe *kufr*.
 - **Q 17:45**: a *ḥijāb* is set between the Prophet and the *kāfirūn* who reject him.
 
-**The Qur'an, by its own rhetoric, links *kufr* and operations of veiling.** The *kāfir* is, in Qur'anic grammar itself, *the one with a veil over his eyes* or *who clothes truth with a lie*. The structural kinship between veil and *kufr* is *internal to the text*.
+**The Qur'an, by its own rhetoric, links *kufr* and operations of veiling.** The *[kāfir](../kpr-kfr-recouvrement/)* is, in Qur'anic grammar itself, *the one with a veil over his eyes* or *who clothes truth with a lie*. The structural kinship between veil and *kufr* is *internal to the text*.
 
 ---
 
@@ -120,7 +120,7 @@ The actual wearing of the veil has been *regionally very diverse* in the pre-mod
 
 ### 1 Ibn Taymiyya (14th century)
 
-Ibn Taymiyya (d. 1328) hardens the Hanbalite position and tends to extend the *ʿawra* to the face. Ibn al-Qayyim al-Jawziyya prolongs the current. The neo-Hanbalite turn is here parallel to that seen on *takfīr* (article 3 § 2).
+Ibn Taymiyya (d. 1328) hardens the Hanbalite position and tends to extend the *ʿawra* to the face. Ibn al-Qayyim al-Jawziyya prolongs the current. The neo-Hanbalite turn is here parallel to that seen on *[takfīr](../kpr-kfr-takfir/)* (article 3 § 2).
 
 ### 2 Wahhabism (18th century)
 
@@ -164,7 +164,7 @@ The contemporary face veil (*niqāb*, *burqaʿ*) **philologically inverts** the 
 - The Qur'an describes *kufr* as *"a *ghishāwa* over the eyes"* (Q 2:7).
 - The face veil places a *ghishāwa* on the face.
 - Where the Qur'an reproaches the *kāfir* for having a covered gaze, the face veil covers the believer's face.
-- **The structure of the modern face veil reproduces, on the body of the believer, the gesture that the Qur'an reproaches in the unbeliever.**
+- **The structure of the modern face veil reproduces, on the body of the believer, the gesture that the Qur'an reproaches in the [unbeliever](../kpr-kfr-argumentaire/).**
 
 ### 2 The theorem
 
@@ -178,7 +178,7 @@ This philological inversion is *one of the most striking operations* of radical 
 
 ### 3 Internal articulation with the Semitic sisters
 
-The Hebrew *kapporet* (Lev 16) — gold lid that *covers* the Ark of the Covenant — is set in place to *protect* the encounter of the holy and the human; it is never a matter of effacing the human. The *parokhet* of the Jerusalem Temple separates the Holy of Holies from the ordinary sanctuary, but it is also not a matter of effacing the high priest's face. The tearing of this *parokhet* at the death of Christ (Matt 27:51; Mark 15:38; Luke 23:45) is, in the Synoptics, *an opening*, not a closure. **The entire Semitic tradition of the cultic veil is protective, never occultative.** The modern face veil is, in this sense, *exorbitant* to the shared Semitic grammar.
+The Hebrew *[kapporet](../kpr-kfr-yom-kippour/)* (Lev 16) — gold lid that *covers* the Ark of the Covenant — is set in place to *protect* the encounter of the holy and the human; it is never a matter of effacing the human. The *parokhet* of the Jerusalem Temple separates the Holy of Holies from the ordinary sanctuary, but it is also not a matter of effacing the high priest's face. The tearing of this *parokhet* at the death of Christ (Matt 27:51; Mark 15:38; Luke 23:45) is, in the Synoptics, *an opening*, not a closure. **The entire Semitic tradition of the cultic veil is protective, never occultative.** The modern face veil is, in this sense, *exorbitant* to the shared Semitic grammar.
 
 ---
 

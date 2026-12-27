@@ -32,7 +32,7 @@ I want to follow that thread in four movements: what the root actually means; wh
 
 ## 2. The root Sh-L-M: whole, not peaceful {#s2}
 
-Semitic languages work by three-consonant roots. The one that concerns us, **ש־ל־ם** (*Sh-L-M*) in Hebrew, **س-ل-م** (*S-L-M*) in Arabic, does not mean peace. It means: **to be whole, complete, finished, quits**.
+Semitic languages work by three-consonant roots. The one that concerns us, **ש־ל־ם** (*Sh-L-M*) in Hebrew, **س-ل-م** (*[S-L-M](../slm-war-or-peace/)*) in Arabic, does not mean peace. It means: **to be whole, complete, finished, quits**.
 
 The field is common to the entire Semitic family and goes back to the second millennium. Akkadian has *šalāmu*, "to be intact, in good order," and the noun *šulmu*, which serves as an epistolary opening formula — the Amarna letters begin with a report on the *šulmu* of the king, his house, his horses, his land. Ugaritic has *šlm*, Aramaic *shlama*, Arabic *salām*. Everywhere the same idea: the account is in order, nothing is missing.
 
@@ -72,7 +72,7 @@ This casts a retrospective light on the Phinehas scene, and makes it logical to 
 
 But the same root also offers a way out, and it is a magnificent one.
 
-Deuteronomy commands that the altar be built of "whole stones" — **אֲבָנִים שְׁלֵמוֹת** (*avanim shlemot*), the same word again — and specifies why: no iron tool is to be lifted upon them (Deut 27:5-6). Exodus says the same thing negatively: if you build an altar of hewn stones, "you have lifted your chisel upon it, and you have profaned it" (Ex 20:25). The dressed stone is profaned. Iron, which serves to make war, cannot serve to build what reconciles.
+Deuteronomy commands that the altar be built of "whole stones" — **אֲבָנִים שְׁלֵמוֹת** (*avanim shlemot*), the same word again — and specifies why: no iron tool is to be lifted upon them (Deut 27:5-6). Exodus says the same thing negatively: if you build an altar of [hewn stones](../even-gazit-tsur/), "you have lifted your chisel upon it, and you have profaned it" (Ex 20:25). The dressed stone is profaned. Iron, which serves to make war, cannot serve to build what reconciles.
 
 "Whole," then, means here, very concretely: **what iron has not cut into**. In its most material sense, peace is the state of what has not been cut.
 
@@ -190,7 +190,7 @@ For a gesture of handing over never exists in the air. It has an addressee, and 
 
 The Qur'an itself perceived this ambiguity, and formulated it. In a remarkable passage, bedouins declare "we have believed," and the answer comes: *"Do not say you have believed; say rather: we have handed ourselves over (aslamnā) — for faith has not yet entered your hearts"* (Q 49:14). The founding text thus distinguishes handing oneself over from believing, and makes the first the **exterior** term: the threshold, not the heart.
 
-This observation displaces a burning question. One cannot apostatise from a gesture; one can only apostatise from a membership. So long as the word designates a handing over of the self, it offers no juridical purchase: there exists no register in which an interior withdrawal could be inscribed. It is by hardening the noun of action into a noun of institution — the handing over becoming adherence, adherence becoming membership, membership becoming status — that apostasy is made so much as thinkable. The slide is of the same order as the one described elsewhere on this site, which leads from the plural *umma* of Medina to the imperial *dhimma*: a word of relation congealing into a word of status.
+This observation displaces a burning question. One cannot apostatise from a gesture; one can only apostatise from a membership. So long as the word designates a handing over of the self, it offers no juridical purchase: there exists no register in which an interior withdrawal could be inscribed. It is by hardening the noun of action into a noun of institution — the handing over becoming adherence, adherence becoming membership, membership becoming status — that apostasy is made so much as thinkable. The slide is of the same order as the one described elsewhere on this site, which leads from the plural *[umma](../medina-umma-dhimma/)* of Medina to the imperial *dhimma*: a word of relation congealing into a word of status.
 
 And one must have the honesty to turn this blade against the more sympathetic camp. Against violent instrumentalisations, it is tempting to reply that etymology does not lie and that islam originally means peace and justice. Etymology does not lie, indeed. But neither does it decide. It opens a field of possibilities, within which history, relations of force, and the needs of institutions select one branch. To believe that the true meaning is the gentle meaning is still to seek a purity of origins — that is, the very gesture historical analysis must undo. It is to seek, precisely, an intact letter.
 
@@ -216,7 +216,7 @@ Perhaps that is the only fidelity worth the name: a deliberately damaged letter,
 
 A few questions this article leaves open.
 
-Is the peace promised by the prophets the end of time or the end of accounts? Does Isaiah's eschatological *shalom* — the wolf with the lamb, swords beaten into ploughshares — describe a new state, or only a ledger finally closed? The difference is not slight: in the first case peace is a creation, in the second it is merely a balance, and nothing prevents a new account from opening the next day.
+Is the peace promised by the prophets the [end of time](../slm-dominate-then-die/) or the end of accounts? Does Isaiah's eschatological *shalom* — the wolf with the lamb, swords beaten into ploughshares — describe a new state, or only a ledger finally closed? The difference is not slight: in the first case peace is a creation, in the second it is merely a balance, and nothing prevents a new account from opening the next day.
 
 Is the ban on iron at the altar a critique of sacrifice by sacrifice itself? A ritual arrangement that requires the instrument of killing not to touch the site of ritual killing may be saying, in its own language, something the prophets will say in plain speech: "I desire mercy and not sacrifice."
 

@@ -28,10 +28,10 @@ date: 2026-08-28
 | Philosophie | Aristote + commentaires d'Averroès | Cordoue → Tolède → Paris |
 | Astronomie | Astrolabe, tables astronomiques | Al-Zarqali (Cordoue) → Zacuto |
 | Mathématiques | Algèbre, algorithme, zéro, base 10 | Al-Khwarizmi (Bagdad) → Al-Andalus |
-| Navigation | Voile latine, cartographie portulane | Dhows arabes → caravelle |
-| Militaire | Poudre à canon, artillerie | Chine → Hasan al-Rammah → Al-Andalus |
-| Médecine | Canon d'Avicenne, chirurgie d'Abulcasis | Traduits à Tolède et Salerne |
-| Optique | Traité d'Ibn al-Haytham (Alhazen) | Traduit au XIIIe siècle |
+| Navigation | Voile latine, cartographie portulane | Dhows arabes → [caravelle](../spain-portugal-maritime-powers/) |
+| Militaire | Poudre à canon, artillerie | Chine → [Hasan al-Rammah](../gunpowder-turned-around/) → Al-Andalus |
+| Médecine | Canon d'Avicenne, chirurgie d'[Abulcasis](../andalusian-medicine/) | Traduits à Tolède et Salerne |
+| Optique | Traité d'[Ibn al-Haytham](../ibn-al-haytham-optics/) (Alhazen) | Traduit au XIIIe siècle |
 | Chimie | Distillation, pharmacologie | *Al-kīmiyā'* → alchimie → chimie |
 
 **Durée** : ~300 ans de transfert systématique.
@@ -46,7 +46,7 @@ date: 2026-08-28
 | 1492 | Chute de Grenade | Fin du dernier État musulman d'Ibérie |
 | 1497 | Expulsion des Juifs du Portugal | Zacuto lui-même s'exile |
 | 1502 | Conversion forcée des Musulmans de Castille | Fin de la pratique islamique légale |
-| 1609 | Expulsion des Morisques | ~300 000 personnes vers le Maghreb |
+| 1609 | Expulsion des [Morisques](../maghreb-colonization/) | ~300 000 personnes vers le Maghreb |
 
 **Point clé** : L'expulsion est *postérieure* à l'assimilation. L'Europe ferme la porte après avoir vidé la maison.
 
@@ -59,7 +59,7 @@ date: 2026-08-28
 | Amériques (1492-1550) | Navigation (astrolabe), poudre, cartographie |
 | Inde portugaise (1510) | Tables de Zacuto, artillerie navale |
 | Constantinople ottomane résiste puis s'affaiblit | Face à une Europe renforcée par ses propres outils |
-| Égypte (1798) | Artillerie (poudre arabo-chinoise), science |
+| [Égypte](../napoleon-egypt/) (1798) | Artillerie (poudre arabo-chinoise), science |
 | Algérie (1830) | Artillerie, navires |
 | Tunisie (1881), Maroc (1912) | Supériorité technologique globale |
 | Moyen-Orient (mandats 1920) | Toute la panoplie |

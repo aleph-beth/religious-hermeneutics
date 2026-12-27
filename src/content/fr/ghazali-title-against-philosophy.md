@@ -12,7 +12,7 @@ date: 2026-12-26
 description: "Le titre du Tahāfut d'Al-Ghazali condamne toute la philosophie et le mot kāfir en exclut les philosophes : après 1258, le monde sunnite ferme une porte que l'Europe rouvre."
 ---
 
-**Résumé.** Vers 1095, Al-Ghazali écrit un livre contre les philosophes. Son titre, *Tahāfut al-falāsifa*, « L'incohérence des philosophes », condamne toute la philosophie, alors que le livre ne discute que vingt idées. À la fin, il traite de *kāfir*, incroyants, ceux qui enseignent trois de ces idées. En 1258, les Mongols détruisent Bagdad. Le monde sunnite se replie, et la philosophie libre perd sa place dans l'enseignement religieux. Le titre d'Al-Ghazali donnait d'avance une raison de lui fermer la porte. L'Europe, elle, a traduit ces savants et poursuivi leurs questions, jusqu'à Galilée et Spinoza.
+**Résumé.** Vers 1095, Al-Ghazali écrit un livre contre les philosophes. Son titre, *Tahāfut al-falāsifa*, « L'incohérence des philosophes », condamne toute la philosophie, alors que le livre ne discute que vingt idées. À la fin, il traite de *kāfir*, incroyants, ceux qui enseignent trois de ces idées. En 1258, les [Mongols](../islam-europe-chronology/) détruisent Bagdad. Le monde sunnite se replie, et la philosophie libre perd sa place dans l'enseignement religieux. Le titre d'Al-Ghazali donnait d'avance une raison de lui fermer la porte. L'Europe, elle, a traduit ces savants et poursuivi leurs questions, jusqu'à Galilée et Spinoza.
 
 ## 1. Le titre condamne toute la philosophie {#s1}
 
@@ -24,7 +24,7 @@ Mais on retient un titre plus facilement qu'un livre. Celui qui ne connaît que 
 
 ## 2. Le mot *kāfir* appliqué aux philosophes {#s2}
 
-À cette condamnation s'ajoute un mot : *kāfir*. Al-Ghazali l'applique à ceux qui enseignent que :
+À cette condamnation s'ajoute un mot : *[kāfir](../kpr-kfr-recouvrement/)*. Al-Ghazali l'applique à ceux qui enseignent que :
 
 1. le monde est éternel ;
 2. Dieu connaît les lois générales, mais pas chaque événement particulier ;
@@ -48,11 +48,11 @@ Le mot *falāsifa*, lui, vient du grec *philosophia*. Les deux mots ensemble fon
 | **1258** | **Les Mongols détruisent Bagdad** |
 | 1259 | Fondation de l'observatoire de Maragha, sous les Mongols |
 
-Al-Ghazali vit donc un siècle et demi **avant** la destruction de Bagdad. Il enseigne dans cette ville quand elle est encore un grand centre du savoir. En son temps, la philosophie peut encore se défendre. Averroès le fait vers 1180 dans *L'incohérence de L'incohérence*. Il soutient aussi qu'on ne peut pas déclarer un philosophe *kāfir* avec certitude, puisque les savants n'ont jamais été tous d'accord sur ces questions.
+Al-Ghazali vit donc un siècle et demi **avant** la destruction de Bagdad. Il enseigne dans cette ville quand elle est encore un grand centre du savoir. En son temps, la philosophie peut encore se défendre. [Averroès](../averroes-maimonides/) le fait vers 1180 dans *L'incohérence de L'incohérence*. Il soutient aussi qu'on ne peut pas déclarer un philosophe *kāfir* avec certitude, puisque les savants n'ont jamais été tous d'accord sur ces questions.
 
 ## 4. Après 1258 : la porte se ferme {#s4}
 
-En 1258, les Mongols prennent Bagdad et tuent le calife. Le monde sunnite arabe perd sa capitale et une partie de ses bibliothèques. Cordoue était déjà tombée vingt-deux ans plus tôt. Les deux grands foyers de la philosophie arabe ont disparu.
+En 1258, les Mongols prennent Bagdad et tuent le calife. Le monde sunnite arabe perd sa capitale et une partie de ses bibliothèques. Cordoue était déjà tombée vingt-deux ans plus tôt. Les deux grands foyers de la [philosophie arabe](../falsafa-caliphate/) ont disparu.
 
 Un monde menacé cherche d'abord à survivre. Au Caire, sous les Mamelouks, on protège ce qui unit la communauté : le droit, le hadith, la doctrine. La philosophie, qui pose des questions, paraît dangereuse.
 
@@ -81,7 +81,7 @@ La fermeture n'a donc pas créé cette transmission. Elle en a changé la porté
 Deux exemples, parmi d'autres :
 
 - **Galilée (1564-1642).** Vers 1590, à Pise, il écrit sur le mouvement des corps. Le débat dont il hérite oppose Aristote à Ibn Bajja, l'Avempace des Latins, philosophe de Saragosse mort en 1138. L'Europe connaît les idées d'Ibn Bajja parce qu'Averroès les a discutées. Des historiens rapprochent les premières thèses de Galilée de celles d'Ibn Bajja.
-- **Spinoza (1632-1677).** Il lit Maïmonide, né à Cordoue, qui a écrit son *Guide des égarés* en arabe et s'est nourri d'Al-Farabi et d'Avicenne. Il le cite et le critique dans son *Traité théologico-politique* (1670). Il y demande qu'on lise la Bible comme un texte qui a une histoire. En 1672, Johannes Bouwmeester, qui le connaissait, traduit très probablement en néerlandais *Hayy ibn Yaqzan*, le roman philosophique d'Ibn Tufayl.
+- **Spinoza (1632-1677).** Il lit [Maïmonide](../maimonides-spinoza/), né à Cordoue, qui a écrit son *Guide des égarés* en arabe et s'est nourri d'Al-Farabi et d'Avicenne. Il le cite et le critique dans son *Traité théologico-politique* (1670). Il y demande qu'on lise la Bible comme un texte qui a une histoire. En 1672, Johannes Bouwmeester, qui le connaissait, traduit très probablement en néerlandais *Hayy ibn Yaqzan*, le roman philosophique d'Ibn Tufayl.
 
 Galilée appartient à la révolution scientifique, et Spinoza prépare les Lumières. Tous deux ont aussi été condamnés : Galilée par l'Église en 1633, Spinoza par sa communauté en 1656. L'Europe fermait donc des portes, elle aussi. Mais aucun pouvoir n'y contrôlait toutes les écoles, toutes les villes et toutes les imprimeries : une idée interdite ici pouvait être publiée ailleurs.
 

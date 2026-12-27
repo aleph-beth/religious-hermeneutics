@@ -20,7 +20,7 @@ This first article of the dossier establishes a central fact that later confessi
 
 ## 2. Yathrib before the pact: a plural city where Judaism was structural {#s2}
 
-At the beginning of the 7th century, Yathrib was not a Muslim city hosting minorities. It was an agricultural oasis structured by five major tribal groups, of which **three were long-established Jewish tribes** — the Banū Qaynuqāʿ, Banū Naḍīr, and Banū Qurayẓa — with their own economic networks (metalwork, date-palm agriculture, trade), their own fortresses, their own law, and their own political memory. The Arab clans, Aws and Khazraj, exhausted by decades of vendetta warfare (culminating in the battle of Buʿāth, c. 617), were themselves religiously composite.
+At the beginning of the 7th century, Yathrib was not a Muslim city hosting minorities. It was an agricultural oasis structured by five major tribal groups, of which **three were long-established [Jewish tribes](../jews-medina-isa/)** — the Banū Qaynuqāʿ, Banū Naḍīr, and Banū Qurayẓa — with their own economic networks (metalwork, date-palm agriculture, trade), their own fortresses, their own law, and their own political memory. The Arab clans, Aws and Khazraj, exhausted by decades of vendetta warfare (culminating in the battle of Buʿāth, c. 617), were themselves religiously composite.
 
 When Muhammad arrived from Mecca with the Muhājirūn, he was received first of all as the **arbiter** (*ḥakam*) of a city in crisis, not as the sovereign of a constituted confessional community. The Charter is the instrument of that arbitration: it belongs to the Semitic genre of the **covenant pact**, in continuity with the biblical *berît* — a framework that regulates plurality without seeking to dissolve it.
 

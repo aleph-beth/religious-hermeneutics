@@ -235,7 +235,7 @@ Le midrash fait d'Adam, après la transgression du jardin, le premier *baʿal te
 
 > *« Grande est la teshuvah, qui transforme les fautes volontaires en mérites. »* (*Yoma* 86b)
 
-L'aphorisme amoraïque pousse la grammaire à son acmè. La *teshuvah* ne fait pas que *recouvrir* la faute (geste *kpr*) : elle la *transforme*. La faute volontaire (*zadon*) devient, par la dynamique du retour, un *mérite* (*zekhut*). La pierre rejetée devient pierre angulaire ; la blessure devient lieu de force. Cette idée — que la faute, *recouverte par la teshuvah*, devient ressource — est l'une des contributions juives les plus singulières à la grammaire du pardon.
+L'aphorisme amoraïque pousse la grammaire à son acmè. La *teshuvah* ne fait pas que *recouvrir* la faute (geste *kpr*) : elle la *transforme*. La faute volontaire (*zadon*) devient, par la dynamique du retour, un *mérite* (*zekhut*). La pierre rejetée devient [pierre angulaire](../even-gazit-tsur/) ; la blessure devient lieu de force. Cette idée — que la faute, *recouverte par la teshuvah*, devient ressource — est l'une des contributions juives les plus singulières à la grammaire du pardon.
 
 ### 4 La *teshuvah* monte jusqu'au Trône
 
@@ -282,9 +282,9 @@ Cette continuité est cohérente avec la thèse générale du dossier : la racin
 
 ### 4 Une grammaire commune du pardon comme recouvrement-effacement
 
-Yom Kippour, la *kapporet* paulinienne, le *takfīr* divin coranique : trois configurations distinctes d'une *même grammaire*. Dans toutes, Dieu *couvre* la faute pour qu'apparaisse à nouveau le visage humain. Dans toutes, le pardon n'est pas une simple disposition affective mais une *opération* — geste, rite, sacrifice, parole. Dans toutes, le *kpr* est l'opérateur central.
+Yom Kippour, la *kapporet* paulinienne, le *[takfīr](../kpr-kfr-takfir/)* divin coranique : trois configurations distinctes d'une *même grammaire*. Dans toutes, Dieu *couvre* la faute pour qu'apparaisse à nouveau le visage humain. Dans toutes, le pardon n'est pas une simple disposition affective mais une *opération* — geste, rite, sacrifice, parole. Dans toutes, le *kpr* est l'opérateur central.
 
-Les théologies divergent — sur le caractère répété ou unique du sacrifice, sur la médiation prêtre ou Christ, sur la grâce inconditionnelle ou la collaboration humaine. Mais la *grammaire* est partagée. Et cette grammaire partagée est exactement ce que l'usage moderne polémique du mot *kāfir* a perdu.
+Les théologies divergent — sur le caractère répété ou unique du sacrifice, sur la médiation prêtre ou Christ, sur la grâce inconditionnelle ou la collaboration humaine. Mais la *grammaire* est partagée. Et cette grammaire partagée est exactement ce que l'usage moderne polémique du mot *[kāfir](../kpr-kfr-recouvrement/)* a perdu.
 
 ---
 

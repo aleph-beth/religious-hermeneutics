@@ -24,9 +24,9 @@ date: 2026-08-28
 | | Détail |
 |---|---|
 | **Nom complet** | Abu al-Qasim Khalaf ibn al-Abbas al-Zahrawi |
-| **Lieu** | Madinat al-Zahra, faubourg de Cordoue |
+| **Lieu** | Madinat al-Zahra, faubourg de [Cordoue](../cordoba-enlightenment/) |
 | **Oeuvre majeure** | *Kitab al-Tasrif li-man 'ajiza 'an al-ta'lif* (La Méthode, 30 volumes) |
-| **Traduction latine** | Gérard de Crémone, Tolède, XIIe siècle |
+| **Traduction latine** | Gérard de Crémone, [Tolède](../reception-expulsion-conquest-mechanism/), XIIe siècle |
 
 **Ce qu'il invente** :
 
@@ -54,11 +54,11 @@ Le trentième volume du *Tasrif*, consacré à la chirurgie, est une révolution
 - L'insistance sur l'**observation clinique directe** contre l'argument d'autorité
 - La collaboration systématique médecin-pharmacien (avec Ibn Rushd/Averroès, qui écrit le *Kulliyyat* comme complément théorique au *Taysir*)
 
-Le tandem **Ibn Zuhr (pratique) + Averroès (théorie)** préfigure la division moderne entre médecine clinique et médecine théorique.
+Le tandem **Ibn Zuhr (pratique) + [Averroès](../averroes-maimonides/) (théorie)** préfigure la division moderne entre médecine clinique et médecine théorique.
 
 ### Maïmonide médecin (1138-1204) — La synthèse gréco-arabo-juive
 
-Maïmonide, au-delà de son oeuvre philosophique, est médecin personnel de la cour de Saladin au Caire. Ses traités médicaux — écrits en arabe — couvrent l'asthme, les hémorroïdes, les poisons, la diététique, et surtout la santé mentale.
+[Maïmonide](../maimonides-spinoza/), au-delà de son oeuvre philosophique, est médecin personnel de la cour de Saladin au Caire. Ses traités médicaux — écrits en arabe — couvrent l'asthme, les hémorroïdes, les poisons, la diététique, et surtout la santé mentale.
 
 Son *Traité sur l'asthme* est le premier texte à noter la composante psychosomatique de la maladie. Ses *Aphorismes médicaux* (1 500 aphorismes organisés en 25 chapitres) circulent dans toute l'Europe latine.
 

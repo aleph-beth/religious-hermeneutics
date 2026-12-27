@@ -40,7 +40,7 @@ A grammatical detail that will matter: *even* is a **feminine** word, despite it
 
 Ancient readers did not practise historical linguistics; they practised listening. And to the ear, *even* (א־ב־ן) contains two words: **אָב** (*av*), the father, and **בֵּן** (*ben*), the son. The midrashic tradition made ample use of this decomposition: the stone is the place where father and son hold together, which makes it the very image of transmission.
 
-Is this an etymology? No, and it must be said plainly: historically, *even* is not formed from *av* and *ben*. But the procedure is neither an accident nor a naïveté. The biblical text itself plays on these sonic proximities. Psalm 118 rhymes the stone with the builders — "the *even* which the *bonim* (builders) rejected has become the head of the corner" (Ps 118:22) — and the verb בנה (*banah*), to build, sounds like *ben*, the son. To build and to beget share, in Hebrew, the same acoustic neighbourhood. The midrash merely carries to its conclusion a possibility already deposited in the language.
+Is this an etymology? No, and it must be said plainly: historically, *even* is not formed from *av* and *ben*. But the procedure is neither an accident nor a naïveté. The biblical text itself plays on these sonic proximities. Psalm 118 rhymes the stone with the builders — "the *even* which the *bonim* (builders) rejected has become the head of the corner" (Ps 118:22) — and the verb בנה (*banah*), to build, sounds like *ben*, the son. To build and to beget share, in Hebrew, the same acoustic neighbourhood. The [midrash](../midrash-water/) merely carries to its conclusion a possibility already deposited in the language.
 
 This kinship between stone and childbirth is not, moreover, merely a matter of sound. The dual **אָבְנַיִם** (*ovnayim*), "the two stones," designates in biblical Hebrew the birthing stool — the two blocks upon which the woman in labour braced herself. Pharaoh orders the Hebrew midwives to watch the births "upon the *ovnayim*" (Exodus 1:16). The same word, in Jeremiah, designates the potter's wheel: the prophet goes down to the potter's house and finds him "doing his work upon the *ovnayim*" (Jer 18:3).
 
@@ -56,7 +56,7 @@ Exodus 20:25: "If you make me an altar of stones, you shall not build them of he
 
 Deuteronomy 27:5-6: "There you shall build an altar to YHWH your God, an altar of stones; you shall not bring iron upon them. It is of whole stones (*avanim shlemot*) that you shall build the altar."
 
-The dividing line, then, does not run between stone and rock, but within stone itself: **גָּזִית** (*gazit*), cut stone, from the root גזז which also gives the shearing of sheep — the idea of cutting away — against **שְׁלֵמָה** (*shlemah*), the whole stone, complete, intact. The same root as *shalom*: that which is *shalem* is that to which nothing is lacking.
+The dividing line, then, does not run between stone and rock, but within stone itself: **גָּזִית** (*gazit*), cut stone, from the root גזז which also gives the shearing of sheep — the idea of cutting away — against **שְׁלֵמָה** (*shlemah*), the whole stone, complete, intact. The same root as *[shalom](../shalom-shillem/)*: that which is *shalem* is that to which nothing is lacking.
 
 The Mishnah will harden the rule further. For the altar, the stones are drawn from the virgin soil of the valley of Beit Kerem, digging down to unworked rock, and if iron touches a stone, it is disqualified (tractate *Middot* 3:4). Contact suffices; it is not even necessary that the stone should have been cut into.
 
@@ -96,7 +96,7 @@ In other words: holiness is not in the matter. It is the same stone everywhere. 
 
 The Mekhilta's reasoning rested on a premise: the stones of the altar "do not see, do not hear, do not speak." It was this muteness that made the argument effective — if iron is spared to what feels nothing, how much more so to what feels.
 
-Yet the Bible, elsewhere, says exactly the opposite. There exists a whole dossier of stones that hear, that testify, and that cry out. And it is this dossier that the Gospels will take up.
+Yet the Bible, elsewhere, says exactly the opposite. There exists a whole dossier of stones that hear, that testify, and that cry out. And it is this dossier that [the Gospels](../gospels-midrash-to-history/) will take up.
 
 At the end of the book of Joshua, the covenant is concluded at Shechem, and Joshua sets up a stone under the oak of the sanctuary. His formula is striking: "Behold, this stone shall be a witness against us, **for it has heard** all the words that YHWH has spoken to us" (Josh 24:27). The stone is not a memorandum: it is a witness in full standing, because it was there and it listened.
 
@@ -136,7 +136,7 @@ There is more. This sentence answers point by point to Isaiah 51, which we shall
 
 ## 12. Daniel 2: the stone not cut by hands {#s12}
 
-One last echo deserves mention, because it closes the theme of iron. In the book of Daniel, Nebuchadnezzar dreams of a statue made of gold, silver, bronze, iron, and clay. A stone detaches itself from the mountain **"without the aid of any hand"** (Dan 2:34), strikes the statue at the feet, pulverises the metals — then grows until it becomes a mountain filling the whole earth.
+One last echo deserves mention, because it closes the theme of iron. In the book of Daniel, [Nebuchadnezzar](../nabu/) dreams of a statue made of gold, silver, bronze, iron, and clay. A stone detaches itself from the mountain **"without the aid of any hand"** (Dan 2:34), strikes the statue at the feet, pulverises the metals — then grows until it becomes a mountain filling the whole earth.
 
 The unworked stone destroys the empire of metals, and becomes bedrock again. The New Testament knows this text and combines it with that of the psalm: after quoting "the stone which the builders rejected," Luke adds that whoever falls upon that stone will be broken, and that the one upon whom it falls will be crushed (Luke 20:17-18). The cornerstone, Isaiah's stone of stumbling, and Daniel's uncut stone have fused into a single image.
 

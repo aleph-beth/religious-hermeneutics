@@ -12,7 +12,7 @@ date: 2026-12-26
 description: "The title of al-Ghazali's Tahāfut condemns all philosophy and the word kāfir excludes the philosophers: after 1258, the Sunni world closes a door that Europe reopens."
 ---
 
-**Abstract.** Around 1095, al-Ghazali wrote a book against the philosophers. Its title, *Tahāfut al-falāsifa*, "The Incoherence of the Philosophers", condemns philosophy as a whole, yet the book discusses only twenty ideas. At the end, he deals with the *kāfir*, the unbelievers, those who teach three of these ideas. In 1258, the Mongols destroyed Baghdad. The Sunni world withdrew into itself, and free philosophy lost its place in religious education. Al-Ghazali's title already provided a ready-made reason to shut that door. Europe, for its part, translated these scholars and carried their questions forward, as far as Galileo and Spinoza.
+**Abstract.** Around 1095, al-Ghazali wrote a book against the philosophers. Its title, *Tahāfut al-falāsifa*, "The Incoherence of the Philosophers", condemns philosophy as a whole, yet the book discusses only twenty ideas. At the end, he deals with the *kāfir*, the unbelievers, those who teach three of these ideas. In 1258, the [Mongols](../islam-europe-chronology/) destroyed Baghdad. The Sunni world withdrew into itself, and free philosophy lost its place in religious education. Al-Ghazali's title already provided a ready-made reason to shut that door. Europe, for its part, translated these scholars and carried their questions forward, as far as Galileo and Spinoza.
 
 ## 1. The title condemns all philosophy {#s1}
 
@@ -24,7 +24,7 @@ But a title is remembered more easily than a book. Whoever knows only the title 
 
 ## 2. The word *kāfir* applied to the philosophers {#s2}
 
-To this condemnation is added a word: *kāfir*. Al-Ghazali applies it to those who teach that:
+To this condemnation is added a word: *[kāfir](../kpr-kfr-recouvrement/)*. Al-Ghazali applies it to those who teach that:
 
 1. the world is eternal;
 2. God knows general laws, but not each particular event;
@@ -48,11 +48,11 @@ The word *falāsifa*, for its part, comes from the Greek *philosophia*. The two 
 | **1258** | **The Mongols destroy Baghdad** |
 | 1259 | Foundation of the Maragha observatory, under the Mongols |
 
-Al-Ghazali thus lived a century and a half **before** the destruction of Baghdad. He taught in that city while it was still a great center of learning. In his time, philosophy could still defend itself. Averroes does so around 1180 in *The Incoherence of the Incoherence*. He also argues that a philosopher cannot be declared *kāfir* with certainty, since the scholars have never all agreed on these questions.
+Al-Ghazali thus lived a century and a half **before** the destruction of Baghdad. He taught in that city while it was still a great center of learning. In his time, philosophy could still defend itself. [Averroes](../averroes-maimonides/) does so around 1180 in *The Incoherence of the Incoherence*. He also argues that a philosopher cannot be declared *kāfir* with certainty, since the scholars have never all agreed on these questions.
 
 ## 4. After 1258: the door closes {#s4}
 
-In 1258, the Mongols took Baghdad and killed the caliph. The Arab Sunni world lost its capital and part of its libraries. Cordoba had already fallen twenty-two years earlier. The two great centers of Arab philosophy had disappeared.
+In 1258, the Mongols took Baghdad and killed the caliph. The Arab Sunni world lost its capital and part of its libraries. Cordoba had already fallen twenty-two years earlier. The two great centers of [Arab philosophy](../falsafa-caliphate/) had disappeared.
 
 A threatened world first seeks to survive. In Cairo, under the Mamluks, what unites the community is protected: law, hadith, doctrine. Philosophy, which asks questions, seems dangerous.
 
@@ -81,7 +81,7 @@ The closure therefore did not create this transmission. It changed its scope. Qu
 Two examples, among others:
 
 - **Galileo (1564-1642).** Around 1590, in Pisa, he wrote on the motion of bodies. The debate he inherited opposes Aristotle to Ibn Bajja, the Avempace of the Latins, a philosopher of Zaragoza who died in 1138. Europe knows Ibn Bajja's ideas because Averroes discussed them. Historians connect Galileo's early theses with those of Ibn Bajja.
-- **Spinoza (1632-1677).** He read Maimonides, born in Cordoba, who wrote his *Guide for the Perplexed* in Arabic and drew on al-Farabi and Avicenna. He cites and criticizes him in his *Theological-Political Treatise* (1670). There he asks that the Bible be read as a text that has a history. In 1672, Johannes Bouwmeester, who knew him, very probably translated into Dutch *Hayy ibn Yaqzan*, Ibn Tufayl's philosophical novel.
+- **Spinoza (1632-1677).** He read [Maimonides](../maimonides-spinoza/), born in Cordoba, who wrote his *Guide for the Perplexed* in Arabic and drew on al-Farabi and Avicenna. He cites and criticizes him in his *Theological-Political Treatise* (1670). There he asks that the Bible be read as a text that has a history. In 1672, Johannes Bouwmeester, who knew him, very probably translated into Dutch *Hayy ibn Yaqzan*, Ibn Tufayl's philosophical novel.
 
 Galileo belongs to the scientific revolution, and Spinoza prepares the Enlightenment. Both were also condemned: Galileo by the Church in 1633, Spinoza by his community in 1656. Europe too was closing doors. But no power there controlled all the schools, all the cities and all the printing presses: an idea banned here could be published elsewhere.
 

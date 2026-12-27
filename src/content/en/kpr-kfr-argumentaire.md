@@ -16,7 +16,7 @@ date: 2026-05-09
 
 ## 1. The thesis in one sentence {#s1}
 
-**Dominant contemporary usage of the word *kāfir* — that which circulates in a significant part of globalized Islamic discourse and is mirrored by Western Islamophobia — constitutes a modern and minoritarian rupture with the deep memory of the Semitic root *k-p-r / k-f-r*, whose plurality of meanings (material, cultic, expiatory, juridical, agrarian, mystical, theological) has been held together by all the great inheriting traditions (rabbinic, Christian, Sufi, falsafian, classical Sunni and Shīʿī) until the turning point of the 18th-20th centuries.**
+**Dominant contemporary usage of the word *[kāfir](../kpr-kfr-recouvrement/)* — that which circulates in a significant part of globalized Islamic discourse and is mirrored by Western Islamophobia — constitutes a modern and minoritarian rupture with the deep memory of the Semitic root *k-p-r / k-f-r*, whose plurality of meanings (material, cultic, expiatory, juridical, agrarian, mystical, theological) has been held together by all the great inheriting traditions (rabbinic, Christian, Sufi, falsafian, classical Sunni and Shīʿī) until the turning point of the 18th-20th centuries.**
 
 This thesis is neither apologetic (it does not defend an ideal Islam against deviants) nor polemically external (it does not attack Islam from outside). It is *philological and comparative*. It rests on primary texts, critical translations, and the received history of the root, as the entire *Kafir / Kippur* dossier has established.
 
@@ -24,11 +24,11 @@ This thesis is neither apologetic (it does not defend an ideal Islam against dev
 
 ## 2. Position of the problem: the two mirrors {#s2}
 
-Anyone who today opens a Western newspaper, a jihadist website, a Saudi schoolbook, a televised sermon or a public conversation on Islam will encounter the word *kāfir* with one *single* dominant meaning: *the unbeliever*, the infidel, the non-Muslim, in a stable and negative polemical charge. On the radical Islamist side, this word grounds military operations; on the Islamophobic side, it grounds essentializations. From both sides, it is *the same word* in *the same single meaning*.
+Anyone who today opens a Western newspaper, a jihadist website, a Saudi schoolbook, a televised sermon or a public conversation on Islam will encounter the word *kāfir* with one *single* dominant meaning: *the unbeliever*, the infidel, the non-Muslim, in a stable and negative polemical charge. On the radical [Islamist](../veil-over-the-seed/) side, this word grounds military operations; on the Islamophobic side, it grounds essentializations. From both sides, it is *the same word* in *the same single meaning*.
 
 **Yet no reader who has frequented the primary sources of pre-Islamic Arabic, the Qur'an itself, classical *kalām*, *falsafa*, Sufism, can accept this reduction.** The root *k-f-r* is, in these sources, *plurivocal*. Reducing it to a single sense belongs to a discursive operation that is neither philological nor theological, but political and identitarian.
 
-The present article recapitulates the argument diffused through the four preceding articles and concentrates it into a *grid of semantic reopening*. Its intention is explicitly *engaged*: not in the sense of partisan polemic, but in the sense of an *engaged comparative philology*, in continuity with the tradition of Massignon, Corbin, Arkoun, Reynolds, Boyarin.
+The present article recapitulates the argument diffused through the four preceding articles and concentrates it into a *grid of semantic reopening*. Its intention is explicitly *engaged*: not in the sense of partisan polemic, but in the sense of an *engaged [comparative philology](../method-sheet/)*, in continuity with the tradition of Massignon, Corbin, Arkoun, Reynolds, Boyarin.
 
 ---
 
@@ -74,7 +74,7 @@ Any student of Semitic languages familiar with Lane (*Arabic-English Lexicon* VI
 
 ### 2 Internal Qur'anic argument
 
-The Qur'an itself *preserves* plurality. Divine *takfīr* (Q 5:65; 8:29; 64:9; 4:31) and the *kaffāra* (Q 5:89; 4:92; 58:3-4) are *positive* there. Q 57:20 employs *al-kuffār* in its archaic agricultural sense. **To reduce Qur'anic *kufr* to a single pole is therefore an operation that *contradicts the canonical text itself*.**
+The Qur'an itself *preserves* plurality. Divine *[takfīr](../kpr-kfr-takfir/)* (Q 5:65; 8:29; 64:9; 4:31) and the *kaffāra* (Q 5:89; 4:92; 58:3-4) are *positive* there. Q 57:20 employs *al-kuffār* in its archaic agricultural sense. **To reduce Qur'anic *kufr* to a single pole is therefore an operation that *contradicts the canonical text itself*.**
 
 ### 3 Argument from classical *kalām*
 
@@ -94,7 +94,7 @@ Classical Sufism *inverted* the root. Hallāj, Ibn ʿArabī, Rūmī, ʿAṭṭā
 
 ### 6 Comparative argument
 
-The Jewish and Christian traditions, which inherit the same root, have massively preserved its positive pole: Yom Kippur remains the summit of the Jewish calendar; the *kapporet* was christologized in Paul; the sower and the grain nourished the evangelical imaginary. A root that, in the sister tradition, is *salvific* cannot, in the Islamic tradition, be *univocally anathematic* — except by performing an explicit rupture.
+The Jewish and Christian traditions, which inherit the same root, have massively preserved its positive pole: [Yom Kippur](../kpr-kfr-yom-kippour/) remains the summit of the Jewish calendar; the *kapporet* was christologized in Paul; the sower and the grain nourished the evangelical imaginary. A root that, in the sister tradition, is *salvific* cannot, in the Islamic tradition, be *univocally anathematic* — except by performing an explicit rupture.
 
 ### 7 Partial conclusion
 

@@ -12,7 +12,7 @@ date: 2026-12-16
 
 **Abstract**
 
-The Bible's most effective prophet is also its most ridiculous: five Hebrew words convert a capital city, and that success plunges their speaker into an anger that goes so far as a wish to die. The Book of Jonah (Yonah, יונה, 48 verses) overturns the prophetic genre: the pagans pray, the animals fast, God repents, and the prophet alone resists. Yet tradition reads it at the Minḥa service of Yom Kippur (b. Megillah 31a), even though the root K-P-R never appears in it. The title "When God Mocks the Prophets" is taken here as a reading angle: no published work under this title was found.
+The Bible's most effective prophet is also its most ridiculous: five Hebrew words convert a capital city, and that success plunges their speaker into an anger that goes so far as a wish to die. The Book of Jonah (Yonah, יונה, 48 verses) overturns the prophetic genre: the pagans pray, the animals fast, God repents, and the prophet alone resists. Yet tradition reads it at the Minḥa service of Yom Kippur (b. Megillah 31a), even though the [root K-P-R](../kpr-kfr-histoire/) never appears in it. The title "When God Mocks the Prophets" is taken here as a reading angle: no published work under this title was found.
 
 **Plan.** I. Chronological reading. II. Thematic analysis. III. Method: root, variants and matrices. IV. Root families of the key words, with all their variants and etymology. V. Comparative parallels. Bibliography, conclusion and related questions.
 
@@ -56,7 +56,7 @@ The story follows a double movement: Jonah descends (ch. 1-2), then God brings h
 
 **3:1.** Shenit, "a second time": God starts again.
 
-**3:3-4.** The city requires three days' journey; Jonah makes one and preaches five words: ‘od arba‘im yom ve-Ninveh nehpakhet. No divine name, no call to repentance. Hafakh is the verb of Sodom (Gen 19:25), but also of transformation (1 Sam 10:6). Rashi notes the double meaning: Nineveh will be "overturned", by conversion.
+**3:3-4.** The city requires three days' journey; Jonah makes one and preaches five words: ‘od arba‘im yom ve-Ninveh nehpakhet. No divine name, no call to repentance. Hafakh is the verb of [Sodom](../sodom-babel-two-ends/) (Gen 19:25), but also of transformation (1 Sam 10:6). Rashi notes the double meaning: Nineveh will be "overturned", by conversion.
 
 **3:5-9.** The Ninevites believe (va-ya’aminu… be-’lohim). The king rises from his throne (kisse’), covers himself with sackcloth (va-yekhas saq), decrees a fast down to the cattle, and orders them to quit ha-ḥamas asher be-khappeihem, "the violence that is in their hands" (3:8). Mi yodea‘ yashuv ve-niḥam ha-’elohim (3:9).
 
@@ -88,7 +88,7 @@ Nine themes carry the book; all converge on a conflict between the truth of the 
 6. **Truth against mercy.** Emet (Amittai) against raḥamim. The Mekhilta (Bo, Pisḥa 1): Jonah flees because the nations, quick to repent, would condemn Israel by contrast; he defends "the honor of the son against that of the Father". The Yerushalmi (Sanhédrin 11:5): he fears being taken for a false prophet.
 7. **The plant, a pedagogy by objects.** Qal va-ḥomer reasoning: pity (ḥus) for what cost nothing grounds pity for 120,000 lives.
 8. **God's repentance.** Against 1 Sam 15:29 ("he is not a man that he should repent"), Jonah illustrates the conditional prophecy of Jer 18:7-8: the oracle is a warning meant not to come to pass.
-9. **The liturgical time.** Yom Kippur reading; the Coptic and Syriac fast of the Ninevites (Ṣawm Nīnawā, Bā‘ūthā d-Nīnwāyē), three days before Lent. The book is the ritual paradigm of expiation, without its technical vocabulary.
+9. **The liturgical time.** [Yom Kippur](../kpr-kfr-yom-kippour/) reading; the Coptic and Syriac fast of the Ninevites (Ṣawm Nīnawā, Bā‘ūthā d-Nīnwāyē), three days before Lent. The book is the ritual paradigm of expiation, without its technical vocabulary.
 
 ## 4. Method: Root, Variants and Matrices {#s4}
 
@@ -114,7 +114,7 @@ Each family starts from the word of Jonah, then gives all its variants: derivati
 |---|---|---|---|---|
 | dag, dagah | D-G(H) | fish (m. / f.) | A | 2:1 (dag), 2:2 (dagah): the change of gender feeds the midrash |
 | va-yidgu la-rov | D-G-H | "to multiply like fish" (Gen 48:16) | A | the fish as image of multitude, like Nineveh |
-| dagan; Dagon | D-G-N | grain; Philistine god | B | real etymology: Ug. Dagan, god of grain; Rashi and Radak (1 Sam 5:4) read "fish-god" (folk etymology) |
+| dagan; Dagon | D-G-N | grain; Philistine god | B | real etymology: Ug. Dagan, god of grain; Rashi and Radak (1 Sam 5:4) read "fish-god" ([folk etymology](../method-sheet/)) |
 | da’ag, de’agah | D-’-G | to worry, anguish | B | Jonah's anguish at the bottom of the sea |
 | dagar | D-G-R | to brood (Jer 17:11) | B | the fish-matrix of midrash |
 | degel | D-G-L | banner (Num 2; Song 2:4) | C | exact permutation of GD-L |
@@ -127,7 +127,7 @@ Each family starts from the word of Jonah, then gives all its variants: derivati
 | giddef, giddufim | G-D-F | to revile, to blaspheme | B | see the Arabic cognate jaddafa below |
 | gedi | G-D-Y | kid (young goat) | B | the cattle that fast (3:7) |
 
-**Cognates.** Ar. jadd "fortune" and "grandfather" (= Heb. gad); jadda "to cut, to be new" (jadīd, freshly cut), "to be serious"; jadala "to twist tight, to make firm", linked to G-D-L by several lexicons; jada‘a "to mutilate" (= gada‘); jidār "wall" (= gader); jady "kid" (= gedi). Jaddafa, tajdīf: "to despise a favor", glossed by kufr al-ni‘ma (to be verified in Lisān al-‘Arab, s.v. J-D-F). An unexpected bridge between G-D-F (blasphemy) and K-F-R (ingratitude). Ug. dg "fish". Arabic has no dag: it says samak, ḥūt (Quran 37:142), nūn (Dhū l-Nūn, 21:87); Aramaic and Syriac say nūnā (Targum 2:1: nuna rabba).
+**Cognates.** Ar. jadd "fortune" and "grandfather" (= Heb. gad); jadda "to cut, to be new" (jadīd, freshly cut), "to be serious"; jadala "to twist tight, to make firm", linked to G-D-L by several lexicons; jada‘a "to mutilate" (= gada‘); jidār "wall" (= gader); jady "kid" (= gedi). Jaddafa, tajdīf: "to despise a favor", glossed by kufr al-ni‘ma (to be verified in Lisān al-‘Arab, s.v. J-D-F). An unexpected bridge between G-D-F (blasphemy) and [K-F-R](../kpr-kfr-recouvrement/) (ingratitude). Ug. dg "fish". Arabic has no dag: it says samak, ḥūt (Quran 37:142), nūn (Dhū l-Nūn, 21:87); Aramaic and Syriac say nūnā (Targum 2:1: nuna rabba).
 
 **Reading.** The G-D core has two poles: "cut, delimit" (G-D-D, G-D-‘, G-D-R) and "grow" (G-D-L). Jonah plays on both: the greatness of Nineveh exceeds any limit the prophet would set for it.
 

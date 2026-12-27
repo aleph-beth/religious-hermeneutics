@@ -32,7 +32,7 @@ Ce genre suppose un lecteur équipé : il doit entendre l'écho, reconnaître le
 
 ### La traduction transporte le contenu, pas le genre
 
-Quand un texte midrashique est traduit en grec, chaque mot passe, mais le mode d'emploi ne passe pas. L'allitération disparaît, le jeu de noms devient inaudible, la citation implicite devient une phrase ordinaire. Le texte traduit est exact, et pourtant il a changé de nature : il ne signale plus qu'il est une réécriture. Le lecteur grec n'a aucune chance de savoir qu'il lit un midrash, car la langue de destination ne marque pas la non-littéralité.
+Quand un texte midrashique est traduit en grec, chaque mot passe, mais le mode d'emploi ne passe pas. L'allitération disparaît, le jeu de noms devient inaudible, la citation implicite devient une phrase ordinaire. Le texte traduit est exact, et pourtant il a changé de nature : il ne signale plus qu'il est une réécriture. Le lecteur grec n'a aucune chance de savoir qu'il lit un [midrash](../midrash-water/), car la langue de destination ne marque pas la non-littéralité.
 
 L'hypothèse dite « midrashique » avance précisément cela : les premiers textes chrétiens ne sont pas des documents rapportant des faits historiques, mais des textes de nature midrashique, écrits en hébreu avant d'être traduits dans leur grec actuel ([Le champ du Midrash, « Allitérations et Rétroversion »](https://www.lechampdumidrash.net/category/lecture-midrashique-des-evangiles/)).
 
@@ -45,7 +45,7 @@ Le même verset, selon le régime, est une figure ou un constat. Le miracle appa
 
 ### La canonisation referme le piège
 
-Le canon fixe la langue, la langue fixe le régime de lecture, et le régime devient indiscernable du contenu. La génération hellénophone ne peut plus remonter vers l'intention midrashique : le code de lecture est mort, le texte reste. Il se referme alors sur le seul mode de lecture disponible, le littéral. La théologie se construit sur ce texte littéralisé, et les miracles deviennent des articles de foi. L'évolution est historique et en trois temps :
+Le canon fixe la langue, la langue fixe le régime de lecture, et le régime devient indiscernable du contenu. La génération hellénophone ne peut plus remonter vers l'intention midrashique : le code de lecture est mort, le texte reste. Il se referme alors sur le seul mode de lecture disponible, le littéral. La théologie se construit sur ce texte littéralisé, et les [miracles](../lafontaine-gospel-miracles/) deviennent des articles de foi. L'évolution est historique et en trois temps :
 
 | Phase | Langue | Mode de lecture | Statut du « miracle » |
 |---|---|---|---|

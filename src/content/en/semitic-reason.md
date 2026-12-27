@@ -21,7 +21,7 @@ date: 2026-02-11
  
 * Result: debates on secularism are polarized around symbols (veil, kippah) rather than **texts** and their interpretations.
 
-**Problem**: French secularism, heir to the Enlightenment, was built on a binary opposition between **reason** and **religion**, ignoring the rational currents of monotheism. However:
+**Problem**: French [secularism](../prophete-laicite-genealogie/), heir to the Enlightenment, was built on a binary opposition between **reason** and **religion**, ignoring the rational currents of monotheism. However:
 
 * **Who knows that Al-Farabi influenced Thomas Aquinas?** 
 * **Who is familiar with the midrashic art behind Jesus' parables?**
@@ -58,7 +58,7 @@ In the Sunni tradition, the angel Gabriel is often perceived as a heavenly messe
 1. **Halakha** (הלכה): Legal and ethical exegesis, focused on the practical application of the law. 
 2. **Agada** (אגדה): Narrative and symbolic exegesis, exploring biblical stories to extract moral or theological teachings.
 
-The Gospels are not simply a historical account or a work of fiction. They can be understood as a **Midrash combining Halakha and Agada**:
+[The Gospels](../gospels-midrash-to-history/) are not simply a historical account or a work of fiction. They can be understood as a **Midrash combining Halakha and Agada**:
 
 * **Midrash Halakha**: The **teachings of Jesus** (Sermon on the Mount, parables) are a **creative reinterpretation of the Torah**. Jesus acts as a **master of Halakha**, offering a renewed reading of Jewish law.
 
@@ -92,7 +92,7 @@ Al-Fārābī and the Midrash show that **reason and revelation are not opposed**
 * Who is familiar with the midrashic art behind the teachings and stories of Jesus?
 * As a result, religions are reduced to dogmas, even though they developed **critical tools** long before the Enlightenment.
 
-*If these traditions offer keys to reconciling faith and reason, why does French secularism ignore them? And how does this ignorance fuel current tensions?*
+*If these traditions offer keys to reconciling [faith and reason](../religion-is-reason/), why does French secularism ignore them? And how does this ignorance fuel current tensions?*
 
 ## 3. French secularism: a legacy of the Enlightenment at odds with Semitic traditions {#s3}
 
@@ -110,7 +110,7 @@ Al-Fārābī and the Midrash show that **reason and revelation are not opposed**
 * ***In the media**:*
 
 * ***Focus on controversies**: Public debates focus on symbols (headscarves, kippahs, pork-free menus) rather than on **texts** and their interpretations.* 
-* *Example: Media coverage of “separatism” ignores reformist currents in Islam (such as the Islam of the Enlightenment advocated by Tareq Oubrou) or critical readings of the Quran (such as those of the Mu'tazilites).*
+* *Example: Media coverage of “separatism” ignores reformist currents in Islam (such as the Islam of the Enlightenment advocated by Tareq Oubrou) or critical readings of the Quran (such as those of the [Mu'tazilites](../laicite-mutazilisme/)).*
 * *Result: Religions are reduced to dogmas, without ever addressing their philosophical dimension.*
  
 * ***In places of worship**:*
@@ -127,7 +127,7 @@ Al-Fārābī and the Midrash show that **reason and revelation are not opposed**
 
 * ***For Muslims:***
 
-* *Islam is often reduced to its **literalist** dimension (Salafism), whereas figures such as **Averroes** and **Al-Fārābī** have shown its compatibility with reason.* 
+* *Islam is often reduced to its **literalist** dimension (Salafism), whereas figures such as **[Averroes](../averroes-maimonides/)** and **Al-Fārābī** have shown its compatibility with reason.* 
 * *Example: Debates on the veil or radical Islam ignore **reformist currents** (such as Sufism or liberal Islam), which offer contextual and critical readings of the Quran.* 
 * ***For Jews**:*
 
@@ -167,7 +167,7 @@ Al-Fārābī and the Midrash show that **reason and revelation are not opposed**
 
 **Summary**:
 
-* **Al-Fārābī** and the **Midrash** demonstrate that religions are not irrational dogmas, but traditions **structured by reason** (Islamic philosophy, Jewish exegesis). . 
+* **Al-Fārābī** and the **Midrash** demonstrate that religions are not irrational dogmas, but traditions **structured by reason** ([Islamic philosophy](../arabic-philosophy-bibliography/), Jewish exegesis). . 
 * The **Gospels**, as Midrash Halakha (teachings of Jesus) and Agada (symbolic narratives), illustrate a **rigorous hermeneutic method** that is compatible with modernity.
  
 * By ignoring this heritage, French secularism deprives itself of tools for **understanding sacred texts** and **combating fundamentalism**.

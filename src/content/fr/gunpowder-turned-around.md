@@ -59,12 +59,12 @@ Les ingénieurs arabes du XIIIe siècle avaient atteint empiriquement la composi
 Les Ottomans — empire islamique de la poudre — utilisent des canons géants (fondus par l'ingénieur hongrois Orban) pour briser les murailles de Constantinople. Ici, c'est le monde musulman qui utilise la poudre *contre* l'Europe chrétienne. Dernier moment où l'avantage est du côté islamique.
 
 ### Bataille des Pyramides (1798)
-Napoléon écrase les Mamelouks avec une artillerie perfectionnée. Les Mamelouks — héritiers de ceux qui avaient possiblement utilisé la poudre à Aïn Jalout — sont détruits par les descendants technologiques de leurs propres armes.
+[Napoléon](../napoleon-egypt/) écrase les Mamelouks avec une artillerie perfectionnée. Les Mamelouks — héritiers de ceux qui avaient possiblement utilisé la poudre à [Aïn Jalout](../islam-europe-chronology/) — sont détruits par les descendants technologiques de leurs propres armes.
 
 **L'ironie** : les Mamelouks de 1798 combattent encore à cheval et au sabre, comme en 1260. L'Europe a industrialisé la poudre ; le monde islamique l'a figée.
 
 ### Alger (1830)
-La France prend Alger avec une puissance de feu écrasante. La ville où s'étaient réfugiés les Morisques expulsés d'Espagne (1609) tombe sous les canons descendant de la même poudre que les ingénieurs arabes avaient perfectionnée.
+La France prend Alger avec une puissance de feu écrasante. La ville où s'étaient réfugiés les [Morisques](../maghreb-colonization/) expulsés d'Espagne (1609) tombe sous les canons descendant de la même poudre que les ingénieurs arabes avaient perfectionnée.
 
 ## 5. L'analyse : pourquoi l'Europe industrialise et l'Islam fige {#s5}
 

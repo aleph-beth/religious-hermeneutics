@@ -30,7 +30,7 @@ Le plan est le suivant. Nous commencerons par exposer l'hypothèse centrale et l
 
 Le corpus des hadiths n'est ni une archive historique ni une forgerie. Il est le produit d'un geste interprétatif — un réagencement de savoirs et de matériaux littéraires antiques (grecs, juifs, chrétiens, arabes préislamiques) placés sous une autorité nouvelle. Ce geste est analogue au geste midrashique pratiqué par les rabbins juifs, mais il occupe dans l'économie de l'islam la position structurale que la Mishna occupe dans le judaïsme rabbinique — non celle du midrash.
 
-Pour le dire autrement : dans le judaïsme, le midrash commente un verset de la Torah ; dans l'islam, c'est le *tafsīr* (le commentaire coranique) qui joue ce rôle. Le hadith, lui, ne commente pas un verset : il énonce des normes, des récits et des doctrines organisés par thèmes juridiques — exactement comme la Mishna organise le droit juif sans suivre l'ordre des versets bibliques. Le hadith est mishnique, non midrashique.
+Pour le dire autrement : dans le judaïsme, [le midrash](../midrash-water/) commente un verset de la Torah ; dans l'islam, c'est le *tafsīr* (le commentaire coranique) qui joue ce rôle. Le hadith, lui, ne commente pas un verset : il énonce des normes, des récits et des doctrines organisés par thèmes juridiques — exactement comme la Mishna organise le droit juif sans suivre l'ordre des versets bibliques. Le hadith est mishnique, non midrashique.
 
 ### Le tableau structural
 
@@ -106,7 +106,7 @@ Le point d'originalité de la présente enquête est le suivant : traiter le had
 
 ### Cas C — Le gharqad : l'amplification narrative
 
-**Le hadith.** Au jour du Jugement, les pierres et les arbres dénoncent les Juifs cachés derrière eux, sauf l'arbre *gharqad*, qui est l'arbre des Juifs. Rapporté par Muslim ; une version courte, antérieure, se trouve chez Bukhārī.
+**Le hadith.** Au jour du Jugement, les pierres et les arbres dénoncent les Juifs cachés derrière eux, sauf l'arbre *[gharqad](../stones-trees-law/)*, qui est l'arbre des Juifs. Rapporté par Muslim ; une version courte, antérieure, se trouve chez Bukhārī.
 
 **Le matériau antérieur.** Fonds apocalyptique tardo-antique, probablement d'origine syriaque.
 
@@ -160,14 +160,14 @@ Il faut ajouter la catégorie des *isrāʾīliyyāt* : la tradition nomme et cla
 
 **Le hadith.** « Lorsque le Prophète arriva à Médine, il vit que les Juifs observaient le dixième jour de Muḥarram et jeûnaient ce jour-là. Il dit : Nous avons plus de droit que vous sur ce jour, et ordonna qu'on y jeûne. » (Bukhārī 3942.)
 
-**Le matériau antérieur.** Le jeûne du dix Tishri — Yom Kippour. Le Lévitique 16,29 et 23,27 prescrit : « le dix du mois. »
+**Le matériau antérieur.** Le jeûne du dix Tishri — [Yom Kippour](../kpr-kfr-yom-kippour/). Le Lévitique 16,29 et 23,27 prescrit : « le dix du mois. »
 
 **L'opération.** *Drash* au sens fort, et sur le mode le plus rare : c'est l'étymologie qui porte l'opération. *ʿĀshūrāʾ* est un mot d'araméen — le syriaque *ʿasorā* signifie « dixième » — de la même racine que l'hébreu *ʿasor*. Le nom arabe conserve la date juive dans sa forme même. Ce n'est pas un emprunt dissimulé : le mot dit d'où il vient.
 
 **Les marques formelles.** Deux, également parlantes :
 
 1. *Le retournement de la revendication* : *naḥnu aḥaqqu*, « nous avons plus de droit ». La formule qui autorise l'emprunt est celle-là même qui le délégitime comme emprunt. C'est un geste supersessionniste à l'état chimiquement pur — et explicite.
-2. *Le décrochage calendaire* : le passage au calendrier lunaire pur détache ʿĀshūrāʾ de Tishri. Le jeûne devient surérogatoire après la rupture avec les tribus juives de Médine. La tradition conserve la trace des deux moments : l'adoption et le desserrement.
+2. *Le décrochage calendaire* : le passage au calendrier lunaire pur détache ʿĀshūrāʾ de Tishri. Le jeûne devient surérogatoire après la rupture avec les tribus juives de [Médine](../charter-of-medina/). La tradition conserve la trace des deux moments : l'adoption et le desserrement.
 
 **L'ancrage.** Aucun lemme coranique. Mais l'autorité invoquée n'est pas le Prophète seul : c'est Moïse revendiqué. Le garant n'est pas remplacé, il est disputé.
 
@@ -276,7 +276,7 @@ Le même énoncé, transmis par le même compagnon (Abū Hurayra), circule avec 
 
 **La fonction.** Fonder la prière surérogatoire de nuit (*tahajjud*) en lui donnant un répondant divin.
 
-**Verdict.** Cas majeur, et le plus lourd de conséquences. Ce hadith est l'un des principaux champs de bataille de la théologie islamique : la question de la descente divine (*nuzūl*) a occupé mutazilites, ash'arites et hanbalites pendant des siècles, et occupe encore les salafis contemporains. Or la structure vient d'une veille liturgique juive. L'anthropomorphisme qui a coûté tant d'encre n'est pas une donnée de la révélation : c'est un héritage de forme.
+**Verdict.** Cas majeur, et le plus lourd de conséquences. Ce hadith est l'un des principaux champs de bataille de la théologie islamique : la question de la descente divine (*nuzūl*) a occupé [mutazilites](../laicite-mutazilisme/), ash'arites et hanbalites pendant des siècles, et occupe encore les salafis contemporains. Or la structure vient d'une veille liturgique juive. L'anthropomorphisme qui a coûté tant d'encre n'est pas une donnée de la révélation : c'est un héritage de forme.
 
 ### Cas N — « Les actes ne valent que par les intentions »
 

@@ -23,8 +23,8 @@ During the period of active reception, Europeans openly acknowledge their debt:
 
 | Figure | Date | Position |
 |--------|------|----------|
-| **Gerard of Cremona** | ~1167 | Travels to Toledo specifically to access Arabic knowledge |
-| **Michael Scot** | ~1220 | Translates Averroes, acknowledges Arab scientific superiority |
+| **Gerard of Cremona** | ~1167 | Travels to [Toledo](../reception-expulsion-conquest-mechanism/) specifically to access Arabic knowledge |
+| **Michael Scot** | ~1220 | Translates [Averroes](../averroes-maimonides/), acknowledges Arab scientific superiority |
 | **Roger Bacon** | 1267 | Calls Islamic thinkers "philosophers and sacred authors," advocates integrating Arabic knowledge |
 | **Thomas Aquinas** | ~1270 | Constantly dialogues with Averroes ("The Commentator") and Maimonides ("Rabbi Moses") |
 | **University of Paris** | 1255 | Makes Aristotle (via Arabic translations) mandatory |
@@ -67,13 +67,13 @@ From the 19th century onward, the dominant European narrative becomes:
 Ancient Greece → Rome → Christian Middle Ages → Renaissance → Enlightenment → Modernity
 ```
 
-Arab mediation disappears. Averroes, Maimonides, al-Khwarizmi are erased from the foundational narrative. Islam is relegated to the role of "passive librarian" — it supposedly merely stored Greek books while waiting for Europe to come retrieve them.
+Arab mediation disappears. Averroes, [Maimonides](../maimonides-spinoza/), al-Khwarizmi are erased from the foundational narrative. Islam is relegated to the role of "passive librarian" — it supposedly merely stored Greek books while waiting for Europe to come retrieve them.
 
 This narrative is false. The Islamic world did not merely *preserve* Aristotle — it *commented on*, *criticized*, *developed*, and *synthesized* him with other traditions (Persian, Indian, Chinese). Averroes is not a copyist: he is an original philosopher. Al-Khwarizmi did not "preserve" algebra — he *invented* it.
 
 ## 5. Phase 5: Orientalism as a system (19th-20th centuries) {#s5}
 
-Edward Said (*Orientalism*, 1978) analyzes this process: the Orient is constructed by Europe as an object of study, a passive space, a museum — never as an active subject of intellectual history. Napoleon's *Description de l'Egypte* (1809-1829) is the prototype: Europe maps, measures, and classifies the Islamic world as an entomologist classifies insects.
+Edward Said (*Orientalism*, 1978) analyzes this process: the Orient is constructed by Europe as an object of study, a passive space, a museum — never as an active subject of intellectual history. [Napoleon](../napoleon-egypt/)'s *Description de l'Egypte* (1809-1829) is the prototype: Europe maps, measures, and classifies the Islamic world as an entomologist classifies insects.
 
 ## 6. The link between concealment and colonization {#s6}
 

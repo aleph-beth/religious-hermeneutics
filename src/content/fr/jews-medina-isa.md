@@ -13,7 +13,7 @@ date: 2026-04-07
 ## 1. Introduction {#s1}
 
 Une croyance largement répandue dans la tradition islamique affirme que les juifs de Médine savaient, avant même la venue de Muhammad, qu'un prophète surgirait d'Arabie.
-Les sources de la Sīra et des hadiths rapportent que ces communautés juives possédaient dans leurs Écritures des indications sur cette venue imminente.
+Les sources de la Sīra et des [hadiths](../hadith-as-mishna/) rapportent que ces communautés juives possédaient dans leurs Écritures des indications sur cette venue imminente.
 
 Cette affirmation, souvent prise pour acquise dans l'apologétique musulmane, mérite d'être interrogée dans sa logique interne. Car si l'on raisonne strictement à l'intérieur du cadre coranique, une conséquence inattendue en découle : pour attendre un prophète après la lignée d'Israël, ces juifs devaient avoir reconnu le dernier prophète envoyé aux Banû Isrā'īl — c'est-à-dire, dans la perspective coranique, ʿĪsā (Jésus).
 
@@ -83,7 +83,7 @@ Il importe de souligner que cette hypothèse n'est pas formulée contre la tradi
 
 Si l'on pousse cette logique jusqu'à son terme, une conséquence supplémentaire s'impose : des judéo-chrétiens présents à Médine, reconnaissant ʿĪsā comme prophète et messie sans divinisation, et attendant le prophète arabe annoncé dans leurs traditions, auraient eu toutes les raisons d'embrasser la prédication de Muhammad. Leur théologie — monothéisme strict, refus de la Trinité, reconnaissance de la chaîne prophétique complète — était précisément celle que le Coran défend.
 
-Ces communautés n'auraient donc pas été comptées parmi les « juifs » qui refusent le message, mais parmi les *mu'minūn* — les croyants. La Charte de Médine elle-même désigne la *umma* comme un ensemble englobant croyants et juifs dans une alliance commune, sans que les contours confessionnels de chaque groupe soient rigidement définis. Des judéo-chrétiens ralliés à Muhammad auraient tout simplement été intégrés à la communauté des compagnons, au même titre que les anciens polythéistes convertis ou les hanīf monothéistes.
+Ces communautés n'auraient donc pas été comptées parmi les « juifs » qui refusent le message, mais parmi les *mu'minūn* — les croyants. La [Charte de Médine](../charter-of-medina/) elle-même désigne la *[umma](../medina-umma-dhimma/)* comme un ensemble englobant croyants et juifs dans une alliance commune, sans que les contours confessionnels de chaque groupe soient rigidement définis. Des judéo-chrétiens ralliés à Muhammad auraient tout simplement été intégrés à la communauté des compagnons, au même titre que les anciens polythéistes convertis ou les hanīf monothéistes.
 
 Cette hypothèse expliquerait aussi pourquoi le Coran ne polémique jamais contre un judéo-christianisme en tant que tel : non pas parce qu'il l'ignore, mais parce que ses adeptes étaient déjà *à l'intérieur* du mouvement. On ne réfute pas une position que l'on partage. Les polémiques coraniques visent ceux qui ont refusé — les juifs rabbiniques qui rejettent ʿĪsā, les chrétiens trinitaires qui le divinisent — mais pas ceux qui l'acceptent comme prophète sans le déifier, puisque c'est exactement la position coranique.
 

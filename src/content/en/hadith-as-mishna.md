@@ -30,7 +30,7 @@ The plan is as follows. We begin by setting out the central hypothesis and the m
 
 The hadith corpus is neither a historical archive nor a forgery. It is the product of an interpretive gesture — a rearrangement of ancient knowledge and literary materials (Greek, Jewish, Christian, pre-Islamic Arab) placed under a new authority. This gesture is analogous to the midrashic gesture practised by the Jewish rabbis, but within the economy of Islam it occupies the structural position that the Mishnah occupies in rabbinic Judaism — not that of the midrash.
 
-To put it differently: in Judaism, the midrash comments on a verse of the Torah; in Islam, it is the *tafsīr* (Qur'anic commentary) that plays this role. The hadith, for its part, does not comment on a verse: it states norms, narratives and doctrines organized by legal topic — exactly as the Mishnah organizes Jewish law without following the order of the biblical verses. The hadith is mishnaic, not midrashic.
+To put it differently: in Judaism, the [midrash](../midrash-water/) comments on a verse of the Torah; in Islam, it is the *tafsīr* (Qur'anic commentary) that plays this role. The hadith, for its part, does not comment on a verse: it states norms, narratives and doctrines organized by legal topic — exactly as the Mishnah organizes Jewish law without following the order of the biblical verses. The hadith is mishnaic, not midrashic.
 
 ### The structural table
 
@@ -106,7 +106,7 @@ The point of originality of the present inquiry is this: to treat the hadith nei
 
 ### Case C — The gharqad: narrative amplification
 
-**The hadith.** On the Day of Judgment, the stones and the trees denounce the Jews hiding behind them, except the *gharqad* tree, which is the tree of the Jews. Reported by Muslim; a shorter, earlier version is found in Bukhārī.
+**The hadith.** On the Day of Judgment, the stones and the trees denounce the Jews hiding behind them, except the *[gharqad](../stones-trees-law/)* tree, which is the tree of the Jews. Reported by Muslim; a shorter, earlier version is found in Bukhārī.
 
 **The prior material.** Late-antique apocalyptic stock, probably of Syriac origin.
 
@@ -160,14 +160,14 @@ One must add the category of the *isrāʾīliyyāt*: the tradition names and cla
 
 **The hadith.** "When the Prophet arrived in Medina, he saw that the Jews observed the tenth day of Muḥarram and fasted on that day. He said: We have more right to this day than you, and he ordered that it be fasted." (Bukhārī 3942.)
 
-**The prior material.** The fast of the tenth of Tishri — Yom Kippur. Leviticus 16:29 and 23:27 prescribe: "on the tenth day of the month."
+**The prior material.** The fast of the tenth of Tishri — [Yom Kippur](../kpr-kfr-yom-kippour/). Leviticus 16:29 and 23:27 prescribe: "on the tenth day of the month."
 
 **The operation.** *Drash* in the strong sense, and in its rarest mode: it is the etymology that carries the operation. *ʿĀshūrāʾ* is an Aramaic word — Syriac *ʿasorā* means "tenth" — from the same root as Hebrew *ʿasor*. The Arabic name preserves the Jewish date in its very form. This is not a concealed borrowing: the word says where it comes from.
 
 **The formal marks.** Two, equally telling:
 
 1. *The reversal of the claim*: *naḥnu aḥaqqu*, "we have more right." The formula that authorizes the borrowing is the very one that delegitimizes it as a borrowing. This is a supersessionist gesture in its chemically pure state — and an explicit one.
-2. *The calendrical decoupling*: the shift to a purely lunar calendar detaches ʿĀshūrāʾ from Tishri. The fast becomes supererogatory after the break with the Jewish tribes of Medina. The tradition preserves the trace of both moments: adoption and loosening.
+2. *The calendrical decoupling*: the shift to a purely lunar calendar detaches ʿĀshūrāʾ from Tishri. The fast becomes supererogatory after the break with the Jewish tribes of [Medina](../charter-of-medina/). The tradition preserves the trace of both moments: adoption and loosening.
 
 **The anchor.** No Qur'anic lemma. But the authority invoked is not the Prophet alone: it is Moses, laid claim to. The guarantor is not replaced; it is disputed.
 
@@ -276,7 +276,7 @@ The same utterance, transmitted by the same Companion (Abū Hurayra), circulates
 
 **The function.** To found the supererogatory night prayer (*tahajjud*) by giving it a divine respondent.
 
-**Verdict.** A major case, and the most consequential. This hadith is one of the principal battlefields of Islamic theology: the question of the divine descent (*nuzūl*) occupied Muʿtazilites, Ashʿarites and Ḥanbalites for centuries, and still occupies contemporary Salafis. Yet the structure comes from a Jewish liturgical vigil. The anthropomorphism that has cost so much ink is not a datum of revelation: it is an inheritance of form.
+**Verdict.** A major case, and the most consequential. This hadith is one of the principal battlefields of Islamic theology: the question of the divine descent (*nuzūl*) occupied [Muʿtazilites](../laicite-mutazilisme/), Ashʿarites and Ḥanbalites for centuries, and still occupies contemporary Salafis. Yet the structure comes from a Jewish liturgical vigil. The anthropomorphism that has cost so much ink is not a datum of revelation: it is an inheritance of form.
 
 ### Case N — "Deeds are only by intentions"
 

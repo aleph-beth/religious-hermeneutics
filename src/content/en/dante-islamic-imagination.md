@@ -102,11 +102,11 @@ The complex and systematic structure of the *Commedia* — descending hell, moun
 | **Cultural atmosphere** | Menocal (1987) | The intellectual milieu of Florence/Bologna in the 13th c. is saturated with Arab knowledge — Dante is immersed in it |
 | **Denial** | Certain traditional Dante scholars | Coincidences or common sources (Neoplatonism) |
 
-The current consensus leans toward **indirect transmission**: Dante probably did not read the *Kitab al-Miraj* in Arabic, but the text existed in Latin within his intellectual environment, and the Islamic imaginary of the afterlife circulated through multiple channels (Toledo, Sicily, Crusades).
+The current consensus leans toward **indirect transmission**: Dante probably did not read the *Kitab al-Miraj* in Arabic, but the text existed in Latin within his intellectual environment, and the Islamic imaginary of the afterlife circulated through multiple channels (Toledo, Sicily, [Crusades](../infidel-antichrist-end-times/)).
 
 ## 6. The thesis in three sentences {#s6}
 
-The *Divine Comedy* — the founding text of European literature, the monument of Italian cultural identity — owes its cosmological structure to the Islamic imagination of the Miraj, transmitted through Toledo and the court of Alfonso X. It is not plagiarism but a fertilization: Dante takes an Islamic seed and makes it the greatest Christian poem. Europe at its most intimate — its literature — is still a daughter of Cordoba.
+The *Divine Comedy* — the founding text of European literature, the monument of Italian cultural identity — owes its cosmological structure to the Islamic imagination of the Miraj, transmitted through Toledo and the court of Alfonso X. It is not plagiarism but a fertilization: Dante takes an Islamic seed and makes it the greatest Christian poem. Europe at its most intimate — its literature — is still a daughter of [Cordoba](../cordoba-enlightenment/).
 
 ## 7. Cross-references {#s7}
 

@@ -28,7 +28,7 @@ Ce socle biographique ne suffit pourtant pas à faire de Cohen un décideur de l
 
 ## 3. San Francisco en 1945 ne se confond pas avec New York en 1947 {#s3}
 
-L’origine de la légende tient en partie à la superposition de deux épisodes. Une étude universitaire de Meron Medzini établit que Cohen est appelé à **San Francisco, au printemps 1945**, lorsque se fonde l’ONU, afin d’aider des diplomates sionistes à obtenir l’appui chinois au maintien du mandat britannique sur la Palestine. À ce moment précis, il ne s’agit pas encore d’un vote sur la création d’un État juif (Medzini, *Between Mumbai and Manila*, p. 115-116).
+L’origine de la [légende](../myth-mechanism/) tient en partie à la superposition de deux épisodes. Une étude universitaire de Meron Medzini établit que Cohen est appelé à **San Francisco, au printemps 1945**, lorsque se fonde l’ONU, afin d’aider des diplomates sionistes à obtenir l’appui chinois au maintien du mandat britannique sur la Palestine. À ce moment précis, il ne s’agit pas encore d’un vote sur la création d’un État juif (Medzini, *Between Mumbai and Manila*, p. 115-116).
 
 En 1947, les organisations sionistes cherchent le soutien de la République de Chine, ou à défaut son abstention. Des récits ultérieurs affirment que Cohen aurait présenté à Wu Tieh-cheng une lettre de Sun Yat-sen favorable au sionisme et obtenu ainsi un revirement ; cette version est explicitement rapportée « selon Cohen » et ne s’appuie pas, dans les sources accessibles, sur une archive diplomatique indépendante (Jewish Policy Center). Medzini juge en revanche marginal l’effet de cette action : il relie l’abstention chinoise à l’action de diplomates tels que Wellington Koo et T. F. Tsiang, dans le contexte d’une **forte pression américaine**.
 
@@ -62,7 +62,7 @@ Les rapprochements — identité juive en diaspora, proximité avec un pouvoir �
 
 ## 6. Les limites nécessaires à cette méthode {#s6}
 
-La différence d’échelle morale et historique reste essentielle. Esther raconte une menace d’anéantissement explicite et immédiate (Esther 3,13) ; l’épisode de Cohen concerne une action diplomatique alléguée autour d’un vote international, dont l’efficacité ne peut pas être établie. Cette différence n’interdit pas le midrash ; elle en fixe l’éthique. Mettre des récits en résonance ne signifie ni les réduire l’un à l’autre, ni transformer la résolution 181 en équivalent du décret d’Haman.
+La différence d’échelle morale et historique reste essentielle. Esther raconte une menace d’anéantissement explicite et immédiate (Esther 3,13) ; l’épisode de Cohen concerne une action diplomatique alléguée autour d’un vote international, dont l’efficacité ne peut pas être établie. Cette différence n’interdit pas [le midrash](../midrash-water/) ; elle en fixe l’éthique. Mettre des récits en résonance ne signifie ni les réduire l’un à l’autre, ni transformer la résolution 181 en équivalent du décret d’Haman.
 
 Il ne s’agit donc pas de démontrer que Cohen serait une « Esther moderne » ou un Messie caché. Cohen est bien présent dans une mémoire juive et sino-israélienne populaire : la presse juive le portraiturait déjà en 1932 comme ancien conseiller de Sun (Jewish Telegraphic Agency), et des publications actuelles le présentent volontiers comme un héros méconnu. Le travail porte sur la fonction imaginaire que sa légende peut prendre : non pas répéter Esther, mais faire vivre à nouveau la question juive du sauveur dans une histoire moderne.
 

@@ -19,7 +19,7 @@ date: 2026-08-28
 
 ## 1. La "Révolution verte" islamique (Andrew Watson, 1974) {#s1}
 
-L'historien Andrew Watson identifie une véritable révolution agricole dans le monde islamique médiéval, dont Al-Andalus est l'épicentre occidental. Cette révolution repose sur trois piliers :
+L'historien Andrew Watson identifie une véritable révolution agricole dans le monde islamique médiéval, dont [Al-Andalus](../cordoba-enlightenment/) est l'épicentre occidental. Cette révolution repose sur trois piliers :
 
 ### L'introduction de nouvelles cultures
 
@@ -69,7 +69,7 @@ Le *Kitab al-Filaha* d'Ibn al-'Awwam ne sera traduit en espagnol qu'en **1802** 
 
 ## 2. Le paradoxe colonial : la canne à sucre {#s2}
 
-La chaîne de la canne à sucre est l'exemple le plus frappant du mécanisme réception-expulsion-conquête appliqué à l'agriculture :
+La chaîne de la canne à sucre est l'exemple le plus frappant du mécanisme [réception-expulsion-conquête](../reception-expulsion-conquest-mechanism/) appliqué à l'agriculture :
 
 ```
 Inde (culture de la canne)

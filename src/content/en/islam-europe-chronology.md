@@ -24,11 +24,11 @@ This chronology traces the key events, placing **Cordoba**, **Jerusalem**, and *
 |------|-------|-------------|
 | 711 | Muslim conquest of Iberia | Beginning of al-Andalus; centuries of convivencia |
 | 762 | Foundation of Baghdad | Abbasid capital becomes the world's intellectual center |
-| 813–833 | Caliph al-Ma'mun's reign | Foundation of the House of Wisdom (Bayt al-Hikma); massive Greek-to-Arabic translation movement |
+| 813–833 | Caliph al-Ma'mun's reign | Foundation of the [House of Wisdom](../falsafa-caliphate/) (Bayt al-Hikma); massive Greek-to-Arabic translation movement |
 | 929 | Abd al-Rahman III declares the Caliphate of Cordoba | Cordoba rivals Baghdad: 400,000 volumes in its library, largest city in Europe |
 | 1009–1031 | Fitna of al-Andalus | Collapse of the Caliphate of Cordoba into taifa kingdoms |
 | 1085 | Fall of Toledo to Alfonso VI | **First transmission channel opens**: Gerard of Cremona translates 87 Arabic works into Latin |
-| 1095 | Al-Ghazali writes *The Incoherence of the Philosophers* | Internal blow to Islamic rationalism (falsafa) — philosophy declared dangerous before the Crusades even begin |
+| 1095 | [Al-Ghazali](../ghazali-title-against-philosophy/) writes *The Incoherence of the Philosophers* | Internal blow to Islamic rationalism (falsafa) — philosophy declared dangerous before the [Crusades](../infidel-antichrist-end-times/) even begin |
 
 ---
 
@@ -56,7 +56,7 @@ This chronology traces the key events, placing **Cordoba**, **Jerusalem**, and *
 | 1255 | **University of Paris mandates Aristotle** | The curriculum now requires texts that arrived via Arabic translation from Cordoba and Toledo |
 | 1270 | **Eighth Crusade** (Louis IX) | Louis IX dies in Tunis; last major Western Crusade |
 | 1270 | Bishop Tempier condemns Latin Averroism in Paris | Paradox: the condemnation proves Averroes' massive influence on Christian thought |
-| ~1280–1290 | Composition of the Zohar in Castile | Third response to the faith-reason crisis, alongside Averroes (rationalism) and Maimonides (synthesis): Jewish mysticism |
+| ~1280–1290 | Composition of the [Zohar](../zohar-cordoba-mysticism/) in Castile | Third response to the faith-reason crisis, alongside Averroes (rationalism) and Maimonides (synthesis): Jewish mysticism |
 | 1291 | **Fall of Acre** | End of the Crusader states; Mamluks complete the expulsion under al-Ashraf Khalil |
 
 ---
@@ -84,7 +84,7 @@ This chronology traces the key events, placing **Cordoba**, **Jerusalem**, and *
 | 1265–1271 | Baybars' campaigns | Caesarea, Arsuf, Safed, Jaffa, Antioch (1268 — greatest massacre of the Crusade era), Krak des Chevaliers |
 | 1277 | Death of Baybars | His successors will finish the work |
 | 1291 | Fall of Acre | Last Crusader stronghold; end of 192 years of Crusader presence |
-| 1332–1406 | Ibn Khaldun | Greatest historian of Islamic civilization — but he writes history, not philosophy. The age of falsafa is over. |
+| 1332–1406 | [Ibn Khaldun](../ibn-khaldoun/) | Greatest historian of Islamic civilization — but he writes history, not philosophy. The age of falsafa is over. |
 | 1453 | Ottoman conquest of Constantinople | The old Byzantine-Crusader world ends definitively |
 | 1492 | Fall of Granada + Columbus | End of al-Andalus; beginning of the Atlantic age |
 | 1517 | Ottoman conquest of Egypt | End of Mamluk Sultanate; Ottoman centralization begins |

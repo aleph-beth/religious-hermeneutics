@@ -49,21 +49,21 @@ Les valeurs des Lumières — liberté, égalité, raison, droits de l'homme —
 |--------|-----------|----------------|
 | **Ho Chi Minh** | Paris | Cite la Déclaration des droits de l'homme dans la déclaration d'indépendance du Vietnam (1945) |
 | **Frantz Fanon** | Médecine à Lyon, philosophie | Retourne la dialectique hégélienne (maître-esclave) contre le colonisateur |
-| **Ferhat Abbas** | Pharmacie à Alger | Réclame l'application des valeurs républicaines françaises à l'Algérie |
+| **Ferhat Abbas** | Pharmacie à Alger | Réclame l'application des valeurs républicaines françaises à l'[Algérie](../maghreb-colonization/) |
 | **Gandhi** | Droit à Londres | Utilise le libéralisme britannique contre l'Empire britannique |
 | **Senghor** | Agrégation de grammaire, Paris | Utilise la langue et la philosophie françaises pour théoriser la négritude |
 | **Bourguiba** | Droit à Paris | Moderniste formé à la française, retourne le modèle républicain |
 
 ### L'imprimerie et les médias
 
-L'imprimerie — que le monde ottoman avait refusée pendant trois siècles — est adoptée au XIXe siècle dans le monde arabe. Elle permet la *nahda* (renaissance arabe), la diffusion des idées nationalistes, et la mobilisation politique.
+L'[imprimerie](../xativa-paper/) — que le monde ottoman avait refusée pendant trois siècles — est adoptée au XIXe siècle dans le monde arabe. Elle permet la *nahda* (renaissance arabe), la diffusion des idées nationalistes, et la mobilisation politique.
 
 La presse, la radio, puis la télévision — technologies européennes — deviennent les vecteurs des mouvements d'indépendance.
 
 ### La technologie militaire
 
 Les armées indépendantistes utilisent des armes européennes (ou soviétiques — une autre variante de la modernité industrielle) :
-- L'ALN algérienne combat avec des armes françaises capturées et des Kalachnikovs
+- L'[ALN algérienne](../french-flag-harkis/) combat avec des armes françaises capturées et des Kalachnikovs
 - Le Viêt Minh utilise l'artillerie à Diên Biên Phú (1954)
 - Les mouvements de libération africains sont armés par les deux blocs
 

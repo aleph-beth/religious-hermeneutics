@@ -12,7 +12,7 @@ date: 2026-10-08
 
 ## 1. Purpose {#s1}
 
-Midrash Academy offers comparative readings of the Jewish, Christian and Islamic traditions, built on one thesis: the Semitic languages share a common substrate and common ways of thinking; midrash is the mechanism of history within them; and understanding the world, like understanding philosophy, runs through the *sod*, the deepest level of reading. A text is then read as a structure, and a myth as a mechanism.
+Midrash Academy offers comparative readings of the Jewish, Christian and Islamic traditions, built on one thesis: the Semitic languages share a common substrate and common ways of thinking; [midrash](../midrash-water/) is the mechanism of history within them; and understanding the world, like understanding philosophy, runs through the *sod*, the deepest level of reading. A text is then read as a structure, and a myth as a mechanism.
 
 **What the site does:**
 
@@ -72,7 +72,7 @@ The site works on primary texts in their original language whenever possible, an
 
 A root comparison is presented as solid only if it passes five checks; otherwise it is classed as a hypothesis or as a midrashic reading.
 
-1. **Regular phonetic correspondences.** The move from one root to another follows the known correspondences between Semitic languages (for example K-P-R in Hebrew and K-F-R in Arabic), not a surface resemblance.
+1. **Regular phonetic correspondences.** The move from one root to another follows the known correspondences between Semitic languages (for example [K-P-R](../kpr-kfr-recouvrement/) in Hebrew and K-F-R in Arabic), not a surface resemblance.
 2. **Attestation.** Every meaning put forward is attested in a corpus, with a reference. A merely reconstructed meaning is flagged as such.
 3. **Reference dictionaries.** Roots are checked in works such as HALOT, Brown-Driver-Briggs, Lane's Lexicon or the *Lisān al-ʿArab*, and disagreement between dictionaries is mentioned.
 4. **Etymology versus paronomasia.** A play on sounds or letters (such as reading a word backwards) belongs to midrashic reading, not to historical linguistics. The site names the two separately.

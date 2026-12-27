@@ -14,7 +14,7 @@ description: "Dans un récit où tous les héros sont des hommes, la caverne, la
 
 ## 1. Le récit {#s1}
 
-Sous la persécution de l'empereur Dèce (vers 250), sept jeunes chrétiens de haute condition fuient Éphèse et se réfugient dans une grotte du mont Pion ; l'empereur les fait emmurer vivants. Endormis par Dieu, ils s'éveillent près de deux siècles plus tard, sous Théodose II, à l'heure de la controverse sur la résurrection des corps : leur réveil devient la preuve vivante que Dieu ressuscite les morts. Le Coran (sourate al-Kahf) en fait les Gens de la Caverne (*Ashâb al-Kahf*), sans nommer les personnages, ni fixer leur nombre exact ni le lieu, rendant le récit disponible à toutes les terres.
+Sous la persécution de l'empereur Dèce (vers 250), sept jeunes chrétiens de haute condition fuient Éphèse et se réfugient dans une grotte du [mont Pion](../ephesus-sacred-geography/) ; l'empereur les fait emmurer vivants. Endormis par Dieu, ils s'éveillent près de deux siècles plus tard, sous Théodose II, à l'heure de la controverse sur la résurrection des corps : leur réveil devient la preuve vivante que Dieu ressuscite les morts. Le Coran (sourate al-Kahf) en fait les Gens de la Caverne (*Ashâb al-Kahf*), sans nommer les personnages, ni fixer leur nombre exact ni le lieu, rendant le récit disponible à toutes les terres.
 
 ---
 
@@ -36,7 +36,7 @@ La tradition locale nomme la grotte « caverne de la sorcière » : une femme gu
 
 ### La gardienne du seuil
 
-Dans la version coranique, le chien Qitmir est couché sur le seuil de la caverne. Or la fonction de gardienne des seuils et des carrefours appartenait, dans l'Antiquité éphésienne, à Hécate, associée à Artémis à Éphèse même, où elle avait son sanctuaire devant la ville, et où les statues d'Artémis portent souvent des figures d'Hécate. La gardienne du seuil de la caverne reprend discrètement la place de la déesse des seuils.
+Dans la version coranique, le chien Qitmir est couché sur le seuil de la caverne. Or la fonction de gardienne des seuils et des carrefours appartenait, dans l'Antiquité éphésienne, à Hécate, associée à [Artémis](../ephesus-artemis-amazons-mary/) à Éphèse même, où elle avait son sanctuaire devant la ville, et où les statues d'Artémis portent souvent des figures d'Hécate. La gardienne du seuil de la caverne reprend discrètement la place de la déesse des seuils.
 
 ---
 

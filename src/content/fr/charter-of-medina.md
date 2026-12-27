@@ -16,7 +16,7 @@ date: 2026-01-26
 
 ### Médine : une cité majoritairement juive avant le pacte
 
-Toute lecture historiquement rigoureuse de la Charte de Médine doit partir d’un fait souvent minimisé dans les reconstructions ultérieures : **Yathrib/Medina n’est pas, au début du VIIᵉ siècle, une cité majoritairement musulmane**. Sur les cinq grands ensembles tribaux structurant la ville et son territoire immédiat, **trois sont des tribus juives établies** (Banū Qaynuqāʿ, Banū Naḍīr, Banū Qurayẓa), disposant de leurs propres réseaux économiques, de leurs alliances, de leur droit et de leur mémoire politique.
+Toute lecture historiquement rigoureuse de la Charte de Médine doit partir d’un fait souvent minimisé dans les reconstructions ultérieures : **Yathrib/Medina n’est pas, au début du VIIᵉ siècle, une cité majoritairement musulmane**. Sur les cinq grands ensembles tribaux structurant la ville et son territoire immédiat, **trois sont des tribus juives établies** (Banū Qaynuqāʿ, Banū Naḍīr, [Banū Qurayẓa](../medina-conflict-management/)), disposant de leurs propres réseaux économiques, de leurs alliances, de leur droit et de leur mémoire politique.
 
 Les clans arabes — Aws et Khazraj — sont eux-mêmes traversés par des affiliations religieuses diverses et ne constituent pas un bloc confessionnel homogène. La prédication de Muhammad s’insère donc dans un espace **déjà pluraliste**, où le judaïsme n’est ni marginal ni extérieur, mais **structurel**.
 
@@ -45,7 +45,7 @@ Dans ce cadre, **le judaïsme et le christianisme ne sont pas extérieurs à la 
 
 ### *Umma* : une communauté politique inclusive
 
-Le terme *umma*, tel qu’il est employé dans la Charte, désigne une **communauté de responsabilité**, non une Église. Il renvoie à une confédération juridique et militaire, fondée sur la loyauté au pacte et la solidarité face aux menaces extérieures.
+Le terme *[umma](../medina-umma-dhimma/)*, tel qu’il est employé dans la Charte, désigne une **communauté de responsabilité**, non une Église. Il renvoie à une confédération juridique et militaire, fondée sur la loyauté au pacte et la solidarité face aux menaces extérieures.
 
 Être membre de la *umma* signifie :
 
@@ -78,7 +78,7 @@ La force historique de la Charte réside précisément dans ce point : elle cons
 
 ### Le moment de la crise : conflit, rupture et réécriture du pacte
 
-La dynamique pluraliste portée par la Charte de Médine ne se maintient pas dans un espace historique neutre. Elle est rapidement soumise à des tensions internes, liées à la guerre, aux ruptures d’alliance et à la recomposition du pouvoir. Les conflits avec certaines tribus juives, les affrontements armés et l’affirmation progressive de l’autorité de Muhammad comme arbitre suprême modifient le cadre initial du pacte.
+La dynamique pluraliste portée par la Charte de Médine ne se maintient pas dans un espace historique neutre. Elle est rapidement soumise à des tensions internes, liées à la guerre, aux ruptures d’alliance et à la recomposition du pouvoir. Les conflits avec certaines [tribus juives](../jews-medina-isa/), les affrontements armés et l’affirmation progressive de l’autorité de Muhammad comme arbitre suprême modifient le cadre initial du pacte.
 
 À ce stade, il ne s’agit pas encore d’une théologie au sens strict, mais d’un durcissement politique. La pluralité demeure formellement admise, mais elle est désormais conditionnée par la reconnaissance d’une autorité centrale. Le pacte cesse d’être strictement horizontal ; il devient asymétrique. Cette transformation marque un premier déplacement décisif : l’alliance n’est plus seulement contractuelle, elle devient subordonnée.
 
@@ -130,7 +130,7 @@ Cette transformation éclaire le statut ambigu du document : fondamental non pou
 
 La Partie II met en évidence un processus de fermeture progressive : ce qui était initialement un vocabulaire ouvert, inscrit dans une logique de pacte, devient un langage de l’identité exclusive. Ce basculement ne relève ni d’une révélation soudaine ni d’une rupture doctrinale, mais d’une reconfiguration politique et herméneutique.
 
-La Charte de Médine apparaît ainsi comme le lieu d’un glissement historique majeur : celui par lequel une alliance multiculturelle se transforme, par strates successives, en fondement symbolique d’une religion institutionnelle. Cette dynamique prépare le terrain du tournant omeyyade, où la centralisation impériale et la théologisation du vocabulaire atteindront leur pleine maturité.
+La Charte de Médine apparaît ainsi comme le lieu d’un glissement historique majeur : celui par lequel une alliance multiculturelle se transforme, par strates successives, en fondement symbolique d’une religion institutionnelle. Cette dynamique prépare le terrain du [tournant omeyyade](../expansion-islam-internal-divisions/), où la centralisation impériale et la théologisation du vocabulaire atteindront leur pleine maturité.
 
 ## 3. Le tournant omeyyade : de la pluralité héritée à l’unification impériale {#s3}
 

@@ -24,7 +24,7 @@ Ephesus lies on the west coast of Asia Minor (modern Turkey), facing the Aegean 
 
 Lying to the north-east, it borders the ancient city directly. It is the mountain of the resurrection story.
 
-- The cave of the Seven Sleepers opens on its flank: according to Christian tradition, seven young Christians slept there for nearly two centuries before waking under Theodosius II.
+- The cave of the [Seven Sleepers](../ephesus-seven-sleepers/) opens on its flank: according to Christian tradition, seven young Christians slept there for nearly two centuries before waking under Theodosius II.
 - The Qur'an (surat al-Kahf) tells the story of the People of the Cave (*Ashāb al-Kahf*), with the dog Qitmir lying on the threshold.
 - Local folklore calls the cave the "witch's cave": a healer is said to have performed cures there since ancient times.
 - Symbolic function: the mountain of sleep and waking, of passage from death to life, of refuge from persecution.
@@ -44,10 +44,10 @@ It closes the valley to the south. It is the mountain of the divine dwelling.
 
 Between the two mountains lies the ancient city itself:
 
-- **The Artemision**, the Temple of Artemis and one of the Seven Wonders of the World, stood on the plain outside the city: the tutelary goddess watched over the city from her own domain.
+- **The Artemision**, the Temple of [Artemis](../ephesus-artemis-amazons-mary/) and one of the Seven Wonders of the World, stood on the plain outside the city: the tutelary goddess watched over the city from her own domain.
 - **The Curetes Street** links the heights to the urban core; the Curetes, mythical dancing priests, clashed their shields to drown out the cries of Leto giving birth to Artemis and to distract Hera.
 - **The Great Theatre** (24,000 seats): the scene of the riot against St Paul ("Great is Artemis of the Ephesians!", Acts 19).
-- **The Fountain of Trajan and the Temple of Hadrian** align the imperial cult along the processional axis.
+- **The Fountain of Trajan and the Temple of Hadrian** align the [imperial cult](../ephesus-emperors-feminine/) along the processional axis.
 
 ---
 

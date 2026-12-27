@@ -18,7 +18,7 @@ Can the name of a destroyed city contain, in hollow form, the programme of all d
 
 This is the method applied here. It differs from historical linguistics, which has its own rules and its own refusals. Each rapprochement will therefore be marked with its status: established etymology, wordplay internal to the text, or acknowledged midrashic reading.
 
-The path follows six stages. The first part establishes what the name of Sodom permits and what it forbids. The second follows the blood that links Adam, Abel and the end of time. The third and fourth parts bring out a single fault, the *ga'on*, in two directions: the horizontal closure of Sodom and the vertical ascent of Babel. The fifth compares the two eschatologies, Jewish and Islamic, around an unexpected discriminator: money. The sixth reads the Dajjal as the inverse of Babel: the one who no longer ascends toward the gate of God, but claims to be God, and bears K-F-R on his forehead. The conclusion leaves three questions open.
+The path follows six stages. The first part establishes what the name of Sodom permits and what it forbids. The second follows the blood that links Adam, Abel and the end of time. The third and fourth parts bring out a single fault, the *ga'on*, in two directions: the horizontal closure of Sodom and the vertical ascent of Babel. The fifth compares the two eschatologies, Jewish and Islamic, around an unexpected discriminator: money. The sixth reads the [Dajjal](../kafir-dajjal-october-7/) as the inverse of Babel: the one who no longer ascends toward the gate of God, but claims to be God, and bears K-F-R on his forehead. The conclusion leaves three questions open.
 
 ---
 
@@ -58,9 +58,9 @@ Blood keeps flowing, but what disappears is its legibility. Violence becomes mas
 
 ## 4. The ga'on of Sodom: the closed door {#s4}
 
-Ezekiel 16:49 gives the juridical definition of Sodom: *ga'on*, pride; satiety of bread; idle tranquility; and the hand of the poor that is not supported. The fault is neither lust, a late reading, nor even physical violence, but closure: accumulated greatness that does not circulate. The first word of the list deserves attention: *ga'on*, the very root that the next part will find again at Babel.
+Ezekiel 16:49 gives the juridical definition of Sodom: *ga'on*, pride; satiety of bread; idle tranquility; and the hand of the poor that is not supported. The fault is neither lust, a late reading, nor even physical violence, but closure: accumulated greatness that does not circulate. The first word of the list deserves attention: *ga'on*, the very root that the next part will find again at [Babel](../babel/).
 
-The narrative of Genesis 19 is built around a door. Lot sits at the gate of the city (*sha'ar Sedom*, 19:1), the place of judgment and welcome. He closes the door of his house behind him (19:6). The attackers, struck with blindness, exhaust themselves searching for the entrance (19:11). The Qur'an, in echo, reproaches Lot's people with "cutting off the road" (29:29): the city closes itself to travellers.
+The narrative of Genesis 19 is built around a door. Lot sits at [the gate](../dalet-poor-door/) of the city (*sha'ar Sedom*, 19:1), the place of judgment and welcome. He closes the door of his house behind him (19:6). The attackers, struck with blindness, exhaust themselves searching for the entrance (19:11). The Qur'an, in echo, reproaches Lot's people with "cutting off the road" (29:29): the city closes itself to travellers.
 
 The Islamic corpus of the signs of the Hour describes exactly this retraction:
 
@@ -97,7 +97,7 @@ The asymmetry of the two eschatological corpora is real, but it must be formulat
 | Stance | Open debate; curse on "those who calculate the end" (Sanhedrin 97b) | Identification of fulfilled signs |
 | Shared materials | Gog and Magog, family division (Micah 7:6 in Sotah 9:15) | Gog and Magog, the descent of Jesus, family division |
 
-The transmission channels are multiple. The *isrā'īliyyāt* are one; Syriac Christian apocalyptic (Pseudo-Methodius, the Antichrist, Gog and Magog) is another, probably as important. One corpus kept the narrative within its norm; the other kept within its norm the reasoning about the narrative.
+The transmission channels are multiple. The *isrā'īliyyāt* are one; Syriac Christian apocalyptic (Pseudo-Methodius, the [Antichrist](../infidel-antichrist-end-times/), Gog and Magog) is another, probably as important. One corpus kept the narrative within its norm; the other kept within its norm the reasoning about the narrative.
 
 Now comes money, the most precise discriminator of the comparison. On the Jewish side, two texts make currency the sign of the approach:
 

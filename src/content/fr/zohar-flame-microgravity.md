@@ -91,7 +91,7 @@ La lumière blanche repose sur la lumière noire. Elle ne subsiste qu'aussi long
 
 ### La physique aristotélicienne du Zohar
 
-Le Zohar, composé au XIIIᵉ siècle en Castille, s'inscrit dans un contexte intellectuel marqué par l'aristotélisme, transmis par les commentateurs arabes comme Averroès. Dans cette physique, le feu monte parce qu'il rejoint son *lieu naturel*, la sphère ignée située sous la lune. La flamme ne monte pas *à cause* de la terre, mais en *la fuyant*. Toute sa dynamique est une fuite vers son élément propre.
+Le [Zohar](../zohar-cordoba-mysticism/), composé au XIIIᵉ siècle en Castille, s'inscrit dans un contexte intellectuel marqué par l'aristotélisme, transmis par les commentateurs arabes comme [Averroès](../averroes-maimonides/). Dans cette physique, le feu monte parce qu'il rejoint son *lieu naturel*, la sphère ignée située sous la lune. La flamme ne monte pas *à cause* de la terre, mais en *la fuyant*. Toute sa dynamique est une fuite vers son élément propre.
 
 C'est ici que se situe notre inversion assumée. La physique moderne nous apprend que la flamme ne monte pas parce qu'elle fuit la terre, mais parce que la terre lui fournit une *orientation*. Sans le champ de gravité, la flamme ne peut pas créer le tirage nécessaire à sa propre alimentation en oxygène.
 
@@ -239,7 +239,7 @@ Une autre racine sémitique nous éclaire sur la manière dont l'orientation se 
 | Arabe | قَدَم (*qadam*) | le pied |
 | Arabe | تَقَدُّم (*taqaddum*) | l'avancée, le progrès |
 
-En Genèse 2,8, le jardin d'Éden est planté *be-Eden miqedem* (בְּעֵדֶן מִקֶּדֶם), ce qui peut se lire indifféremment :
+En Genèse 2,8, le [jardin d'Éden](../gilgamesh-eden/) est planté *be-Eden miqedem* (בְּעֵדֶן מִקֶּדֶם), ce qui peut se lire indifféremment :
 
 - « à l'orient » (une direction spatiale) ;
 - « depuis l'origine » (une dimension temporelle).
@@ -459,7 +459,7 @@ Sans une étincelle initiale, la bougie ne s'allume pas. Tous les éléments peu
 Ce cinquième terme soulève une question philosophique fondamentale :
 
 - **Position théiste** : l'amorce est un apport extérieur au système. Dans le récit de la Genèse, c'est le souffle de Dieu qui anime l'homme (Genèse 2,7) : Dieu allume la flamme de la vie.
-- **Position spinoziste** : l'amorce est interne au système. Dans la philosophie de Spinoza, Dieu n'est pas un être transcendant, mais la *natura naturans*, la nature naturante. L'allumage est alors interne, sans agent extérieur : une fluctuation qui n'a besoin de personne pour advenir.
+- **Position spinoziste** : l'amorce est interne au système. Dans la philosophie de [Spinoza](../maimonides-spinoza/), Dieu n'est pas un être transcendant, mais la *natura naturans*, la nature naturante. L'allumage est alors interne, sans agent extérieur : une fluctuation qui n'a besoin de personne pour advenir.
 
 Ce texte ne tranche pas, et il serait malhonnête de faire croire que la physique tranche à sa place. Celle-ci nous apprend que l'amorce est ponctuelle (une étincelle suffit), qu'elle n'est pas permanente (une fois allumée, la bougie se maintient seule) et que le dispositif, une fois allumé, se maintient seul aussi longtemps qu'il reçoit et qu'il évacue.
 

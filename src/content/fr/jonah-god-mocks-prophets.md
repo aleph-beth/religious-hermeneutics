@@ -12,7 +12,7 @@ date: 2026-12-16
 
 **Résumé**
 
-Le prophète le plus efficace de la Bible en est aussi le plus ridicule : cinq mots hébreux convertissent une capitale, et ce succès plonge leur auteur dans une colère qui va jusqu'au désir de mourir. Le livre de Jonas (Yonah, יונה, 48 versets) renverse le genre prophétique : les païens prient, les bêtes jeûnent, Dieu se repent, le prophète seul résiste. La tradition le lit pourtant à l'office de Minḥa de Yom Kippour (b. Megillah 31a), alors que la racine K-P-R n'y figure jamais. Le titre « Quand Dieu se moque des prophètes » est pris ici comme angle de lecture : aucun ouvrage publié sous ce titre n'a été repéré.
+Le prophète le plus efficace de la Bible en est aussi le plus ridicule : cinq mots hébreux convertissent une capitale, et ce succès plonge leur auteur dans une colère qui va jusqu'au désir de mourir. Le livre de Jonas (Yonah, יונה, 48 versets) renverse le genre prophétique : les païens prient, les bêtes jeûnent, Dieu se repent, le prophète seul résiste. La tradition le lit pourtant à l'office de Minḥa de Yom Kippour (b. Megillah 31a), alors que la [racine K-P-R](../kpr-kfr-histoire/) n'y figure jamais. Le titre « Quand Dieu se moque des prophètes » est pris ici comme angle de lecture : aucun ouvrage publié sous ce titre n'a été repéré.
 
 **Plan.** I. Lecture chronologique. II. Analyse thématique. III. Méthode : racine, variantes et matrices. IV. Familles de racines des mots clés, avec toutes leurs variantes et leur étymologie. V. Parallèles comparatifs. Bibliographie, conclusion et questions connexes.
 
@@ -56,7 +56,7 @@ Le récit suit un double mouvement : Jonas descend (ch. 1-2), puis Dieu le fait 
 
 **3,1.** Shenit, « une seconde fois » : Dieu recommence.
 
-**3,3-4.** La ville demande trois jours de marche ; Jonas en fait un et prêche cinq mots : ‘od arba‘im yom ve-Ninveh nehpakhet. Ni nom divin, ni appel au repentir. Hafakh est le verbe de Sodome (Gn 19,25), mais aussi de la transformation (1 S 10,6). Rashi relève ce double sens : Ninive sera « retournée », par la conversion.
+**3,3-4.** La ville demande trois jours de marche ; Jonas en fait un et prêche cinq mots : ‘od arba‘im yom ve-Ninveh nehpakhet. Ni nom divin, ni appel au repentir. Hafakh est le verbe de [Sodome](../sodom-babel-two-ends/) (Gn 19,25), mais aussi de la transformation (1 S 10,6). Rashi relève ce double sens : Ninive sera « retournée », par la conversion.
 
 **3,5-9.** Les Ninivites croient (va-ya’aminu… be-’lohim). Le roi se lève de son trône (kisse’), se couvre d'un sac (va-yekhas saq), décrète le jeûne jusqu'au bétail, ordonne de quitter ha-ḥamas asher be-khappeihem, « la violence qui est dans leurs paumes » (3,8). Mi yodea‘ yashuv ve-niḥam ha-’elohim (3,9).
 
@@ -88,7 +88,7 @@ Neuf thèmes portent le livre ; tous convergent vers un conflit entre la vérit�
 6. **Vérité contre miséricorde.** Emet (Amittai) contre raḥamim. La Mekhilta (Bo, Pisḥa 1) : Jonas fuit parce que les nations, promptes au repentir, condamneraient Israël par contraste ; il défend « l'honneur du fils contre celui du Père ». Le Yerushalmi (Sanhédrin 11,5) : il craint de passer pour faux prophète.
 7. **Le ricin, pédagogie par l'objet.** Raisonnement qal va-ḥomer : la pitié (ḥus) pour ce qui n'a rien coûté fonde la pitié pour cent vingt mille vies.
 8. **Le repentir de Dieu.** Contre 1 S 15,29 (lo adam hu le-hinnaḥem), Jonas illustre la prophétie conditionnelle de Jr 18,7-8 : l'oracle est un avertissement fait pour ne pas s'accomplir.
-9. **Le temps liturgique.** Lecture de Yom Kippour ; jeûne copte et syriaque des Ninivites (Ṣawm Nīnawā, Bā‘ūthā d-Nīnwāyē), trois jours avant le Carême. Le livre est le paradigme rituel de l'expiation, sans son vocabulaire technique.
+9. **Le temps liturgique.** Lecture de [Yom Kippour](../kpr-kfr-yom-kippour/) ; jeûne copte et syriaque des Ninivites (Ṣawm Nīnawā, Bā‘ūthā d-Nīnwāyē), trois jours avant le Carême. Le livre est le paradigme rituel de l'expiation, sans son vocabulaire technique.
 
 ## 4. Méthode : racine, variantes et matrices {#s4}
 
@@ -114,7 +114,7 @@ Chaque famille part du mot de Jonas, puis donne toutes ses variantes : dérivés
 |---|---|---|---|---|
 | dag, dagah | D-G(H) | poisson (m. / f.) | A | 2,1 (dag), 2,2 (dagah) : le changement de genre nourrit le midrash |
 | va-yidgu la-rov | D-G-H | « pulluler comme les poissons » (Gn 48,16) | A | le poisson comme image de la multitude, comme Ninive |
-| dagan ; Dagon | D-G-N | blé ; dieu philistin | B | étymologie réelle : Ug. Dagan, dieu du grain ; Rashi et Radak (1 S 5,4) lisent « dieu-poisson » (étymologie populaire) |
+| dagan ; Dagon | D-G-N | blé ; dieu philistin | B | étymologie réelle : Ug. Dagan, dieu du grain ; Rashi et Radak (1 S 5,4) lisent « dieu-poisson » ([étymologie populaire](../method-sheet/)) |
 | da’ag, de’agah | D-’-G | s'inquiéter, angoisse | B | l'angoisse de Jonas au fond des eaux |
 | dagar | D-G-R | couver (Jr 17,11) | B | le poisson-matrice du midrash |
 | degel | D-G-L | bannière (Nb 2 ; Ct 2,4) | C | permutation exacte de GD-L |
@@ -127,7 +127,7 @@ Chaque famille part du mot de Jonas, puis donne toutes ses variantes : dérivés
 | giddef, giddufim | G-D-F | outrager, blasphémer | B | voir le cognat arabe jaddafa ci-dessous |
 | gedi | G-D-Y | chevreau | B | le bétail qui jeûne (3,7) |
 
-**Cognats.** Ar. jadd « fortune » et « grand-père » (= héb. gad) ; jadda « couper, être neuf » (jadīd, ce qui vient d'être coupé), « être sérieux » ; jadala « tordre serré, rendre ferme », rapproché de G-D-L par plusieurs lexiques ; jada‘a « mutiler » (= gada‘) ; jidār « mur » (= gader) ; jady « chevreau » (= gedi). Jaddafa, tajdīf : « mépriser le bienfait », glosé par kufr al-ni‘ma (à vérifier dans le Lisān al-‘Arab, s.v. J-D-F). C'est un pont inattendu entre G-D-F (blasphème) et K-F-R (ingratitude). Ug. dg « poisson ». L'arabe n'a pas dag : il dit samak, ḥūt (Coran 37,142), nūn (Dhū l-Nūn, 21,87) ; l'araméen et le syriaque disent nūnā (Targum 2,1 : nuna rabba).
+**Cognats.** Ar. jadd « fortune » et « grand-père » (= héb. gad) ; jadda « couper, être neuf » (jadīd, ce qui vient d'être coupé), « être sérieux » ; jadala « tordre serré, rendre ferme », rapproché de G-D-L par plusieurs lexiques ; jada‘a « mutiler » (= gada‘) ; jidār « mur » (= gader) ; jady « chevreau » (= gedi). Jaddafa, tajdīf : « mépriser le bienfait », glosé par kufr al-ni‘ma (à vérifier dans le Lisān al-‘Arab, s.v. J-D-F). C'est un pont inattendu entre G-D-F (blasphème) et [K-F-R](../kpr-kfr-recouvrement/) (ingratitude). Ug. dg « poisson ». L'arabe n'a pas dag : il dit samak, ḥūt (Coran 37,142), nūn (Dhū l-Nūn, 21,87) ; l'araméen et le syriaque disent nūnā (Targum 2,1 : nuna rabba).
 
 **Lecture.** Le noyau G-D porte deux pôles : « couper, délimiter » (G-D-D, G-D-‘, G-D-R) et « croître » (G-D-L). Jonas joue sur les deux : la grandeur de Ninive excède toute limite que le prophète voudrait lui fixer.
 

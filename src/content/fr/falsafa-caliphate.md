@@ -163,7 +163,7 @@ Le premier siècle n'a pas de philosophes : il a des juristes, des collecteurs d
 
 ## 4. 750 – 950 · Bagdad traduit, et se met à penser en grec {#s4}
 
-En deux générations, presque tout le corpus scientifique et philosophique grec passe en arabe — porté par le papier, un mécénat d'État et des ateliers majoritairement chrétiens. Le muʿtazilisme conquiert le pouvoir puis le perd avec la miḥna ; al-Kindī puis al-Fārābī inventent une philosophie qui parle grec en arabe ; al-Ashʿarī en retourne les outils contre elle. Tout ce qui suivra part d'ici.
+En deux générations, presque tout le corpus scientifique et philosophique grec passe en arabe — porté par le papier, un mécénat d'État et des ateliers majoritairement chrétiens. Le [muʿtazilisme](../laicite-mutazilisme/) conquiert le pouvoir puis le perd avec la miḥna ; al-Kindī puis [al-Fārābī](../semitic-reason/) inventent une philosophie qui parle grec en arabe ; al-Ashʿarī en retourne les outils contre elle. Tout ce qui suivra part d'ici.
 
 ### Repères historiques <span class="tl-count">12 repères</span>
 
@@ -246,7 +246,7 @@ Le siècle où le pouvoir abbasside est réduit au symbole est aussi le plus fé
 
 ## 6. 1100 – 1258 · L'Occident musulman, l'apogée et la coupure {#s6}
 
-Al-Ghazālī met la falsafa en accusation, et c'est d'Andalus que vient la réplique : Ibn Ṭufayl, Ibn Rushd, tandis que Maïmonide écrit son Guide en arabe. Ibn ʿArabī et Suhrawardī ouvrent une autre voie, métaphysique et visionnaire. En un demi-siècle, l'Espagne musulmane s'effondre, l'Europe latine traduit tout, et Bagdad brûle.
+[Al-Ghazālī](../ghazali-title-against-philosophy/) met la falsafa en accusation, et c'est d'Andalus que vient la réplique : Ibn Ṭufayl, [Ibn Rushd](../averroes-maimonides/), tandis que Maïmonide écrit son Guide en arabe. Ibn ʿArabī et Suhrawardī ouvrent une autre voie, métaphysique et visionnaire. En un demi-siècle, l'Espagne musulmane s'effondre, l'Europe latine traduit tout, et Bagdad brûle.
 
 ### Repères historiques <span class="tl-count">7 repères</span>
 
@@ -282,7 +282,7 @@ Al-Ghazālī met la falsafa en accusation, et c'est d'Andalus que vient la répl
 
 ## 7. 1258 – 1500 · Après la catastrophe : scolastique, critique, science de l'histoire {#s7}
 
-Le récit du « déclin » résiste mal à l'examen. Al-Ṭūsī sauve l'avicennisme sous les Mongols et fonde Marāgha ; Ījī, Taftāzānī et al-Jurjānī bâtissent une scolastique d'une extrême technicité, enseignée quatre siècles durant ; Ibn Taymiyya conduit la critique la plus radicale de la logique grecque ; Ibn Khaldūn invente une science de la civilisation que personne ne reprendra avant le XIXᵉ siècle.
+Le récit du « déclin » résiste mal à l'examen. Al-Ṭūsī sauve l'avicennisme sous les Mongols et fonde Marāgha ; Ījī, Taftāzānī et al-Jurjānī bâtissent une scolastique d'une extrême technicité, enseignée quatre siècles durant ; Ibn Taymiyya conduit la critique la plus radicale de la logique grecque ; [Ibn Khaldūn](../ibn-khaldoun/) invente une science de la civilisation que personne ne reprendra avant le XIXᵉ siècle.
 
 ### Repères historiques <span class="tl-count">8 repères</span>
 

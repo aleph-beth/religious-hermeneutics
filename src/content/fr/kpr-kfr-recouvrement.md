@@ -34,7 +34,7 @@ L'épopée babylonienne d'Atrahasis (recension paléo-babylonienne, c. XVIIIe s.
 >
 > *« Le bitume (*kupru*) avec la matrice étaient là… il versait l'huile de cèdre. »* (Atrahasis III ii 9-13, éd. Lambert-Millard 1969)
 
-L'épopée de Gilgamesh (recension standard, c. 1200 AEC) reprend exactement la même technique :
+L'épopée de [Gilgamesh](../gilgamesh-eden/) (recension standard, c. 1200 AEC) reprend exactement la même technique :
 
 > *iḫrî ina qerbiša ina kuprim apzuq*
 >
@@ -70,7 +70,7 @@ Le mot ici n'est pas *kofer* mais *ḥemar* — emprunt araméen-akkadien (akk. 
 
 La grande innovation hébraïque est de faire de *kpr* l'opérateur central du système sacrificiel sacerdotal. Lévitique 1-7, 16, 17 articulent toute la liturgie expiatoire autour du verbe *kipper*. La **kapporet** (Ex 25, 17-22 ; Lv 16, 2) est le couvercle d'or qui surmonte l'Arche d'Alliance, *l'objet le plus saint du Tabernacle*. La Septante (LXX) la traduit par ἱλαστήριον — *« objet propitiatoire »* —, terme que Paul reprendra en Romains 3, 25 pour qualifier le Christ.
 
-Lévitique 16, 14 décrit le rituel central de Yom Kippour :
+Lévitique 16, 14 décrit le rituel central de [Yom Kippour](../kpr-kfr-yom-kippour/) :
 
 > וְלָקַח מִדַּם הַפָּר ; וְהִזָּה בְאֶצְבָּעוֹ עַל־פְּנֵי הַכַּפֹּרֶת קֵדְמָה.
 >
@@ -146,7 +146,7 @@ L'arabe pré-coranique connaît la racine *k-f-r* dans des sens où la péjorati
 - *al-kāfir* = le nuage sombre (porteur de pluie) — Tarafa, *Muʿallaqa* ;
 - *al-kāfir* = la mer (qui recouvre tout) — al-Aṣmaʿī, *Aṣmaʿiyyāt* ;
 - *al-kāfir* = la cuirasse, le fourreau — ʿAntara, *Muʿallaqa* ;
-- *al-kāfir* = le semeur (qui enfouit la graine) — sens conservé dans la lexicographie classique et attesté par Q 57, 20 (cf. § 6).
+- *al-kāfir* = [le semeur](../kpr-kfr-argumentaire/) (qui enfouit la graine) — sens conservé dans la lexicographie classique et attesté par Q 57, 20 (cf. § 6).
 
 ### 2 La lexicographie classique
 
@@ -184,7 +184,7 @@ Le *kufr* est ici l'*ingratitude foncière* — celui qui *recouvre* le bienfait
 >
 > *« Dieu a *scellé* (*khatama*) leurs cœurs et leur ouïe ; sur leurs yeux est un *voile* (*ghishāwa*). »*
 
-Le *kufr* est ici associé à toute une constellation lexicale du recouvrement : *khatm* (sceau), *ghishāwa* (voile), *labbasa* (revêtir, Q 2, 42), *katama* (étouffer, Q 2, 42), *ḥijāb* (rideau, Q 17, 45). La grammaire du *kufr* coranique n'est pas celle de la négation logique mais celle de l'*occultation*.
+Le *kufr* est ici associé à toute une constellation lexicale du recouvrement : *khatm* (sceau), *ghishāwa* (voile), *labbasa* (revêtir, Q 2, 42), *katama* (étouffer, Q 2, 42), *[ḥijāb](../kpr-kfr-voile/)* (rideau, Q 17, 45). La grammaire du *kufr* coranique n'est pas celle de la négation logique mais celle de l'*occultation*.
 
 ### 4 Q 5, 65 : le *takfīr* divin
 
@@ -192,7 +192,7 @@ Le *kufr* est ici associé à toute une constellation lexicale du recouvrement :
 >
 > *« Si les Gens du Livre avaient cru et craint, *Nous aurions recouvert* leurs mauvaises actions. »*
 
-Verset capital. Ici, le verbe *kaffara* a *Dieu* pour sujet, et il signifie *« effacer en recouvrant »*. Le pôle expiatoire de la racine — *strict équivalent du *kipper* hébraïque* — est donc préservé dans le canon coranique, et explicitement attribué à Dieu. Le *takfīr*, dans le Coran, est un acte *divin et miséricordieux*. Cette donnée sera de la plus haute importance pour la suite du dossier.
+Verset capital. Ici, le verbe *kaffara* a *Dieu* pour sujet, et il signifie *« effacer en recouvrant »*. Le pôle expiatoire de la racine — *strict équivalent du *kipper* hébraïque* — est donc préservé dans le canon coranique, et explicitement attribué à Dieu. Le *[takfīr](../kpr-kfr-takfir/)*, dans le Coran, est un acte *divin et miséricordieux*. Cette donnée sera de la plus haute importance pour la suite du dossier.
 
 ### 5 Q 5, 89 : la *kaffāra* rituelle
 

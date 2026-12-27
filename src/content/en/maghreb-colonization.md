@@ -24,7 +24,7 @@ date: 2026-08-28
 | Date | Exiles | Destination |
 |------|--------|-------------|
 | 1148 | Jews and intellectuals fleeing the Almohads | Provence, Christian Spain, Maghreb |
-| 1492 | 200,000 Jews expelled from Spain | Maghreb, Ottoman Empire, Italy |
+| 1492 | 200,000 [Jews expelled from Spain](../reception-expulsion-conquest-mechanism/) | Maghreb, Ottoman Empire, Italy |
 | 1492 | Muslims of Granada | Maghreb (Fez, Tetouan, Tlemcen) |
 | 1502 | Forcibly converted Muslims (Moriscos) | Some flee to the Maghreb |
 | **1609** | **~300,000 Moriscos expelled from Spain** | **Maghreb (Algiers, Tunis, Rabat, Sale)** |
@@ -58,7 +58,7 @@ The conquest is brutal:
 
 ### Tunisia (1881)
 
-French protectorate imposed by the Treaty of Bardo. Tunisia — where the Moriscos had brought Andalusian agriculture, craftsmanship, and music — falls under French domination.
+French protectorate imposed by the Treaty of Bardo. Tunisia — where the Moriscos had brought Andalusian agriculture, craftsmanship, and [music](../ziryab-troubadours/) — falls under French domination.
 
 ### Morocco (1912)
 
@@ -70,7 +70,7 @@ The colonization of the Maghreb is a **double return**:
 
 1. **Europe returns to the lands of Al-Andalus**: the Maghreb is the mirror of Al-Andalus — same cities, same families, same culture. To colonize the Maghreb is to colonize the Andalusian heritage.
 
-2. **Europe returns with the tools of Al-Andalus**: artillery (Arab gunpowder), navigation (astrolabe), science (inherited via Toledo). The tools of conquest are those of the conquered.
+2. **Europe returns with the tools of Al-Andalus**: [artillery](../gunpowder-turned-around/) (Arab gunpowder), navigation ([astrolabe](../spain-portugal-maritime-powers/)), science (inherited via Toledo). The tools of conquest are those of the conquered.
 
 ## 4. Andalusian memory in the resistance {#s4}
 

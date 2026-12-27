@@ -21,7 +21,7 @@ date: 2026-08-28
 
 ### Les innovations techniques (785-987)
 
-La Mezquita de Cordoue, construite en quatre phases (Abd al-Rahman Ier, 785 → al-Mansur, 987), est un laboratoire d'innovation architecturale sans équivalent en Europe occidentale à cette époque :
+La Mezquita de [Cordoue](../cordoba-enlightenment/), construite en quatre phases (Abd al-Rahman Ier, 785 → al-Mansur, 987), est un laboratoire d'innovation architecturale sans équivalent en Europe occidentale à cette époque :
 
 | Innovation | Date | Description | Antériorité sur l'Europe |
 |-----------|------|-------------|------------------------|
@@ -84,7 +84,7 @@ Amalfi, Pise, Gênes et Venise commercent avec le monde islamique. Les marchands
 
 ### Synthèse
 
-La position historiographique actuelle (Bony, Dodds, Menocal) tend vers un **modèle de stimulation plutôt que de copie** : les architectes européens n'ont pas copié les mosquées, mais le contact avec l'architecture islamique — par l'Espagne, la Sicile et les Croisades — a stimulé des solutions techniques que les Européens ont ensuite développées de manière autonome. Sans ce contact, le gothique aurait peut-être émergé plus tard, ou différemment.
+La position historiographique actuelle (Bony, Dodds, Menocal) tend vers un **modèle de stimulation plutôt que de copie** : les architectes européens n'ont pas copié les mosquées, mais le contact avec l'architecture islamique — par l'Espagne, la Sicile et les [Croisades](../infidel-antichrist-end-times/) — a stimulé des solutions techniques que les Européens ont ensuite développées de manière autonome. Sans ce contact, le gothique aurait peut-être émergé plus tard, ou différemment.
 
 ## 4. Le mudéjar : preuve par l'architecture {#s4}
 

@@ -21,7 +21,7 @@ date: 2026-08-28
 
 ### L'arrivée
 
-Abu l-Hasan Ali ibn Nafi', surnommé **Ziryab** ("merle noir", pour sa voix et son teint), arrive à Cordoue en **822**, chassé de Bagdad par la jalousie de son maître, le musicien Ishaq al-Mawsili. L'émir Abd al-Rahman II l'accueille avec un salaire de 200 dinars d'or par mois.
+Abu l-Hasan Ali ibn Nafi', surnommé **Ziryab** ("merle noir", pour sa voix et son teint), arrive à Cordoue en **822**, chassé de [Bagdad](../islam-europe-chronology/) par la jalousie de son maître, le musicien Ishaq al-Mawsili. L'émir Abd al-Rahman II l'accueille avec un salaire de 200 dinars d'or par mois.
 
 ### Ce qu'il transforme
 
@@ -32,7 +32,7 @@ Abu l-Hasan Ali ibn Nafi', surnommé **Ziryab** ("merle noir", pour sa voix et s
 | **Gastronomie** | Service en trois temps (soupe → plat principal → dessert), nappe blanche, verrerie de cristal | Le service "à la française" descend du protocole de Ziryab |
 | **Hygiène** | Dentifrice, déodorant, shampoing, bains réguliers | L'hygiène corporelle "européenne" est une importation andalouse |
 | **Coiffure** | Cheveux courts avec frange, rasage propre | Rupture avec les cheveux longs et les barbes non taillées |
-| **Conservatoire** | Crée la première école de musique structurée d'Europe occidentale à Cordoue | Modèle pédagogique repris ensuite |
+| **Conservatoire** | Crée la première école de musique structurée d'Europe occidentale à [Cordoue](../cordoba-enlightenment/) | Modèle pédagogique repris ensuite |
 
 Ziryab ne transforme pas seulement la musique — il transforme **l'art de vivre**. Il fait de Cordoue la capitale du raffinement occidental, rivalisant avec Bagdad et Constantinople.
 
@@ -106,4 +106,4 @@ L'amour comme sujet littéraire central de l'Europe — de Tristan et Iseut à R
 
 ## 5. L'ironie coloniale {#s5}
 
-Quand les Français colonisent le Maghreb, ils y apportent une "culture supérieure" dont les fondements musicaux (le luth), poétiques (l'amour courtois) et gastronomiques (le service à table) sont des héritages du monde qu'ils colonisent. La "mission civilisatrice" transporte, sans le savoir, une civilisation que Ziryab a inventée mille ans plus tôt à Cordoue.
+Quand les Français colonisent le [Maghreb](../maghreb-colonization/), ils y apportent une "culture supérieure" dont les fondements musicaux (le luth), poétiques (l'amour courtois) et gastronomiques (le service à table) sont des héritages du monde qu'ils colonisent. La "mission civilisatrice" transporte, sans le savoir, une civilisation que Ziryab a inventée mille ans plus tôt à Cordoue.

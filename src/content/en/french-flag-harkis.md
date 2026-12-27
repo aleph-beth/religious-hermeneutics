@@ -42,7 +42,7 @@ On 1 December 1944, at the Thiaroye camp near Dakar, the French army fired on Af
 
 It took until 27 March 2026 for the Paris administrative court to condemn the State in this affair. The killing itself was time-barred. The fault retained is having done nothing to establish the truth.
 
-Survivors of the French wars knew a more discreet injustice. The finance law of 26 December 1959 froze the pensions of former fighters from colonies that had become independent. In 2009, a deputy noted pensions up to eight times lower than those of French soldiers.
+Survivors of the French wars knew a more discreet injustice. The finance law of 26 December 1959 froze the pensions of former fighters from [colonies](../decolonization-boomerang/) that had become independent. In 2009, a deputy noted pensions up to eight times lower than those of French soldiers.
 
 These men had yet weighed in the Liberation. The army then counted 134,000 Algerians, 73,000 Moroccans and 26,000 Tunisians. Full alignment was voted only at the end of 2010, when many were dead.
 
@@ -70,7 +70,7 @@ The pattern is always the same: the fault, the silence, then the late admission,
 
 ## 6. The tombs of the prophets {#s6}
 
-France, one will say, has finally recognized. A word of Jesus obliges us to look closer: "Woe to you! for you build the tombs of the prophets, and your fathers killed them. So you testify and consent to the deeds of your fathers; for they killed them, and you build their tombs" (Luke 11:47-48).
+France, one will say, has finally recognized. A word of Jesus obliges us to look closer: "Woe to you! for you build the tombs of the prophets, and your fathers killed them. So you testify and consent to the deeds of your fathers; for they killed them, and you build their tombs" ([Luke 11](../the-stone-that-covers/):47-48).
 
 The reproach is surprising, for honoring a dead seems just. But Jesus aims at the homage that completes the murder instead of repairing it. The fathers silence the prophet; the sons seal the stone, and think themselves quit. In Matthew (23:30), they even add that in their fathers' place they would not have killed.
 
@@ -82,7 +82,7 @@ A stele is worth recognition only if it opens archives, repairs and changes cond
 
 ## 7. The fracture: loving a country that does not see you {#s7}
 
-This history is no longer distant. The children and grandchildren of these soldiers, of these harkis and of these colonized are born in France. They are French.
+This history is no longer distant. The children and grandchildren of these soldiers, of these harkis and of these [colonized](../maghreb-colonization/) are born in France. They are French.
 
 And most feel French. In the Ined and Insee survey conducted in 2008-2009, this was the case of 90% of children of Algerian immigrants. But 30% of descendants of Maghrebis feel that they are not seen as French. And those who do not feel recognized say they are French much less often.
 

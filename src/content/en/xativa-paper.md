@@ -37,7 +37,7 @@ China (Cai Lun, ~105 AD)
 
 In 751, Abbasid armies defeated Tang Chinese forces on the Talas River (present-day Kyrgyzstan). Among the prisoners were papermaking artisans. It is the most consequential technological transmission of the medieval era.
 
-The Abbasids immediately established paper mills in Samarkand, then in Baghdad (794). Paper replaced papyrus and parchment throughout the Islamic world in less than a century.
+The [Abbasids](../falsafa-caliphate/) immediately established paper mills in Samarkand, then in [Baghdad](../islam-europe-chronology/) (794). Paper replaced papyrus and parchment throughout the Islamic world in less than a century.
 
 ## 3. Xativa: the European gateway {#s3}
 
@@ -81,7 +81,7 @@ The Italians at Fabriano later added the **watermark** (1282) and **gelatin sizi
 | **Availability** | Limited | Abundant |
 | **Consequence** | Rare books, reserved for the elite | Democratization of the written word |
 
-The Islamic world used paper massively from the 9th century onward. In 10th-century Cordoba, the library of al-Hakam II contained **400,000 volumes** — more than all the libraries of Christian Europe combined. This abundance was only possible thanks to paper.
+The Islamic world used paper massively from the 9th century onward. In 10th-century [Cordoba](../cordoba-enlightenment/), the library of al-Hakam II contained **400,000 volumes** — more than all the libraries of Christian Europe combined. This abundance was only possible thanks to paper.
 
 Christian Europe, which remained on parchment until the 13th-14th centuries, had a **four-century lag** in written knowledge production. This lag partly explains the intellectual asymmetry between Islam and Christendom in the Middle Ages.
 

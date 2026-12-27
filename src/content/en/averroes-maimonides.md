@@ -122,7 +122,7 @@ If Averroes and Maimonides start from the same problem in the same place, why do
 The answer — non-essentialist but historical:
 
 1. **The Jewish diaspora** carries the text. The Jews, a People of the Book without a territory, preserve and transmit through commentary. The manuscripts travel with them.
-2. **Islamic centralization** stifles debate. Ash'arite Sunnism, consolidated by the Mamluks and then the Ottomans, marginalizes *falsafa*.
+2. **Islamic centralization** stifles debate. Ash'arite Sunnism, consolidated by the Mamluks and then the Ottomans, marginalizes *[falsafa](../falsafa-caliphate/)*.
 3. **The printing press**: the *Guide for the Perplexed* is printed in 1520 (Rome), then widely distributed. Averroes' commentaries are printed in Venice. The Ottoman world refuses printing in Arabic characters until the 18th century.
 4. **Dutch tolerance**: Spinoza can publish the TTP (under a pseudonym) in Amsterdam. No comparable space exists in the Islamic world.
 

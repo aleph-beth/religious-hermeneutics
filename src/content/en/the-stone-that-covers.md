@@ -22,7 +22,7 @@ date: 2026-12-01
 
 ## 1. Introduction {#s1}
 
-"There is nothing in the world as invisible as monuments", Robert Musil noted in 1936. The Gospel says something more unsettling: monuments are not invisible, they speak, and what they say accuses those who raised them. "Woe to you, because you build the tombs of the prophets whom your fathers killed. So you testify to the works of your fathers, and you approve them" (Luke 11:47-48).
+"There is nothing in the world as invisible as monuments", Robert Musil noted in 1936. The [Gospel](../gospels-midrash-to-history/) says something more unsettling: monuments are not invisible, they speak, and what they say accuses those who raised them. "Woe to you, because you build the tombs of the prophets whom your fathers killed. So you testify to the works of your fathers, and you approve them" (Luke 11:47-48).
 
 The reproach is strange. Honoring a victim seems the opposite of killing them. Yet the text establishes between the murder and the monument a relation of continuity, not of rupture: the fathers kill, the sons build, and building amounts to consent. How can a gesture of reparation prolong the very crime it claims to repair?
 
@@ -50,7 +50,7 @@ This motif of blood that cannot be covered runs through the Bible: "O earth, do 
 
 ### Hebrew: from bitumen to atonement
 
-The only concrete use of the verb in biblical Hebrew is also the first. Noah receives the order to coat the ark: *we-khāfartā ʾotāh mi-bayit u-mi-ḥūṣ ba-kōfer*, "you shall coat it with bitumen inside and out" (Genesis 6:14). The *kōfer* is a substance that covers and seals; what it covers is what saves. The same word *kōfer* elsewhere denotes the ransom, the price that covers a life (Exodus 21:30; 30:12). The lid of the ark of the covenant is the *kappōret* (Exodus 25:17), and the intensive verb *kippēr* denotes the rite of atonement, from which *Yom Kippur* takes its name.
+The only concrete use of the verb in biblical Hebrew is also the first. Noah receives the order to coat the ark: *we-khāfartā ʾotāh mi-bayit u-mi-ḥūṣ ba-kōfer*, "you shall coat it with bitumen inside and out" (Genesis 6:14). The *kōfer* is a substance that covers and seals; what it covers is what saves. The same word *kōfer* elsewhere denotes the ransom, the price that covers a life (Exodus 21:30; 30:12). The lid of the ark of the covenant is the *kappōret* (Exodus 25:17), and the intensive verb *kippēr* denotes the rite of atonement, from which *[Yom Kippur](../kpr-kfr-yom-kippour/)* takes its name.
 
 The fundamental meaning of *kippēr* is disputed, and the argument must take this into account. Part of scholarship derives it from the Arabic *kafara*, "to cover"; another from the Akkadian *kuppuru*, "to wipe, to purify". Jacob Milgrom argues that in the context of the *ḥaṭṭāʾt* sacrifice, *kippēr* means "to purge" and nothing else. Elsewhere he suggests that both meanings may go back to a common notion of rubbing: one can rub a substance *onto* a surface or rub it *off* it, so that "to cover" and "to wipe" would be complementary rather than contradictory. Yitzhaq Feder has since challenged the dominant interpretation drawn from Akkadian, showing that it rests on errors in the construction of the data; Jay Sklar defends, for his part, that *kippēr* combines "to purify" and "to ransom".
 
@@ -64,7 +64,7 @@ The heifer rite (Deuteronomy 21) is not an exception to this rule but its comple
 
 ### Arabic: the seed, the night, the tomb
 
-Classical Arabic preserves the concrete meaning that Hebrew has almost lost. The lexicographer al-Jawharī (d. c. 1003) defines *kafr* as *taghṭiya*, "the action of covering", and *kafartu l-shayʾ* as "I concealed it". The *kāfir* is the farmer who covers the seed with earth: the Qur'an compares the life of this world to rain whose vegetation pleases the *kuffār* (Qur'an 57:20), which several classical exegetes gloss as "the sowers". Dictionaries also call *kāfir* the night, which covers all things with its darkness, and the sea.
+Classical Arabic preserves the concrete meaning that Hebrew has almost lost. The lexicographer al-Jawharī (d. c. 1003) defines *kafr* as *taghṭiya*, "the action of covering", and *kafartu l-shayʾ* as "I concealed it". The *[kāfir](../kpr-kfr-recouvrement/)* is the farmer who covers the seed with earth: the Qur'an compares the life of this world to rain whose vegetation pleases the *kuffār* (Qur'an 57:20), which several classical exegetes gloss as "the sowers". Dictionaries also call *kāfir* the night, which covers all things with its darkness, and the sea.
 
 Two entries in the same article bear directly on our subject. Al-Jawharī gives *kafr* the sense of "village" and reports a saying attributed to the caliph Muʿāwiya: "the people of the *kufūr* are the people of the graves", that is, villagers, deprived of cities and of the Friday prayer, are like the dead. And he adds, in a separate notice: *wa-l-kafr ayḍan: al-qabr*, "the *kafr* is also the grave". The tomb is therefore not merely an image of covering: in classical Arabic, it bears its name.
 
@@ -173,7 +173,7 @@ Three cases correspond, on the other hand, exactly to the structure of Luke 11.
 
 The resulting typology has three channels: **service** (the dignitaries of the Empire), **glory** (Pasteur, Curie, Braille) and **conflict**. The last subdivides into capture, when the victim belongs to the camp of the regime that honors them, and covering, when the regime that honors is the institutional heir of the one that killed.
 
-Ernest Renan formulated this as early as 1882: "Forgetfulness, and I would even say historical error, are an essential factor in the formation of a nation". The Panthéon is the instrument by which a writing nation produces this forgetting without destroying the archive: it does not deny the death, it transforms it into glory. Mona Ozouf described the Panthéon as an "école normale des morts", a school for the dead, a site of civic pedagogy. Luke's reading adds that this pedagogy also teaches what must no longer be examined. Walter Benjamin said it in one sentence: "There is no document of culture that is not at the same time a document of barbarism".
+[Ernest Renan](../debt-concealment/) formulated this as early as 1882: "Forgetfulness, and I would even say historical error, are an essential factor in the formation of a nation". The Panthéon is the instrument by which a writing nation produces this forgetting without destroying the archive: it does not deny the death, it transforms it into glory. Mona Ozouf described the Panthéon as an "école normale des morts", a school for the dead, a site of civic pedagogy. Luke's reading adds that this pedagogy also teaches what must no longer be examined. Walter Benjamin said it in one sentence: "There is no document of culture that is not at the same time a document of barbarism".
 
 > - Pantheonization is the forgetting of societies that cannot forget.
 > - The state that pantheonizes its adversaries does not always recognize them: often it captures them; sometimes it covers them.
@@ -313,6 +313,6 @@ One question remains, which the article does not settle: does there exist a tomb
 
 1. **The transparent tomb.** Are the rabbinic refusal of *nefashot* for the righteous, the epithet *al-Maqtūl*, and the German counter-monuments coverings that show what they cover? Or is every placed stone already a veil?
 2. **The archive that stops the crime.** If contemporary documentation can interrupt a crime (Clarkson, Casement) and posthumous commemoration neutralizes it, where exactly does the boundary lie? From what point does an archive become a monument?
-3. **Reversibility.** Can a tradition destroy its own critical apparatus, as Averroes's books were burned, and pass from one type of blindness to the other? The working hypothesis is yes: no configuration is a destiny.
+3. **Reversibility.** Can a tradition destroy its own critical apparatus, as [Averroes](../averroes-maimonides/)'s books were burned, and pass from one type of blindness to the other? The working hypothesis is yes: no configuration is a destiny.
 4. **National canons.** Is the proportion of victims of the institution itself among those honored comparable at the Bavarian Walhalla, Westminster Abbey, or the national cemeteries of other states? An invariant would indicate an anthropological structure; a French over-representation, a political configuration.
 5. **Institutional forgiveness.** If only the victim may waive their right (Qur'an 5:45) and if blood cannot be covered without judgment (Numbers 35:33), is every official pardon granted in the name of the dead condemned to do *kufr* at the very moment it claims to do *kippur*? Another part of the dossier poses the same question from another angle.

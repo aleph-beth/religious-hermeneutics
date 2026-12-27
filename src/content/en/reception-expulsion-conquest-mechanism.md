@@ -28,10 +28,10 @@ date: 2026-08-28
 | Philosophy | Aristotle + commentaries by Averroes | Cordoba -> Toledo -> Paris |
 | Astronomy | Astrolabe, astronomical tables | Al-Zarqali (Cordoba) -> Zacuto |
 | Mathematics | Algebra, algorithm, zero, base 10 | Al-Khwarizmi (Baghdad) -> Al-Andalus |
-| Navigation | Lateen sail, portolan cartography | Arab dhows -> caravel |
-| Military | Gunpowder, artillery | China -> Hasan al-Rammah -> Al-Andalus |
-| Medicine | Avicenna's Canon, surgery of Abulcasis | Translated in Toledo and Salerno |
-| Optics | Treatise by Ibn al-Haytham (Alhazen) | Translated in the 13th century |
+| Navigation | Lateen sail, portolan cartography | Arab dhows -> [caravel](../spain-portugal-maritime-powers/) |
+| Military | Gunpowder, [artillery](../gunpowder-turned-around/) | China -> Hasan al-Rammah -> Al-Andalus |
+| Medicine | Avicenna's Canon, surgery of [Abulcasis](../andalusian-medicine/) | Translated in Toledo and Salerno |
+| Optics | Treatise by [Ibn al-Haytham](../ibn-al-haytham-optics/) (Alhazen) | Translated in the 13th century |
 | Chemistry | Distillation, pharmacology | *Al-kimiya'* -> alchemy -> chemistry |
 
 **Duration**: ~300 years of systematic transfer.
@@ -46,7 +46,7 @@ date: 2026-08-28
 | 1492 | Fall of Granada | End of the last Muslim state in Iberia |
 | 1497 | Expulsion of the Jews from Portugal | Zacuto himself goes into exile |
 | 1502 | Forced conversion of the Muslims of Castile | End of legal Islamic practice |
-| 1609 | Expulsion of the Moriscos | ~300,000 people toward the Maghreb |
+| 1609 | Expulsion of the [Moriscos](../maghreb-colonization/) | ~300,000 people toward the Maghreb |
 
 **Key point**: The expulsion comes *after* the assimilation. Europe closes the door after emptying the house.
 
@@ -59,7 +59,7 @@ date: 2026-08-28
 | Americas (1492-1550) | Navigation (astrolabe), gunpowder, cartography |
 | Portuguese India (1510) | Zacuto's tables, naval artillery |
 | Ottoman Constantinople resists then weakens | Against a Europe strengthened by its own tools |
-| Egypt (1798) | Artillery (Arabo-Chinese gunpowder), science |
+| [Egypt](../napoleon-egypt/) (1798) | Artillery (Arabo-Chinese gunpowder), science |
 | Algeria (1830) | Artillery, ships |
 | Tunisia (1881), Morocco (1912) | Overall technological superiority |
 | Middle East (mandates, 1920) | The full arsenal |

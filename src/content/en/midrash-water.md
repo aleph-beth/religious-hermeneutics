@@ -73,7 +73,7 @@ Midrash is not reducible to a literary genre but constitutes a multidimensional 
 - **Dimension 1 — Symbolic.** Every narrative element points to a deeper spiritual reality. The well is not merely a hole in the ground but an access to ancestral wisdom; water is not merely H₂O but the Torah, the Logos, or divine Revelation.
 - **Dimension 2 — Etymological.** Words are "dug into" (בֵּאֵר, *be'er* — to explain) to reveal their strata of meaning. Etymology is not a neutral historical science but a hermeneutical act that brings to the surface the layers of meaning sedimented in language through centuries of oral transmission and interpretive practice.
 - **Dimension 3 — Numerological (Gematria).** The גימטריה (*gematria*) assigns a numerical value to each Hebrew letter, enabling correspondences between words of equal value. Though less developed in Christian and Muslim traditions, numerology exists: Greek isopsephy, Arabic letter values (*ḥisāb al-jummal*) in Sufism.
-- **Dimension 4 — Intertextual.** Texts respond to and transform one another across centuries and traditions. A biblical narrative is re-read by the Gospels, which are re-read by the Quran, in an unbroken chain of reinterpretation.
+- **Dimension 4 — Intertextual.** Texts respond to and transform one another across centuries and traditions. A biblical narrative is re-read by [the Gospels](../gospels-midrash-to-history/), which are re-read by the Quran, in an unbroken chain of reinterpretation.
 - **Dimension 5 — Performative.** Interpretation does not describe reality — it constructs it. Reading a text with a particular key transforms the lived reality of the believer. Midrash is not contemplative but operative.
 
 ### Working Definition
@@ -346,7 +346,7 @@ The Hijra is not merely a geographical displacement but an ontological rupture �
 
 **Christian Equivalent: Typology**
 
-Typology is the method by which the Old Testament is read as prefiguring the New Testament. Classic examples: Jonah three days in the fish → Jesus three days in the tomb; Moses liberates Israel from slavery → Christ liberates humanity from sin; the bronze serpent (Numbers 21) → the cross (John 3:14). This typological reading is *remez*/midrash — it establishes a correspondence between two narratives separated by centuries.
+Typology is the method by which the Old Testament is read as prefiguring the New Testament. Classic examples: [Jonah](../jonah-god-mocks-prophets/) three days in the fish → Jesus three days in the tomb; Moses liberates Israel from slavery → Christ liberates humanity from sin; the bronze serpent (Numbers 21) → the cross (John 3:14). This typological reading is *remez*/midrash — it establishes a correspondence between two narratives separated by centuries.
 
 **Islamic Parallel: Ta'wīl (تَأْوِيل)**
 

@@ -32,7 +32,7 @@ Je voudrais suivre ce fil en quatre temps : ce que la racine signifie réellemen
 
 ## 2. La racine Sh-L-M : entier, non pas paisible {#s2}
 
-Les langues sémitiques fonctionnent par racines de trois consonnes. Celle qui nous occupe, **ש־ל־ם** (*Sh-L-M*) en hébreu, **س-ل-م** (*S-L-M*) en arabe, ne signifie pas la paix. Elle signifie : **être entier, complet, achevé, quitte**.
+Les langues sémitiques fonctionnent par racines de trois consonnes. Celle qui nous occupe, **ש־ל־ם** (*Sh-L-M*) en hébreu, **س-ل-م** (*[S-L-M](../slm-war-or-peace/)*) en arabe, ne signifie pas la paix. Elle signifie : **être entier, complet, achevé, quitte**.
 
 Le champ est commun à toute la famille sémitique et remonte au IIe millénaire. L'akkadien connaît *šalāmu*, « être intact, en bon état », et le substantif *šulmu*, qui sert de formule d'ouverture épistolaire — les lettres d'Amarna commencent par un rapport sur le *šulmu* du roi, de sa maison, de ses chevaux, de son pays. L'ougaritique a *šlm*, l'araméen *shlama*, l'arabe *salām*. Partout la même idée : le compte est bon, rien ne manque.
 
@@ -72,7 +72,7 @@ Cela éclaire rétrospectivement la scène de Pinḥas, et la rend logique jusqu
 
 Mais la même racine offre aussi une issue, et elle est magnifique.
 
-Le livre du Deutéronome ordonne que l'autel soit bâti en « pierres entières » — **אֲבָנִים שְׁלֵמוֹת** (*avanim shlemot*), encore le même mot — et précise pourquoi : aucun outil de fer ne doit être levé sur elles (Dt 27,5-6). L'Exode dit la même chose par la négative : si tu bâtis un autel de pierres taillées, « tu as levé ton ciseau dessus, et tu l'as profané » (Ex 20,25). La pierre taillée est profanée. Le fer, qui sert à faire la guerre, ne peut pas servir à construire ce qui réconcilie.
+Le livre du Deutéronome ordonne que l'autel soit bâti en « pierres entières » — **אֲבָנִים שְׁלֵמוֹת** (*avanim shlemot*), encore le même mot — et précise pourquoi : aucun outil de fer ne doit être levé sur elles (Dt 27,5-6). L'Exode dit la même chose par la négative : si tu bâtis un autel de pierres taillées, « tu as levé ton ciseau dessus, et tu l'as profané » (Ex 20,25). La [pierre taillée](../even-gazit-tsur/) est profanée. Le fer, qui sert à faire la guerre, ne peut pas servir à construire ce qui réconcilie.
 
 « Entière » signifie donc ici, très concrètement : **que le fer n'a pas entamée**. Dans son sens le plus matériel, la paix, c'est l'état de ce qui n'a pas été coupé.
 
@@ -190,7 +190,7 @@ Car un geste de remise n'existe jamais en l'air. Il a un destinataire, et c'est 
 
 Le Coran lui-même a perçu cette ambiguïté, et l'a formulée. Dans un passage remarquable, des bédouins déclarent « nous avons cru », et il leur est répondu : *« ne dites pas que vous avez cru ; dites plutôt : nous nous sommes remis (aslamnā) — car la foi n'est pas encore entrée dans vos cœurs »* (Q 49,14). Le texte fondateur distingue donc le fait de se remettre et le fait de croire, et il fait du premier le terme **extérieur** : le seuil, non le cœur.
 
-Ce constat déplace une question brûlante. On ne peut pas apostasier un geste ; on ne peut apostasier qu'une appartenance. Tant que le mot désigne une remise de soi, il n'offre aucune prise juridique : il n'existe pas de registre où s'inscrirait un abandon intérieur. C'est en durcissant le nom d'action en nom d'institution — la remise devenant adhésion, l'adhésion appartenance, l'appartenance statut — qu'on rend l'apostasie seulement pensable. Le glissement est du même ordre que celui, décrit ailleurs dans ce site, qui mène de la *umma* plurielle de Médine à la *dhimma* impériale : un mot de relation qui se fige en mot de statut.
+Ce constat déplace une question brûlante. On ne peut pas apostasier un geste ; on ne peut apostasier qu'une appartenance. Tant que le mot désigne une remise de soi, il n'offre aucune prise juridique : il n'existe pas de registre où s'inscrirait un abandon intérieur. C'est en durcissant le nom d'action en nom d'institution — la remise devenant adhésion, l'adhésion appartenance, l'appartenance statut — qu'on rend l'apostasie seulement pensable. Le glissement est du même ordre que celui, décrit ailleurs dans ce site, qui mène de la *[umma](../medina-umma-dhimma/)* plurielle de Médine à la *dhimma* impériale : un mot de relation qui se fige en mot de statut.
 
 Et il faut avoir l'honnêteté de retourner cette lame contre le camp le plus sympathique. Contre les instrumentalisations violentes, il est tentant de répondre que l'étymologie ne ment pas et que l'islam signifie originellement paix et justice. L'étymologie ne ment pas, en effet. Mais elle ne décide pas non plus. Elle ouvre un champ de possibles, dans lequel l'histoire, les rapports de force et les besoins des institutions sélectionnent une branche. Croire que le sens vrai est le sens doux, c'est encore chercher une pureté des origines — c'est-à-dire le geste même que l'analyse historique doit défaire. C'est chercher, précisément, une lettre intacte.
 
@@ -216,7 +216,7 @@ C'est peut-être cela, la seule fidélité qui vaille : une lettre volontairemen
 
 Quelques questions que cet article laisse ouvertes.
 
-La paix promise par les prophètes est-elle la fin des temps ou la fin des comptes ? Le *shalom* eschatologique d'Isaïe — le loup avec l'agneau, les épées changées en socs — décrit-il un état nouveau, ou seulement un registre enfin clos ? La différence n'est pas mince : dans le premier cas la paix est une création, dans le second elle n'est qu'un solde, et rien n'empêche qu'un nouveau compte s'ouvre le lendemain.
+La paix promise par les prophètes est-elle la [fin des temps](../slm-dominate-then-die/) ou la fin des comptes ? Le *shalom* eschatologique d'Isaïe — le loup avec l'agneau, les épées changées en socs — décrit-il un état nouveau, ou seulement un registre enfin clos ? La différence n'est pas mince : dans le premier cas la paix est une création, dans le second elle n'est qu'un solde, et rien n'empêche qu'un nouveau compte s'ouvre le lendemain.
 
 L'interdiction du fer sur l'autel est-elle une critique du sacrifice par lui-même ? Un dispositif rituel qui exige que l'instrument du meurtre ne touche pas le lieu du meurtre rituel dit peut-être, dans sa langue, quelque chose que les prophètes diront en clair : « je veux la miséricorde et non le sacrifice ».
 

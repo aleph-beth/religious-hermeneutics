@@ -41,7 +41,7 @@ Ces deux mécanismes ont des sources distinctes, et aucune n'est française.
 
 ### 2. La neutralité : la Charte de Médine
 
-La Charte de Médine organise une communauté pluri-confessionnelle sous un pacte commun. Elle est d'abord une charte des **croyants** (*mu'minûn*), avant d'être une charte musulmane. Les juifs y sont intégrés comme communauté (*umma*) aux côtés des croyants, chacun gardant sa religion. Cette lecture rejoint celle de Fred Donner, pour qui le mouvement initial est une communauté de croyants monothéistes ouverte aux juifs et aux chrétiens.
+La [Charte de Médine](../charter-of-medina/) organise une communauté pluri-confessionnelle sous un pacte commun. Elle est d'abord une charte des **croyants** (*mu'minûn*), avant d'être une charte musulmane. Les juifs y sont intégrés comme communauté (*[umma](../medina-umma-dhimma/)*) aux côtés des croyants, chacun gardant sa religion. Cette lecture rejoint celle de Fred Donner, pour qui le mouvement initial est une communauté de croyants monothéistes ouverte aux juifs et aux chrétiens.
 
 Deux précisions s'imposent. D'une part, les polythéistes de Yathrib n'y sont pas à égalité : la neutralité de Médine vaut **entre monothéismes**. D'autre part, elle repose sur une autorité charismatique supra-confessionnelle, et régresse quand l'autorité cesse d'être le prophète pour devenir le calife.
 
@@ -131,14 +131,14 @@ La religion, dans cette seconde branche, est raison. La Kaaba, cube au centre du
 
 Pour plusieurs philosophes, l'ange Gabriel est la raison elle-même :
 
-- Al-Fârâbî identifie Gabriel à l'Intellect agent (*al-'aql al-fa''âl*), qui fait passer l'intellect humain de la puissance à l'acte ;
+- Al-Fârâbî identifie Gabriel à l'[Intellect agent](../semitic-reason/) (*al-'aql al-fa''âl*), qui fait passer l'intellect humain de la puissance à l'acte ;
 - Avicenne fait de la prophétie le sommet de l'intuition (*ḥads*) et de la conjonction avec cet intellect ;
 - Sohravardî fait de Gabriel le dixième Intellect, celui qui touche le monde humain ;
-- Maïmonide pose que les anges sont des intellects (*Guide des égarés*, II, 6) et fait de la prophétie une perfection des facultés rationnelle et imaginative (II, 32-48).
+- [Maïmonide](../maimonides-spinoza/) pose que les anges sont des intellects (*Guide des égarés*, II, 6) et fait de la prophétie une perfection des facultés rationnelle et imaginative (II, 32-48).
 
 Une précision change la portée de la thèse. Chez ces auteurs, la raison n'est pas une faculté que l'homme possède : c'est un intellect **extérieur et séparé**, avec lequel le prophète entre en conjonction (*ittiṣâl*). La prophétie est universelle en droit, puisque tout intellect peut s'y conjoindre ; elle est reçue en fait. La raison prophétique n'est pas produite : elle est captée.
 
-La religion-raison est par ailleurs une position **à l'intérieur** de l'islam. Les mu'tazilites tiennent que la raison connaît le bien avant la révélation ; Averroès fait de la philosophie une obligation légale. Les ash'arites répondent que le bien est ce que Dieu ordonne. La laïcité qui définit la religion comme croyance non rationnelle a donc retenu une branche de la tradition, et l'a prise pour la tradition entière.
+La religion-raison est par ailleurs une position **à l'intérieur** de l'islam. Les [mu'tazilites](../laicite-mutazilisme/) tiennent que la raison connaît le bien avant la révélation ; Averroès fait de la philosophie une obligation légale. Les ash'arites répondent que le bien est ce que Dieu ordonne. La laïcité qui définit la religion comme croyance non rationnelle a donc retenu une branche de la tradition, et l'a prise pour la tradition entière.
 
 ### 3. Le pont : des dieux aux intellects
 

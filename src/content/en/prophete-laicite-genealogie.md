@@ -41,7 +41,7 @@ These two mechanisms have distinct sources, and neither is French.
 
 ### 2. Neutrality: the Charter of Medina
 
-The Charter of Medina organizes a multi-confessional community under a common pact. It is first a charter of **believers** (*mu'minûn*), before being a Muslim charter. The Jews are integrated into it as a community (*umma*) alongside the believers, each keeping his religion. This reading converges with that of Fred Donner, for whom the initial movement is a community of monotheistic believers open to Jews and Christians.
+The [Charter of Medina](../charter-of-medina/) organizes a multi-confessional community under a common pact. It is first a charter of **believers** (*mu'minûn*), before being a Muslim charter. The Jews are integrated into it as a community (*[umma](../medina-umma-dhimma/)*) alongside the believers, each keeping his religion. This reading converges with that of Fred Donner, for whom the initial movement is a community of monotheistic believers open to Jews and Christians.
 
 Two clarifications are needed. On the one hand, the polytheists of Yathrib are not on an equal footing: the neutrality of Medina holds **between monotheisms**. On the other hand, it rests on a supra-confessional charismatic authority, and regresses when authority ceases to be the prophet and becomes the caliph.
 
@@ -131,14 +131,14 @@ Religion, in this second branch, is reason. The Kaaba, a cube at the center of w
 
 For several philosophers, the angel Gabriel is reason itself:
 
-- Al-Fârâbî identifies Gabriel with the Active Intellect (*al-'aql al-fa''âl*), which moves the human intellect from potentiality to actuality;
+- Al-Fârâbî identifies Gabriel with the [Active Intellect](../semitic-reason/) (*al-'aql al-fa''âl*), which moves the human intellect from potentiality to actuality;
 - Avicenna makes prophecy the summit of intuition (*ḥads*) and of conjunction with that intellect;
 - Sohravardî makes Gabriel the tenth Intellect, the one that touches the human world;
-- Maimonides holds that angels are intellects (*Guide of the Perplexed*, II, 6) and makes prophecy a perfection of the rational and imaginative faculties (II, 32-48).
+- [Maimonides](../maimonides-spinoza/) holds that angels are intellects (*Guide of the Perplexed*, II, 6) and makes prophecy a perfection of the rational and imaginative faculties (II, 32-48).
 
 One clarification changes the scope of the thesis. For these authors, reason is not a faculty that man possesses: it is an **external and separate** intellect, with which the prophet enters into conjunction (*ittiṣâl*). Prophecy is universal in right, since every intellect can conjoin with it; it is received in fact. Prophetic reason is not produced: it is captured.
 
-Religion-as-reason is moreover a position **within** Islam. The Mu'tazilites hold that reason knows the good before revelation; Averroes makes philosophy a legal obligation. The Ash'arites answer that the good is what God ordains. The secularism that defines religion as non-rational belief has therefore retained one branch of the tradition, and taken it for the whole tradition.
+Religion-as-reason is moreover a position **within** Islam. The [Mu'tazilites](../laicite-mutazilisme/) hold that reason knows the good before revelation; Averroes makes philosophy a legal obligation. The Ash'arites answer that the good is what God ordains. The secularism that defines religion as non-rational belief has therefore retained one branch of the tradition, and taken it for the whole tradition.
 
 ### 3. The bridge: from gods to intellects
 

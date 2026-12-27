@@ -34,7 +34,7 @@ The Babylonian Atrahasis epic (Old Babylonian recension, c. 18th century BCE) de
 >
 > *"The bitumen (*kupru*) and the matrix were there… he was pouring cedar oil."* (Atrahasis III ii 9-13, ed. Lambert-Millard 1969)
 
-The Gilgamesh epic (standard recension, c. 1200 BCE) takes up exactly the same technique:
+The [Gilgamesh](../gilgamesh-eden/) epic (standard recension, c. 1200 BCE) takes up exactly the same technique:
 
 > *iḫrî ina qerbiša ina kuprim apzuq*
 >
@@ -66,7 +66,7 @@ The word here is not *kofer* but *ḥemar* — an Aramaic-Akkadian loan (Akk. *�
 
 The great Hebrew innovation is to make *kpr* the central operator of the priestly sacrificial system. Leviticus 1-7, 16, 17 articulate the entire expiatory liturgy around the verb *kipper*. The **kapporet** (Ex 25:17-22; Lev 16:2) is the gold lid surmounting the Ark of the Covenant, *the most holy object of the Tabernacle*. The Septuagint translates it as ἱλαστήριον — *"propitiatory object"* —, a term Paul will take up in Romans 3:25 to qualify the Christ.
 
-Leviticus 16:14 describes the central ritual of Yom Kippur:
+Leviticus 16:14 describes the central ritual of [Yom Kippur](../kpr-kfr-yom-kippour/):
 
 > He shall take some of the blood of the bull and sprinkle it with his finger on the front of the *kapporet* on the east side.
 
@@ -92,7 +92,7 @@ The same word — lid, expiation, ransom — is brought back to a single gesture
 
 > Isaac sowed in that land, and reaped in that year **a hundredfold** (*meʾah sheʿarim*); and the LORD blessed him.
 
-The Hebrew verb for "to sow" is *zaraʿ*, not *kafar*. But the agrarian gesture — *burying the seed so that it may rise* — is semantically akin to *recovering*: the sower applies a layer of earth on the seed for it to germinate. It is a *kpr* in agrarian *execution*, even if not in lexicon. The Isaac verse posits the founding motif of *recovering-for-rising*.
+The Hebrew verb for "to sow" is *zaraʿ*, not *kafar*. But the agrarian gesture — *burying the seed so that it may rise* — is semantically akin to *recovering*: [the sower](../kpr-kfr-argumentaire/) applies a layer of earth on the seed for it to germinate. It is a *kpr* in agrarian *execution*, even if not in lexicon. The Isaac verse posits the founding motif of *recovering-for-rising*.
 
 ### 2 Psalm 126 and Hosea 10 — sowers of deferred salvation
 
@@ -160,7 +160,7 @@ Tabarī, Zamakhsharī, Rāzī are unanimous: here *al-kuffār* = *al-zurrāʿ*, 
 
 > God has **sealed** (*khatama*) their hearts and their hearing; over their eyes there is a **veil** (*ghishāwa*). (Q 2:7)
 
-*Kufr* is here associated with a whole lexical constellation of recovering: *khatm* (seal), *ghishāwa* (veil), *labbasa* (to clothe, Q 2:42), *katama* (to stifle, Q 2:42), *ḥijāb* (curtain, Q 17:45). The grammar of Qur'anic *kufr* is not that of logical negation but of *occultation*.
+*Kufr* is here associated with a whole lexical constellation of recovering: *khatm* (seal), *ghishāwa* (veil), *labbasa* (to clothe, Q 2:42), *katama* (to stifle, Q 2:42), *[ḥijāb](../kpr-kfr-voile/)* (curtain, Q 17:45). The grammar of Qur'anic *kufr* is not that of logical negation but of *occultation*.
 
 ### 4 Q 5:65 — divine *takfīr*
 
@@ -178,7 +178,7 @@ The ritual expiation for a broken oath — *kaffārat al-yamīn* — is the juri
 
 The same root, in Qur'anic Arabic, thus designates *three simultaneous gestures*:
 - the *negative* human gesture of *kufr* — covering the truth, the gift, the sign;
-- the *positive* divine gesture of *takfīr* — covering the fault, that is, effacing it;
+- the *positive* divine gesture of *[takfīr](../kpr-kfr-takfir/)* — covering the fault, that is, effacing it;
 - the ritual act of expiation (*kaffāra*) — strict equivalent of the Hebrew *kapparah*.
 
 The Qur'anic canon thus preserves, *within itself*, the threefold polarity of the root. **It is post-Qur'anic usage that will reduce this threefold to a single pole.**

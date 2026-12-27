@@ -32,7 +32,7 @@ Selon Pausanias, Callimaque et les légendes locales, les Amazones auraient fond
 
 ## 3. Marie : la virginité qui enfante Dieu {#s3}
 
-La continuité est frappante : la tradition installe Marie à Éphèse, sur le flanc du Coressos, parce que la ville était déjà, dans l'imaginaire, la ville de la Mère.
+La continuité est frappante : la tradition installe Marie à [Éphèse](../ephesus-sacred-geography/), sur le flanc du Coressos, parce que la ville était déjà, dans l'imaginaire, la ville de la Mère.
 
 - Le concile d'Éphèse (431), tenu dans l'église de la Mère de Dieu, proclame Marie *Theotokos*, « celle qui enfante Dieu », contre Nestorius, qui voulait la nommer seulement mère du Christ humain. La foule accueillit la décision par des torches et des chants dans les rues, en écho des anciennes processions d'Artémis.
 - Le dogme reprend la fonction de la déesse-mère : mettre au monde le divin. La ville qui criait « Grande est l'Artémis » acclame désormais « Sainte Marie, Mère de Dieu » : même enthousiasme, même fonction.
