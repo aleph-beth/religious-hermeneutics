@@ -115,7 +115,7 @@ const jsonLd = {
   description: enArticle.data.description || undefined,
   inLanguage: ['en', 'fr', 'zh', 'es', 'hi'],
   datePublished: enArticle.data.date || undefined,
-  author: { '@type': 'Organization', name: 'Midrash' },
+  author: { '@type': 'Person', name: 'Aleph Beth' },
   publisher: { '@type': 'Organization', name: 'Midrash' },
   mainEntityOfPage: articleUrl,
   keywords: enArticle.data.tags?.join(', ') || undefined,
