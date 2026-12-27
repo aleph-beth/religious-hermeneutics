@@ -1,20 +1,13 @@
 ---
 import Icon from './Icon.astro';
-/**
- * Discreet banner, one per language, shown when content falls back to English.
- * `messages` maps a language to its text; languages without a message render nothing.
- */
+/** Discreet banner shown on a dossier when some of its parts only exist in English. */
 interface Props {
-  messages: Partial<Record<'zh' | 'es' | 'hi', string>>;
+  message?: string;
 }
-const { messages } = Astro.props;
+const { message } = Astro.props;
 ---
 
-{Object.entries(messages).map(([lang, text]) => text && (
-  <p data-lang={lang} class="fallback-notice" role="note">
-    <Icon name="info" size={14} class="fallback-icon" /> {text}
-  </p>
-))}
+{message && <p class="fallback-notice" role="note"><Icon name="info" size={14} class="fallback-icon" /> {message}</p>}
 
 <style>
   .fallback-notice {

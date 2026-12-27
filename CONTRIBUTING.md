@@ -11,7 +11,7 @@ src/content/en/<slug>.md
 src/content/fr/<slug>.md
 ```
 
-Le `slug` est en minuscules, en anglais, avec des tirets. Il sert d'adresse : `/articles/<slug>/`.
+Le `slug` est en minuscules, en anglais, avec des tirets. Il sert d'adresse : `/<lang>/articles/<slug>/` (une page par langue où l'article existe).
 
 ## Frontmatter
 
@@ -93,7 +93,7 @@ Les schémas sont des SVG en ligne dans une `<figure class="article-figure">` av
 
 ## Dossiers
 
-Un dossier regroupe plusieurs volets. Il est déclaré une fois dans `src/data/dossiers.ts` (titres, description, icône), puis chaque volet porte `dossier:`, `order:` et `format: dossier-part`. Le volet 1 est l'introduction du dossier. La page `/dossiers/<id>/` et la navigation « volet précédent / suivant » sont générées automatiquement. Les catégories affichées pour un dossier sont celles de tous ses volets.
+Un dossier regroupe plusieurs volets. Il est déclaré une fois dans `src/data/dossiers.ts` (titres, description, icône), puis chaque volet porte `dossier:`, `order:` et `format: dossier-part`. Le volet 1 est l'introduction du dossier. La page `/<lang>/dossiers/<id>/` et la navigation « volet précédent / suivant » sont générées automatiquement. Les catégories affichées pour un dossier sont celles de tous ses volets.
 
 Un long dossier peut être découpé en actes : dans `src/data/dossiers.ts`, la clé `acts` liste des plages de volets (`{ from: 4, to: 7, titleEn, titleFr, titleZh, titleEs, titleHi }`). La page du dossier affiche alors un intertitre au début de chaque acte.
 

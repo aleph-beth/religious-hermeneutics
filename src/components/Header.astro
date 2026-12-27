@@ -2,8 +2,15 @@
 import LangToggle from './LangToggle.astro';
 import ThemeToggle from './ThemeToggle.astro';
 import SearchModal from './SearchModal.astro';
+import { homeOf, langOf, type Lang } from '../lib/i18n';
 
-const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+interface Props {
+  /** Languages in which the current page exists. */
+  langs: Lang[];
+}
+
+const lang = langOf(Astro.url);
+const home = homeOf(lang);
 ---
 
 <div class="reading-progress-bar" id="reading-progress" aria-hidden="true"></div>
@@ -11,67 +18,67 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 <header class="site-header" id="site-header">
   <div class="header-inner container">
     <div class="header-brand">
-      <a href={base} class="site-logo">
+      <a href={home} class="site-logo">
         <span class="logo-mark">𐤀</span>
         <span class="logo-text">Midrash</span>
       </a>
       <span class="logo-subtitle">
-        <span data-lang="en" class="active">Hermeneutics & Hermeneutic Studies</span>
-        <span data-lang="fr">Études Herméneutiques</span>
-        <span data-lang="es">Hermenéutica y Estudios Hermeneuticos</span>
-        <span data-lang="hi">व्याख्या</span>
-        <span data-lang="zh">阐释学研究</span>
+        {lang === 'en' && <span>Hermeneutics & Hermeneutic Studies</span>}
+        {lang === 'fr' && <span>Études Herméneutiques</span>}
+        {lang === 'es' && <span>Hermenéutica y Estudios Hermeneuticos</span>}
+        {lang === 'hi' && <span>व्याख्या</span>}
+        {lang === 'zh' && <span>阐释学研究</span>}
       </span>
     </div>
 
     <nav class="header-nav">
-      <a href={`${base}#hermeneutics`} class="nav-link">
-        <span data-lang="en" class="active">Hermeneutics</span>
-        <span data-lang="fr">Herméneutique</span>
-        <span data-lang="es">Hermenéutica</span>
-        <span data-lang="hi">व्याख्या</span>
-        <span data-lang="zh">阐释学</span>
+      <a href={`${home}#hermeneutics`} class="nav-link">
+        {lang === 'en' && <span>Hermeneutics</span>}
+        {lang === 'fr' && <span>Herméneutique</span>}
+        {lang === 'es' && <span>Hermenéutica</span>}
+        {lang === 'hi' && <span>व्याख्या</span>}
+        {lang === 'zh' && <span>阐释学</span>}
       </a>
-      <a href={`${base}#etymology`} class="nav-link">
-        <span data-lang="en" class="active">Etymology</span>
-        <span data-lang="fr">Étymologie</span>
-        <span data-lang="es">Etimología</span>
-        <span data-lang="hi">शब्दव्युत्पत्ति</span>
-        <span data-lang="zh">词源学</span>
+      <a href={`${home}#etymology`} class="nav-link">
+        {lang === 'en' && <span>Etymology</span>}
+        {lang === 'fr' && <span>Étymologie</span>}
+        {lang === 'es' && <span>Etimología</span>}
+        {lang === 'hi' && <span>शब्दव्युत्पत्ति</span>}
+        {lang === 'zh' && <span>词源学</span>}
       </a>
-      <a href={`${base}#philosophy`} class="nav-link">
-        <span data-lang="en" class="active">Philosophy</span>
-        <span data-lang="fr">Philosophie</span>
-        <span data-lang="es">Filosofía</span>
-        <span data-lang="hi">दर्शन</span>
-        <span data-lang="zh">哲学</span>
+      <a href={`${home}#philosophy`} class="nav-link">
+        {lang === 'en' && <span>Philosophy</span>}
+        {lang === 'fr' && <span>Philosophie</span>}
+        {lang === 'es' && <span>Filosofía</span>}
+        {lang === 'hi' && <span>दर्शन</span>}
+        {lang === 'zh' && <span>哲学</span>}
       </a>
-      <a href={`${base}#cultural`} class="nav-link">
-        <span data-lang="en" class="active">Cultural Analysis</span>
-        <span data-lang="fr">Analyse culturelle</span>
-        <span data-lang="es">Análisis cultural</span>
-        <span data-lang="hi">सांस्कृतिक विश्लेषण</span>
-        <span data-lang="zh">文化分析</span>
+      <a href={`${home}#cultural`} class="nav-link">
+        {lang === 'en' && <span>Cultural Analysis</span>}
+        {lang === 'fr' && <span>Analyse culturelle</span>}
+        {lang === 'es' && <span>Análisis cultural</span>}
+        {lang === 'hi' && <span>सांस्कृतिक विश्लेषण</span>}
+        {lang === 'zh' && <span>文化分析</span>}
       </a>
-      <a href={`${base}#dossiers`} class="nav-link nav-highlight">
-        <span data-lang="en" class="active">Dossiers</span>
-        <span data-lang="fr">Dossiers</span>
-        <span data-lang="es">Dosieres</span>
-        <span data-lang="hi">संग्रह</span>
-        <span data-lang="zh">专题</span>
+      <a href={`${home}#dossiers`} class="nav-link nav-highlight">
+        {lang === 'en' && <span>Dossiers</span>}
+        {lang === 'fr' && <span>Dossiers</span>}
+        {lang === 'es' && <span>Dosieres</span>}
+        {lang === 'hi' && <span>संग्रह</span>}
+        {lang === 'zh' && <span>专题</span>}
       </a>
-      <a href={`${base}#tools`} class="nav-link">
-        <span data-lang="en" class="active">Tools</span>
-        <span data-lang="fr">Outils</span>
-        <span data-lang="es">Herramientas</span>
-        <span data-lang="hi">उपकरण</span>
-        <span data-lang="zh">工具</span>
+      <a href={`${home}#tools`} class="nav-link">
+        {lang === 'en' && <span>Tools</span>}
+        {lang === 'fr' && <span>Outils</span>}
+        {lang === 'es' && <span>Herramientas</span>}
+        {lang === 'hi' && <span>उपकरण</span>}
+        {lang === 'zh' && <span>工具</span>}
       </a>
     </nav>
 
     <div class="header-controls">
       <SearchModal />
-      <LangToggle />
+      <LangToggle langs={Astro.props.langs} />
       <ThemeToggle />
     </div>
   </div>
@@ -168,7 +175,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
     display: none;
   }
 
-  @media (min-width: 860px) {
+  @media (min-width: 860px) and (max-width: 1219px) {
     .logo-subtitle {
       display: inline-block;
       padding-left: 0.6rem;
@@ -182,7 +189,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
     gap: 1.25rem;
   }
 
-  @media (min-width: 680px) {
+  @media (min-width: 1220px) {
     .header-nav {
       display: flex;
     }
@@ -213,7 +220,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
   }
 
   @media (max-width: 480px) {
-    .header-controls { gap: 0.3rem; }
+    .header-controls { gap: 0.2rem; }
     .site-logo { font-size: 1.25rem; }
   }
 </style>

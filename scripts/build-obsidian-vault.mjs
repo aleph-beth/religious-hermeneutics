@@ -72,7 +72,7 @@ title: "${a.fm.title.replace(/"/g, '\\"')}"
 date: ${a.fm.date}
 category: ${a.fm.category}
 tags: [midrash, article, ${a.fm.category}${a.fm.dossier ? `, ${a.fm.dossier}` : ''}]
-url: https://aleph-beth.github.io/religious-hermeneutics/articles/${a.slug}/
+url: https://midrash.academy/fr/articles/${a.slug}/
 ---
 
 # ${a.fm.title}
@@ -95,7 +95,7 @@ ${links.join('\n\n')}
   const plain = `${a.fm.title}\n\n${a.fm.description}\n\n${body.replace(/[#*>|`\-]/g, ' ').replace(/\[\[.*?\]\]/g, '')}`
     .replace(/\n{3,}/g, '\n\n').trim();
   writeFileSync(join(VAULT, 'graphrag', 'input', `${a.slug}.txt`),
-    `${plain}\n\nSource: https://aleph-beth.github.io/religious-hermeneutics/articles/${a.slug}/\n`);
+    `${plain}\n\nSource: https://midrash.academy/fr/articles/${a.slug}/\n`);
 }
 
 // ---- MOC catégories ----
@@ -151,7 +151,7 @@ tags: [midrash, moc, index]
 
 # Midrash — Herméneutique comparée
 
-Coffre Obsidian généré depuis [aleph-beth.github.io/religious-hermeneutics](https://aleph-beth.github.io/religious-hermeneutics/). ${articles.length} articles en français.
+Coffre Obsidian généré depuis [midrash.academy](https://midrash.academy/fr/). ${articles.length} articles en français.
 
 ${sections.join('\n\n')}
 
