@@ -1,10 +1,10 @@
 ---
-title: "Andalusī cikitsā — Al-Zahrawi se yūropī faculty tak"
+title: "Andalusī चिकित्सा — Al-Zahrawi से यूरोपी अचुल्त्य तक"
 lang: hi
 pair: andalusian-medicine
 category: philosophy
 dossier: cordoue-lumieres
-description: "Al-Zahrawi vyavasthit śalyacikitsā khojtā hai, Ibn Zuhr prayōgātmak clinical cikitsā kī buniyād rakhte hain — pāñch śatābdiyōñ tak yūropī pustakeṅ"
+description: "Al-Zahrawi व्यवस्थित शल्यचिकित्सा खोज्ता है, Ibn Zuhr प्रय्ōगात्मक clinical चिकित्सा की बुनियाद रख्ते हैन — पांछ शताब्दिय्ōं तक यूरोपी पुस्तकेङ"
 order: 8
 format: dossier-part
 traditions: [islam, modernity]
@@ -12,94 +12,94 @@ tags: ["al-Andalus", "Médecine", "Al-Zahrawi", "Ibn Zuhr", "Transmission"]
 date: 2026-08-28
 ---
 
-**Prakār**: Rājanītik viśleṣaṇ — cikitsā hastaantaran
-**Pakṣa**: Ādhunik yūropī cikitsā Kordobā kī betī hai. Al-Zahrawi (Abulcasis) vyavasthit śalyacikitsā khojtā hai, Ibn Zuhr (Avenzoar) prayōgātmak clinical cikitsā kī buniyād rakhte hain, Maimonides yūnānī-arabī-yahūdī gyān ka sangam banātā hai. Unke granth, Toledo mein anuvād hokar, pāñch śatābdiyōñ tak yūropī vishvavidyālayōñ ke āvaśyak pustak ban jātī hain — phir yūrop unke nām mitā detā hai.
+**रकार्**: राजनीतिक विश्लेषण — चिकित्सा हस्तअन्तरन
+**अक्ष**: Āधुनिक यूरोपी चिकित्सा कोर्दोबा की बेती है. Al-Zahrawi (Abulcasis) व्यवस्थित शल्यचिकित्सा खोज्ता है, Ibn Zuhr (Avenzoar) प्रय्ōगात्मक clinical चिकित्सा की बुनियाद रख्ते हैन, Maimonides यूनानी-अरबी-यहूदी ग्यान क सन्गम बनाता है. उन्के ग्रन्थ, Toledo में अनुवाद होकर, पांछ शताब्दिय्ōं तक यूरोपी विस्ह्वविद्यालय्ōं के आवश्यक पुस्तक बन जाती हैन — फिर यूरोप उन्के नाम मिता देता है.
 
 ---
 
-## 1. Kordobī cikitsā ke teen mahān vyakti {#s1}
+## 1. कोर्दोबी चिकित्सा के तेएन महान व्यक्ति {#s1}
 
-### Al-Zahrawi (Abulcasis, 936-1013) — śalyacikitsā ke janak
+### Al-Zahrawi (Abulcasis, 936-1013) — शल्यचिकित्सा के जनक
 
-| | Vivaraṇ |
+| | विवरण |
 |---|---|
-| **Poora nām** | Abu al-Qasim Khalaf ibn al-Abbas al-Zahrawi |
-| **Sthān** | Madinat al-Zahra, Kordobā ka upanagar |
-| **Pramukh kṛti** | *Kitab al-Tasrif li-man 'ajiza 'an al-ta'lif* (Vidhi, 30 khand) |
-| **Laitīn anuvād** | Gerard of Cremona, Toledo, 12vīñ śatābdī |
+| **ओओर नाम्** | Abu al-Qasim Khalaf ibn al-Abbas al-Zahrawi |
+| **थान्** | Madinat al-Zahra, कोर्दोबा क उपनगर |
+| **रमुख कृति** | *Kitab al-Tasrif li-man 'ajiza 'an al-ta'lif* (विधि, 30 खन्द) |
+| **अइतीन अनुवाद्** | Gerard ओf Cremona, Toledo, 12वीं शताब्दी |
 
-**Jo khojtā hai**:
+**ओ खोज्ता है**:
 
-*Tasrif* ka teesvāñ khand, śalyacikitsā ko samarpit, ek krānti hai. Al-Zahrawi 200 se zyāda **śalyacikitsā auzār** varṇan aur chitrit karte hain — adhiktar apnī āviṣkār:
-- Andarūnī sūchar ke liye catgut (ek Bandar ko oud kī tār khāte hue dekhkar dekha)
--raktasrāv niyantrit karne ke liye dhamnī bandhan (Ambroise Paré se chhah śatābdī pehle)
-- Speculum, prasavī forceps, probe, cautery
-- Thyroidectomy, lithotomy, craniotomy kī pehlī varṇan
-- Cikitsā upachār ke roop mein cotton ka upyog (śabd *cotton* arabī *qutn* se)
+*Tasrif* क तेएस्वां खन्द, शल्यचिकित्सा को समर्पित, एक क्रान्ति है. Al-Zahrawi 200 से याद **शल्यचिकित्सा अउआर्** वर्णन और छित्रित कर्ते हैन — अधिक्तर अप्नी आविष्कार:
+- अन्दरूनी सूछर के लिये catgut (एक बन्दर को oud की तार खाते हुए देख्कर देख)
+-रक्तस्राव नियन्त्रित कर्ने के लिये धम्नी बन्धन (Ambroise परé से छ्हह शताब्दी पेह्ले)
+- Speculum, प्रसवी forceps, probe, cautery
+- Thyroidectomy, lithotomy, craniotomy की पेह्ली वर्णन
+- चिकित्सा उपछार के रोओप में cotton क उप्योग (शब्द *cotton* अरबी *qutn* से)
 
-**Granth ka yūropī jīvan**: *Tasrif* 12vīñ se 17vīñ śatābdī tak Salerno, Montpellier, Bologna aur Paris mein pustak ke roop iste'māl huā — **pāñch sō sāl**.
+**रन्थ क यूरोपी जीवन्**: *Tasrif* 12वीं से 17वीं शताब्दी तक Salerno, Montpellier, Bologna और Paris में पुस्तक के रोओप इस्ते'मआल हुआ — **पांछ स्ō साल्**.
 
-### Ibn Zuhr (Avenzoar, 1094-1162) — prayōgātmak clinical cikitsak
+### Ibn Zuhr (Avenzoar, 1094-1162) — प्रय्ōगात्मक clinical चिकित्सक
 
-| | Vivaraṇ |
+| | विवरण |
 |---|---|
-| **Sthān** | Seville (Al-Andalus) |
-| **Pramukh kṛti** | *Kitab al-Taysir fi al-Mudawat wa al-Tadbir* (Saralikaraṇ kī pustak) |
-| **Mukhya āviṣkār** | Cikitsā aur pharmacy ka pṛthakkaraṇ; maanav prayōg se pehle jānvar parīkṣaṇ |
+| **थान्** | Seville (Al-Andalus) |
+| **रमुख कृति** | *Kitab al-Taysir fi al-Mudawat wa al-Tadbir* (सरलिकरण की पुस्तक) |
+| **उख्य आविष्कार्** | चिकित्सा और pharmacy क पृथक्करण; मअनव प्रय्ōग से पेह्ले जान्वर परीक्षण |
 
-**Jo khojtā hai**:
-- Tracheotomy kī pehlī clinical varṇan (bakrī par parīkṣit)
-- Pericardial abscess aur mediastinitis kī pehlī varṇan
-- Pehlī tube feeding (nasogastric aur rectal)
-- Adhikār ke tark ke bajaye **seedhī clinical nirīkṣaṇ** par zor
-- Cikitsak-pharmacist ka vyavasthit sahyog (Ibn Rushd/Averroes ke sāth, jisne *Taysir* ke siddhāntik purak ke roop mein *Kulliyyat* likhī)
+**ओ खोज्ता है**:
+- Tracheotomy की पेह्ली clinical वर्णन (बक्री पर परीक्षित)
+- Pericardial abscess और mediastinitis की पेह्ली वर्णन
+- पेह्ली tube feeding (nasogastric और rectal)
+- अधिकार के तर्क के बजये **सेएधी clinical निरीक्षण्** पर ओर
+- चिकित्सक-pharmacist क व्यवस्थित सह्योग (Ibn Rushd/Averroes के साथ, जिस्ने *Taysir* के सिद्धान्तिक पुरक के रोओप में *Kulliyyat* लिखी)
 
-**Ibn Zuhr (vyavhār) + Averroes (siddhānt)** yugm ādhunik clinical cikitsā aur siddhāntik cikitsā ke bīch vibhajan ko poorv-jānch deta hai.
+**ब्न Zuhr (व्यव्हार) + Averroes (सिद्धान्त)** युग्म आधुनिक clinical चिकित्सा और सिद्धान्तिक चिकित्सा के बीच विभजन को पोओर्व-जान्छ देत है.
 
-### Cikitsak Maimonides (1138-1204) — yūnānī-arabī-yahūdī sangam
+### चिकित्सक Maimonides (1138-1204) — यूनानी-अरबी-यहूदी सन्गम
 
-Maimonides, apnī dārśanik kṛti ke alāvā, Cairo mein Saladin kī rājadhānī ka vyaktigat cikitsak thā. Uske cikitsā granth — arabī mein likhe gaye — dme, b vāsīr, viṣ, āhār-vidhi aur viśeṣ kar mansik svāsthy ko dhakate hain.
+Maimonides, अप्नी दार्शनिक कृति के अलावा, Cairo में Saladin की राजधानी क व्यक्तिगत चिकित्सक था. उस्के चिकित्सा ग्रन्थ — अरबी में लिखे गये — द्मे, ब वासीर, विष, आहार-विधि और विशेष कर मन्सिक स्वास्थ्य को धकते हैन.
 
-Uska *Treatise on Asthma* pehlā granth hai jo rog ke manovaigyān̄ik ghatak ko note kartā hai. Uske *Medical Aphorisms* (25 adhyāyōñ mein vyavasthit 1,500 aforism) poore laitīn yūrop mein parivartit hue.
+उस्क *Treatise on Asthma* पेह्ला ग्रन्थ है जो रोग के मनोवैग्यान̄इक घतक को note कर्ता है. उस्के *Medical Aphorisms* (25 अध्याय्ōं में व्यवस्थित 1,500 अओरिस्म) पोओरे लैतीन यूरोप में परिवर्तित हुए.
 
-## 2. Hastaantaran kī śṛṅkhalā {#s2}
+## 2. हस्तअन्तरन की शृङ्खला {#s2}
 
 ```
-Galen/Hippocrates (yūnān)
-    -> Hunayn ibn Ishaq (Baghdād, 9vīñ śatābdī): arabī anuvād
-        -> Al-Zahrawi (Kordobā, 10vīñ śatābdī): vyavasthit śalyacikitsā
-        -> Ibn Zuhr (Seville, 12vīñ śatābdī): prayōgātmak clinical cikitsā
-        -> Averroes (Kordobā, 12vīñ śatābdī): cikitsā siddhānt (Kulliyyat/Colliget)
-        -> Maimonides (Kordobā -> Cairo, 12vīñ śatābdī): sangam aur aforism
-            -> Gerard of Cremona (Toledo, 12vīñ śatābdī): laitīn anuvād
-                -> School of Salerno (12vīñ-13vīñ śatābdī)
-                    -> Montpellier, Bologna, Paris (13vīñ-17vīñ śatābdī)
-                        -> Guy de Chauliac (1363): Al-Zahrawi ko 200+ bār cite kartā hai
-                        -> Ambroise Paré (16vīñ śatābdī): bandhan ko « punar khojtā » hai
-                            -> Ādhunik yūropī cikitsā
+Galen/Hippocrates (यूनान)
+    -> Hunayn ibn Ishaq (बघ्दाद, 9वीं शताब्दी): अरबी अनुवाद
+        -> Al-Zahrawi (कोर्दोबा, 10वीं शताब्दी): व्यवस्थित शल्यचिकित्सा
+        -> Ibn Zuhr (Seville, 12वीं शताब्दी): प्रय्ōगात्मक clinical चिकित्सा
+        -> Averroes (कोर्दोबा, 12वीं शताब्दी): चिकित्सा सिद्धान्त (Kulliyyat/Colliget)
+        -> Maimonides (कोर्दोबा -> Cairo, 12वीं शताब्दी): सन्गम और अओरिस्म
+            -> Gerard ओf Cremona (Toledo, 12वीं शताब्दी): लैतीन अनुवाद
+                -> School ओf Salerno (12वीं-13वीं शताब्दी)
+                    -> Montpellier, Bologna, Paris (13वीं-17वीं शताब्दी)
+                        -> Guy दे Chauliac (1363): Al-Zahrawi को 200+ बार चिते कर्ता है
+                        -> Ambroise परé (16वीं शताब्दी): बन्धन को « पुनर खोज्ता » है
+                            -> Āधुनिक यूरोपी चिकित्सा
 ```
 
-## 3. Śabdīk virāsat {#s3}
+## 3. Śअब्दीक विरासत {#s3}
 
-| Yūropī śabd | Arabī mūl | Arth |
+| यूरोपी शब्द | अरबी मूल | अर्थ |
 |-------------|-----------|------|
-| **Alcohol** | *al-kuhl* | Distilled padārth (Al-Zahrawi cikitsā distillation varṇan kartā hai) |
-| **Alchemy** -> **Chemistry** | *al-kimiya'* | Andalusī pharmacopoeia rasāyan-vidyā kī pūrvaj |
-| **Syrup** | *sharab* | Taral cikitsā tayārīyāṁ |
-| **Elixir** | *al-iksir* | Sarvauṣadhi |
-| **Cotton** | *qutn* | Al-Zahrawi dvārā upachār ke roop mein |
-| **Mattress** | *matrah* | Haspatāl ka bistar |
+| **ल्चोहोल्** | *al-kuhl* | Distilled पदार्थ (Al-Zahrawi चिकित्सा distillation वर्णन कर्ता है) |
+| **ल्छेम्य्** -> **हेमिस्त्र्य्** | *al-kimiya'* | Andalusī pharmacopoeia रसायन-विद्या की पूर्वज |
+| **य्रुप्** | *sharab* | तरल चिकित्सा तयारीयां |
+| **लिइर्** | *al-iksir* | सर्वौषधि |
+| **ओत्तोन्** | *qutn* | Al-Zahrawi द्वारा उपछार के रोओप में |
+| **अत्त्रेस्स्** | *matrah* | हस्पताल क बिस्तर |
 
-## 4. Chhupāne ka yantr {#s4}
+## 4. छ्हुपाने क यन्त्र {#s4}
 
-| Avasthā | kāl | prakriyā |
+| अवस्था | काल | प्रक्रिया |
 |---------|------|----------|
-| **Prāpti** | 12vīñ-13vīñ śatābdī | Guy de Chauliac (*Chirurgia Magna*, 1363) Al-Zahrawi ko nām se cite kartā hai, use master mānata hai |
-| **Avśoṣaṇ** | 14vīñ-15vīñ śatābdī | Granth pāṭhyakram mein śāmil — « Abulcasis » aur « Avenzoar » parichit nām ban jātī hain |
-| **Mitāna** | 16vīñ-17vīñ śatābdī | Ambroise Paré dhamnī bandhan « punar khojtā » hai. Vesalius śarīr-rachanā ko ādhunik banātā hai. Arabī srot chitōñ se gayab ho jātī hain |
-| **Chhupāv** | 18vīñ-19vīñ śatābdī | Cikitsā ka itihās Hippocrates se shurū hokar punarjaagaran par fir se — islāmī sahasrabdī ek « black hole » hai |
-| **Punar khoj** | 20vīñ śatābdī | Samakālīn iti hāsagranthī (Pormann, Savage-Smith) vansh ko bahāl kartī hai |
+| **राप्ति** | 12वीं-13वीं शताब्दी | Guy दे Chauliac (*Chirurgia Magna*, 1363) Al-Zahrawi को नाम से चिते कर्ता है, use master मानत है |
+| **व्शोषण्** | 14वीं-15वीं शताब्दी | ग्रन्थ पाठ्यक्रम में शामिल — « Abulcasis » और « Avenzoar » परिछित नाम बन जाती हैन |
+| **इतान** | 16वीं-17वीं शताब्दी | Ambroise परé धम्नी बन्धन « पुनर खोज्ता » है. Vesalius शरीर-रछना को आधुनिक बनाता है. अरबी स्रोत छित्ōं से गयब हो जाती हैन |
+| **ह्हुपाव्** | 18वीं-19वीं शताब्दी | चिकित्सा क इतिहास Hippocrates से स्हुरू होकर पुनर्जअगरन पर इर से — इस्लामी सहस्रब्दी एक « black hole » है |
+| **उनर खोज्** | 20वीं शताब्दी | समकालीन इति हासग्रन्थी (Pormann, Savage-Smith) वन्स्ह को बहाल कर्ती है |
 
-## 5. Upaniveśik ironī {#s5}
+## 5. उपनिवेशिक इरोनी {#s5}
 
-Jab 1830 mein French sainik cikitsak Algeria utre, to ve Al-Zahrawi se utarī huī cikitsā lekar āye, taaki Al-Zahrawi ke santānōñ ko « sabhy » banāen. Upaniveśik cikitsā — sabhyatākaran pariyojanā ko uchit ṭharāne ka auzār — svayam usī duniyā kī virāsat hai jise vo sabhy banāne ka da'vā kartā thā.
+जब 1830 में French सैनिक चिकित्सक Algeria उत्रे, तो वे Al-Zahrawi से उतरी हुई चिकित्सा लेकर आये, तअकि Al-Zahrawi के सन्तान्ōं को « सभ्य » बनाएन. उपनिवेशिक चिकित्सा — सभ्यताकरन परियोजना को उछित ठराने क अउआर — स्वयम उसी दुनिया की विरासत है जिसे वो सभ्य बनाने क द'वआ कर्ता था.

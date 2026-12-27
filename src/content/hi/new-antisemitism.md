@@ -1,173 +1,173 @@
 ---
-title: "Nayā antisemitism: ek aarop kī anatomī"
+title: "अया antisemitism: एक अअरोप की अनतोमी"
 lang: hi
 pair: new-antisemitism
 category: philosophy
-description: "Bernard-Henri Lévy ke anusār, « nayā antisemitism » antisionism, negacionism aur smritiyon kī pratiyogitā par tikā hai: teen aaropon kī anatomī."
+description: "Bernard-Henri Léव्य के अनुसार, « नया antisemitism » अन्तिसिओनिस्म, नेगचिओनिस्म और स्म्रितियोन की प्रतियोगिता पर तिका है: तेएन अअरोपोन की अनतोमी."
 format: essay
 traditions: [judaism, christianity, modernity]
 tags: ["Antisémitisme", "Bernard-Henri Lévy", "Shoah", "Protocoles des Sages de Sion", "Négationnisme"]
 date: 2026-12-17
 ---
 
-**Sārāṃś**
+**आराṃश्**
 
-« Nayā antisemitism » ab na nasl kī na dharm kī bhāṣā bolatā hai. Bernard-Henri Lévy ke anusār, yah teen stambhon par tikā hai: antisionism, negacionism aur smritiyon kī pratiyogitā. Pratyek yahoodiyon par ek « aprādh » aaropit kartā hai. Yah lekh is ārakhan ko apnātā hai aur use antisemitism ke lambi itihās se confront kartā hai.
+« नया antisemitism » अब न नस्ल की न धर्म की भाषा बोलता है. Bernard-Henri लéव्य के अनुसार, यह तेएन स्तम्भोन पर तिका है: अन्तिसिओनिस्म, नेगचिओनिस्म और स्म्रितियोन की प्रतियोगिता. प्रत्येक यहोओदियोन पर एक « अप्राध » अअरोपित कर्ता है. यह लेख is आरखन को अप्नाता है और use antisemitism के लम्बि इतिहास से चोन्रोन्त कर्ता है.
 
-**Yojanā.** I. Pramukh aaropon kī sūchī. II. Jo yahoodiyon ko samudaay ke roop mein lakshya banātī hain. III. Jo vyakti ko lakshya banātī hain. IV. Jhooth, kendrīya aarop. V. BHL ke teen axis kī sthirataen. VI. Purāne tropes ka punarchakran aur sadgun ka bhāṣā. VII. Upasaṃhār.
+**ओजना.** इ. प्रमुख अअरोपोन की सूछी. इI. जो यहोओदियोन को समुदअय के रोओप mein लक्स्ह्य बनाती हैन. III. जो व्यक्ति को लक्स्ह्य बनाती हैन. इV. झोओथ, केन्द्रीय अअरोप. व. BHL के तेएन axis की स्थिरतएन. व्I. पुराने tropes क पुनर्छक्रन और सद्गुन क भाषा. VII. उपसṃहार.
 
-## 1. Parichay {#s1}
+## 1. परिछय {#s1}
 
-« Nayā antisemitism » ab na nasl kī na dharm kī bhāṣā bolatā hai. Bernard-Henri Lévy ke anusār, yah teen stambhon par tikā hai: antisionism, negacionism aur smritiyon kī pratiyogitā. Pratyek yahoodiyon par ek « aprādh » aaropit kartā hai.
+« नया antisemitism » अब न नस्ल की न धर्म की भाषा बोलता है. Bernard-Henri लéव्य के अनुसार, यह तेएन स्तम्भोन पर तिका है: अन्तिसिओनिस्म, नेगचिओनिस्म और स्म्रितियोन की प्रतियोगिता. प्रत्येक यहोओदियोन पर एक « अप्राध » अअरोपित कर्ता है.
 
-- **Antisionism.** Yahoodi nafratable hote kyonki ve ek aise rājya ka samarthan karte hain jise avaisdh aur hatyārā kahā jātā hai.
-- **Negacionism.** Unhone yeh rājya ek kalpanik, yā kam se kam atiśayokti pūrṇ dukh par ādhārit kiya hai.
-- **Smritiyon kī pratiyogitā.** Apne mriton kī smriti lagātār yād karke, ve dūsrī smritiyon ko dabā dete, sabse pahle filistīniyon kī.
+- **न्तिसिओनिस्म.** यहोओदि नरतब्ले होते क्यों्कि वे एक अइसे राज्य क समर्थन कर्ते हैन जिसे अवैस्ध और हत्यारा कहा जाता है.
+- **एगचिओनिस्म.** उन्होने येह राज्य एक कल्पनिक, या कम से कम अतिशयोक्ति पूर्ण दुख पर आधारित किय है.
+- **म्रितियोन की प्रतियोगिता.** अप्ने म्रितोन की स्म्रिति लगातार याद कर्के, वे दूस्री स्म्रितियोन को दबा देते, सब्से पह्ले इलिस्तीनियोन की.
 
-Yah lekh is ārakhan ko apnātā hai aur use antisemitism ke lambi itihās se confront kartā hai. Yeh pahle pramukh aaropon kī sūchī detā hai (2). Phir yeh unheṁ jo yahoodiyon ko samudaay ke roop mein lakshya banātī hain (3) unse alag kartā hai jo vyakti ko lakshya banātī hain (4). Ant mein, isne jhooth ko kendrīya aarop (5) aur purāne tropes ke punarchakran (7) ka parīkṣaṇ karne ke baad, BHL ke teen axis mein chalne vālī sthirataon ko nikālā (6).
+यह लेख is आरखन को अप्नाता है और use antisemitism के लम्बि इतिहास से चोन्रोन्त कर्ता है. येह पह्ले प्रमुख अअरोपोन की सूछी देता है (2). फिर येह उन्हें जो यहोओदियोन को समुदअय के रोओप mein लक्स्ह्य बनाती हैन (3) उन्से अलग कर्ता है जो व्यक्ति को लक्स्ह्य बनाती हैन (4). Ant mein, इस्ने झोओथ को केन्द्रीय अअरोप (5) और पुराने tropes के पुनर्छक्रन (7) क परीक्षण कर्ने के बअद, BHL के तेएन axis mein छल्ने वाली स्थिरतओन को निकाला (6).
 
-Ek savdhānī zaroori hai. Yahān varṇit aarop tropes hain, arthāt aarop ke paimāne jo pehchāne ke liye adhyayan kiye jātī hain. Ham kabhī unheṁ apnāte nahi. Israelī sarkār kī nīti kī ālochana swayam antisemitic nahi hai. Bhāṣā tab antisemitic hotī hai jab vah yahoodiyon ko unhī ke roop mein lakshya banātī hai, purāne clichés punarchakrit kartī hai yā Israel par aisa niyam lāgū kartī hai jo kisi aur par lāgū nahi kartī.
+एक सव्धानी अरोओरि है. यहान वर्णित अअरोप tropes हैन, अर्थात अअरोप के पैमाने जो पेह्छाने के लिये अध्ययन किये जाती हैन. हम कभी उन्हें अप्नाते नहि. Israelī सर्कार की नीति की आलोछन स्वयम antisemitic नहि है. भाषा तब antisemitic होती है जब वह यहोओदियोन को उन्ही के रोओप mein लक्स्ह्य बनाती है, पुराने clichéस पुनर्छक्रित कर्ती है या Israel पर अइस नियम लागू कर्ती है जो किसि और पर लागू नहि कर्ती.
 
-## 2. Pramukh antisemitic aarop {#s2}
+## 2. प्रमुख antisemitic अअरोप {#s2}
 
-Antisemitic aarop yahoodī janjāti ko lakshya banāne vālī aur vyakti ko lakshya banāne vālī mein bãṭī jātī hain. Adhikatar madhyayug yā unīsvī śatī mein janmī aur aaj nayī roop mein punarāvartit hotī hain.
+Antisemitic अअरोप यहोओदी जन्जाति को लक्स्ह्य बनाने वाली और व्यक्ति को लक्स्ह्य बनाने वाली mein बãटी जाती हैन. अधिकतर मध्ययुग या उनीस्वी śatī mein जन्मी और अअज नयी रोओप mein पुनरावर्तित होती हैन.
 
-| Aarop | Lakshya | Aitihāsik mūl | Samakālīn roop | BHL ka axis |
+| अअरोप | लक्स्ह्य | अइतिहासिक मूल | समकालीन रोओप | BHL क axis |
 |---|---|---|---|---|
-| Viśvavyāpī saazish | Samudaay | 1348 mein kuoṁ ka viṣakt karna, Sion ke vriddhon ke prōṭōkôl (lagbhag 1901-1905) | « Sionvādī lobby », Soros, Rothschild | Antisionism |
-| Rītigat hatyā | Samudaay | Norwich (1144), Trent (1475), Beilis mukadma (1913) | « Bachche mārne vāle » slogan ko prakṛti batāyā jānā | Antisionism |
-| Devaghātī janjāti | Samudaay | Īsāī antiyihūdītvād, Nostra Aetate (1965) tak | Filistīnī ko masīh kī mūrti | Antisionism |
-| Doharī vafādārī | Samudaay aur vyakti | Dreyfus affair (1894-1906) | Ḍāyasporā ka yahoodī Israel ke ejent ke roop mein | Antisionism |
-| Sāmūhik zimmedārī | Samudaay | Niskāsan aur pogrom | Sināgōg par « pratikār » mein hamle | Antisionism |
-| Jhooth aur dhokhā | Samudaay aur vyakti | Talmud ki bikhri hui (Eisenmenger 1700, Rohling 1871), Kol Nidre | Shoah ko ek kalpanā batāyā jānā | Negacionism |
-| Lālach, paisā | Vyakti | Madhyayugīn sūd, Shylock | « Shoah business », muāvazā | Negacionism |
-| Duḥkh ka ekādhikār | Samudaay | « Chune hue janjāti » vishay ko śreṣṭhatā | « Sirf Shoah kī bāt hotī hai » | Smritiyon kī pratiyogitā |
-| Visheshādhikār aur surakṣā | Samudaay | Darbārī yahoodī, « rājya mein rājya » | « Inke bāre mein kuch nahi kah sakte » | Smritiyon kī pratiyogitā |
-| Darpokatā, parjīvitā | Vyakti | Haat ke vyavsāyon se bahishkār, 1916 ka German census | « Chhupe hue » aur anutpādak yahoodī | Axis se bāhar (purānī buniyād) |
-| Sharīr aur yauniktā | Vyakti | Foetor judaicus, Der Stürmer, Leo Frank affair (1913-1915) | Sharīrik caricature | Axis se bāhar (purānī buniyād) |
+| विश्वव्यापी सअइस्ह | समुदअय | 1348 mein कुओं क विषक्त कर्न, Sion के व्रिद्धोन के प्र्ōट्ōकôल (लग्भग 1901-1905) | « सिओन्वादी lobby », Soros, Rothschild | अन्तिसिओनिस्म |
+| रीतिगत हत्या | समुदअय | Norwich (1144), Trent (1475), Beilis मुकद्म (1913) | « बछ्छे मार्ने वाले » slogan को प्रकृति बताया जाना | अन्तिसिओनिस्म |
+| देवघाती जन्जाति | समुदअय | Īसाई अन्तियिहूदीत्वाद, Nostra Aetate (1965) तक | इलिस्तीनी को मसीह की मूर्ति | अन्तिसिओनिस्म |
+| दोहरी वआदारी | समुदअय और व्यक्ति | Dreyfus affair (1894-1906) | Ḍआयस्पोरा क यहोओदी Israel के एजेन्त के रोओप mein | अन्तिसिओनिस्म |
+| सामूहिक इम्मेदारी | समुदअय | निस्कासन और pogrom | सिनाग्ōग पर « प्रतिकार » mein हम्ले | अन्तिसिओनिस्म |
+| झोओथ और धोखा | समुदअय और व्यक्ति | Talmud कि बिख्रि हुइ (Eisenmenger 1700, Rohling 1871), Kol Nidre | Shoah को एक कल्पना बताया जाना | नेगचिओनिस्म |
+| लालछ, पैसा | व्यक्ति | मध्ययुगीन सूद, Shylock | « Shoah business », मुआवआ | नेगचिओनिस्म |
+| दुःख क एकाधिकार | समुदअय | « छुने हुए जन्जाति » विस्हय को श्रेष्ठता | « सिर्f Shoah की बात होती है » | स्म्रितियोन की प्रतियोगिता |
+| विस्हेस्हाधिकार और सुरक्षा | समुदअय | दर्बारी यहोओदी, « राज्य mein राज्य » | « इन्के बारे mein कुछ नहि कह सक्ते » | स्म्रितियोन की प्रतियोगिता |
+| दर्पोकता, पर्जीविता | व्यक्ति | हअत के व्यव्सायोन से बहिस्ह्कार, 1916 क German census | « छ्हुपे हुए » और अनुत्पादक यहोओदी | Axis से बाहर (पुरानी बुनियाद) |
+| स्हरीर और यौनिक्ता | व्यक्ति | Foetor judaicus, Der Stürmer, Leo Frank affair (1913-1915) | स्हरीरिक चरिचतुरे | Axis से बाहर (पुरानी बुनियाद) |
 
-## 3. Yahoodiyon ko samudaay ke roop mein lakshya banāne vālī aarop {#s3}
+## 3. यहोओदियोन को समुदअय के रोओप mein लक्स्ह्य बनाने वाली अअरोप {#s3}
 
-Sāmūhik aarop samast yahoodī janjāti ko ek ichchhā, ek śakti yā ek aprādh aaropit kartī hain. Ve har yahoodī ko « yahoodiyon » ke kaam ka jimmedār banātī hain.
+सामूहिक अअरोप समस्त यहोओदी जन्जाति को एक इछ्छ्हा, एक शक्ति या एक अप्राध अअरोपित कर्ती हैन. वे हर यहोओदी को « यहोओदियोन » के कअम क जिम्मेदार बनाती हैन.
 
-### Viśvavyāpī saazish
+### विश्वव्यापी सअइस्ह
 
-Mithak kahatā hai ki ek chhupe yahoodī samooh itihās ko nirdeshit kartā hai: yuddh, krāntiyan, sankat, mahāmāriyan. Kāle maut ke daurān, yahoodiyon par kuoṁ ko viṣakt karne ka aarop lagāyā jātā hai, aur jung mein prāpt avśeṣ confession se Strasbourg mein 1349 jaise narasamhār hote hain. Unīsvī śatī mein, saazish rājanītik ho jātī hai Abbé Barruel (1797) ke saath aur phir Hermann Goedsche ke upanyās *Biarritz* (1868) ke saath.
+मिथक कहता है कि एक छ्हुपे यहोओदी समोओह इतिहास को निर्देस्हित कर्ता है: युद्ध, क्रान्तियन, सन्कत, महामारियन. काले मौत के दौरान, यहोओदियोन पर कुओं को विषक्त कर्ने क अअरोप लगाया जाता है, और जुन्ग mein प्राप्त अव्शेष चोन्एस्सिओन से Strasbourg mein 1349 जैसे नरसम्हार होते हैन. उनीस्वी śatī mein, सअइस्ह राजनीतिक हो जाती है Abbé Barruel (1797) के सअथ और फिर Hermann Goedsche के उपन्यास *Biarritz* (1868) के सअथ.
 
-*Sion ke vriddhon ke prōṭōkôl* iska sampūrṇa roop hai. Yeh lagbhag 1901-1903 mein tsarist pulis ke parivesh mein gadhā gaya ek jhūṭhā dastaavez, adhikatā Maurice Joly ke Napoléon III ke khilāf pamphlet se plagiarized. *The Times* ne 1921 mein jhuṭh ko prakaṭ kiya. Lekhak isse Henry Ford, Nāzī propaganda, aur phir 1988 ke Hamas charter ko poshit kartā hai, jo ise article 32 mein uddhrit kartā hai.
+*Sion ke vriddhon ke prōṭōkôl* इस्क सम्पूर्ण रोओप है. येह लग्भग 1901-1903 mein tsarist पुलिस के परिवेस्ह mein गधा गय एक झूठा दस्तअवेz, अधिकता Maurice Joly के नपोलéon III के खिलाf pamphlet से plagiarized. *The Times* ने 1921 mein झुठ को प्रकट किय. लेखक इस्से Henry Ford, नाई propaganda, और फिर 1988 के Hamas charter को पोस्हित कर्ता है, जो इसे article 32 mein उद्ध्रित कर्ता है.
 
-Mithak ajeyta hai: pramāṇon kī abhāv saazish ke achhe se chhupe hone ka pramāṇ ban jātā hai. Yeh virodh ko bhi sahān kartā hai, kyonki yahoodiyon par capitalists aur Bolsheviks dono hone ka aarop lagāyā jātā hai.
+मिथक अजेय्त है: प्रमाणोन की अभाव सअइस्ह के अछ्हे से छ्हुपे होने क प्रमाण ban जाता है. येह विरोध को भि सहान कर्ता है, क्यों्कि यहोओदियोन पर capitalists और Bolsheviks दोनो होने क अअरोप लगाया जाता है.
 
-### Rītigat hatyā
+### रीतिगत हत्या
 
-Aarop kahatā hai ki yahoodī īsāī bachchon ko mārte hain unkarakt lene ke liye, vishesh roop se Pessah kī *matza* mein. Yeh yahūdītv ke prakāś mein absurd hai, jorakt kī kisi bhi khapat ko niṣiddh kartā hai (Leviticus 17). Yeh 1144 mein Norwich mein janm letā hai, aurrakt ka upyog 1235 mein Fulda mein dikhāī detā hai.
+अअरोप कहता है कि यहोओदी ईसाई बछ्छोन को मार्ते हैन उन्करक्त लेने के लिये, विस्हेस्ह रोओप से पेस्सह की *matza* mein. येह यहूदीत्व के प्रकाश mein absurd है, जोरक्त की किसि भि खपत को निषिद्ध कर्ता है (Leviticus 17). येह 1144 mein Norwich mein जन्म letā है, और्रक्त क उप्योग 1235 mein Fulda mein दिखाई देता है.
 
-Mukadme ek ke baad ek āte hain: Blois (1171), Trent (1475), Damascus (1840), Kiev mein Beilis mukadma (1913). Samrāt Frederick II ne 1236 mein aur pope Innocent IV aur Gregory X ne ise condemn kiya, bina bujhāye. 1946 mein bhi, bachche ke apaharan ka rumor Kielce pogrom ko janm detā hai, jismein lagbhag 42 log mare.
+मुकद्मे एक के बअद एक आते हैन: Blois (1171), Trent (1475), Damascus (1840), Kiev mein Beilis मुकद्म (1913). सम्रात Frederick इI ने 1236 mein और पोपे Innocent इV और Gregory X ने इसे condemn किय, बिन बुझाये. 1946 mein भि, बछ्छे के अपहरन क रुमोर Kielce pogrom को जन्म देता है, जिस्में लग्भग 42 लोग मरे.
 
-### Devaghātī janjāti
+### देवघाती जन्जाति
 
-Sadiyon tak, īsāī śikṣā yahoodī janjāti ko masīh kī maut ke liye sāmūhik roop se jimmedār ṭaharātī hai. Kaitholik carc officially is aarop ko 1965 mein, *Nostra Aetate* ghoshṇā ke saath, asvīkār kartā hai.
+सदियोन तक, ईसाई शिक्षा यहोओदी जन्जाति को मसीह की मौत के लिये सामूहिक रोओप से जिम्मेदार टहराती है. कैथोलिक चर्च officially is अअरोप को 1965 mein, *Nostra Aetate* घोस्ह्णा के सअथ, अस्वीकार कर्ता है.
 
-### Doharī vafādārī
+### दोहरी वआदारी
 
-Yahoodī apne desh se pahle apne janjāti ka vafādār hota. Dreyfus affair iska pratik hai: ek nirdosh adhikārī ko 1894 mein jhūṭhe dastaavezon ke ādhār par doshī ṭaharāyā jātā hai, jismein 1896 ka banāyā « faux Henry » shaamil hai.
+यहोओदी अप्ने देस्ह से पह्ले अप्ने जन्जाति क वआदार होत. Dreyfus affair इस्क प्रतिक है: एक निर्दोस्ह अधिकारी को 1894 mein झूठे दस्तअवेओन के आधार पर दोस्ही टहराया जाता है, जिस्में 1896 क बनाया « अउx Henry » स्हअमिल है.
 
-### Sāmūhik zimmedārī
+### सामूहिक इम्मेदारी
 
-Yeh sabhi sāmūhik aaropon ka sāmānya Vasco hai. Kal ek samudaay ko ek kalpanik aprādh ke liye niskāsit yā narasamhār kiya jātā thā. Aaj ek sināgóg yā yahoodī skūl par Israelī nīti ke « pratikār » mein hamlā kiya jātā hai.
+येह सभि सामूहिक अअरोपोन क सामान्य वस्चो है. कल एक समुदअय को एक कल्पनिक अप्राध के लिये निस्कासित या नरसम्हार किय जाता था. अअज एक सिनागóग या यहोओदी स्कूल पर Israelī नीति के « प्रतिकार » mein हम्ला किय जाता है.
 
-### Kalendār, sandehon ka bhandār
+### कलेन्दार, सन्देहोन क भन्दार
 
-Yahoodī kalendār lunisolar hai: chāndramās, aur 19 saal mein 7 bār ek terahvāṁ mahīnā jodā jātā hai. Iske tyohār aaropon se bhare rahe hain. Pessah, Easter ke nikat, ne rītigat hatyā ko poshit kiya. Purim, jahān Haman kī mūrti jalāī jātī thī, ko cross kī mazhāk samjha gayā, isliye 408 mein Theodosian Code mein pratibandh. Aaj, ek saazishī sankhyāśāstra kahatā hai ki ghatnāen yahoodī tārīkhon par « nirdhārit » hotī hain. Vastav mein, hamlāvar hi ye tārīkh chunte hain taaki ekattra samudaayon ko mār saken: Halle Yom Kippur 2019 ko, 7 October 2023 ko Simhat Torah ke din, Manchester Yom Kippur 2025 ko.
+यहोओदी कलेन्दार lunisolar है: छान्द्रमास, और 19 सअल mein 7 बार एक तेरह्वां महीना जोदा जाता है. इस्के त्योहार अअरोपोन से भरे रहे हैन. पेस्सह, Easter के निकत, ने रीतिगत हत्या को पोस्हित किय. Purim, जहान Haman की मूर्ति जलाई जाती थी, को cross की महाक सम्झ गया, इस्लिये 408 mein Theodosian Code mein प्रतिबन्ध. अअज, एक सअइस्ही सन्ख्याशास्त्र कहता है कि घत्नाएन यहोओदी तारीखोन पर « निर्धारित » होती हैन. वस्तव mein, हम्लावर हि ये तारीख छुन्ते हैन तअकि एकत्त्र समुदअयोन को mār सकेन: Halle Yom Kippur 2019 को, 7 October 2023 को Simhat Torah के दिन, Manchester Yom Kippur 2025 को.
 
-## 4. Vyakti ko lakshya banāne vālī aarop {#s4}
+## 4. व्यक्ति को लक्स्ह्य बनाने वाली अअरोप {#s4}
 
-Vyaktigat aarop har yahoodī ko ek charitra, ek sharīr yā ek naitikta aaropit kartī hain jo sabmein sāmānya māne jātī hai. Lagbhag sab itihās dvārā thopī gayī sthiti ko « prakṛti » mein badal detī hain.
+व्यक्तिगत अअरोप हर यहोओदी को एक छरित्र, एक स्हरीर या एक नैतिक्त अअरोपित कर्ती हैन जो सब्में सामान्य माने जाती है. लग्भग सब इतिहास द्वारा थोपी गयी स्थिति को « प्रकृति » mein बदल देती हैन.
 
-**Lālach.** Yahoodī paisā prakṛti se pasand karta, Judas se lekar Shylock tak. Madhyayug mein, halānki, Church īsāiyon ke beech sūd vāle karz ko niṣiddh kartā hai aur yahoodiyon ko guild aur zamīn se bahishkṛt kartā hai. Phir unheṁ usi vyavsāy ka aarop diya jātā hai jo unheṁ chhodā gayā.
+**आलछ.** यहोओदी पैसा प्रकृति से पसन्द कर्त, Judas से लेकर Shylock तक. मध्ययुग mein, हलान्कि, Church ईसाइयोन के बेएछ सूद वाले कर्z को निषिद्ध कर्ता है और यहोओदियोन को गुइल्द और अमीन से बहिस्ह्कृत कर्ता है. फिर उन्हें उसि व्यव्साय क अअरोप दिय जाता है जो उन्हें छ्होदा गया.
 
-**Dhoniyāpān.** Bina desh ke, vah pahle sanket par dhokhā deta. Nirdosh Dreyfus iski mūrti ban jātā hai.
+**होनियापान.** बिन देस्ह के, वह पह्ले सन्केत पर धोखा देत. निर्दोस्ह Dreyfus इस्कि मूर्ति ban जाता है.
 
-**Darpokatā.** Vah nahi ladega. 1916 mein, German army apne yahoodī sainikon ko ginti hai: ve front par dūsrō jitne hi hajir hain, aur parinām chhupāyā jātā hai.
+**अर्पोकता.** वह नहि लदेग. 1916 mein, German army अप्ने यहोओदी सैनिकोन को गिन्ति है: वे front पर दूस्र्ō जित्ने हि हजिर हैन, और परिनाम छ्हुपाया जाता है.
 
-**Parjīvitā.** Vah dūsrōn ke kaam par jeetā, halānki use lamba samay tak haath ke vyavsāyon aur kheti se bahishkṛt rakhā gayā.
+**अर्जीविता.** वह दूस्र्ōन के कअम पर जेएता, हलान्कि use लम्ब समय तक हअथ के व्यव्सायोन और खेति से बहिस्ह्कृत रखा गया.
 
-**Ahankār.** « Chune hue janjāti » khud ko śreṣṭh samjhegā. Bible mein, chayan ek ādeshon se bani zimmedārī hai, ek adhikār nahi.
+**हन्कार.** « छुने हुए जन्जाति » खुद को श्रेष्ठ सम्झेगा. Bible mein, छयन एक आदेस्होन से बनि इम्मेदारी है, एक अधिकार नहि.
 
-**Nishphal buddhimattā.** Vah chatur lekin nirmit karne mein asamarth hota, Wagner ke anusār *Judaism in Music* (1850) mein.
+**इस्ह्फल बुद्धिमत्ता.** वह छतुर लेकिन निर्मित कर्ने mein असमर्थ होत, Wagner के अनुसार *Judaism in Music* (1850) mein.
 
-**Alag sharīr.** Nāk, gandh (*foetor judaicus*), rog, aur madhyayugīn iconography mein suille bhi.
+**लग स्हरीर.** नाक, गन्ध (*foetor judaicus*), रोग, और मध्ययुगीन iconography mein सुइल्ले भि.
 
-**Yaunik prerasnā.** *Der Stürmer* ka kendrīya vishay. United States mein, Leo Frank ko 1913 mein bina gambhir pramāṇ ke doshī ṭaharāyā jātā hai, phir 1915 mein lynch kiya jātā hai.
+**अउनिक प्रेरस्ना.** *Der Stürmer* क केन्द्रीय विस्हय. United States mein, Leo Frank को 1913 mein बिन गम्भिर प्रमाण के दोस्ही टहराया जाता है, फिर 1915 mein ल्य्न्छ किय जाता है.
 
-## 5. Jhooth: kendrīya aarop {#s5}
+## 5. झोओथ: केन्द्रीय अअरोप {#s5}
 
-Yahoodī prakṛti se jhoothā hota. Aarop ke kai mūl hain:
+यहोओदी प्रकृति से झोओथा होत. अअरोप के कै मूल हैन:
 
-- **Dhārmik.** Judas aur uska chumbana, aur Strasbourg aur Notre-Dame kī kathidralon par banī band ānkhon vālī Sināg.
-- **Talmūdik.** Eisenmenger (1700) aur phir August Rohling (1871) kahte hain ki Talmud non-yahoodiyon se jhooth bolne kī ijāzat detā hai. Unke uddharaṇ kaṭe hue yā gadhhe hue hain. Rabbi Joseph Bloch dvārā jhūṭhepan ka sārvajanik aarop lagāye jâne par, Rohling ne 1885 mein apnī śikāyat vāpas le lī.
-- **Rītigat.** Yom Kippur par *Kol Nidre* prārthanā, Bhagwān ko kiye gaye pratigyāon ko radd kartī hai, kabhī any vyaktiyon se kiye gaye vachanon ko nahi. Phir bhi isse apmānakar *More Judaico* śapath dilāyā jātā thā, jo unīsvī śatī tak adālton mein thopā jātā thā.
-- **Nāslī.** Spain mein, parivartit logon par dikhāve ka sandeh hai. 1449 mein Toledo mein apnāyā gayā « rakt kī śuddhī » ka darjā jhooth ko khoon mein rakh deta hai, jise baptism ab nahi dhota.
-- **Nāzī.** *Mein Kampf* mein, Hitler yahoodī ko « jhooth ka mahān guru » banāte hain. Isī kitāb mein, vah « baṛā jhooth » theorize karte hain, apnī propaganda ka svayan vidhi.
+- **हार्मिक.** Judas और उस्क छुम्बन, और Strasbourg और Notre-Dame की कथिद्रलोन पर banī बन्द आन्खोन वाली सिनाग.
+- **अल्मूदिक.** Eisenmenger (1700) और फिर August Rohling (1871) कह्ते हैन कि Talmud non-यहोओदियोन से झोओथ बोल्ने की इजाअत देता है. उन्के उद्धरण कटे हुए या गध्हे हुए हैन. Rabbi Joseph Bloch द्वारा झूठेपन क सार्वजनिक अअरोप लगाये ज्âने पर, Rohling ने 1885 mein अप्नी शिकायत वापस ले ली.
+- **ईतिगत.** Yom Kippur पर *Kol Nidre* प्रार्थना, भग्वान को किये गये प्रतिग्याओन को रद्द कर्ती है, कभी any व्यक्तियोन से किये गये वछनोन को नहि. फिर भि इस्से अप्मानकर *More Judaico* शपथ दिलाया जाता था, जो उनीस्वी śatī तक अदाल्तोन mein थोपा जाता था.
+- **आस्ली.** Spain mein, परिवर्तित लोगोन पर दिखावे क सन्देह है. 1449 mein Toledo mein अप्नाया गया « रक्त की शुद्धी » क दर्जा झोओथ को खोओन mein रख देत है, जिसे baptism अब नहि धोत.
+- **आई.** *Mein Kampf* mein, Hitler यहोओदी को « झोओथ क महान गुरु » बनाते हैन. Isī किताब mein, वह « बऋआ झोओथ » थेओरिए कर्ते हैन, अप्नी propaganda क स्वयन विधि.
 
-Itihās sabse adhik yahi dikhātā hai: dastaavezit jhooth yahoodiyon ke khilāf gadhhe gaye.
+इतिहास सब्से अधिक यहि दिखाता है: दस्तअवेइत झोओथ यहोओदियोन के खिलाf गध्हे गये.
 
-| Jhooth | Kya gadhā gayā |
+| झोओथ | क्य गधा गया |
 |---|---|
-| Kuoṁ ka viṣakt karna (1348) | Jung mein prāpt confession, jaise Chillon mein |
-| Rītigat hatyā | Jung mein confession aur hagiographic kahaniyān |
-| Talmud ki bikhri hui | Eisenmenger aur Rohling ke gadhe gaye uddharaṇ |
-| Sion ke vriddhon ke prōṭōkôl | Maurice Joly se plagiarized police dastaavez |
-| Dreyfus affair | Galat tarīke se aaropit bordereau aur « faux Henry » (1896) |
-| « Pīṭh mein chhurī » (1918) | Gadhī gayī gayaddārī, 1916 ka census chhupāyā |
-| Negacionism | Ek genocide kī inkār jo archives aur kāraṇon dvārā dastaavezit hai |
-| 11 September 2001 ko « 4 000 yahoodī gair hajir » | Rumor jo mriton kī sūchī dvārā refuted |
+| कुओं क विषक्त कर्न (1348) | जुन्ग mein प्राप्त चोन्एस्सिओन, जैसे Chillon mein |
+| रीतिगत हत्या | जुन्ग mein चोन्एस्सिओन और हगिओग्रफिच कहनियान |
+| Talmud कि बिख्रि हुइ | Eisenmenger और Rohling के गधे गये उद्धरण |
+| Sion के व्रिद्धोन के प्र्ōट्ōकôल | Maurice Joly से plagiarized police दस्तअवेz |
+| Dreyfus affair | गलत तरीके से अअरोपित bordereau और « अउx Henry » (1896) |
+| « पीठ mein छ्हुरी » (1918) | गधी गयी गयद्दारी, 1916 क census छ्हुपाया |
+| नेगचिओनिस्म | एक genocide की इन्कार जो archives और कारणोन द्वारा दस्तअवेइत है |
+| 11 September 2001 को « 4 000 यहोओदी गैर हजिर » | रुमोर जो म्रितोन की सूछी द्वारा refuted |
 
-Mechanism hameshā ek jaisā hai: pramāṇ gadhhe jātī hain, yahoodī ko jhoothā kahā jātā hai, phir uski bachāv ek aur pramāṇ ban jātī hai. Sartre ne 1946 mein ise samajhāyā: « Agar yahoodī na hota, to antisemite use gadh leta. »
+Mechanism हमेस्हा एक जैसा है: प्रमाण गध्हे जाती हैन, यहोओदी को झोओथा कहा जाता है, फिर उस्कि बछाव एक और प्रमाण ban जाती है. Sartre ने 1946 mein इसे समझाया: « अगर यहोओदी न होत, तो antisemite use गध लेत. »
 
-## 6. BHL ke teen axis aur unkī sthirataen {#s6}
+## 6. BHL के तेएन axis और उन्की स्थिरतएन {#s6}
 
-Teen axis alag-alag lagte hain: ek rājanītik, dūsrā aitihāsik, tīsrā smriti sambandhī. Phir bhi ve sāt sāmānya resorte par tikē hain, jo sadiyon se antisemitism ke rahe hain.
+तेएन axis अलग-अलग लग्ते हैन: एक राजनीतिक, दूस्रा अइतिहासिक, तीस्रा स्म्रिति सम्बन्धी. फिर भि वे sāt सामान्य रेसोर्ते पर तिक्ē हैन, जो सदियोन से antisemitism के रहे हैन.
 
-| Sthirata | Antisionism | Negacionism | Smritiyon kī pratiyogitā |
+| स्थिरत | अन्तिसिओनिस्म | नेगचिओनिस्म | स्म्रितियोन की प्रतियोगिता |
 |---|---|---|---|
-| Shikārī / aparādhī ka ulatnā | Israelī « nayē Nāzī » hote | Genocide ke shikār aprādh ke lekhak ban jātī hain | Yahoodī dūsrī shikāron ko dabāte |
-| Jhooth | Ek dhokhe par ādhārit rājya | Ek « kalpanik yā atiśayokti pūrṇ » dukh | Ek « herafer kī gayī » smriti |
-| Chhupā śakti | Ek « lobby » jo rājon kī nīti nirddhārit kartā | Ek « thopī gayī » adhikārik itihās | « Band » media aur skūl |
-| Paisā | American madad, « hit » | « Shoah business », muāvazā | Smriti ek kirāyā |
-| Sāmūhik zimmedārī | Sab yahoodī Israel ke jimmedār | Sab « jhooth » ke sahyogi | Sab « ekādhikār » ke lābhārthī |
-| Nakārātmak apavād | Ekamaatr rājya jo svabhāv se avaisdh kahā jātā hai | Ekamaatr genocide jiske bāre mein « adhikār na ho » kahā jātā hai | Ekamaatr smriti jo « bahut adhik hajir » kahī jātī hai |
-| Ajeyta | Israel kī har bachāv propaganda hai | Har pramāṇ ek gadhī hui hai | Har smaran ek prashn hai |
+| स्हिकारी / अपराधी क उलत्ना | Israelī « नय्ē नाई » होते | Genocide के स्हिकार अप्राध के लेखक ban जाती हैन | यहोओदी दूस्री स्हिकारोन को दबाते |
+| झोओथ | एक धोखे पर आधारित राज्य | एक « कल्पनिक या अतिशयोक्ति पूर्ण » दुख | एक « हेरएर की गयी » स्म्रिति |
+| छ्हुपा शक्ति | एक « lobby » जो राजोन की नीति निर्द्धारित कर्ता | एक « थोपी गयी » अधिकारिक इतिहास | « बन्द » media और स्कूल |
+| पैसा | American मदद, « हित » | « Shoah business », मुआवआ | स्म्रिति एक किराया |
+| सामूहिक इम्मेदारी | सब यहोओदी Israel के जिम्मेदार | सब « झोओथ » के सह्योगि | सब « एकाधिकार » के लाभार्थी |
+| नकारात्मक अपवाद | एकमअत्र राज्य जो स्वभाव से अवैस्ध कहा जाता है | एकमअत्र genocide जिस्के बारे mein « अधिकार न हो » कहा जाता है | एकमअत्र स्म्रिति जो « बहुत अधिक हजिर » कही जाती है |
+| अजेय्त | Israel की हर बछाव propaganda है | हर प्रमाण एक गधी हुइ है | हर स्मरन एक प्रस्ह्न है |
 
-**Ek śrrinkhalā tark.** Teen axis ek dūsrā ka sahārā lete hain, aur Shoah unka kendr hai: negacionism kahatā hai Shoah atiśayokti hotī; isliye antisionism nishkarṣ nikaaltā hai ki Israel, jo iska dāvā kartā hai, avaisdh hotā; isliye smritiyon kī pratiyogitā kahatī hai ki Shoah yād karna Israel ko surakṣit karegā aur filistīniyon ko khamosh karegā. Chahe koī bhi prārambhik bindu ho, nishkarṣ ek hi hai: yahoodī doshī hai.
+**क श्र्रिन्खला तर्क.** तेएन axis एक दूस्रा क सहारा लेते हैन, और Shoah उन्क केन्द्र है: नेगचिओनिस्म कहता है Shoah अतिशयोक्ति होती; इस्लिये अन्तिसिओनिस्म निस्ह्कर्ष निकअल्ता है कि Israel, जो इस्क दावा कर्ता है, अवैस्ध होता; इस्लिये स्म्रितियोन की प्रतियोगिता कहती है कि Shoah याद कर्न Israel को सुरक्षित करेगा और इलिस्तीनियोन को खमोस्ह करेगा. छहे कोई भि प्रारम्भिक बिन्दु हो, निस्ह्कर्ष एक हि है: यहोओदी दोस्ही है.
 
-## 7. Purāne tropes ka punarchakran {#s7}
+## 7. पुराने tropes क पुनर्छक्रन {#s7}
 
-Har axis ek purāne model ko nayī roop mein apnātā hai.
+हर axis एक पुराने model को नयी रोओप mein अप्नाता है.
 
-| Purānā trope | « Nayī » roop |
+| पुराना trope | « नयी » रोओप |
 |---|---|
-| Devaghātī janjāti | Filistīnī masīh kī mūrti ke roop mein |
-| Rītigat hatyā | « Bachche mārne vāle » ko ek prakṛti ke roop mein, koī nīti nahi |
-| Viśvavyāpī saazish | « Sionvādī lobby » |
-| Jhoothā yahoodī | Shoah ko « jhooth » |
-| Yahoodī aur paisā | « Shoah business » |
-| Doharī vafādārī | Ḍāyasporā ka yahoodī Israel ke ejent ke roop mein |
-| Ahankārī chune hue janjāti | Yahoodī smriti ko dūsrō se « śreṣṭh » kahā jānā |
+| देवघाती जन्जाति | इलिस्तीनी मसीह की मूर्ति के रोओप mein |
+| रीतिगत हत्या | « बछ्छे मार्ने वाले » को एक प्रकृति के रोओप mein, कोई नीति नहि |
+| विश्वव्यापी सअइस्ह | « सिओन्वादी lobby » |
+| झोओथा यहोओदी | Shoah को « झोओथ » |
+| यहोओदी और पैसा | « Shoah business » |
+| दोहरी वआदारी | Ḍआयस्पोरा क यहोओदी Israel के एजेन्त के रोओप mein |
+| अहन्कारी छुने हुए जन्जाति | यहोओदी स्म्रिति को दूस्र्ō से « श्रेष्ठ » कहा जाना |
 
-### Vastav mein nayā kya hai: sadgun ka bhāṣā
+### वस्तव mein नया क्य है: सद्गुन क भाषा
 
-BHL ke anusār, is antisemitism kī visheshondersh yah hai ki yah ab khud ko aisa nahi dikhātā. Purānā dharm, nasl yā rāṣṭra ke nām par bolatā thā. Nayā antirasvād, anticolonialism aur mānav adhikāron ke nām par bolatā hai. Antisemite is tarah khud ko piditōn ka rakshak samajh sakta hai, jisse uski bhāṣā pehchānnā kathin aur samāj mein adhik svīkārya ho jātā hai.
+BHL के अनुसार, is antisemitism की विस्हेस्होन्देर्स्ह यह है कि यह अब खुद को अइस नहि दिखाता. पुराना धर्म, नस्ल या राष्ट्र के नाम पर बोलता था. नया अन्तिरस्वाद, अन्तिचोलोनिअलिस्म और मानव अधिकारोन के नाम पर बोलता है. Antisemite is तरह खुद को पिदित्ōन क रक्स्हक समझ सक्त है, जिस्से उस्कि भाषा पेह्छान्ना कथिन और समाज mein अधिक स्वीकार्य हो जाता है.
 
-## 8. Upasaṃhār {#s8}
+## 8. उपसṃहार {#s8}
 
-« Nayā antisemitism » adhikatā ek purānā antisemitism hai, bas dūsrī śabdāvalī ke saath. Iske teen axis ulatnā, jhooth, chhupā śakti, paisā, sāmūhik dosh, nakārātmak apavād aur ajeyta ko apnātī hain, arthāt saazish aur rītigat hatyā ke resorte. Jo badaltā hai vah rajisttar hai: sadgun ne ghrina ke rajisttar kī jagah le lī.
+« नया antisemitism » अधिकता एक पुराना antisemitism है, बस दूस्री शब्दावली के सअथ. इस्के तेएन axis उलत्ना, झोओथ, छ्हुपा शक्ति, पैसा, सामूहिक दोस्ह, नकारात्मक अपवाद और अजेय्त को अप्नाती हैन, अर्थात सअइस्ह और रीतिगत हत्या के रेसोर्ते. जो बदल्ता है वह रजिस्त्तर है: सद्गुन ने घ्रिन के रजिस्त्तर की जगह ले ली.
 
-BHL kī gril ab bhi bahas mein hai. Kuch shodhakartā iska upyog karte hain. Dūsrōn ko is par aarop lagtā hai ki yah Israel kī ālochana ko antisemitism ke bahut jaldi nikat kar detā hai. Seema kheenchne ke liye, aksar IHRA kī kāryakārī paribhāṣā (2016) aur, ālochanaātmak uttar mein, *Jerusalem Declaration on Antisemitism* (2021) ka uddharaṇ diyā jātā hai. Yahān apnāyā gayā manadand saral hai: antisemitism tab hai jab yahoodiyon ko unhī ke roop mein lakshya banāyā jātā hai, jab purāne tropes punarchakrit kiye jātī hain yā jab Israel aur yahoodiyon par aisa niyam lāgū kiya jātā hai jo kisi aur par nahi.
+BHL की ग्रिल अब भि बहस mein है. कुछ स्होधकर्ता इस्क उप्योग कर्ते हैन. दूस्र्ōन को is पर अअरोप लग्ता है कि यह Israel की आलोछन को antisemitism के बहुत जल्दि निकत कर देता है. सेएम खेएन्छ्ने के लिये, अक्सर IHRA की कार्यकारी परिभाषा (2016) और, आलोछनआत्मक उत्तर mein, *Jerusalem Declaration on Antisemitism* (2021) क उद्धरण दिया जाता है. यहान अप्नाया गया मनदन्द सरल है: antisemitism तब है जब यहोओदियोन को उन्ही के रोओप mein लक्स्ह्य बनाया जाता है, जब पुराने tropes पुनर्छक्रित किये जाती हैन या जब Israel और यहोओदियोन पर अइस नियम लागू किय जाता है जो किसि और पर नहि.
 
-## 9. Granth-sūchī {#s9}
+## 9. ग्रन्थ-सूछी {#s9}
 
-- **Wikipedia**, « Nouvel antisémitisme » (Bernard-Henri Lévy ke uddharaṇ) aur « Concurrence des mémoires ».
-- **Jean-Paul Sartre**, *Réflexions sur la question juive*, Paris, 1946.
-- **Philip Graves**, *The Times* ke Sion ke vriddhon ke prōṭōkôl par lekh, agast 1921.
-- **Dvitīya Vatican Council**, ghoshṇā *Nostra Aetate*, 1965.
+- **इकिपेदिअ**, « Nouvel antisémitisme » (Bernard-Henri लéव्य के उद्धरण) और « Concurrence des मémoires ».
+- **एअन-Paul सर्त्रे**, *Réflexions sur la question juive*, Paris, 1946.
+- **हिलिप ग्रवेस्**, *The Times* के Sion के व्रिद्धोन के प्र्ōट्ōकôल पर लेख, अगस्त 1921.
+- **वितीय Vatican चोउन्चिल्**, घोस्ह्णा *Nostra Aetate*, 1965.

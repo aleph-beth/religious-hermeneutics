@@ -1,126 +1,126 @@
 ---
-title: "Frāns kā jhaṇḍā aur uskā rin: harki frāns kī avagyā ke baare mein kyā kehte hain"
+title: "रान्स का झण्डा और उस्का रिन: हर्कि रान्स की अवग्या के बअरे में क्या केह्ते हैन"
 lang: hi
 pair: french-flag-harkis
 category: philosophy
-description: "1962 mein harkiyon ko tiraskrit kiya gaya. Thiaroye se Françafrique tak, rājya ne un logon ko tiraskrit kiya jo uski yūniform pehente the: jhaṇḍe se vimukhatā isi ka uttar hai."
+description: "1962 में हर्कियोन को तिरस्क्रित किय गय. Thiaroye से Françafrique तक, राज्य ने उन लोगोन को तिरस्क्रित किय जो उस्कि यूनिओर्म पेहेन्ते the: झण्डे से विमुखता इसि क उत्तर है."
 format: essay
 traditions: [christianity, modernity]
 tags: ["Harkis", "Thiaroye", "Françafrique", "Tirailleurs coloniaux", "Dette de l'État", "La Réponse de Caïn"]
 date: 2026-12-24
 ---
 
-**Sārāṃś**
+**आराṃश्**
 
-1962 mein, jin logon ne frāns kī yūniform pehnī thi, unhe dobārā frānsūzī banne ke liye ek nyāyādhīś ke sāmne ek ghoshṇā-patra sign karna paḍā. unhe harki kaha jātā thā. āj, kuch skūl ke maidānon mein, unkā nām ek apamān hai. log frāns ke jhaṇḍe ko tiraskrit hone par krodhit hote hain, aur is kāraṇ ko un logon ke paas khojte hain jo use kāfī pyār nahi karte. is kāraṇ ko rājya ke paas bhi khojnā chāhiye jisne un logon ko tiraskrit kiya jo uski sevā kar chuke the. vimukhatā pehle ek pratikriyā hai: ek vaphādārī jo binā javāb ke rah gayī ho, ant mein maun ho jātī hai, yā palat jātī hai.
+1962 में, जिन लोगोन ने रान्स की यूनिओर्म पेह्नी थि, उन्हे दोबारा रान्सूई बन्ने के लिये एक न्यायाधीश के साम्ने एक घोस्ह्णा-पत्र sign कर्न पडा. उन्हे हर्कि कह जाता था. आज, कुछ स्कूल के मैदानोन में, उन्का नाम एक अपमान है. लोग रान्स के झण्डे को तिरस्क्रित होने पर क्रोधित होते हैन, और is कारण को उन लोगोन के पअस खोज्ते हैन जो उसे काई प्यार नहि कर्ते. is कारण को राज्य के पअस भि खोज्ना छाहिये जिस्ने उन लोगोन को तिरस्क्रित किय जो उस्कि सेवा कर छुके the. विमुखता पेह्ले एक प्रतिक्रिया है: एक वफादारी जो बिना जवाब के रह गयी हो, अन्त में मौन हो जाती है, या पलत जाती है.
 
-**Yojanā.** I. Harki: frāns ka chunāv, do bār sazā. II. Upaniveśik sainik: vetan, maun aur goliyān. III. Māfiyā-śailī ke tarīke. IV. Françafrique: svatantratā ke baad avagyā. V. Nabiyon kī qabr. VI. Darār: ek aise desh se pyār jo aapko nahi dekhtā. VII. Jo virodh kiya jāyegā. VIII. Kaun is jhaṇḍe ke liye maregā?
+**ओजना.** इ. हर्कि: रान्स क छुनाव, do बार सआ. इI. उपनिवेशिक सैनिक: वेतन, मौन और गोलियान. III. माइया-शैली के तरीके. इV. Françafrique: स्वतन्त्रता के बअद अवग्या. व. नबियोन की अब्र. व्I. दरार: एक अइसे देस्ह से प्यार जो अअप्को नहि देख्ता. VII. जो विरोध किय जायेगा. VIII. कौन is झण्डे के लिये मरेगा?
 
-## 1. Parichay {#s1}
+## 1. परिछय {#s1}
 
-1962 mein, jin logon ne frāns kī yūniform pehnī thi, unhe dobārā frānsūzī banne ke liye ek nyāyādhīś ke sāmne ek ghoshṇā-patra sign karna paḍā. unhe harki kaha jātā thā. āj, kuch skūl ke maidānon mein, unkā nām ek apamān hai.
+1962 में, जिन लोगोन ने रान्स की यूनिओर्म पेह्नी थि, उन्हे दोबारा रान्सूई बन्ने के लिये एक न्यायाधीश के साम्ने एक घोस्ह्णा-पत्र sign कर्न पडा. उन्हे हर्कि कह जाता था. आज, कुछ स्कूल के मैदानोन में, उन्का नाम एक अपमान है.
 
-Log frāns ke jhaṇḍe ko tiraskrit hone par krodhit hote hain, aur is kāraṇ ko un logon ke paas khojte hain jo use kāfī pyār nahi karte. is kāraṇ ko rājya ke paas bhi khojnā chāhiye jisne un logon ko tiraskrit kiya jo uski sevā kar chuke the. Vimukhatā pehle ek pratikriyā hai: ek vaphādārī jo binā javāb ke rah gayī ho, ant mein maun ho jātī hai, yā palat jātī hai.
+लोग रान्स के झण्डे को तिरस्क्रित होने पर क्रोधित होते हैन, और is कारण को उन लोगोन के पअस खोज्ते हैन जो उसे काई प्यार नहि कर्ते. is कारण को राज्य के पअस भि खोज्ना छाहिये जिस्ने उन लोगोन को तिरस्क्रित किय जो उस्कि सेवा कर छुके the. विमुखता पेह्ले एक प्रतिक्रिया है: एक वफादारी जो बिना जवाब के रह गयी हो, अन्त में मौन हो जाती है, या पलत जाती है.
 
-Harki iska sabse kathor udāharaṇ hain. Upaniveśik sainik dikhāte hain ki yah alag-thalag nahi hai, aur Françafrique dikhātā hai ki yah band nahi hua. Ab samajhnā baakī hai us darār ko jo isse ubhartī hai, ek aise desh mein jahān is itihās ke bachche ab rehte hain.
+हर्कि इस्क सब्से कथोर उदाहरण हैन. उपनिवेशिक सैनिक दिखाते हैन कि यह अलग-थलग नहि है, और Françafrique दिखाता है कि यह बन्द नहि हुअ. अब समझ्ना बअकी है उस दरार को जो इस्से उभर्ती है, एक अइसे देस्ह में जहान is इतिहास के बछ्छे अब रेह्ते हैन.
 
-## 2. Harki: frāns ka chunāv, do bār sazā {#s2}
+## 2. हर्कि: रान्स क छुनाव, do बार सआ {#s2}
 
-Harki frāns kī sēnā ke aljīriyāī sahāyak the. Sab ne jhaṇḍe ke pyār mein bhartī nahi kiya thā: itihāskār François-Xavier Hautreux vetan, sēnā ke dabāv aur FLN kī hinsā ka bhi zikr kartā hai. Motif jo bhi ho: rin sevā se janm letā hai.
+हर्कि रान्स की स्ēना के अल्जीरियाई सहायक the. सब ने झण्डे के प्यार में भर्ती नहि किय था: इतिहास्कार François-Xavier Hautreux वेतन, स्ēना के दबाव और FLN की हिन्सा क भि इक्र कर्ता है. मोतिf जो भि हो: रिन सेवा से जन्म letā है.
 
-Frāns ne is rin ko inkār kiya. 1962 mein, mantriyon ne unke āne ko seemit karne ke liye nirdeś diye. 21 julāī ka ādeś unse frānsūzī nāgarikatā chhīn letā hai. Jo log aljīriyā mein rahe unme se bahut log qatal kiye gaye, aur unkī sankhyā ab bhi vivād mein hai.
+रान्स ने is रिन को इन्कार किय. 1962 में, मन्त्रियोन ने उन्के आने को सेएमित कर्ने के लिये निर्देश दिये. 21 जुलाई क आदेश उन्से रान्सूई नागरिकता छ्हीन letā है. जो लोग अल्जीरिया में रहे उन्मे से बहुत लोग अतल किये गये, और उन्की सन्ख्या अब भि विवाद में है.
 
-Jo log samundar paar karke aaye unhe shivir mile. Lagbhag 22,000 log Rivesaltes se guzre. Bias shivir mein, parivār bandīpan, khule hue patra aur shivir ke kharchon mein kharch kiye gaye sāmājik lābhon kī nindā karenge. Bachche vahān 1975 tak baḍhe hue.
+जो लोग समुन्दर पअर कर्के अअये उन्हे स्हिविर मिले. लग्भग 22,000 लोग Rivesaltes से गुरे. Bias स्हिविर में, परिवार बन्दीपन, खुले हुए पत्र और स्हिविर के खर्छोन में खर्छ किये गये सामाजिक लाभोन की निन्दा करेन्गे. बछ्छे वहान 1975 तक बढे हुए.
 
-Doosrī sazā doosron se aayī. Harkiyon ke bachche batāte hain ki paanch ya chhah sāl kī umr se unhe «gaddār ke beṭe» ki tarah vyavahār kiya jātā thā. Kuch ke liye gaddār, doosron ke liye anichchhit: unke paas kahin bhi jagah nahi bachī thi.
+दोओस्री सआ दोओस्रोन से अअयी. हर्कियोन के बछ्छे बताते हैन कि पअन्छ य छ्हह साल की उम्र से उन्हे «गद्दार के बेटे» कि तरह व्यवहार किय जाता था. कुछ के लिये गद्दार, दोओस्रोन के लिये अनिछ्छ्हित: उन्के पअस कहिन भि जगह नहि बछी थि.
 
-Har pravāsī ke liye jo is itihās ko dekhtā hai, chetāvanī spaṣṭ hai: yahī vah ban sakte hain jo frāns chunatā hai.
+हर प्रवासी के लिये जो is इतिहास को देख्ता है, छेतावनी स्पष्ट है: यही वह बन सक्ते हैन जो रान्स छुनता है.
 
-## 3. Upaniveśik sainik: vetan, maun aur goliyān {#s3}
+## 3. उपनिवेशिक सैनिक: वेतन, मौन और गोलियान {#s3}
 
-1 disambar 1944 ko, Dakar ke paas Thiaroye shivir mein, frāns kī sēnā ne afrīkī tirailleuron par firing kī. Ve yūrop kī yuddh se laut rahe the aur apnā vetan māng rahe the. Ādhikārik sanskaraṇ ne balvā aur paitīs mauton kī bāt kī; itihāskār Armelle Mabon lagbhag tīn sau ka ānkḍā detī hai.
+1 दिसम्बर 1944 को, Dakar के पअस Thiaroye स्हिविर में, रान्स की स्ēना ने अरीकी तिरैल्लेउरोन पर इरिन्ग की. वे यूरोप की युद्ध से लौत रहे the और अप्ना वेतन मान्ग रहे the. Āधिकारिक सन्स्करण ने बल्वा और पैतीस मौतोन की बात की; इतिहास्कार Armelle Mabon लग्भग तीन सौ क आन्क्डा देती है.
 
-27 mārch 2026 tak intzaar karna paḍā taaki Paris ka prashāsanik adālat is māmle mein rājya ko doshī ṭharāye. Qatal khud samay-seema se bāhar ho chukā thā. Rakhi gayī galatī yah hai ki sach sthāpit karne ke liye kuch nahi kiya gaya.
+27 मार्छ 2026 तक इन्त्अअर कर्न पडा तअकि Paris क प्रस्हासनिक अदालत is माम्ले में राज्य को दोस्ही ठराये. अतल खुद समय-सेएम से बाहर हो छुका था. रखि गयी गलती यह है कि सछ स्थापित कर्ने के लिये कुछ नहि किय गय.
 
-Frāns kī yuddhon ke bachhe hue logon ne ek zyada chhupī hui anyāy dekha. 26 disambar 1959 ka vitta kaanoon ne svatantr ho chuke upaniveśon ke pūrv sainikon kī pension jamā kar dī. 2009 mein, ek sansad sadasya ne frānsūzī sainikon se aath guna kam pensionon ka zikr kiya.
+रान्स की युद्धोन के बछ्हे हुए लोगोन ने एक यद छ्हुपी हुइ अन्याय देख. 26 दिसम्बर 1959 क वित्त कअनोओन ने स्वतन्त्र हो छुके उपनिवेशोन के पूर्व सैनिकोन की पेन्सिओन जमा कर दी. 2009 में, एक सन्सद सदस्य ने रान्सूई सैनिकोन से अअथ गुन कम पेन्सिओनोन क इक्र किय.
 
-In logon ne vimukti mein bhārḍhūm nibhāyā thā. Tab sēnā mein 134,000 aljīriyāī, 73,000 mauritāniyāī aur 26,000 tūnishiyāī the. Poorn samānīkaran sirf 2010 ke ant mein vote hua, jab bahut log mar chuke the.
+In लोगोन ने विमुक्ति में भार्ढूम निभाया था. तब स्ēना में 134,000 अल्जीरियाई, 73,000 मौरितानियाई और 26,000 तूनिस्हियाई the. पोओर्न समानीकरन सिर्f 2010 के अन्त में वोते हुअ, जब बहुत लोग मर छुके the.
 
-## 4. Māfiyā-śailī ke tarīke {#s4}
+## 4. माइया-शैली के तरीके {#s4}
 
-Shabd kathor hai, isliye use samjhnā hogā. Samājbī-vidvān Charles Tilly ne rājya ke nirman kī tulnā sangathit aprādh se kī, bina iske ki saare netāon ko aparādhī kahā jaye. Isi arth mein ise sunnā chāhiye: kisi jan samudāy ke viruddh ek aarop nahi, balki ek vyavahār ka varṇan.
+स्हब्द कथोर है, इस्लिये उसे सम्झ्ना होगा. समाज्बी-विद्वान Charles Tilly ने राज्य के निर्मन की तुल्ना सन्गथित अप्राध से की, बिन इस्के कि सअरे नेताओन को अपराधी कहा जये. इसि अर्थ में इसे सुन्ना छाहिये: किसि जन समुदाय के विरुद्ध एक अअरोप नहि, बल्कि एक व्यवहार क वर्णन.
 
-Teen lakṣaṇ iski pehchān karte hain.
+तेएन लक्षण इस्कि पेह्छान कर्ते हैन.
 
-- **Thopā gaya maun.** Thiaroye mein, parivāron ko dashakon tak galat jānkārī dī gayī.
-- **Bolne vālon par dabāv.** 1999 mein, ārkāiv-specialist Brigitte Lainé aur Philippe Grand ne 17 aktūbar 1961 ke aljīriyāiyon ke narasanhār par gavāhī dī. Unhe daṇḍ diya gaya aur kināre kiya gaya.
-- **Surakṣā ke bahaane niyantran.** Bias mein, harkiyon ke svāgat kī kīmat āzādī aur paisā tha.
+- **होपा गय मौन.** Thiaroye में, परिवारोन को दस्हकोन तक गलत जान्कारी दी गयी.
+- **ओल्ने वालोन पर दबाव.** 1999 में, आर्काइव-स्पेचिअलिस्त Brigitte Lainé और Philippe Grand ने 17 अक्तूबर 1961 के अल्जीरियाइयोन के नरसन्हार पर गवाही दी. उन्हे दण्ड दिय गय और किनारे किय गय.
+- **उरक्षा के बहअने नियन्त्रन.** Bias में, हर्कियोन के स्वागत की कीमत आआदी और पैसा थ.
 
-Yeh Caïn ka uttar hai. Apne bhai ke baare mein poochhe jane par, vah pehle kehta hai «mujhe nahi pata», phir «kyā main apne bhai ka rakshak hoon?». Pehlī galatī hai karm; doosrī hai uske liye javāb dene se inkār.
+येह चïन क उत्तर है. अप्ने भै के बअरे में पोओछ्हे जने पर, वह पेह्ले केह्त है «मुझे नहि पत», फिर «क्या मैन अप्ने भै क रक्स्हक होओन?». पेह्ली गलती है कर्म; दोओस्री है उस्के लिये जवाब देने से इन्कार.
 
-## 5. Françafrique: svatantratā ke baad avagyā {#s5}
+## 5. Françafrique: स्वतन्त्रता के बअद अवग्या {#s5}
 
-Svatantratāon ne is sambandh ko ant nahi kiya. Is mishraṇ ko jisme sainik upasthiti, netvark aur mitra rājon ko sahārā shāmil hai, Françafrique kaha gaya.
+स्वतन्त्रताओन ने is सम्बन्ध को अन्त नहि किय. Is मिस्ह्रण को जिस्मे सैनिक उपस्थिति, नेत्वर्क और मित्र राजोन को सहारा स्हामिल है, Françafrique कह गय.
 
-Cameroon mein, frāns ne svatantratā āndolanon ke viruddh ek yuddh chhedī, aur 1960 ke baad bhi nai sarkār ke saath use jaārī rakhā. Vah lambe samay tak frāns kī smriti se gāyb rahā. Emmanuel Macron ne use sirf agast 2025 mein, itihāskāron kī ek kamishn kī prativedan ke baad, ādhikārik roop se manyatā dī.
+Cameroon में, रान्स ने स्वतन्त्रता आन्दोलनोन के विरुद्ध एक युद्ध छ्हेदी, और 1960 के बअद भि नै सर्कार के सअथ उसे जआरी रखा. वह लम्बे समय तक रान्स की स्म्रिति से गाय्ब रहा. Emmanuel Macron ने उसे सिर्f अगस्त 2025 में, इतिहास्कारोन की एक कमिस्ह्न की प्रतिवेदन के बअद, आधिकारिक रोओप से मन्यता दी.
 
-Rwanda mein, Duclert kamishn ne 2021 mein nishkarsh nikālā ki frāns kī zimmedāriyān «bhaārī aur abhibhūt» hain us prakriyā mein jisne Tutsi narasanhār ki taraf le jātī hai. Sattāīs sāl beet chuke the.
+Rwanda में, Duclert कमिस्ह्न ने 2021 में निस्ह्कर्स्ह निकाला कि रान्स की इम्मेदारियान «भआरी और अभिभूत» हैन उस प्रक्रिया में जिस्ने Tutsi नरसन्हार कि तरf ले जाती है. सत्ताईस साल बेएत छुके the.
 
-Paitarn har bār ek hi hai: galatī, maun, phir der se svīkārokti, jab gavāh gayab ho jātī hain.
+पैतर्न हर बार एक हि है: गलती, मौन, फिर देर से स्वीकारोक्ति, जब गवाह गयब हो जाती हैन.
 
-## 6. Nabiyon kī qabr {#s6}
+## 6. नबियोन की अब्र {#s6}
 
-Frāns, koi kahega, ant mein manyatā de chukā hai. Yeshu ka ek shabd hamein zyādā nikaṭī se dekhne ke liye majboor kartā hai: « Tum par dhikkār hai! Tum nabiyon kī qabr banāte ho, jinhe tumhāre bāp-dādiyon ne mārā. Isliye tum unke karmon kī gavāhī dete ho aur unhe pasand karte ho; kyonki unhone unhe mārā, aur tum unki qabr banāte ho » (Lūkā 11:47-48).
+रान्स, कोइ कहेग, अन्त में मन्यता दे छुका है. येस्हु क एक स्हब्द हमें यादा निकटी से देख्ने के लिये मज्बोओर कर्ता है: « तुम पर धिक्कार है! तुम नबियोन की अब्र बनाते हो, जिन्हे तुम्हारे बाप-दादियोन ने mārā. इस्लिये तुम उन्के कर्मोन की गवाही देते हो और उन्हे पसन्द कर्ते हो; क्यों्कि उन्होने उन्हे mārā, और तुम उन्कि अब्र बनाते हो » (लूका 11:47-48).
 
-Ye shikāyat hairān kartī hai, kyonki ek mare hue vyakti ko samman denā uchit lagtā hai. Lekin Yeshu us samman ko lakshya banāte hain jo hatyā ko marammat karne ke bajāy poora kartī hai. Bāp-dādiyon ne nabī ko maun kiya; beṭon ne patthar par mohar lagā dī, aur khud ko chhootā samajh liya. Mattī (23:30) mein, ve yah bhi kehte hain ki apne bāp-dādiyon kī jagah hotī to ve naheen mārte.
+ये स्हिकायत हैरान कर्ती है, क्यों्कि एक मरे हुए व्यक्ति को सम्मन देना उछित लग्ता है. लेकिन येस्हु उस सम्मन को लक्स्ह्य बनाते हैन जो हत्या को मरम्मत कर्ने के बजाय पोओर कर्ती है. बाप-दादियोन ने नबी को मौन किय; बेटोन ने पत्थर पर मोहर लगा दी, और खुद को छ्होओता समझ लिय. मत्ती (23:30) में, वे यह भि केह्ते हैन कि अप्ने बाप-दादियोन की जगह होती तो वे नहेएन मार्ते.
 
-Gairtantra (Republic) is pralobhan ko jānta hai. 2024 mein, usne chhah Thiaroye tirailleuron ko «frāns ke liye mare hue» ghoshit kiya, jinhe uski sēnā ne mārā thā. Disambar 2026 mein, Senegal ab bhi usse saare ārkāiv kholne ke liye kah raha thā.
+गैर्तन्त्र (Republic) is प्रलोभन को जान्त है. 2024 में, उस्ने छ्हह Thiaroye तिरैल्लेउरोन को «रान्स के लिये मरे हुए» घोस्हित किय, जिन्हे उस्कि स्ēना ने mārā था. दिसम्बर 2026 में, Senegal अब भि उस्से सअरे आर्काइव खोल्ने के लिये कह रह था.
 
-Usne 2021 mein harkiyon se kṣamā māngī aur 2022 mein ek marammat vote kī. Lekin manavādhikār yūropī nyāyālay ne Bias ke bachchon kī kṣatipūrti ko paryāpt nahi payā. Aur sarkār kaanoon ko 1975 se aage badhāne se inkār kartī hai, jabki ek sansad sadasya us shivir mein anuchit paristhitiyon ke sachamuch ant ko 1984 mein rakhtā hai.
+उस्ने 2021 में हर्कियोन से क्षमा मान्गी और 2022 में एक मरम्मत वोते की. लेकिन मनवाधिकार यूरोपी न्यायालय ने Bias के बछ्छोन की क्षतिपूर्ति को पर्याप्त नहि payā. और सर्कार कअनोओन को 1975 से अअगे बधाने से इन्कार कर्ती है, जब्कि एक सन्सद सदस्य उस स्हिविर में अनुछित परिस्थितियोन के सछमुछ अन्त को 1984 में रख्ता है.
 
-Ek smārak manyatā tabhi sārthak hai jab vah ārkāiv kholta ho, marammat kartā ho aur vyavahār badaltā ho. Warna vah sirf ek aur qabr hai: hum mare hue logon ko samman dete hain taaki jīte hue logon ko jawāb na den saken.
+एक स्मारक मन्यता तभि सार्थक है जब वह आर्काइव खोल्त हो, मरम्मत कर्ता हो और व्यवहार बदल्ता हो. वर्न वह सिर्f एक और अब्र है: हुम मरे हुए लोगोन को सम्मन देते हैन तअकि जीते हुए लोगोन को जवाब न देन सकेन.
 
-## 7. Darār: ek aise desh se pyār jo aapko nahi dekhtā {#s7}
+## 7. दरार: एक अइसे देस्ह से प्यार जो अअप्को नहि देख्ता {#s7}
 
-Yeh itihās ab door nahi rahā. In sainikon, in harkiyon aur in upaniveshit logon ke bachche aur pote France mein janm hue. Ve frānsūzī hain.
+येह इतिहास अब दोओर नहि रहा. In सैनिकोन, in हर्कियोन और in उपनिवेस्हित लोगोन के बछ्छे और पोते France में जन्म हुए. वे रान्सूई हैन.
 
-Aur zyadatar khud ko frānsūzī mahsūs karte hain. Ined aur Insee ke 2008-2009 ke sarvekshaṇ mein, yah 90% aljīriyāī pravāsiyon ke bachchon ka hāl thā. Lekin 30% Maghrebi vaṁśajon ka kehna hai ki unhe frānsūzī ki tarah nahi dekha jātā. Aur jo manyatā nahi mahsūs karte ve bahut kam baar kehte hain ki ve frānsūzī hain.
+और यदतर खुद को रान्सूई मह्सूस कर्ते हैन. Ined और Insee के 2008-2009 के सर्वेक्स्हण में, यह 90% अल्जीरियाई प्रवासियोन के बछ्छोन क हाल था. लेकिन 30% मघ्रेबि वंशजोन क केह्न है कि उन्हे रान्सूई कि तरह नहि देख जाता. और जो मन्यता नहि मह्सूस कर्ते वे बहुत कम बअर केह्ते हैन कि वे रान्सूई हैन.
 
-Darār vahān hai. Yeh un logon ko jo frāns se pyār karte hain unse alag nahi kartā jo usse nafrat karte hain. Yeh un logon ko alag kartā hai jinka lagāov svatah siddh hai unse jisse hamesha yah sābit karne ko kaha jātā hai.
+दरार वहान है. येह उन लोगोन को जो रान्स से प्यार कर्ते हैन उन्से अलग नहि कर्ता जो उस्से नरत कर्ते हैन. येह उन लोगोन को अलग कर्ता है जिन्क लगाओव स्वतह सिद्ध है उन्से जिस्से हमेस्ह यह साबित कर्ने को कह जाता है.
 
-Jab ek yuva kehta hai «main aljīriyāī hoon», vah zaroori nahi ki frāns ko asvikār kare. Vah kabhi-kabhi us inkār se apnī rakshā kartā hai jise vah pehle se jān chukā hai, yā jise usne virāsat mein payā hai.
+जब एक युव केह्त है «मैन अल्जीरियाई होओन», वह अरोओरि नहि कि रान्स को अस्विकार करे. वह कभि-कभि उस इन्कार से अप्नी रक्स्हा कर्ता है जिसे वह पेह्ले से जान छुका है, या जिसे उस्ने विरासत में payā है.
 
-## 8. Jo virodh kiya jāyegā {#s8}
+## 8. जो विरोध किय जायेगा {#s8}
 
-**«Frānsūzī apnā jhaṇḍā pasand karte hain.»** Yeh sach hai: 80% kehte hain ki ve frānsūzī hone par garv mahsūs karte hain. Isi liye ek alp sankhyak ke tiraskār ko samajhnā chāhiye, sirf doshī ṭharāna nahi.
+**«रान्सूई अप्ना झण्डा पसन्द कर्ते हैन.»** येह सछ है: 80% केह्ते हैन कि वे रान्सूई होने पर गर्व मह्सूस कर्ते हैन. इसि लिये एक अल्प सन्ख्यक के तिरस्कार को समझ्ना छाहिये, सिर्f दोस्ही ठरान नहि.
 
-**«Frāns ne apnī galtiyon ko manyatā de dī hai.»** Usne shuruaat kī hai, aur yah maayne rakhtā hai: harki, Rwanda, Cameroon. Lekin manyatā dena abhi bhi toḍna nahi hai. Binā khule ārkāiv ya paryāpt marammat ke ek kṣamā ek acche se sambhālī gayī qabr hai.
+**«रान्स ने अप्नी गल्तियोन को मन्यता दे दी है.»** उस्ने स्हुरुअअत की है, और यह मअय्ने रख्ता है: हर्कि, Rwanda, Cameroon. लेकिन मन्यता देन अभि भि तोड्न नहि है. बिना खुले आर्काइव य पर्याप्त मरम्मत के एक क्षमा एक अच्छे से सम्भाली गयी अब्र है.
 
-**«Avagyā sab kuch nahi samjhātā.»** Bilkul. Berozgārī, skūl, mohalle, dhārmik bhāṣaṇ yā Algiers ke saath tanāv bhi bhārī hain. Harkiyon kī smriti aur jhaṇḍe ke inkār ke beech seedhā sambandh abhi bhi ek kalpanā hai, jise intaravyū parīkṣit kiya ja saktā hai. Lekin agar rājya ka shabd vishvās yogya na ho to in kāraṇon mein se koi bhi hal nahi hota.
+**«अवग्या सब कुछ नहि सम्झाता.»** बिल्कुल. बेरोगारी, स्कूल, मोहल्ले, धार्मिक भाषण या Algiers के सअथ तनाव भि भारी हैन. हर्कियोन की स्म्रिति और झण्डे के इन्कार के बेएछ सेएधा सम्बन्ध अभि भि एक कल्पना है, जिसे इन्तरव्यू परीक्षित किय ज सक्ता है. लेकिन अगर राज्य क स्हब्द विस्ह्वास योग्य न हो तो in कारणोन में से कोइ भि हल नहि होत.
 
-**«Saare frānsūzī ne tiraskār nahi kiya.»** Adhikāriyon ne nirdeśon ke baavjood harkiyon ko bachāyā. Ārkāiv-specialiston, itihāskāron aur nyāyādhīśon ne maun todo. Unhone jhaṇḍe ke samman ko un logon se behtar bachāyā jo maun rahe.
+**«सअरे रान्सूई ने तिरस्कार नहि किय.»** अधिकारियोन ने निर्देशोन के बअव्जोओद हर्कियोन को बछाया. Āर्काइव-स्पेचिअलिस्तोन, इतिहास्कारोन और न्यायाधीशोन ने मौन तोदो. उन्होने झण्डे के सम्मन को उन लोगोन से बेह्तर बछाया जो मौन रहे.
 
-## 9. Kaun is jhaṇḍe ke liye maregā? {#s9}
+## 9. कौन is झण्डे के लिये मरेगा? {#s9}
 
-Frāns phir se yuddh kī bāt kartā hai. Navambar 2025 mein, sashastra sēnāon ke staff pramukh, General Mandon, ne chetawarning dī ki yadi desh «apne bachchon ko khone» ko svīkār karne ke liye taiyār na ho to desh khatre mein hogā. Unhone 2030 tak Russia ke saath sambhāvit takkar ka zikr kiya. 2026 mein, bheetrī khoj ki nirdeśak ne frāns kīzameen par prashāsanik aur hinsak kaarwāiyon ko sambhāvit batāyā.
+रान्स फिर से युद्ध की बात कर्ता है. नवम्बर 2025 में, सस्हस्त्र स्ēनाओन के staff प्रमुख, General Mandon, ने छेतवर्निन्ग दी कि यदि देस्ह «अप्ने बछ्छोन को खोने» को स्वीकार कर्ने के लिये तैयार न हो तो देस्ह खत्रे में होगा. उन्होने 2030 तक Russia के सअथ सम्भावित तक्कर क इक्र किय. 2026 में, भेएत्री खोज कि निर्देशक ने रान्स कीअमेएन पर प्रस्हासनिक और हिन्सक कअर्वाइयोन को सम्भावित बताया.
 
-Khatrā andar se bhi bayān kiya jātā hai. Nagarik yuddh ka shabd phail rahā hai. Pūrv DGSE nirdeśak Pierre Brochand use nakārte hain, lekin unke liye «bheetrī takkar» shabd pasand karte hain. Vah is kāraṇ ko pravās mein khojte hain. Yeh lekh ek aur, purānā kāraṇ nirdhārit kartā hai: rājya ka vishvāsghāt kiya gaya shabd.
+खत्रा अन्दर से भि बयान किय जाता है. नगरिक युद्ध क स्हब्द फैल रहा है. पूर्व DGSE निर्देशक Pierre Brochand उसे नकार्ते हैन, लेकिन उन्के लिये «भेएत्री तक्कर» स्हब्द पसन्द कर्ते हैन. वह is कारण को प्रवास में खोज्ते हैन. येह लेख एक और, पुराना कारण निर्धारित कर्ता है: राज्य क विस्ह्वास्घात किय गय स्हब्द.
 
-Kya ab bhi logon ko bhartī kiya ja saktā hai? 2026 ke ek yūropī sarvekshaṇ mein, 40% yuva frānsūzī kehte hain ki ve apne desh kī rakshā hathiyāron se karne ke liye taiyār hain. Yeh saat adhyayan kiye gaye deshon mein sabse achhe skoro mein se ek hai. Yeh do mein se ek yuva se bhi kam hai, aur sarvekhan ka jawāb dena morche par jaane jaisā nahi hai.
+क्य अब भि लोगोन को भर्ती किय ज सक्ता है? 2026 के एक यूरोपी सर्वेक्स्हण में, 40% युव रान्सूई केह्ते हैन कि वे अप्ने देस्ह की रक्स्हा हथियारोन से कर्ने के लिये तैयार हैन. येह सअत अध्ययन किये गये देस्होन में सब्से अछ्हे स्कोरो में से एक है. येह do में से एक युव से भि कम है, और सर्वेखन क जवाब देन मोर्छे पर जअने जैसा नहि है.
 
-General Mandon ke pūrvaj, General Burkhard, ne sansad sadasyon ke sāmne zaroori bāt kahī: bina rāṣṭrīya ekatā ke, sabse achhī sēnā bhi yuddh nahi laḍ sakatī. Aur is ekatā ko, rājya ne khud kamzor kiya hai. Vah un parivāron ke bachchon ko māngtā hai jinke pitāon aur dāda-dADI ko usne band kiya, kam vetan diya yā goli maar dī.
+General Mandon के पूर्वज, General Burkhard, ने सन्सद सदस्योन के साम्ने अरोओरि बात कही: बिन राष्ट्रीय एकता के, सब्से अछ्ही स्ēना भि युद्ध नहि लड सकती. और is एकता को, राज्य ने खुद कम्ओर किय है. वह उन परिवारोन के बछ्छोन को मान्ग्ता है जिन्के पिताओन और दाद-द्ADI को उस्ने बन्द किय, कम वेतन दिय या गोलि मअर दी.
 
-1944 mein, upaniveshit aaye. 1954 mein, aljīriyāī ab bhi frāns kī yūniform pehante the. Hum jānate hain unka shukriyā kaise kiya gaya. Unke vaṁśaj bhi jānate hain.
+1944 में, उपनिवेस्हित अअये. 1954 में, अल्जीरियाई अब भि रान्स की यूनिओर्म पेहन्ते the. हुम जानते हैन उन्क स्हुक्रिया कैसे किय गय. उन्के वंशज भि जानते हैन.
 
-Frāns ab bhi pukār saktā hai. Vah ab nishchit nahi ho saktā ki koi jawāb dega.
+रान्स अब भि पुकार सक्ता है. वह अब निस्ह्छित नहि हो सक्ता कि कोइ जवाब देग.
 
 ---
 
-## 10. Granth-sūchī {#s10}
+## 10. ग्रन्थ-सूछी {#s10}
 
-- **23 faravarī 2022 ka kaanoon** harkiyon ke baare mein, Vie publique.
-- **Harki shiviron mein rājya kī zimmedārī**, Conseil d'État, 2018.
-- **France-Cameroon kamishn ka kaam**, Videsh Mantralaya, 2025.
-- **Armelle Mabon**, Thiaroye par kaam.
-- **François-Xavier Hautreux**, harkiyon par kaam.
-- **Charles Tilly**, *Coercion, Capital, and European States, AD 990–1992*.
+- **23 अरवरी 2022 क कअनोओन्** हर्कियोन के बअरे में, Vie publique.
+- **अर्कि स्हिविरोन में राज्य की इम्मेदारी**, Conseil द'État, 2018.
+- **रन्चे-Cameroon कमिस्ह्न क कअम्**, विदेस्ह मन्त्रलय, 2025.
+- **र्मेल्ले मबोन्**, Thiaroye पर कअम.
+- **रनçois-Xavier हौत्रेउx**, हर्कियोन पर कअम.
+- **हर्लेस तिल्ल्य्**, *Coercion, Capital, and European States, AD 990–1992*.

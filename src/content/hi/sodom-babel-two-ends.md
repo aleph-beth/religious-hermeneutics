@@ -1,24 +1,24 @@
 ---
-title: "Sodom, Babel aur zamān ke do Kini — khoon, mīnār aur sikka: tulnātmak prateek-vigyān ka mazmoun"
+title: "Sodom, Babel और अमान के do इनि — खोओन, मीनार और सिक्क: तुल्नात्मक प्रतेएक-विग्यान क ममोउन"
 lang: hi
 pair: sodom-babel-two-ends
 category: hermeneutics
 dossier: eschatologie-islam
 order: 4
-description: "Sodom, Babel aur Dajjāl ek hi jad, ga'on se judī hain: ufqī bandī, amoodī urūj, akhīrī ghasab — khoon, darvāze aur paisay ke zariye paṛhī jātī hain."
+description: "Sodom, Babel और अज्जाल एक हि जद, ग'ओन से जुदी हैन: उfई बन्दी, अमोओदी उरूज, अखीरी घसब — खोओन, दर्वाए और पैसय के अरिये पऋही जाती हैन."
 format: dossier-part
 traditions: [judaism, christianity, islam]
 tags: ["Sodome", "Babel", "Dajjāl", "Eschatologie"]
 date: 2026-11-24
 ---
 
-## 1. Ta'rīkh: ek shahar ka nām, tabāhī ka programme {#s1}
+## 1. त'रईख: एक स्हहर क नाम, तबाही क programme {#s1}
 
-Kya kisi tabāh-shuda shahar ka nām, khālī shakl mein, aane vālī saari tabāhiyon ka programme rakh sakta hai? Savāl had se zyāda lagta hai. Jab yeh maan liya jaye ki samī zubānē consonantī kanaankhachōn par kaam kartī hain, aur midrashī riwāyat in kanaankhachōn ko qābil-e-fikr sānchōn ki tarah paṛhtī hai — etimolojy naheen, balk ihshāre — to savāl had se zyāda naheen rahta.
+क्य किसि तबाह-स्हुद स्हहर क नाम, खाली स्हक्ल में, अअने वाली सअरि तबाहियोन क programme रख सक्त है? सवाल had से याद लग्त है. जब येह मअन लिय जये कि समी उबान्ē चोन्सोनन्ती कनअन्खछ्ōन पर कअम कर्ती हैन, और मिद्रस्ही रिवायत in कनअन्खछ्ōन को आबिल-ए-इक्र सान्छ्ōन कि तरह पऋह्ती है — एतिमोलोज्य नहेएन, बल्क इह्स्हारे — तो सवाल had से याद नहेएन रह्त.
 
-Yehī tareeqa yahān iste'māl kiya gaya hai. Yeh historical linguistics se alag hai, jis ke apne qawā'id aur apne inkār hote hain. Har qareebī ko us ke darje ke sāth mark kiya jaye ga: saabit shuda etimolojy, nass ke andarūnī kalām, ya taslīm-shuda midrashī paṛhni.
+येही तरेएअ यहान इस्ते'मआल किय गय है. येह historical linguistics से अलग है, जिस के अप्ने अवा'इद और अप्ने इन्कार होते हैन. हर अरेएबी को उस के दर्जे के साथ मर्क किय जये ग: सअबित स्हुद एतिमोलोज्य, नस्स के अन्दरूनी कलाम, य तस्लीम-स्हुद मिद्रस्ही पऋह्नि.
 
-Rāh chh marāhil par chalti hai. Pehlā hissā yeh qāim karta hai ki Sodom ka nām kya ijāzat deta hai aur kya manā karta hai. Doosrā us khoon ka peechā karta hai jo Ādam, Ābel aur zamān ke ākhir ko jodtā hai. Teesrā aur chauthā hissā ek hi kharābī, *ga'on*, ko do simtōn mein nikaaltā hai: Sodom ka ufqī band hona aur Babel ka amoodī urūj. Pānchvāñ hissa do eschatology, yahūdī aur islāmī, ko ek hairān karne vāle makkhi (discriminator) — paisay — ke gard ghumāta hai. Chhattā hissa Dajjāl ko Babel ka aks paṛhta hai: vo jo ab Khudā ke darvāze kī janib urūj naheen karta, balk Khud ko Khudā kahne ka da'vā karta hai, aur apnī peshānī par K-F-R liye hue hota hai. Natīja tīn savāl khulē chhodtā hai.
+राह छ्ह मराहिल पर छल्ति है. पेह्ला हिस्सा येह आइम कर्त है कि Sodom क नाम क्य इजाअत देत है और क्य manā कर्त है. दोओस्रा उस खोओन क पेएछा कर्त है जो Ādam, Āबेल और अमान के आखिर को जोद्ता है. तेएस्रा और छौथा हिस्सा एक हि खराबी, *ga'on*, को do सिम्त्ōन में निकअल्ता है: Sodom क उfई बन्द होन और Babel क अमोओदी उरूज. पान्छ्वां हिस्स do एस्छतोलोग्य, यहूदी और इस्लामी, को एक हैरान कर्ने वाले मक्खि (discriminator) — पैसय — के गर्द घुमात है. छ्हत्ता हिस्स दज्जाल को Babel क अक्स पऋह्त है: वो जो अब खुदा के दर्वाए की जनिब उरूज नहेएन कर्त, बल्क खुद को खुदा कह्ने क द'वआ कर्त है, और अप्नी पेस्हानी पर क-F-र लिये हुए होत है. नतीज तीन सवाल खुल्ē छ्होद्ता है.
 
 ---
 
@@ -40,19 +40,19 @@ Teesrī shākh narrative context ke lihaz se sab se zyāda mazbūt hai. Gn 19 ek
 
 ---
 
-## 3. Ādam, dam, adamah: qatl kī tarakkī {#s3}
+## 3. Ādam, dam, adamah: अत्ल की तरक्की {#s3}
 
-Ādam ke nām ko teen paṛhniyā mili hain, jo riwāyat kī ek hi parat se naheen hain. Pehlī biblī aur rābbānī hai: *adamah*, wo mitti jis se wo banāyā gayā (Gn 2:7), jis istakhrāj ko Gn Rabbā ne apnāyā. Doosrī do baad kī hain aur mutawassit exegesis, kabbalistic aur hasidic, se hain: aleph + *dam*, vo khoon jo us ke andar hai; *adameh*, « main shabīh banūn'gā », Yashāyā 14:14 (*eddameh le-'elyon*) ke ghurūr ka izhār. Teenōn D-M kanaankhachay ke sāth hain.
+Ādam के नाम को तेएन पऋह्निया मिलि हैन, जो रिवायत की एक हि परत से नहेएन हैन. पेह्ली बिब्ली और राब्बानी है: *adamah*, वो मित्ति जिस से वो बनाया गया (ग्न 2:7), जिस इस्तख्राज को ग्न रब्बा ने अप्नाया. दोओस्री do बअद की हैन और मुतवस्सित exegesis, kabbalistic और hasidic, से हैन: aleph + *dam*, वो खोओन जो उस के अन्दर है; *adameh*, « मैन स्हबीह बनून'गआ », यस्हाया 14:14 (*eddameh le-'elyon*) के घुरूर क इहार. तेएन्ōन द-म कनअन्खछय के साथ हैन.
 
-Zehni anomaly Gn 4:10 mein hai: « tere bhā'ī ke khoon kī āvāz mujh se zamīn se pukār rahi hai ». Khoon ilzām karte hue dobara mitti ban jātā hai; Ādam ke nām kī paṛhniyān pehle qatl mein mil jātī hain. Jam' *demai*, « khoon », ko Mishnā (Sanhedrin 4:5) ne pehle se comment kiya hai: Ābel ka khoon aur us kī poori nasl ka khoon. Pehlā qatl tamaam aane vālē qatlōn ko rakhe hue hai.
+एह्नि anomaly ग्न 4:10 में है: « तेरे भा'ई के खोओन की आवाz मुझ से अमीन से पुकार रहि है ». खोओन इल्आम कर्ते हुए दोबर मित्ति बन जाता है; Ādam के नाम की पऋह्नियान पेह्ले अत्ल में मिल जाती हैन. जम' *demai*, « खोओन », को मिस्ह्ना (Sanhedrin 4:5) ने पेह्ले से चोम्मेन्त किय है: Āबेल क खोओन और उस की पोओरि नस्ल क खोओन. पेह्ला अत्ल तमअम अअने वाल्ē अत्ल्ōन को रखे हुए है.
 
-Is mechanism se teen darje ki tarakkī mumkin hai:
+Is mechanism से तेएन दर्जे कि तरक्की मुम्किन है:
 
-- **Ābel:** apne bhā'ī ko maar diya jātā hai. Khoon zahir hai, qurbānī nazdīk, motive pehchānne yogya.
-- **Sodom:** ajnabī ko maar diya jātā hai. Khoon jamā'ī, ijtimā'ī, poore shahar ke norm mein hal hua hai.
-- **Zamān ka ākhir:** qatl apnā ma'ne kho baithā hai. Islāmī riwāyat *harj*, yaanī badhte hue qatl, bayān kartī hai (Bukhārī, Muslim). Is mein batāyā jātā hai ki ek din aisa aayega jab « qātil ko naheen pata hoga ki usne kyun maarā, na maqtūl ko ki use kyun maara gayā » (Muslim 2908). usi corpus mein ek andarūnī maut bhi hai, baghair khoon bahaye: subah ka momin shām ko kāfir ban jātā hai, apnā dīn duniyā kī kisi cheez ke badle bech deta hai (Muslim 118).
+- **Āबेल:** अप्ने भा'ई को मअर दिय जाता है. खोओन अहिर है, उर्बानी नदीक, motive पेह्छान्ने योग्य.
+- **ओदोम:** अज्नबी को मअर दिय जाता है. खोओन जमा'ई, इज्तिमा'ई, पोओरे स्हहर के norm में हल हुअ है.
+- **अमान क आखिर:** अत्ल अप्ना म'ने खो बैथा है. इस्लामी रिवायत *harj*, यअनी बध्ते हुए अत्ल, बयान कर्ती है (बुखारी, Muslim). Is में बताया जाता है कि एक दिन अइस अअयेग जब « आतिल को नहेएन पत होग कि उस्ने क्युन मअरा, न मतूल को कि उसे क्युन मअर गया » (Muslim 2908). उसि corpus में एक अन्दरूनी मौत भि है, बघैर खोओन बहये: सुबह क मोमिन स्हाम को काइर बन जाता है, अप्ना दीन दुनिया की किसि छेएz के बद्ले बेछ देत है (Muslim 118).
 
-Khoon ab bhi bah raha hai, lekin jo gayab ho raha hai vo hai us kī saaf-o-shāffāfī. Hinsā ek taraf bē-ma'nī aur bē-pairā, doosrī taraf saki lenden aur khamosh ban jātī hai. Us se mutābile tabāhī, jaisa ham dekhengay, zahir se ghair-zahir ki janib barhegi.
+खोओन अब भि बह रह है, लेकिन जो गयब हो रह है वो है उस की सअf-ओ-स्हाfआई. हिन्सा एक तरf ब्ē-ma'ई और ब्ē-pairā, दोओस्री तरf सकि लेन्देन और खमोस्ह बन जाती है. उस से मुताबिले तबाही, जैस हम देखेन्गय, अहिर से घैर-अहिर कि जनिब बर्हेगि.
 
 ---
 
@@ -72,17 +72,17 @@ Pehlā asar hinsā naheen, balk salām ke lafz ka tang hona hai: qatl se pehle b
 
 ---
 
-## 5. Babel: devatā ka darvāzā {#s5}
+## 5. Babel: देवता क दर्वाआ {#s5}
 
-Sodom ke ufqī band hone ka jawāb Babel ka amoodī urūj hai: « ā'o ek mīnār banāen jis kī chotī āsmān mein ho, aur apnā nām banāen » (Gn 11:4). Text Bavel aur *balal*, « ghabra denā » (11:9), par kalām kartā hai. Yeh etimolojy bahsī hai. Aslī nām, Akkadī mein, *bāb-ili*, « devatā ka darvāzā », hai. Shahar ne khud ko zamīn aur āsmān ke darmiyān ek hudood ke taur par nām diyā; uske ziggurat ko « āsmān aur zamīn ke buniyād ka ghar » kaha jātā thā. Biblī kahānī is nām ko ulat detī hai: devatā ka darvāzā ghabrahat kī jagah ban jātā hai.
+Sodom के उfई बन्द होने क जवाब Babel क अमोओदी उरूज है: « आ'ओ एक मीनार बनाएन जिस की छोती आस्मान में हो, और अप्ना नाम बनाएन » (ग्न 11:4). Text Bavel और *balal*, « घब्र देना » (11:9), पर कलाम कर्ता है. येह एतिमोलोज्य बह्सी है. अस्ली नाम, अक्कदी में, *bāb-ili*, « देवता क दर्वाआ », है. स्हहर ने खुद को अमीन और आस्मान के दर्मियान एक हुदोओद के तौर पर नाम दिया; उस्के ziggurat को « आस्मान और अमीन के बुनियाद क घर » कह जाता था. बिब्ली कहानी is नाम को उलत देती है: देवता क दर्वाआ घब्रहत की जगह बन जाता है.
 
-Ibrī mein azmat ke liye alag lafz naheen hai. *Ga'on* insān kī takabbur aur ilāhī azmat dono ko zahir karta hai (Khurūj 15:1, *ga'oh ga'ah*); *ga'avah*, takabbur, usi jad G-A-H, « ūpar uṭhnā », se hai. Sab kuchl simt mein hai: apne taraf chaṛhne vālī azmat takabbur hai, ūpar se milne vālī azmat jalāl hai. Yihizqel 16:49 ne pehle se hi is *ga'on* ko Sodom kī kharābī kī jad rakha hai. Sodom aur Babel isliye do kharābiyān naheen, ek hi hain, do simtōn mein projcted: ufqī simt mein band hotī hai; amoodī simt mein chaṛhtī hai.
+इब्री में अमत के लिये अलग लfz नहेएन है. *Ga'on* इन्सान की तकब्बुर और इलाही अमत दोनो को अहिर कर्त है (खुरूज 15:1, *ga'oh ga'ah*); *ga'avah*, तकब्बुर, उसि जद ग-अ-ह, « ऊपर उठ्ना », से है. सब कुछ्ल सिम्त में है: अप्ने तरf छऋह्ने वाली अमत तकब्बुर है, ऊपर से मिल्ने वाली अमत जलाल है. यिहिzएल 16:49 ने पेह्ले से हि is *ga'on* को Sodom की खराबी की जद रख है. Sodom और Babel इस्लिये do खराबियान नहेएन, एक हि हैन, do सिम्त्ōन में प्रोज्च्तेद: उfई सिम्त में बन्द होती है; अमोओदी सिम्त में छऋह्ती है.
 
-Wohī contrast nām par bhi asar rakhta hai. Babel *na'aseh lanu shem* chahtā hai, « ham apnā nām banāen ». Agle adhyaay mein Khudā Ibrāhīm se kehta hai: « main terā nām baṛā banūn'gā » (Gn 12:2). Banāyā huā nām haasil kiye hue nām ke khilāf hai.
+वोही contrast नाम पर भि असर रख्त है. Babel *na'aseh lanu shem* छह्ता है, « हम अप्ना नाम बनाएन ». अग्ले अध्यअय में खुदा इब्राहीम से केह्त है: « मैन तेरा नाम बऋआ बनून'गआ » (ग्न 12:2). बनाया हुआ नाम हअसिल किये हुए नाम के खिलाf है.
 
-Sazā khud ambiguous hai. Bannāne vālō ne « kahin ham bikhar na jaen » (*pen nafuts*, 11:4) ke khawf se banāyā; Khudā ne unhein bikher diyā (11:8). Halānkē bikharne se woh ibtidā'ī hukm poora hota hai « zamīn ko bharo » (Gn 1:28; 9:1). Sazā us barkat ko poora kartī hai jo mīnār ne inkār kī thī: lanat aur barkat ek hi amal mein.
+सआ खुद अम्बिगुओउस है. बन्नाने वाल्ō ने « कहिन हम बिखर न जएन » (*pen nafuts*, 11:4) के खव्f से बनाया; खुदा ने उन्हेइन बिखेर दिया (11:8). हलान्क्ē बिखर्ने से वोह इब्तिदा'ई हुक्म पोओर होत है « अमीन को भरो » (ग्न 1:28; 9:1). सआ उस बर्कत को पोओर कर्ती है जो मीनार ने इन्कार की थी: लनत और बर्कत एक हि अमल में.
 
-Jibrīl ka hadith (Muslim 8) peshgoī kartā hai ki nange-pā'ōn chahārpāyōn, gharīb, imārātōn kī bulandī mein mutsāriq honge. Lafz baṛā ghar naheen, balk wo ghar jo ūpar ja raha ho: asl mein ghareebī, patthar kī bulandī ban gayī, ek mu'āwazā sāz *ga'on* jo trophy ke taur par nasb kiya gayā ho. Yashāyā kī aitirāz taiyār hai: « apne tambū kī jagah baṛhā'o » (Ys 54:2). Tambū phailtā hai, mīnār chaṛhtī hai; do azmatē jo text unhein harkat kī simt se, na lexicon se, alag karta hai.
+जिब्रील क hadith (Muslim 8) पेस्ह्गोई कर्ता है कि नन्गे-पा'ōन छहार्पाय्ōन, घरीब, इमारात्ōन की बुलन्दी में मुत्सारिq होन्गे. लfz बऋआ घर नहेएन, बल्क वो घर जो ऊपर ज रह हो: अस्ल में घरेएबी, पत्थर की बुलन्दी बन गयी, एक मु'आवआ साz *ga'on* जो trophy के तौर पर नस्ब किय गया हो. यस्हाया की अइतिराz तैयार है: « अप्ने तम्बू की जगह बऋहा'ओ » (य्स 54:2). तम्बू फैल्ता है, मीनार छऋह्ती है; do अमत्ē जो text उन्हेइन हर्कत की सिम्त से, न लेइचोन से, अलग कर्त है.
 
 ---
 
@@ -121,42 +121,42 @@ Dono branchōn mein, ākhirī laṛā'ī hinsā ke maidān par naheen, balk lend
 
 ---
 
-## 7. Dajjāl: darvāzā aur peshānī {#s7}
+## 7. दज्जाल: दर्वाआ और पेस्हानी {#s7}
 
-### Anti-Babel: vo jo khud ko Khudā kahta hai
+### Anti-Babel: वो जो खुद को खुदा कह्त है
 
-Babel Khudā ke darvāze ko uske kareeb chaṛhte hue talāsh kar rahā thā. Dajjāl ab chaṛtā naheen: vo khud ko Khudā pesh karta hai. Hadith usay pehle nabī, phir « main tumhārā rabb hūn » kehte hue bayān kartī hain; aur Nabī foran mukhalif hain: « tum apne rabb ko maut se pehle naheen dekhoge » (Ibn Mājah 4077). Momineen ko diyā gayā criterion jismanī hai: vo kanākhā hai, aur tumhārā rabb kanākhā naheen (Bukhārī 7131).
+Babel खुदा के दर्वाए को उस्के करेएब छऋह्ते हुए तलास्ह कर रहा था. दज्जाल अब छऋता नहेएन: वो खुद को खुदा पेस्ह कर्त है. Hadith उसय पेह्ले नबी, फिर « मैन तुम्हारा रब्ब हून » केह्ते हुए बयान कर्ती हैन; और नबी ओरन मुखलिf हैन: « तुम अप्ने रब्ब को मौत से पेह्ले नहेएन देखोगे » (Ibn माजह 4077). मोमिनेएन को दिया गया criterion जिस्मनी है: वो कनाखा है, और तुम्हारा रब्ब कनाखा नहेएन (बुखारी 7131).
 
-Riwāyat isliye use Babel ka aks samajhtī hai. Babel wo shakhs hai jo Khudā ke darvāze ko ūpar se zabardastī kholna chahtā hai; Dajjāl vo hai jo darvāze hone ka da'vā kartā hai, aur āsmān kī alāmātōn ko zamīn par utārta hai: bārish, nashv-o-namā, khazāne. Amoodī *ga'on* ne shakl badal liya hai: ab mīnār naheen banātā, azmat khud usurp kartā hai.
+रिवायत इस्लिये उसे Babel क अक्स समझ्ती है. Babel वो स्हख्स है जो खुदा के दर्वाए को ऊपर से अबर्दस्ती खोल्न छह्ता है; दज्जाल वो है जो दर्वाए होने क द'वआ कर्ता है, और आस्मान की अलामात्ōन को अमीन पर उतार्त है: बारिस्ह, नस्ह्व-ओ-नमा, खआने. अमोओदी *ga'on* ने स्हक्ल बदल लिय है: अब मीनार नहेएन बनाता, अमत खुद उसुर्प कर्ता है.
 
-Corpus mein ek zabardast ironī hai: darvāze uske liye band rehte hain. Wo Madīnā mein dakhil naheen ho sakta, jis ke mutaradif farishte pahrā dete hain (Bukhārī 1881). Use Īsā ne Lod ke darvāze par maar diyā, *bāb Ludd* (Muslim 2937). Jo khud ko Khudā ka darvāzā kahta hai, ek darvāze ke edr mar jātā hai. Motif do pehle vālōn ko mukammal kartā hai:
+Corpus में एक अबर्दस्त इरोनी है: दर्वाए उस्के लिये बन्द रेह्ते हैन. वो मदीना में दखिल नहेएन हो सक्त, जिस के मुतरदिf अरिस्ह्ते पह्रा देते हैन (बुखारी 1881). उसे Īसा ने Lod के दर्वाए पर मअर दिया, *bāb Ludd* (Muslim 2937). जो खुद को खुदा क दर्वाआ कह्त है, एक दर्वाए के एद्र मर जाता है. Motif do पेह्ले वाल्ōन को मुकम्मल कर्ता है:
 
-| Shakhs | Darvāzā | Harkat |
+| स्हख्स | दर्वाआ | हर्कत |
 |---|---|---|
-| Sodom | Shahar ka darvāzā aur ghar ka darvāzā, ajnabī ke liye band | Ufqī bandī |
-| Babel | *Bāb-ili*, « devatā ka darvāzā », jise mīnār ne nishān banāyā | Amoodī urūj |
-| Dajjāl | Darvāzā hone ka da'vā; Madīnā mein radd, *bāb Ludd* par qatl | Ghasab: amoodī zamīn par utārī gayī |
+| Sodom | स्हहर क दर्वाआ और घर क दर्वाआ, अज्नबी के लिये बन्द | उfई बन्दी |
+| Babel | *Bāb-ili*, « देवता क दर्वाआ », जिसे मीनार ने निस्हान बनाया | अमोओदी उरूज |
+| दज्जाल | दर्वाआ होने क द'वआ; मदीना में रद्द, *bāb Ludd* पर अत्ल | घसब: अमोओदी अमीन पर उतारी गयी |
 
-### Peshānī par K-F-R
+### पेस्हानी पर क-F-र
 
-Hadith us kī ānk
-hōn ke darmiyān ek inscription bayān kartī hain: *kāfir*. Ek version har harf alag alag, K-F-R, bayān kartī hai, aur ważāhat kartī hai ki har momin use paṛhegā, « chāhe use likhnā aaye ya na aaye » (Muslim 2933). Lafẓ ka intekhāb dhiyān mangtā hai, kyunki jad ke kaī chehre hain:
+Hadith उस की आन्क
+ह्ōन के दर्मियान एक inscription बयान कर्ती हैन: *kāfir*. एक version हर हर्f अलग अलग, क-F-र, बयान कर्ती है, और वżआहत कर्ती है कि हर मोमिन उसे पऋहेगा, « छाहे उसे लिख्ना अअये य न अअये » (Muslim 2933). लfẓ क इन्तेखाब धियान मन्ग्ता है, क्युन्कि जद के कई छेह्रे हैन:
 
-| Paṛhni | Ma'ne | Jad |
+| पऋह्नि | म'ने | जद |
 |---|---|---|
-| *Kafara*, ḍhāñknā | ḍhāñknā, dafan karnā | kisan beej ko ḍhāñkta hai |
-| *Kāfir*, inkār | inkār karne vālā | Dajjāl kī peshānī par inscription |
-| *Kuffār*, beej bo'ne vāle | hal chalāne vāle | Qur'ān 57:20: bārish se sabzī ugtī hai jo *kuffār* ko khush kartī hai, phir sūk jātī hai |
-| *Kofer*, tār | lambkārī, hifāzat | Gn 6:14: Nūh ne kashtī ko pānī se bachne ke liye *kofer* lagāyā |
-| *Kipper*, kaffārā | ghalt ko mitā denā | Yom Kippur; Yihizqel 16:63 |
+| *Kafara*, ढांक्ना | ढांक्ना, दअन कर्ना | किसन बेएज को ढांक्त है |
+| *Kāfir*, इन्कार | इन्कार कर्ने वाला | दज्जाल की पेस्हानी पर inscription |
+| *Kuffār*, बेएज बो'ने वाले | हल छलाने वाले | Qur'आन 57:20: बारिस्ह से सब्ई उग्ती है जो *kuffār* को खुस्ह कर्ती है, फिर सूक जाती है |
+| *Kofer*, तार | लम्ब्कारी, हिआअत | ग्न 6:14: नूह ने कस्ह्ती को पानी से बछ्ने के लिये *kofer* लगाया |
+| *Kipper*, कfआरा | घल्त को मिता देना | Yom Kippur; यिहिzएल 16:63 |
 
-Ek reservation zaroori hai: Ibrī *kipper* ka pehlā ma'ne bahsī hai. Akkadī *kuppuru* ka matlab « saaf karnā, dhona » hai, aur scholarship ka ek hissā isay « cover » ke bajaye « purge » tarjumā kartā hai. « Ḍhāñknā » kī chain arabī mein mazbūt hai, Ibrī mein zyāda bahsī; isliye aglī paṛhni midrashī hai, etimolojy naheen.
+एक रेसेर्वतिओन अरोओरि है: इब्री *kipper* क पेह्ला म'ने बह्सी है. अक्कदी *kuppuru* क मत्लब « सअf कर्ना, धोन » है, और scholarship क एक हिस्सा इसय « cover » के बजये « purge » तर्जुमा कर्ता है. « Ḍहांक्ना » की chain अरबी में मबूत है, इब्री में याद बह्सी; इस्लिये अग्ली पऋह्नि मिद्रस्ही है, एतिमोलोज्य नहेएन.
 
-Yeh status bayān karne ke baad, mechanism ki coherence zabardast hai. Ek hi amal apne ma'ne badalta hai object ke hisāb se: beej ko ḍhāñknā use phalne-phūlne vālā banātā hai; kashtī ko ḍhāñknā use pānī se bachātā hai; sachchā'ī ko ḍhāñknā use inkār karnā hai; rīte ke zariye ghalt ko ḍhāñknā kaffārā hai. Dajjāl ek inverted beej bo'ne vālā hai: jaise Qur'ān 57:20 mein, wo bārish barasātā hai aur zamīn ugtī hai, lekin us kī fasl inkār hai. Inkār karne vālā be-nazūr naheen; vo païdāvār hai, aur usi païdāvārī se fitna hotī hai.
+येह status बयान कर्ने के बअद, mechanism कि coherence अबर्दस्त है. एक हि अमल अप्ने म'ने बदल्त है object के हिसाब से: बेएज को ढांक्ना उसे फल्ने-फूल्ने वाला बनाता है; कस्ह्ती को ढांक्ना उसे पानी से बछाता है; सछ्छा'ई को ढांक्ना उसे इन्कार कर्ना है; रीते के अरिये घल्त को ढांक्ना कfआरा है. दज्जाल एक inverted बेएज बो'ने वाला है: जैसे Qur'आन 57:20 में, वो बारिस्ह बरसाता है और अमीन उग्ती है, लेकिन उस की अस्ल इन्कार है. इन्कार कर्ने वाला be-नऊर नहेएन; वो पïदावार है, और उसि पïदावारी से इत्न होती है.
 
-**Branch A.** K-F-R apnī kaffārā-vālī janib se mehroom. Hamesh ke liye ḍhāñkne ke baad kabhi dubara na kholnā. Khālis, band inkār: Sodom ka mechanism apnī had tak pahnchāyā, band darvāzā chehrā ban gayā.
+**रन्छ अ.** क-F-र अप्नी कfआरा-वाली जनिब से मेह्रोओम. हमेस्ह के लिये ढांक्ने के बअद कभि दुबर न खोल्ना. खालिस, बन्द इन्कार: Sodom क mechanism अप्नी had तक पह्न्छाया, बन्द दर्वाआ छेह्रा बन गया.
 
-**Branch B.** Ek chētāvnī, saza naheen. Ek aisa lafz chunna jo beej, kashtī aur maafī dono ko rakhta ho, be-asar naheen. Yihizqel 16 model pesh kartā hai: jo adhyaay Sodom kī kharābī ki ta'rīf kartā hai, uske bahālī kī wa'dā kartā hai (16:53-55) aur *be-khapri lakh*, « jab main tere liye kaffārā banūn'gā » (16:63), par khatam hota hai. Barkat lanat ke lafz mein hi maujood hai, hamārī central hypothesis ke mutābiq.
+**रन्छ ब.** एक छ्ēताव्नी, सअ नहेएन. एक अइस लfz छुन्न जो बेएज, कस्ह्ती और मअई दोनो को रख्त हो, be-असर नहेएन. यिहिzएल 16 model पेस्ह कर्ता है: जो अध्यअय Sodom की खराबी कि त'रईf कर्ता है, उस्के बहाली की व'दआ कर्ता है (16:53-55) और *be-khapri lakh*, « जब मैन तेरे लिये कfआरा बनून'गआ » (16:63), पर खतम होत है. बर्कत लनत के लfz में हि मौजोओद है, हमारी central hypothesis के मुताबिq.
 
 ---
 
@@ -172,22 +172,22 @@ Yashāyā ka tambū phailtā hai; Babel kī mīnār chaṛhtī hai. Zamān ke do
 
 ---
 
-## 9. Khulī rahen {#s9}
+## 9. खुली रहेन {#s9}
 
-- Agar qatl zahir se be-ma'ne kī janib baṛhtā hai, to kya us se mutābile tabāhī kahān īmān bechī jātī hai, baghair kisi aag kī zaroorat ke, pehle se shurū ho chukī hai?
-- Kya qazaah ka wa'dā sirf ek unsur, pānī, ko band kartā hai, ya har kharābī ke mechanism ke hisāb se mutawassit jawāb mangtā hai: paanī fasād ke liye, aag Sodom ke liye, bikharna Babel ke liye?
-- Kya Dajjāl kī peshānī par K-F-R inscription badrī kī definitive pehchān hai, ya badrī mein bhi, ab bhi mumkina kaffārā kī nishānī?
+- अगर अत्ल अहिर से be-म'ने की जनिब बऋह्ता है, तो क्य उस से मुताबिले तबाही कहान ईमान बेछी जाती है, बघैर किसि अअग की अरोओरत के, पेह्ले से स्हुरू हो छुकी है?
+- क्य अअअह क व'दआ सिर्f एक उन्सुर, पानी, को बन्द कर्ता है, य हर खराबी के mechanism के हिसाब से मुतवस्सित जवाब मन्ग्ता है: पअनी असाद के लिये, अअग Sodom के लिये, बिखर्न Babel के लिये?
+- क्य दज्जाल की पेस्हानी पर क-F-र inscription बद्री की definitive पेह्छान है, य बद्री में भि, अब भि मुम्किन कfआरा की निस्हानी?
 
 ---
 
-## 10. Bibliogrāfī {#s10}
+## 10. बिब्लिओग्राई {#s10}
 
-- **Ibrānī Bībīl** — Gn 1:26-28; 2:7; 4:10; 6:14; 9; 11:1-9; 12:2; 19; Khurūj 15:1; Lāwī 10:3; Istisnā 32:32; 1 Rājā 19:12; Yashāyā 14:14; 54:2; Yihizqel 16:49-63; Mīkā 7:6.
-- **Rābbānī adabiāt** — Mishnā Sanhedrin 4:5 (Ābel ke « khoon »); Mishnā Sotah 9:15; Bābilī Talmūd Sanhedrin 97a (the *peruta*), 97b (« jo ākhir ka hisāb lagāte hain »), 98a (Masīh Rome ke darvāzōn par); Zevahim 116a (« har jān » par qasam, qaumōn ke khilāf aag); Gn Rabbā Ādam ke nām par.
-- **Yahūdī aur masīhī apocalyptic** — Sefer Zerubbabel; Otot ha-Mashiaḥ; Pseudo-Methodius kī Apocalypse (Suryānī, 7vīñ śatī).
-- **Qur'ān** — 18:94-98 (Gog aur Magog); 29:29; 57:20.
-- **Hadith** — Bukhārī 12, 1881, 7131; Muslim 8 (Jibrīl ka hadith), 39, 118, 2885, 2908, 2933, 2934, 2937, 2939; Ibn Mājah 4077; Musnad Ahmad (Ibn Mas'ud, sirf pehchānōn ko salām).
-- **Mutāla'āt** — Jaffé, Dan, « Apocalypse, souffrance et désolation : quelques conceptions talmudiques sur la fin des temps », *Cairn*.
+- **ब्रानी बीबील्** — ग्न 1:26-28; 2:7; 4:10; 6:14; 9; 11:1-9; 12:2; 19; खुरूज 15:1; लावी 10:3; इस्तिस्ना 32:32; 1 राजा 19:12; यस्हाया 14:14; 54:2; यिहिzएल 16:49-63; मीका 7:6.
+- **आब्बानी अदबिआत्** — मिस्ह्ना Sanhedrin 4:5 (Āबेल के « खोओन »); मिस्ह्ना Sotah 9:15; बाबिली तल्मूद Sanhedrin 97अ (the *peruta*), 97ब (« जो आखिर क हिसाब लगाते हैन »), 98अ (मसीह Rome के दर्वाzōन पर); Zevahim 116अ (« हर जान » पर असम, अउम्ōन के खिलाf अअग); ग्न रब्बा Ādam के नाम पर.
+- **अहूदी और मसीही अपोचल्य्प्तिच्** — Sefer Zerubbabel; Otot ह-मस्हिअः; Pseudo-Methodius की Apocalypse (सुर्यानी, 7वीं śatī).
+- **उर'आन्** — 18:94-98 (Gog और Magog); 29:29; 57:20.
+- **अदिथ्** — बुखारी 12, 1881, 7131; Muslim 8 (जिब्रील क hadith), 39, 118, 2885, 2908, 2933, 2934, 2937, 2939; Ibn माजह 4077; Musnad Ahmad (Ibn मस'उद, सिर्f पेह्छान्ōन को सलाम).
+- **उताल'आत्** — Jaffé, Dan, « Apocalypse, souffrance एत दésolation : quelques conceptions talmudiques sur ल fin des temps », *Cairn*.
 
 *Note: hadith numbering Muhammad Fu'ad 'Abd al-Baqi kī numbering ke mutābiq hai. 24 navambar 2026 ko verify kiye gaye: Muslim 2933, Muslim 118, Zevahim 116a, Istisnā 32:32. Baaqī hawāle, yaad dāsh se diye gaye, publication se pehle Sefaria aur Sunnah.com par verify kiye jaane chahiye.*
 

@@ -1,10 +1,10 @@
 ---
-title: "Vyanga śabdī ironī — yūrop arabī bolatā hai bina jāne"
+title: "यन्ग शब्दी इरोनी — यूरोप अरबी बोलता है बिन जाने"
 lang: hi
 pair: etymological-irony
 category: philosophy
 dossier: cordoue-lumieres
-description: "Yūropī śakti ka taknīkī śabdkoś — nausainik, sainik, vaigyān̄ik aur vyāpārī — adhikāṅśataḥ arabī mūl ka hai: har śabd ṛṇ ka jīvatā-jaagata pramāṇ hai."
+description: "ऊरोपी शक्ति क तक्नीकी शब्द्कोश — नौसैनिक, सैनिक, वैग्यान̄इक और व्यापारी — अधिकाङ्शतः अरबी मूल क है: हर शब्द ऋण क जीवता-जअगत प्रमाण है."
 order: 3
 format: dossier-part
 traditions: [islam, modernity]
@@ -12,76 +12,76 @@ tags: ["Emprunts à l'arabe", "Étymologie", "Dette"]
 date: 2026-08-28
 ---
 
-**Prakār**: Bhāṣik viśleṣaṇ
-**Pakṣa**: Yūropī śakti ka taknīkī śabdkoś — nausainik, sainik, vaigyān̄ik, vyāpārī — adhikāṅśataḥ arabī mūl ka hai. Har śabd yūrop ke islāmī duniyā par buddhimattā ṛṇ ka jīvatā-jaagata pramāṇ hai.
+**रकार्**: भाषिक विश्लेषण
+**अक्ष**: यूरोपी शक्ति क तक्नीकी शब्द्कोश — नौसैनिक, सैनिक, वैग्यान̄इक, व्यापारी — अधिकाङ्शतः अरबी मूल क है. हर शब्द यूरोप के इस्लामी दुनिया पर बुद्धिमत्ता ऋण क जीवता-जअगत प्रमाण है.
 
 ---
 
-## 1. Nauvahan aur jyotiṣ {#s1}
+## 1. नौवहन और ज्योतिष {#s1}
 
-| Yūropī śabd | Arabī | Transliteration | Mool arth |
+| यूरोपी शब्द | अरबी | Transliteration | मोओल अर्थ |
 |-------------|-------|-----------------|-----------|
-| **Admiral** | amiral al-bahr | *amir al-bahr* | Samudra ka senāpati |
-| **Zenith** | samt al-ra's | *samt al-ra's* | Sir kī diśā |
-| **Nadir** | nazir | *nazir* | Viparīt |
-| **Azimuth** | al-sumut | *al-sumut* | Diśāyeṁ |
-| **Almanac** | al-manakh | *al-manakh* | Mausam / ṛtuen |
+| **द्मिरल्** | amiral al-bahr | *amir al-bahr* | समुद्र क सेनापति |
+| **एनिथ्** | samt al-र'स | *samt al-ra's* | सिर की दिशा |
+| **अदिर्** | nazir | *nazir* | विपरीत |
+| **Aइमुथ्** | al-sumut | *al-sumut* | दिशायें |
+| **ल्मनच्** | al-manakh | *al-manakh* | मौसम / ऋतुएन |
 
-Jo admiral zenith par azimuth gananā kare, vo har taknīkī śabd se arabī bol rahā hota hai.
+जो admiral zenith पर azimuth गनना करे, वो हर तक्नीकी शब्द से अरबी बोल रहा होत है.
 
-## 2. Gaṇit aur vigyān {#s2}
+## 2. गणित और विग्यान {#s2}
 
-| Yūropī śabd | Arabī | Transliteration | Mool arth |
+| यूरोपी शब्द | अरबी | Transliteration | मोओल अर्थ |
 |-------------|-------|-----------------|-----------|
-| **Algebra** | al-jabr | *al-jabr* | Kṣepaṇ, punarsthāpan |
-| **Algorithm** | al-Khwarizmi | *al-Khwarizmi* | Gaṇitagyā ke nām se |
-| **Cipher** / Zero | sifr | *sifr* | Khālī |
-| **Alchemy** -> Chemistry | al-kimiya' | *al-kimiya'* | Parivartan kī kalā |
-| **Alcohol** | al-kuhl | *al-kuhl* | Uddhāt (antimony powder) |
-| **Alembic** | al-anbiq | *al-anbiq* | Yūnānī *ambix* se arabī ke dvārā |
-| **Elixir** | al-iksir | *al-iksir* | Philosopher's stone |
+| **ल्गेब्र** | al-jabr | *al-jabr* | क्षेपण, पुनर्स्थापन |
+| **ल्गोरिथ्म्** | al-Khwarizmi | *al-Khwarizmi* | गणितग्या के नाम से |
+| **इफेर्** / Zero | sifr | *sifr* | खाली |
+| **ल्छेम्य्** -> Chemistry | al-kimiya' | *al-kimiya'* | परिवर्तन की कला |
+| **ल्चोहोल्** | al-kuhl | *al-kuhl* | उद्धात (antimony powder) |
+| **लेम्बिच्** | al-anbiq | *al-anbiq* | यूनानी *ambix* से अरबी के द्वारा |
+| **लिइर्** | al-iksir | *al-iksir* | फिलोसोफेर'स stone |
 
-Yūropī rasāyan poore ka poora ek arabī śabdkoś se paida huā: alchemy, alcohol, alembic, elixir.
+यूरोपी रसायन पोओरे क पोओर एक अरबी शब्द्कोश से पैद हुआ: alchemy, alcohol, alembic, elixir.
 
-## 3. Vyāpār aur prashāsan {#s3}
+## 3. व्यापार और प्रस्हासन {#s3}
 
-| Yūropī śabd | Arabī | Transliteration | Mool arth |
+| यूरोपी शब्द | अरबी | Transliteration | मोओल अर्थ |
 |-------------|-------|-----------------|-----------|
-| **Customs** (Fr. *Douane*) | diwan | *diwan* | Rajistar, kāryālay |
-| **Tariff** | ta'rifa | *ta'rifa* | Qīmat kī sūcnā |
-| **Magazine** (Fr. *Magasin*) | makhazin | *makhazin* | godām |
-| **Bazaar** | bazar | *bazar* | bāzār (fārsī ke dvārā) |
-| **Caravan** | qarawan | *qarawan* | vyāpārī qāfilā |
-| **Risk** (Fr. *Risque*) | rizq | *rizq* | bhāgya, vidhātā (vivudit) |
+| **उस्तोम्स्** (र. *Douane*) | diwan | *diwan* | रजिस्तर, कार्यालय |
+| **अरिff** | त'रिअ | *ta'rifa* | ईमत की सूच्ना |
+| **अगइने** (र. *Magasin*) | makhazin | *makhazin* | गोदाम |
+| **अअअर्** | bazar | *bazar* | बाआर (आर्सी के द्वारा) |
+| **अरवन्** | qarawan | *qarawan* | व्यापारी आइला |
+| **इस्क्** (र. *Risque*) | rizq | *rizq* | भाग्य, विधाता (विवुदित) |
 
-Yūropī vyāpārī pūnjīvād kī svayam sanrachñ — customs, tariff, magazine — arabī boltī hai.
+यूरोपी व्यापारी पून्जीवाद की स्वयम सन्रछ्ं — customs, tariff, magazine — अरबी बोल्ती है.
 
-## 4. Sainik aur taknīkī {#s4}
+## 4. सैनिक और तक्नीकी {#s4}
 
-| Yūropī śabd | Arabī | Transliteration | Mool arth |
+| यूरोपी शब्द | अरबी | Transliteration | मोओल अर्थ |
 |-------------|-------|-----------------|-----------|
-| **Arsenal** | dar al-sina'a | *dar al-sina'a* | nirman ka ghar |
-| **Caliber** | qalib | *qalib* | Dhāñcā |
-| **Cable** | habl | *habl* | Rassī |
-| **Carafe** | gharrafa | *gharrafa* | Pātra |
-| **Mattress** | matrah | *matrah* | Jahān phenkā jātā hai (gaddā) |
+| **र्सेनल्** | dar al-सिन'अ | *dar al-sina'a* | निर्मन क घर |
+| **अलिबेर्** | qalib | *qalib* | धांचा |
+| **अब्ले** | habl | *habl* | रस्सी |
+| **अरए** | gharrafa | *gharrafa* | पात्र |
+| **अत्त्रेस्स्** | matrah | *matrah* | जहान फेन्का जाता है (गद्दा) |
 
-## 5. Vanaspatī aur kṛṣi {#s5}
+## 5. वनस्पती और कृषि {#s5}
 
-| Yūropī śabd | Arabī | Transliteration | Mool arth |
+| यूरोपी शब्द | अरबी | Transliteration | मोओल अर्थ |
 |-------------|-------|-----------------|-----------|
-| **Cotton** | qutn | *qutn* | Kapās |
-| **Orange** | naranj | *naranj* | Fārsī se arabī ke dvārā |
-| **Lemon** (Fr. *Limon*) | laymun | *laymun* | Nīmbu |
-| **Saffron** | za'faran | *za'faran* | Keshar |
-| **Apricot** | al-barquq | *al-barquq* | Pehlā phal |
-| **Artichoke** | al-kharshuf | *al-kharshuf* | Artichoke |
-| **Spinach** | isbanakh | *isbanakh* | Fārsī se arabī ke dvārā |
+| **ओत्तोन्** | qutn | *qutn* | कपास |
+| **रन्गे** | naranj | *naranj* | आर्सी से अरबी के द्वारा |
+| **एमोन्** (र. *Limon*) | laymun | *laymun* | नीम्बु |
+| **अfरोन्** | अ'अरन | *za'faran* | केस्हर |
+| **प्रिचोत्** | al-barquq | *al-barquq* | पेह्ला फल |
+| **र्तिछोके** | al-kharshuf | *al-kharshuf* | Artichoke |
+| **पिनछ्** | isbanakh | *isbanakh* | आर्सी से अरबी के द्वारा |
 
-Yūropī kṛṣi svayam Al-Andalus ka nishān lekar chalī: arabōñ ne Iberia mein siñcāī, citrus phal, kapās, cāval aur gannā lāye.
+यूरोपी कृषि स्वयम Al-Andalus क निस्हान लेकर छली: अरब्ōं ने Iberia में सिंचाई, citrus फल, कपास, चावल और गन्ना लाये.
 
-## 6. Niṣkarṣ {#s6}
+## 6. निष्कर्ष {#s6}
 
-Yūrop apnī admiralṭiyōñ, prayōgśālāōñ, customs gharōñ, arsenalōñ, bāzārōñ aur bāġōñ mein arabī boltā hai. Yeh koī sīmāntakar borrow naheen — yah ek substratum hai. Yūropī śakti ka śabdkoś laitīn se ḍhakā huā ek arabī palimpsest hai.
+यूरोप अप्नी अद्मिरल्टिय्ōं, प्रय्ōग्शालाōं, customs घर्ōं, arsenalōñ, बाआर्ōं और बाġōं में अरबी बोल्ता है. येह कोई सीमान्तकर बोर्रोव नहेएन — यह एक substratum है. यूरोपी शक्ति क शब्द्कोश लैतीन से ढका हुआ एक अरबी palimpsest है.
 
-Aur yeh bhāṣik ṛṇ us buddhimattā ṛṇ ka jīvatā-jaagata pramāṇ hai jise pradhān yūropī kathā ne 19vīñ śatābdī se mitāne kī kośiś kī hai.
+और येह भाषिक ऋण उस बुद्धिमत्ता ऋण क जीवता-जअगत प्रमाण है जिसे प्रधान यूरोपी कथा ने 19वीं शताब्दी से मिताने की कोशिश की है.

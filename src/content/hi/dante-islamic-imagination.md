@@ -1,10 +1,10 @@
 ---
-title: "Dante aur islāmī kalpanā — Divya Comedy ko mi'rāj kī betī"
+title: "Dante और इस्लामी कल्पना — इव्य Comedy को मि'रआज की बेती"
 lang: hi
 pair: dante-islamic-imagination
 category: philosophy
 dossier: cordoue-lumieres
-description: "Yūropī sāhitya kī buniyādī kṛti kī brahmāṇḍīya sanrachñā mi'rāj kī islāmī kalpanā se ātī hai"
+description: "ऊरोपी साहित्य की बुनियादी कृति की ब्रह्माण्डीय सन्रछ्ंआ मि'रआज की इस्लामी कल्पना से आती है"
 order: 7
 format: dossier-part
 traditions: [islam, christianity]
@@ -12,105 +12,105 @@ tags: ["Dante", "Miʿraj", "Transmission"]
 date: 2026-08-28
 ---
 
-**Prakār**: Rājanītik viśleṣaṇ — sāhityik hastaantaran
-**Pakṣa**: Dante kī *Divine Comedy* (1320), yūropī sāhitya ka buniyādī granth, anya-lok kī yātrā (mi'rāj) kī islāmī kalpanā se leti hai. Yeh pakṣa, jiski shurūāt Miguel Asín Palacios ne 1919 mein kī, pehle rāṣṭravādī skainḍal ke roop mein svīkār huā, phir laitīn aur kaṣṭīlī anuvād mein *Book of Muhammad's Ladder* kī khoj dvārā kramśaḥ pramāṇit huā. Viśva sāhitya kī sabse « yūropī » kṛti ke arab mūl hain.
+**रकार्**: राजनीतिक विश्लेषण — साहित्यिक हस्तअन्तरन
+**अक्ष**: Dante की *Divine Comedy* (1320), यूरोपी साहित्य क बुनियादी ग्रन्थ, अन्य-लोक की यात्रा (मि'रआज) की इस्लामी कल्पना से लेति है. येह पक्ष, जिस्कि स्हुरूआत Miguel Asíन Palacios ने 1919 में की, पेह्ले राष्ट्रवादी स्कैन्डल के रोओप में स्वीकार हुआ, फिर लैतीन और कष्टीली अनुवाद में *Book of Muhammad's Ladder* की खोज द्वारा क्रम्शः प्रमाणित हुआ. विश्व साहित्य की सब्से « यूरोपी » कृति के arab मूल हैन.
 
 ---
 
-## 1. Asín Palacios ka pakṣa (1919) {#s1}
+## 1. Asíन Palacios क पक्ष (1919) {#s1}
 
-### Kitāb
+### किताब
 
-Miguel Asín Palacios, spānish priest aur arabist, 1919 mein *La escatologia musulmana en la Divina Comedia* prakāśit karte hain — 500 pannoñ ka granth jo Dante kī *Commedia* ki tulnā islāmī anya-lok kī kathāōñ se vyavasthit roop se kartā hai.
+Miguel Asíन Palacios, स्पानिस्ह priest और arabist, 1919 में *La escatologia musulmana en la Divina Comedia* प्रकाशित कर्ते हैन — 500 पन्नों क ग्रन्थ जो Dante की *Commedia* कि तुल्ना इस्लामी अन्य-लोक की कथाōं से व्यवस्थित रोओप से कर्ता है.
 
-### Chinhit samāntartāyeṁ
+### छिन्हित समान्तर्तायें
 
-| Tatva | Islāmī paramparā | Dante |
+| तत्व | इस्लामी परम्परा | Dante |
 |-------|-------------------|-------|
-| **anya-lok ki nirnāyak yātrā** | Muhammad ko Gabriel dvārā mi'rāj mein mārga-darśan | Dante ko Virgil phir Beatrice dvārā mārga-darśan |
-| **naraka ko ghere hue vritt** | *Kitab al-Miraj*: naraka kendra kī or utarte hue star | naraka ke nau vritt |
-| **svarg ko chadhti golīyān** | mi'rāj ke saat āsmān (grah -> ilāhī siñhāsan) | nau āsmānīy goliyān -> Empyrean |
-| **purgatory ek pahāṛ** | mi'rāj ke kuchh version: naraka aur svarg ke bīch pahāṛ | Purgatory ek pahāṛ hai |
-| **antim ilāhī prakāś** | yātrā kī chotī par Nur Allah (Khudā ka prakāś) | « beatific vision » — svarg ke ant mein ilāhī prakāś |
-| **nabiyōñ se mulākāt** | Muhammad āsmānōñ mein Ādam, Īsā, Mūsā, Ibrāhīm se milte hain | Dante har gol mein vyaktiyōñ se miltā hai |
-| **prakāś kī nadī** | svarg mein prakāś kī nadī (Qur'ānī paramparāyeṁ) | *Fiume di luce* (Svarg, Canto XXX) |
+| **अन्य-लोक कि निर्नायक यात्रा** | Muhammad को Gabriel द्वारा मि'रआज में मार्ग-दर्शन | Dante को Virgil फिर Beatrice द्वारा मार्ग-दर्शन |
+| **नरक को घेरे हुए व्रित्त्** | *Kitab al-Miraj*: नरक केन्द्र की or उतर्ते हुए स्तर | नरक के नौ व्रित्त |
+| **स्वर्ग को छध्ति गोलीयान्** | मि'रआज के सअत आस्मान (ग्रह -> इलाही सिंहासन) | नौ आस्मानीय गोलियान -> Empyrean |
+| **पुर्गतोर्य एक पहाऋ** | मि'रआज के कुछ्ह वेर्सिओन: नरक और स्वर्ग के बीच पहाऋ | Purgatory एक पहाऋ है |
+| **अन्तिम इलाही प्रकाश्** | यात्रा की छोती पर Nur Allah (खुदा क प्रकाश) | « beatific vision » — स्वर्ग के अन्त में इलाही प्रकाश |
+| **नबिय्ōं से मुलाकात्** | Muhammad आस्मान्ōं में Āदम, Īसा, मूसा, इब्राहीम से मिल्ते हैन | Dante हर गोल में व्यक्तिय्ōं से मिल्ता है |
+| **प्रकाश की नदी** | स्वर्ग में प्रकाश की नदी (उर'आनी परम्परायें) | *Fiume di luce* (स्वर्ग, Canto XXX) |
 
-### Skainḍalmayukt svīkṛti
+### स्कैन्डल्मयुक्त स्वीकृति
 
-1919 mein, pakṣa krodh bhadak utpann kartā hai: Italy mahāyuddh ke baad ke rāṣṭravād ke daur se guzar rahā hai, aur yeh kahna ki Dante ka kuchh araboñ par ṛṇ hai, yūropī pahchān par hamlā samjha jātā hai. Itālī dante vidvān (Gabrieli, Cerulli) pakṣ ko asvīkār karte hain — lekin virodh dheere-dheere pramāṇōñ dvārā kamzor hogā.
+1919 में, पक्ष क्रोध भदक उत्पन्न कर्ता है: Italy महायुद्ध के बअद के राष्ट्रवाद के दौर से गुअर रहा है, और येह कह्न कि Dante क कुछ्ह अरबों पर ऋण है, यूरोपी पह्छान पर हम्ला सम्झ जाता है. इताली dante विद्वान (Gabrieli, Cerulli) पक्ष को अस्वीकार कर्ते हैन — लेकिन विरोध धेएरे-धेएरे प्रमाण्ōं द्वारा कम्ओर होगा.
 
-## 2. *Book of Muhammad's Ladder*: laapta pramāṇ {#s2}
+## 2. *Book of Muhammad's Ladder*: लअप्त प्रमाण {#s2}
 
-### Khoj
+### खोज
 
-1949 mein, orientālist Enrico Cerulli — jisne shurū mein Asín Palacios ke khilāf ladā thā — **Liber Scalae Machometi** ke hast pratiyōñ ko khojtā hai: *Kitab al-Miraj* ka laitīn aur kaṣṭīlī anuvād, jo **Alfonso X of Castile** kī rājadhānī (Toledo, ~1264) mein taiyār huā thā.
+1949 में, ओरिएन्तालिस्त Enrico Cerulli — जिस्ने स्हुरू में Asíन Palacios के खिलाf लदा था — **इबेर Scalae मछोमेति** के हस्त प्रतिय्ōं को खोज्ता है: *Kitab al-Miraj* क लैतीन और कष्टीली अनुवाद, जो **ल्ओन्सो X ओf चस्तिले** की राजधानी (Toledo, ~1264) में तैयार हुआ था.
 
-| | Vivaraṇ |
+| | विवरण |
 |---|---|
-| **Srot granth** | *Kitab al-Miraj* (arabī) — Muhammad kī rātri yātrā ka vistṛt vivaraṇ |
-| **Anuvādak** | Abraham of Toledo (yahūdī), Bonaventura of Siena kī sahāyatā se |
-| **Rakṣak** | Alfonso X the Wise, Castilla ka rājā |
-| **Tārīkh** | ~1264 |
-| **Bhāṣāyeṁ** | Arabī -> kaṣṭīlī -> laitīn -> purānī phrainc |
-| **Prasār** | Laitīn granth 13vīñ-14vīñ śatābdī ke Italy mein parivartit hotā hai |
+| **रोत ग्रन्थ्** | *Kitab al-Miraj* (arabī) — Muhammad की रात्रि यात्रा क विस्तृत विवरण |
+| **नुवादक्** | Abraham ओf Toledo (यहूदी), Bonaventura ओf Siena की सहायता से |
+| **अक्षक्** | Alfonso X the Wise, चस्तिल्ल क राजा |
+| **आरीख्** | ~1264 |
+| **हाषायें** | Arabī -> कष्टीली -> लैतीन -> पुरानी फ्रैन्च |
+| **रसार्** | लैतीन ग्रन्थ 13वीं-14वीं शताब्दी के Italy में परिवर्तित होता है |
 
-### Kya Dante ne granth paṛhā?
+### क्य Dante ने ग्रन्थ पऋहा?
 
-Savāl vivudit rahā. Jo sthāpit hai:
-- *Liber Scalae* laitīn mein *Commedia* kī rachnā (1308-1320) se **pehle** maujood hai
-- Granth florentine aur bolognaise buddhimān maṇḍalōñ mein parivartit hotā hai
-- Brunetto Latini, **Dante ke guru**, Spain mein rahe aur Alfonso X kī rājadhānī kī kṛtiyōñ se parichit the
-- Dante khud **Averroes, Avicenna aur Saladin** ko Limbo mein rakhta hai (Inferno, Canto IV) — vo islāmī saṅskṛti ko jānta hai aur use apvād roop se samman deta hai
+सवाल विवुदित रहा. जो स्थापित है:
+- *Liber Scalae* लैतीन में *Commedia* की रछ्ना (1308-1320) से **पेह्ले** मौजोओद है
+- ग्रन्थ florentine और बोलोग्नैसे बुद्धिमान मण्डल्ōं में परिवर्तित होता है
+- Brunetto Latini, **अन्ते के गुरु**, Spain में रहे और Alfonso X की राजधानी की कृतिय्ōं से परिछित the
+- Dante खुद **वेर्रोएस, Avicenna और सलदिन्** को Limbo में रख्त है (Inferno, Canto इV) — वो इस्लामी सङ्स्कृति को जान्त है और उसे अप्वाद रोओप से सम्मन देत है
 
-Seedhī paṛhan ka pramāṇ maujood naheen. Lekin pramāṇōñ ka sangam abhyudayśīlī hai.
+सेएधी पऋहन क प्रमाण मौजोओद नहेएन. लेकिन प्रमाण्ōं क सन्गम अभ्युदय्शीली है.
 
-## 3. Ibn Arabi: Murcian rahasyavādī aur doosrā srot {#s3}
+## 3. Ibn Arabi: Murcian रहस्यवादी और दोओस्रा स्रोत {#s3}
 
-### *Futuhat al-Makkiyya* aur rahasyavādī yātrā
+### *Futuhat al-Makkiyya* और रहस्यवादी यात्रा
 
-Ibn Arabi (1165-1240), Murcia (Al-Andalus) mein janme, islām ke sabse mahān rahasyavādī hain. *Futuhat al-Makkiyya* mein āsmānīy golōñ se rahasyavādī ārohaṇ ke unke vivaraṇ klāsik mi'rāj se bī adhik sūkshm samāntartā pesh karte hain:
+Ibn Arabi (1165-1240), Murcia (Al-Andalus) में जन्मे, इस्लाम के सब्से महान रहस्यवादी हैन. *Futuhat al-Makkiyya* में आस्मानीय गोल्ōं से रहस्यवादी आरोहण के उन्के विवरण क्लासिक मि'रआज से बी अधिक सूक्स्ह्म समान्तर्ता पेस्ह कर्ते हैन:
 
-| Ibn Arabi ka tatva | Dante mein samān |
+| Ibn Arabi क तत्व | Dante में समान |
 |--------------------|-----------------|
-| grahīya golōñ se yātrā | Svarg kī bilkul vahi sanrachñā |
-| Har gol ek nabī dvārā niyantrit | Har āsmān ke apne vśeṣ vāsī |
-| antim darśan param prakāś | Empyrean shuddh prakāś ke roop mein |
-| strī mārga-darśak (*fata* / Sophia) | Svarg mein Beatrice mārga-darśak |
-| prem ārohaṇ ka engine | *L'amor che move il sole e l'altre stelle* |
+| ग्रहीय गोल्ōं से यात्रा | स्वर्ग की बिल्कुल वहि सन्रछ्ंआ |
+| हर गोल एक नबी द्वारा नियन्त्रित | हर आस्मान के अप्ने व्शेष vāsī |
+| अन्तिम दर्शन परम प्रकाश | Empyrean स्हुद्ध प्रकाश के रोओप में |
+| स्त्री मार्ग-दर्शक (*fata* / Sophia) | स्वर्ग में Beatrice मार्ग-दर्शक |
+| प्रेम आरोहण क engine | *L'amor che move il sole e l'altre stelle* |
 
-### Strī vyakti
+### स्त्री व्यक्ति
 
-Sabse chonkne vālā samān: Ibn Arabi mein, rahasyavādī prem ek vastavik strī se guzartā hai — Mecca kī **Nizam**, jisne *Tarjuman al-Ashwaq* (The Interpreter of Desires) ko prerna dī. Dante mein, yeh **Beatrice** hai — ek vastavik strī jo ādhyātmik mārga-darśak ban jātī hai. Yeh sanrachñ (vastavik strī -> mukti dene vālī vyakti -> ilāhī tak pahunch) laitīn īsāī paramparā mein koī samān naheen, lekin andalusī sūfivād mein kendrīya hai.
+सब्से छोन्क्ने वाला समान: Ibn Arabi में, रहस्यवादी प्रेम एक वस्तविक स्त्री से गुअर्ता है — Mecca की **इअम्**, जिस्ने *Tarjuman al-Ashwaq* (The Interpreter ओf Desires) को प्रेर्न दी. Dante में, येह **एअत्रिचे** है — एक वस्तविक स्त्री जो आध्यात्मिक मार्ग-दर्शक बन जाती है. येह सन्रछ्ं (वस्तविक स्त्री -> मुक्ति देने वाली व्यक्ति -> इलाही तक पहुन्छ) लैतीन ईसाई परम्परा में कोई समान नहेएन, लेकिन andalusī सूइवाद में केन्द्रीय है.
 
-## 4. Samagr tark {#s4}
+## 4. समग्र तर्क {#s4}
 
-Maksad yah siddh karnā naheen ki Dante ne mi'rāj ko « nakl » kiya. Tark zyāda gehra hai: **anya-lok kī kalpanā** jo *Commedia* ko sanrachit kartī hai — vritt, goliyān, pahāṛ, prakāś, mārga-darśak, mukti dene vālī strī — ek aisi kalpanā hai jo islām se sampark se pehle laitīn īsāī paramparā mein maujood naheen. 
+मक्सद यह सिद्ध कर्ना नहेएन कि Dante ने मि'रआज को « नक्ल » किय. तर्क याद गेह्र है: **अन्य-लोक की कल्पना** जो *Commedia* को सन्रछित कर्ती है — व्रित्त, गोलियान, पहाऋ, प्रकाश, मार्ग-दर्शक, मुक्ति देने वाली स्त्री — एक अइसि कल्पना है जो इस्लाम से सम्पर्क से पेह्ले लैतीन ईसाई परम्परा में मौजोओद नहेएन. 
 
-13vīñ śatābdī se pehle, īsāī anya-lok mein shaamil hain:
-- **Yūhannā ka Prakāśṭamban**: bhaviṣyavāṇī darśan, ek sanrachit yātrā naheen
-- **Purgatorio**: dhārmik roop se der se āyā sangyā (Third Lateran Council, 1179; Jacques Le Goff dvārā viksit, *The Birth of Purgatory*, 1981)
-- **Darśan yātrāyeṁ** (Visio Tnugdali, ~1149): mi'rāj se sanrachātmak roop se saral
+13वीं शताब्दी से पेह्ले, ईसाई अन्य-लोक में स्हअमिल हैन:
+- **ऊहन्ना क प्रकाश्टम्बन्**: भविष्यवाणी दर्शन, एक सन्रछित यात्रा नहेएन
+- **उर्गतोरिओ**: धार्मिक रोओप से देर से आया सन्ग्या (Third Lateran Council, 1179; Jacques ले Goff द्वारा विक्सित, *The Birth of Purgatory*, 1981)
+- **अर्शन यात्रायें** (Visio Tnugdali, ~1149): मि'रआज से सन्रछात्मक रोओप से सरल
 
-*Commedia* kī jatil aur vyavasthit sanrachñā — utartā huā naraka, purgatory ka pahāṛ, ghere hue golīyōñ se chadhtā huā svarg — ka koī īsāī pūrvaj naheen. Iska ek islāmī pūrvaj hai.
+*Commedia* की जतिल और व्यवस्थित सन्रछ्ंआ — उतर्ता हुआ नरक, purgatory क पहाऋ, घेरे हुए गोलीय्ōं से छध्ता हुआ स्वर्ग — क कोई ईसाई पूर्वज नहेएन. इस्क एक इस्लामी पूर्वज है.
 
-## 5. Vartamān iti hāsagranthī sthiti {#s5}
+## 5. वर्तमान इति हासग्रन्थी स्थिति {#s5}
 
-| sthiti | pratinidhi | tark |
+| स्थिति | प्रतिनिधि | तर्क |
 |--------|-----------|------|
-| **Seedhī hastaantaran** | Asín Palacios (1919) | samāntartāyeṁ bahut adhik aur bahut sūkshm hain, yeh manorath coincidence naheen ho saktī |
-| **Parokś hastaantaran** | Cerulli (1949, sanshodhit) | *Liber Scalae* ek channel ke astitv ko siddh kartā hai — Dante ko arabī granth seedh paṛhne kī zaroorat naheen |
-| **Sāñskṛtik vatāvaran** | Menocal (1987) | 13vīñ śatābdī ke Florence/Bologna ka buddhimattā parivesh arab gyān se santṛpt hai — Dante ismein dūbā huā hai |
-| **Inkār** | kuchh paaramparik dante vidvān | coincidences yā sāmāny srot (neoplatonism) |
+| **एएधी हस्तअन्तरन्** | Asíन Palacios (1919) | समान्तर्तायें बहुत अधिक और बहुत सूक्स्ह्म हैन, येह मनोरथ चोइन्चिदेन्चे नहेएन हो सक्ती |
+| **अरोक्श हस्तअन्तरन्** | Cerulli (1949, सन्स्होधित) | *Liber Scalae* एक channel के अस्तित्व को सिद्ध कर्ता है — Dante को arabī ग्रन्थ सेएध पऋह्ने की अरोओरत नहेएन |
+| **आंस्कृतिक वतावरन्** | Menocal (1987) | 13वीं शताब्दी के Florence/Bologna क बुद्धिमत्ता परिवेस्ह arab ग्यान से सन्तृप्त है — Dante इस्में दूबा हुआ है |
+| **न्कार्** | कुछ्ह पअरम्परिक dante विद्वान | coincidences या सामान्य स्रोत (neoplatonism) |
 
-Vartamān sahmatī **parokś hastaantaran** kī or jhukī hai: Dante ne shaayad *Kitab al-Miraj* ko arabī mein naheen paṛhā, lekin granth uske buddhimān parivesh mein laitīn mein maujood thā, aur anya-lok kī islāmī kalpanā kai channelōñ (Toledo, Sicily, Cruzades) se parivartit hotī rahī.
+वर्तमान सह्मती **परोक्श हस्तअन्तरन्** की or झुकी है: Dante ने स्हअयद *Kitab al-Miraj* को arabī में नहेएन पऋहा, लेकिन ग्रन्थ उस्के बुद्धिमान परिवेस्ह में लैतीन में मौजोओद था, और अन्य-लोक की इस्लामी कल्पना कै channelōñ (Toledo, Sicily, च्रुअदेस) से परिवर्तित होती रही.
 
-## 6. Teen vākhyōñ mein pakṣa {#s6}
+## 6. तेएन वाख्य्ōं में पक्ष {#s6}
 
-*Divine Comedy* — yūropī sāhitya ka buniyādī granth, itālī sāñskṛtik pahchān ka smārak — apnī brahmāṇḍīya sanrachñā Toledo aur Alfonso X kī rājadhānī ke dvārā hastaantarit mi'rāj kī islāmī kalpanā ko detī hai. Yeh plagarism naheen, balk urvarīkaran hai: Dante ek islāmī beej leta hai aur use sabse mahān īsāī kavya banātā hai. Sabse antaranga mein — apne sāhitya mein — yūrop ab bī Kordobā kī betī hai.
+*Divine Comedy* — यूरोपी साहित्य क बुनियादी ग्रन्थ, इताली सांस्कृतिक पह्छान क स्मारक — अप्नी ब्रह्माण्डीय सन्रछ्ंआ Toledo और Alfonso X की राजधानी के द्वारा हस्तअन्तरित मि'रआज की इस्लामी कल्पना को देती है. येह प्लगरिस्म नहेएन, बल्क उर्वरीकरन है: Dante एक इस्लामी बेएज लेत है और उसे सब्से महान ईसाई कव्य बनाता है. सब्से अन्तरन्ग में — अप्ने साहित्य में — यूरोप अब बी कोर्दोबा की बेती है.
 
-## 7. Pārsparik sandarbh {#s7}
+## 7. पार्स्परिक सन्दर्भ {#s7}
 
-- Trovador: Ziryab aur trovador — andalusī saṅgīt aur kavitā yūrop mein
-- Zohar aur rahasyavād: [Zohar — yūropī punarjaagaran kī mātṛkā ke roop mein Kordobā ka rahasyavād](../zohar-cordoba-mysticism/)
-- Dante mein Averroes: [Averroes aur Maimonides — enlightenment ke ādhār ke roop mein Kordobā ka falsafā](../averroes-maimonides/)
-- Chhupāv: ṛṇ ka chhupāv — yūrop ne Kordobā ko apnī kathā se kaise mitāyā
+- त्रोवदोर: Ziryab और त्रोवदोर — andalusī सङ्गीत और कविता यूरोप में
+- Zohar और रहस्यवाद: [Zohar — yūropī punarjaagaran kī mātṛkā ke roop mein Kordobā ka rahasyavād](../zohar-cordoba-mysticism/)
+- Dante में Averroes: [Averroes aur Maimonides — enlightenment ke ādhār ke roop mein Kordobā ka falsafā](../averroes-maimonides/)
+- छ्हुपाव: ऋण क छ्हुपाव — यूरोप ने कोर्दोबा को अप्नी कथा से कैसे मिताया

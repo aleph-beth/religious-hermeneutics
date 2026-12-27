@@ -1,10 +1,10 @@
 ---
-title: "Kordobā aur enlightenment — Europe par arab duniyā ka kitnā ṛṇī hai"
+title: "ओर्दोबा और enlightenment — Europe पर arab दुनिया क कित्ना ऋणी है"
 lang: hi
 pair: cordoba-enlightenment
 category: philosophy
 dossier: cordoue-lumieres
-description: "Saṅgraha ka udghāṭan: enlightenment ki Europe par al-Andalus ka kitnā ṛṇ hai, aur usne apne hisāb se us ṛṇ ko kyun mitā diyā"
+description: "अङ्ग्रह क उद्घाटन: enlightenment कि Europe पर al-Andalus क कित्ना ऋण है, और उस्ने अप्ने हिसाब से उस ऋण को क्युन मिता दिया"
 order: 1
 format: dossier-part
 traditions: [islam, modernity]
@@ -12,86 +12,86 @@ tags: ["al-Andalus", "Lumières", "Dette"]
 date: 2026-08-28
 ---
 
-**Prakār**: Saṅgraha ka udghāṭan — satrah bhāg
-**Pakṣa**: Yūropī enlightenment svataḥsphūrt utpann naheen huā. tark ki svāyattatā, pavitra granthōn kī ālocnā, prayōgātmak vidhi, gyān aur śraddhā ka pṛthakkaraṇ — ye ve sancālan jo yūropī ādhunikta kī paribhāṣā karte hain — sabse pehle arabī aur yahūdī-arabī mein, islāmī duniyā mein aur viśeṣ kar Kordobā mein, navīñ aur terahvīñ śatābdī ke bīch, sūchit kiye gaye. Europe ne unhein prāptûte, svīkār kiya, aur phir unhī ke viruddh us duniyā ko lāgū kiya jisne unhein paida kiya thā.
+**रकार्**: सङ्ग्रह क उद्घाटन — सत्रह भाग
+**अक्ष**: यूरोपी enlightenment स्वतःस्फूर्त उत्पन्न नहेएन हुआ. तर्क कि स्वायत्तता, पवित्र ग्रन्थ्ōन की आलोच्ना, प्रय्ōगात्मक विधि, ग्यान और श्रद्धा क पृथक्करण — ये वे सन्चालन जो यूरोपी आधुनिक्त की परिभाषा कर्ते हैन — सब्से पेह्ले arabī और यहूदी-arabī में, इस्लामी दुनिया में और विशेष कर कोर्दोबा में, नवीं और तेरह्वीं शताब्दी के बीच, सूछित किये गये. Europe ने उन्हेइन प्राप्तûते, स्वीकार किय, और फिर उन्ही के विरुद्ध उस दुनिया को लागू किय जिस्ने उन्हेइन पैद किय था.
 
 ---
 
-## 1. Mānak kathā aur usmein jo chhūṭ jātā hai {#s1}
+## 1. मानक कथा और उस्में जो छ्हूट जाता है {#s1}
 
-Enlightenment kī pāṭhśālā kī kahānī seedhī rek hā mein chalti hai: Greece ne tark khojā, Rome ne use āge baḍhāyā, īsāī madhyayugīn ne use sulā diyā, punarjaagaran ne *sroton tak* lautkar use phir khojā, aur athārothvīñ śatābdī ne use pūrā kiya. Is kahānī mein arab-muslim duniyā sirf ek jamākhānā ban kar ātī hai — ek majbūt sandūq jisne yūnānī pustikāleṅ surakshit rakheen jab tak yūrop unhein lene naheen āyā. Renan ne sūtr ko apnā kānūnī svarūp diyā: islām pusnakālayī thā, kabhī lekhak naheen.
+Enlightenment की पाठ्शाला की कहानी सेएधी रेक हा में छल्ति है: Greece ने तर्क खोजा, Rome ने उसे आगे बढाया, ईसाई मध्ययुगीन ने उसे सुला दिया, पुनर्जअगरन ने *sroton tak* लौत्कर उसे फिर खोजा, और अथारोथ्वीं शताब्दी ने उसे पूरा किय. Is कहानी में arab-muslim दुनिया सिर्f एक जमाखाना बन कर आती है — एक मज्बूत सन्दूq जिस्ने यूनानी पुस्तिकालेङ सुरक्स्हित रखेएन जब तक यूरोप उन्हेइन लेने नहेएन आया. Renan ने सूत्र को अप्ना कानूनी स्वरूप दिया: इस्लाम पुस्नकालयी था, कभी लेखक नहेएन.
 
-Yeh kathā tīn jānchne yogya binduōn par galat hai.
+येह कथा तीन जान्छ्ने योग्य बिन्दुōन पर गलत है.
 
-**Pahlā, kālabaddhatā.** Prayōgātmak vidhi Francis Bacon ka intezār naheen kartī. Ibn al-Haytham ne ise lagbhag 1020 mein sūchit, lāgū aur prakāśit kiya — chhah śatābdī pehle. Nokīlā arco aur khambīlī chhat Kordobā kī masjīd mein āṭhvīñ śatābdī se banne lagte hain, Saint-Denis 1140 mein naheen. Pashchim yūrop ka pehlā kāghaz mill jangalī naheen, andalusī hai — Xàtiva mein, Gutenberg se do śatābdī pehle.
+**अह्ला, कालबद्धता.** प्रय्ōगात्मक विधि Francis Bacon क इन्तेआर नहेएन कर्ती. Ibn al-Haytham ने इसे लग्भग 1020 में सूछित, लागू और प्रकाशित किय — छ्हह शताब्दी पेह्ले. नोकीला अर्चो और खम्बीली छ्हत कोर्दोबा की मस्जीद में आठ्वीं शताब्दी से बन्ने लग्ते हैन, Saint-Denis 1140 में नहेएन. पस्ह्छिम यूरोप क पेह्ला काघz mill जन्गली नहेएन, andalusī है — Xàtiva में, Gutenberg से do शताब्दी पेह्ले.
 
-**Dūsarā, hastaantaran kī prakṛti.** Europe ko jo miltā hai vo yūnānī granthōn ka akshand stock naheen hai. Yeh ek punarkṛt, vistṛt, sudhārā huā sangrah hai — aur, viśeṣ kar, *vidhiyōñ* ke sāth pahunchāyā gayā. Averroes Aristotle ko nakl naheen karte, us par ṭīkā likhte hain; aur 1255 mein Paris vishvavidyālay mein yahi ṭīkā, sirf mool granth naheen, āvaśyak ban jātī hai. Al-Khwarizmi bhāratī gaṇanā ko surakshit naheen rakhte, use jabr (algebra) mein badal dete hain. Jo hastaantarit hotā hai vo buddhimattā kī sancālan hain, d trang patra naheen.
+**ऊसरा, हस्तअन्तरन की प्रकृति.** Europe को जो मिल्ता है वो यूनानी ग्रन्थ्ōन क अक्स्हन्द stock नहेएन है. येह एक पुनर्कृत, विस्तृत, सुधारा हुआ सन्ग्रह है — और, विशेष कर, *vidhiyōñ* के साथ पहुन्छाया गया. Averroes Aristotle को नक्ल नहेएन कर्ते, उस पर टीका लिख्ते हैन; और 1255 में Paris विस्ह्वविद्यालय में यहि टीका, सिर्f मोओल ग्रन्थ नहेएन, आवश्यक बन जाती है. Al-Khwarizmi भारती गणना को सुरक्स्हित नहेएन रख्ते, उसे जब्र (algebra) में बदल देते हैन. जो हस्तअन्तरित होता है वो बुद्धिमत्ता की सन्चालन हैन, द त्रन्ग पत्र नहेएन.
 
-**Tīsarā, svayam bhāṣā gavāhī detī hai.** Algebra, algorithm, cipher, zero, alcohol, alkali, alembic, azimuth, zenith, nadir, almanac, admiral, arsenal, tariff, customs, magazine, cotton, sugar, syrup, saffron, lute, guitar — yūrop ka taknīkī, vyāpārī, vaigyān̄ik aur saṅgīt ka śabdkoś arabī hai. Jo sabhyatā sirf kitābeṅ surakshit kartī hai, vo apnī bhāṣā us sabhyatā ke vyavsāyōn mein naheen chhodtī jise vo paṛhtī hai.
+**ईसरा, स्वयम भाषा गवाही देती है.** Algebra, algorithm, cipher, zero, alcohol, alkali, alembic, azimuth, zenith, nadir, almanac, admiral, arsenal, tariff, customs, magazine, cotton, sugar, syrup, saffron, lute, guitar — यूरोप क तक्नीकी, व्यापारी, वैग्यान̄इक और सङ्गीत क शब्द्कोश arabī है. जो सभ्यता सिर्f किताबेङ सुरक्स्हित कर्ती है, वो अप्नी भाषा उस सभ्यता के व्यव्साय्ōन में नहेएन छ्होद्ती जिसे वो पऋह्ती है.
 
-## 2. Yantr kī tīn avasthāyeṁ {#s2}
+## 2. यन्त्र की तीन अवस्थायें {#s2}
 
-Saṅgraha ek hi pattern ke chāroñ or sangathit hai, har bhāg mein khojā gayā: **prāpti, niṣkāsan, vijay**.
+सङ्ग्रह एक हि pattern के छारों or सन्गथित है, हर भाग में खोजा गया: **प्राप्ति, निष्कासन, विजय्**.
 
-| Avasthā | kāl | sancālan |
+| अवस्था | काल | सन्चालन |
 |---|---|---|
-| **Prāpti** | 12vīñ-13vīñ śatābdī | Europe andalusī gyān ko anuvād, avśoṣit karke ekīkṛt kartā hai — Toledo, Palermo, Montpellier, Paris |
-| **Niṣkāsan** | 14vīñ-16vīñ śatābdī | is gyān ke vāhakōn ko bhaugolik roop se nikaaltā hai: 1492 yahūdiyōn ke liye, 1609 morisco ke liye — aur kathā se unke nām mitā detā hai |
-| **Vijay** | 18vīñ-20vīñ śatābdī | svīkṛt uttarādhikār ka upyog karke — nauvahan, topkhānā, cikitsā, mānavijñān, prashāsan — unī bhūmiyōn ko upaniveśit kiya jahān se ye āyā thā |
+| **राप्ति** | 12वीं-13वीं शताब्दी | Europe andalusī ग्यान को अनुवाद, अव्शोषित कर्के एकीकृत कर्ता है — Toledo, Palermo, Montpellier, Paris |
+| **इष्कासन्** | 14वीं-16वीं शताब्दी | is ग्यान के वाहक्ōन को भौगोलिक रोओप से निकअल्ता है: 1492 यहूदिय्ōन के लिये, 1609 मोरिस्चो के लिये — और कथा से उन्के नाम मिता देता है |
+| **इजय्** | 18वीं-20वीं शताब्दी | स्वीकृत उत्तराधिकार क उप्योग कर्के — नौवहन, तोप्खाना, चिकित्सा, मानविज्ंआन, प्रस्हासन — उनी भूमिय्ōन को उपनिवेशित किय जहान से ये आया था |
 
-Yeh koī alankārik ironī naheen. Yeh ek pramāṇīk kram hai, aur saṅgraha ka har bhāg isse ek dhāgā guzārtā hai: falsafā, rahasyavād, prakāśikī, cikitsā, kāghaz, kṛṣi, saṅgīt, śilp-kalā, nauvahan, bārūd.
+येह कोई अलन्कारिक इरोनी नहेएन. येह एक प्रमाणीक क्रम है, और सङ्ग्रह क हर भाग इस्से एक धागा गुआर्ता है: अल्सआ, रहस्यवाद, प्रकाशिकी, चिकित्सा, काघz, कृषि, सङ्गीत, शिल्प-कला, नौवहन, बारूद.
 
-## 3. Saṅgraha kī yojanā {#s3}
+## 3. सङ्ग्रह की योजना {#s3}
 
-### Sanrachātmak viśleṣaṇ
+### सन्रछात्मक विश्लेषण
 
-- [Prāpti-niṣkāsan-vijay yantr](../reception-expulsion-conquest-mechanism/) — bārhavīñ se bīsvīñ śatābdī tak yūrop-islām sambandh ko sanrachit karne vālā tīn-avśthā pattern.
-- [Vyanga śabdī ironī — yūrop arabī bolkar bhi naheen jāntā](../etymological-irony/) — ṛṇ ka bhāṣik pramāṇ, śabd-dar-śabd.
+- [Prāpti-niṣkāsan-vijay yantr](../reception-expulsion-conquest-mechanism/) — बार्हवीं से बीस्वीं शताब्दी तक यूरोप-इस्लाम सम्बन्ध को सन्रछित कर्ने वाला तीन-अव्श्था pattern.
+- [Vyanga śabdī ironī — yūrop arabī bolkar bhi naheen jāntā](../etymological-irony/) — ऋण क भाषिक प्रमाण, शब्द-दर-शब्द.
 
-### Dārśanik aur rahasyavādī ādhār
+### दार्शनिक और रहस्यवादी आधार
 
-- [Averroes aur Maimonides — enlightenment ke ādhār ke roop mein Kordobā ka falsafā](../averroes-maimonides/) — tark ki svāyattatā, baiblī ālocnā, dharmnirpekṣatā.
-- [Zohar — yūropī punarjaagaran kī mātṛkā ke roop mein Kordobā ka rahasyavād](../zohar-cordoba-mysticism/) — kaṣṭīlī kabbalā carc kī vyākhyātmak ekādhikār ko chīr detī hai.
-- [Ibn al-Haytham kī prakāśikī — islāmī virāsat ke roop mein prayōgātmak vidhi](../ibn-al-haytham-optics/) — niyantrit prayōg, Bacon se chhah śatābdī pehle.
-- [Dante aur islāmī kalpanā — divya comedy ko mi'rāj kī betī](../dante-islamic-imagination/) — yūrop ke ādhārbhūt kavya kī brahmāṇḍīya sañkalpanā.
+- [Averroes aur Maimonides — enlightenment ke ādhār ke roop mein Kordobā ka falsafā](../averroes-maimonides/) — तर्क कि स्वायत्तता, बैब्ली आलोच्ना, धर्म्निर्पेक्षता.
+- [Zohar — yūropī punarjaagaran kī mātṛkā ke roop mein Kordobā ka rahasyavād](../zohar-cordoba-mysticism/) — कष्टीली कब्बला चर्च की व्याख्यात्मक एकाधिकार को छीर देती है.
+- [Ibn al-Haytham kī prakāśikī — islāmī virāsat ke roop mein prayōgātmak vidhi](../ibn-al-haytham-optics/) — नियन्त्रित प्रय्ōग, Bacon से छ्हह शताब्दी पेह्ले.
+- [Dante aur islāmī kalpanā — divya comedy ko mi'rāj kī betī](../dante-islamic-imagination/) — यूरोप के आधार्भूत कव्य की ब्रह्माण्डीय संकल्पना.
 
-### bhautik aur taknīkī hastaantaran
+### भौतिक और तक्नीकी हस्तअन्तरन
 
-- [Andalusī cikitsā — Al-Zahrawi se yūropī faculty tak](../andalusian-medicine/) — pāñch śatābdiyōñ tak yūropī śalyacikitsā pustikeṅ.
-- [Xàtiva ka kāghaz — islām ke dvārā cīn se Gutenberg tak](../xativa-paper/) — andalusī kāghaz ke bina, printing press naheen, isliye Reforma naheen.
-- [Andalusī kṛṣi krānti — jab islām ne yūrop ko khilāyā](../andalusian-agricultural-revolution/) — siñcāī, cāval, śakkar, kapās, kesar.
+- [Andalusī cikitsā — Al-Zahrawi se yūropī faculty tak](../andalusian-medicine/) — पांछ शताब्दिय्ōं तक यूरोपी शल्यचिकित्सा पुस्तिकेङ.
+- [Xàtiva ka kāghaz — islām ke dvārā cīn se Gutenberg tak](../xativa-paper/) — andalusī काघz के बिन, printing press नहेएन, इस्लिये रेओर्म नहेएन.
+- [Andalusī kṛṣi krānti — jab islām ne yūrop ko khilāyā](../andalusian-agricultural-revolution/) — सिंचाई, चावल, शक्कर, कपास, केसर.
 
-### sāṅskṛtik hastaantaran
+### साङ्स्कृतिक हस्तअन्तरन
 
-- [Ziryab aur trovador — andalusī saṅgīt aur kavitā yūrop mein](../ziryab-troubadours/) — lute, courtly prem, mez par ādāb.
-- [Kordobā ka nokīlā arco — islāmī śilp-kalā aur yūropī gothic](../pointed-arch-cordoba/) — masjīd Saint-Denis se tīn śatābdī pehle.
+- [Ziryab aur trovador — andalusī saṅgīt aur kavitā yūrop mein](../ziryab-troubadours/) — lute, courtly प्रेम, मेz पर आदाब.
+- [Kordobā ka nokīlā arco — islāmī śilp-kalā aur yūropī gothic](../pointed-arch-cordoba/) — मस्जीद Saint-Denis से तीन शताब्दी पेह्ले.
 
-### Ulṭāv
+### उल्टाव
 
-- [Spain aur Portugal — Kordobā ke kAraṇ samudrī śaktiyāṁ](../spain-portugal-maritime-powers/) — do paridhiñ rājyōñ se duniyā ke msvāmī ban jātī hain.
-- [Bārūd ulṭā — Hasan al-Rammah se upaniveśī topōñ tak](../gunpowder-turned-around/) — arab injiniyarōn dvārā siddh kī gayī topkhānā, unhī ke viruddh iste'māl kī gayī.
-- [1798 mein Misr mein Napoléon — mamlūkōn ke viruddh Kordobā kī vigyān](../napoleon-egypt/) — misr abhiyān ko ulṭāv ke pradarśan ke roop mein.
-- [Maghreb ka upaniveś — jab al-Andalus hathiyārōñ ke sāth lautā](../maghreb-colonization/) — yūrop andalusī nirvāsitōñ kī śaraṇ bhūmiyōñ ka upaniveś kartā hai.
+- [Spain aur Portugal — Kordobā ke kAraṇ samudrī śaktiyāṁ](../spain-portugal-maritime-powers/) — do परिधिं राज्य्ōं से दुनिया के म्स्वामी बन जाती हैन.
+- [Bārūd ulṭā — Hasan al-Rammah se upaniveśī topōñ tak](../gunpowder-turned-around/) — arab इन्जिनियर्ōन द्वारा सिद्ध की गयी तोप्खाना, उन्ही के विरुद्ध इस्ते'मआल की गयी.
+- [1798 mein Misr mein Napoléon — mamlūkōn ke viruddh Kordobā kī vigyān](../napoleon-egypt/) — मिस्र अभियान को उल्टाव के प्रदर्शन के रोओप में.
+- [Maghreb ka upaniveś — jab al-Andalus hathiyārōñ ke sāth lautā](../maghreb-colonization/) — यूरोप andalusī निर्वासित्ōं की शरण भूमिय्ōं क उपनिवेश कर्ता है.
 
-### Vaicārik viśleṣaṇ
+### वैचारिक विश्लेषण
 
-- [Ṛṇ ka chhupāv — yūrop ne Kordobā ko apnī kathā se kaise mitāyā](../debt-concealment/) — Roger Bacon se, jo śukriyā adā karte hain, Renan tak, jo mitā dete hain.
-- [Videshīkaran ka būmaraiṅg prabhāv](../decolonization-boomerang/) — upaniveśit yūropī auzār apnāte hain: vahi yantr, ek chakkar baad.
+- [Ṛṇ ka chhupāv — yūrop ne Kordobā ko apnī kathā se kaise mitāyā](../debt-concealment/) — Roger Bacon से, जो शुक्रिया अदा कर्ते हैन, Renan तक, जो मिता देते हैन.
+- [Videshīkaran ka būmaraiṅg prabhāv](../decolonization-boomerang/) — उपनिवेशित यूरोपी अउआर अप्नाते हैन: वहि यन्त्र, एक छक्कर बअद.
 
-## 4. Yeh saṅgraha kya da'vā naheen kartā {#s4}
+## 4. येह सङ्ग्रह क्य द'वआ नहेएन कर्ता {#s4}
 
-Mānak kathā ko ulatne se aasānī se utnī hī jhūṭhī ulṭī kathā ban jātī hai. Chār savidhāniyāṁ.
+मानक कथा को उलत्ने से अअसानी से उत्नी ही झूठी उल्टी कथा बन जाती है. छार सविधानियां.
 
-**Koī sār naheen.** Na «arab pratibhā» na «yūropī pratibhā». Dasavīñ śatābdī ke Kordobā ko paida karne vālī — kendrīkṛt pūñjī, sapekṣak sahiṣṇutā, pustikāleṅ ka parivartan, rājāśray, bahubhāṣītv — aitihāsik paristhitiyāṁ hain, aur ve viparīt ho jātī hain: Kordobā 1031 mein dhah jātā hai, *falsafa* asharivād dvārā hāśiye par chalyā jātā hai, arabī akṣarōñ mein chhāpnā athārothvīñ śatābdī tak mana rahā. Vahī kāraṇ, viparīt diśā mein, yūrop ke utthān ki vyākhyā karte hain. Is bindu par dekhein [Maimonides, vo Spinoza jo islāmī duniyā mein kabhī naheen huā?](../maimonides-spinoza/).
+**ओई सार नहेएन.** न «arab प्रतिभा» न «यूरोपी प्रतिभा». दसवीं शताब्दी के कोर्दोबा को पैद कर्ने वाली — केन्द्रीकृत पूंजी, सपेक्षक सहिष्णुता, पुस्तिकालेङ क परिवर्तन, राजाश्रय, बहुभाषीत्व — अइतिहासिक परिस्थितियां हैन, और वे विपरीत हो जाती हैन: कोर्दोबा 1031 में धह जाता है, *falsafa* अस्हरिवाद द्वारा हाशिये पर छल्या जाता है, arabī अक्षर्ōं में छ्हाप्ना अथारोथ्वीं शताब्दी तक मन रहा. वही कारण, विपरीत दिशा में, यूरोप के उत्थान कि व्याख्या कर्ते हैन. Is बिन्दु पर देखेइन [Maimonides, vo Spinoza jo islāmī duniyā mein kabhī naheen huā?](../maimonides-spinoza/).
 
-**Hastaantaran sab kuchh naheen hai.** Averroes ko prāpt karna kaafī naheen thā: yūrop ne unke sāth vo kiya jo islāmī duniyā ne naheen kiya, aur us antar kī apnī aitihāsik vyākhyā zaroorī hai — yahi vāstvik saṅgraha ka gaṭh hai.
+**अस्तअन्तरन सब कुछ्ह नहेएन है.** Averroes को प्राप्त कर्न कअई नहेएन था: यूरोप ने उन्के साथ वो किय जो इस्लामी दुनिया ने नहेएन किय, और उस अन्तर की अप्नी अइतिहासिक व्याख्या अरोओरी है — यहि वास्त्विक सङ्ग्रह क गठ है.
 
-**Kordobā akelā naheen hai.** Baghdād, Qāhirā, Kairouan, Isfahān aur Samarkand utnī hī mahatvapūrṇ hain; Byzantium aur Italy ke apne channel hain. Yahān «Kordobā» ek viśeṣ roop se achchhe prakāśit kiye gaye sangam bindu ko nām deta hai, ek akelā srot naheen. [Miln kī kālabaddhatā](../islam-europe-chronology/) poore network ko sthāpit kartī hai.
+**ओर्दोबा अकेला नहेएन है.** बघ्दाद, आहिरा, Kairouan, इस्अहान और Samarkand उत्नी ही महत्वपूर्ण हैन; Byzantium और Italy के अप्ने छन्नेल हैन. यहान «कोर्दोबा» एक विशेष रोओप से अछ्छ्हे प्रकाशित किये गये सन्गम बिन्दु को नाम देत है, एक अकेला स्रोत नहेएन. [Miln kī kālabaddhatā](../islam-europe-chronology/) पोओरे network को स्थापित कर्ती है.
 
-**Al-Andalus koī svarg naheen thā.** *Convivencia* ek asamān kānūnī vyavasthā thī jisme persecution ke daur bhi the — almohads ne Averroes ko usi tarah nirvāsit kiya jaise Maimonides ko. Yeh saṅgraha ek buddhimattā kī hastaantaran ka adhyayan hai, koī khoyī huī utopiyā naheen.
+**ल-Andalus कोई स्वर्ग नहेएन था.** *Convivencia* एक असमान कानूनी व्यवस्था थी जिस्मे persecution के दौर भि the — almohads ने Averroes को उसि तरह निर्वासित किय जैसे Maimonides को. येह सङ्ग्रह एक बुद्धिमत्ता की हस्तअन्तरन क अध्ययन है, कोई खोयी हुई उतोपिया नहेएन.
 
-## 5. Yeh kyun mahatvayukt hai {#s5}
+## 5. येह क्युन महत्वयुक्त है {#s5}
 
-Ṛṇ bhoolā naheen gaya thā, nafrat se. Use us pal mitāyā gayā jab yūrop muslim duniyā ka upaniveś karne ko taiyār ho rahā thā: koī us sabhyatā ko ārāmdāyak roop se vijit naheen kartā jisse vo apnā vārīs māntā ho. Chhupāv upaniveś kī vaicārik pūrvaśart hai — [ṛṇ ka chhupāv](../debt-concealment/) ka viṣay.
+Ṛण भोओला नहेएन गय था, नरत से. उसे उस पल मिताया गया जब यूरोप muslim दुनिया क उपनिवेश कर्ने को तैयार हो रहा था: कोई उस सभ्यता को आराम्दायक रोओप से विजित नहेएन कर्ता जिस्से वो अप्ना वारीस मान्ता हो. छ्हुपाव उपनिवेश की वैचारिक पूर्वशर्त है — [ṛṇ ka chhupāv](../debt-concealment/) क विषय.
 
-Vaṁśāvalī ko punarsthāpit karnā isliye koī pratikātmak sahārā naheen. Yeh varṇan kī ek galatī sudhārtā hai: enlightenment kisi sabhyatā kī sampaatti naheen, balk arabī, ibrānī, yahūdī-arabī, laitin aur kaṣṭīlī mein kiye gaye, ek lambhe sañyukt śram ka parinām hai, un logōn dvārā jo inmein se kisi ko viśeṣ roop se da'vā naheen karte.
+वंशावली को पुनर्स्थापित कर्ना इस्लिये कोई प्रतिकात्मक सहारा नहेएन. येह वर्णन की एक गलती सुधार्ता है: enlightenment किसि सभ्यता की सम्पअत्ति नहेएन, बल्क arabī, इब्रानी, यहूदी-arabī, लैतिन और कष्टीली में किये गये, एक लम्भे संयुक्त श्रम क परिनाम है, उन लोग्ōन द्वारा जो इन्में से किसि को विशेष रोओप से द'वआ नहेएन कर्ते.

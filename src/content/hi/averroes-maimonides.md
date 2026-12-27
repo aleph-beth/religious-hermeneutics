@@ -1,10 +1,10 @@
 ---
-title: "Averroes aur Maimonides — enlightenment ke ādhār ke roop mein Kordobā ka falsafā"
+title: "Averroes और Maimonides — enlightenment के आधार के रोओप में ओर्दोबा क अल्सआ"
 lang: hi
 pair: averroes-maimonides
 category: philosophy
 dossier: cordoue-lumieres
-description: "Tark ki svāyattatā, baiblī ālocnā, gyān aur śraddhā ka pṛthakkaraṇ: sab kuchh 12vīñ śatābdī ke Kordobā mein shurū huā, Averroes aur Maimonides ke sāth, Spinoza aur Kant se pehle."
+description: "अर्क कि स्वायत्तता, बैब्ली आलोच्ना, ग्यान और श्रद्धा क पृथक्करण: सब कुछ्ह 12वीं शताब्दी के ओर्दोबा में स्हुरू हुआ, Averroes और Maimonides के साथ, Spinoza और Kant से पेह्ले."
 order: 4
 format: dossier-part
 traditions: [judaism, islam, modernity]
@@ -12,126 +12,126 @@ tags: ["Averroès", "Maïmonide", "Spinoza", "al-Andalus", "Lumières"]
 date: 2026-08-28
 ---
 
-**Prakār**: Rājanītik viśleṣaṇ — dārśanik hastaantaran
-**Pakṣa**: Europe akelā naheen sochegā. Yūropī enlightenment — tark ki svāyattatā, gyān aur śraddhā ka pṛthakkaraṇ, baiblī ālocnā, sahiṣṇutā — yūnānī śūny se paida naheen huā. Yeh Kordobā mein janm letā hai, ek muslim (Averroes) aur ek yahūdī (Maimonides) kī kṛtiyōñ mein, jo un buniyādōñ par banāeṅge jis par Thomas Aquinas, phir Spinoza, phir Kant nirman karenge. Kordobā ke bina enlightenment naheen.
+**रकार्**: राजनीतिक विश्लेषण — दार्शनिक हस्तअन्तरन
+**अक्ष**: Europe अकेला नहेएन सोछेगा. यूरोपी enlightenment — तर्क कि स्वायत्तता, ग्यान और श्रद्धा क पृथक्करण, बैब्ली आलोच्ना, सहिष्णुता — यूनानी शून्य से पैद नहेएन हुआ. येह कोर्दोबा में जन्म letā है, एक muslim (Averroes) और एक यहूदी (Maimonides) की कृतिय्ōं में, जो उन बुनियाद्ōं पर बनाएङ्गे जिस पर Thomas Aquinas, फिर Spinoza, फिर Kant निर्मन करेन्गे. कोर्दोबा के बिन enlightenment नहेएन.
 
 ---
 
-## 1. Do ādmī, ek śahar, ek samasyā {#s1}
+## 1. Do आद्मी, एक शहर, एक समस्या {#s1}
 
 | | Averroes (Ibn Rushd) | Maimonides (Moshe ben Maimon) |
 |---|---|---|
-| **Janm** | 1126, Kordobā | 1138, Kordobā |
-| **Lekhan kī bhāṣā** | Arabī | Yihūdī-arabī |
-| **Dharm** | Sunnī islām | Yahūdī dharm |
-| **Peshe** | Dārśanik, cikitsak, nyāyavād | Dārśanik, cikitsak, nyāyavād |
-| **Pramukh kṛti** | *Tahafut al-Tahafut* + Aristotle par ṭīkā | *Moreh Nevukhim* (Perplexed ke liye margdarśak) |
-| **Kendrīya samasyā** | Aristotle aur Qur'ān ka mel | Aristotle aur Torah ka mel |
-| **Nirvāsan** | Marrakech (Almohad persecution) | Fustat/Cairo (Almohad persecution) |
-| **Mṛtyu** | 1198, nirvāsan mein | 1204, nirvāsan mein |
-| **Yūropī upādhi** | « The Commentator » | « Rabbi Moses » |
+| **अन्म्** | 1126, कोर्दोबा | 1138, कोर्दोबा |
+| **एखन की भाषा** | अरबी | यिहूदी-अरबी |
+| **हर्म्** | सुन्नी इस्लाम | यहूदी धर्म |
+| **एस्हे** | दार्शनिक, चिकित्सक, न्यायवाद | दार्शनिक, चिकित्सक, न्यायवाद |
+| **रमुख कृति** | *Tahafut al-Tahafut* + Aristotle पर टीका | *Moreh Nevukhim* (Perplexed के लिये मर्ग्दर्शक) |
+| **एन्द्रीय समस्या** | Aristotle और उर'आन क मेल | Aristotle और Torah क मेल |
+| **इर्वासन्** | मर्रकेछ (Almohad persecution) | उस्तत/Cairo (Almohad persecution) |
+| **ऋत्यु** | 1198, निर्वासन में | 1204, निर्वासन में |
+| **ऊरोपी उपाधि** | « The Commentator » | « Rabbi Moses » |
 
-Do kordobī. Ek hi śahar, ek hi śatābdī, ek hi Aristotelīy prashikṣaṇ, ek hi mool samasyā, ek hi Almohad nirvāsan. Ve shaayad kabhī naheen mile — lekin samānāntar sochete hain.
+Do कोर्दोबी. एक हि शहर, एक हि शताब्दी, एक हि अरिस्तोतेलीय प्रस्हिक्षण, एक हि मोओल समस्या, एक हि Almohad निर्वासन. वे स्हअयद कभी नहेएन मिले — लेकिन समानान्तर सोछेते हैन.
 
-## 2. Jo ve khojte hain {#s2}
+## 2. जो वे खोज्ते हैन {#s2}
 
-### Dārśanik tark ki svāyattatā
+### दार्शनिक तर्क कि स्वायत्तता
 
-**Averroes**: falsafā aur dharm satya ke do alag rāste hain. Falsafā ko sancālan ke liye theology kī ijāzat kī zaroorat naheen. Yeh « double truth » ka pakṣa hai (hālānki Averroes ne ise is tarah naheen kaha — laitīn averroists ne ise āmūlākar banāyā).
+**वेर्रोएस्**: अल्सआ और धर्म सत्य के do अलग रास्ते हैन. अल्सआ को सन्चालन के लिये theology की इजाअत की अरोओरत नहेएन. येह « double truth » क पक्ष है (हालान्कि Averroes ने इसे is तरह नहेएन कह — लैतीन averroists ने इसे आमूलाकर बनाया).
 
-**Maimonides**: tark Scripture kī vyākhyā ka marg hai. Jab Torah ka shābdik arth pramāṇit tark se takarāe, to shābdik arth ko punarvyākhyāt karnā hai, tark ko naheen.
+**अइमोनिदेस्**: तर्क Scripture की व्याख्या क मर्ग है. जब Torah क स्हाब्दिक अर्थ प्रमाणित तर्क से तकराए, तो स्हाब्दिक अर्थ को पुनर्व्याख्यात कर्ना है, तर्क को नहेएन.
 
-**Europe mein iska pariṇām**: tark ki svāyattatā ka siddhānt — enlightenment ka buniyādī siddhānt. Kant (*Sapere aude*, « apne āp socho ») Averroes ka dūrī vārīs hai.
+**उरोपे में इस्क परिणाम्**: तर्क कि स्वायत्तता क सिद्धान्त — enlightenment क बुनियादी सिद्धान्त. Kant (*Sapere aude*, « अप्ने आप सोछो ») Averroes क dūrī वारीस है.
 
-### Daivī mānavarūptā kī ālocnā
+### दैवी मानवरूप्ता की आलोच्ना
 
-**Averroes**: Khudā ko insānī śabdōñ mein byān naheen kiya ja sakta. Qur'ān mein mānavarūpī varṇan janatā ke liye upamāeṅ hain, dārśanik satya naheen.
+**वेर्रोएस्**: खुदा को इन्सानी शब्द्ōं में ब्यान नहेएन किय ज सक्त. उर'आन में मानवरूपी वर्णन जनता के लिये उपमाएङ हैन, दार्शनिक सत्य नहेएन.
 
-**Maimonides**: **negative theology** — Khudā ke bāre mein sirf yahi kahā ja sakta hai ki vo kya naheen. Khudā sharīr naheen, asīmit naheen, agyān naheen. Har sakārātmak guṇ ek sīmā hai, aur isliye mūrtipūjā.
+**अइमोनिदेस्**: **नेगतिवे थेओलोग्य्** — खुदा के बारे में सिर्f यहि कहा ज सक्त है कि वो क्य नहेएन. खुदा स्हरीर नहेएन, असीमित नहेएन, अग्यान नहेएन. हर सकारात्मक गुण एक सीमा है, और इस्लिये मूर्तिपूजा.
 
-**Europe mein iska pariṇām**: Spinoza maimonidī tark ko uske parinām tak le jātā hai. Agar Khudā ke koī mānavarūpī guṇ naheen, to Khudā vyakti naheen — Khudā prakṛti hai (*Deus sive Natura*). Enlightenment ka dārśanik Khudā (deists ka Khudā, Voltaire ka, Jefferson ka) Maimonides ke secularīkṛt Khudā hai.
+**उरोपे में इस्क परिणाम्**: Spinoza मैमोनिदी तर्क को उस्के परिनाम तक ले जाता है. अगर खुदा के कोई मानवरूपी गुण नहेएन, तो खुदा व्यक्ति नहेएन — खुदा प्रकृति है (*Deus sive Natura*). Enlightenment क दार्शनिक खुदा (deists क खुदा, Voltaire क, Jefferson क) Maimonides के सेचुलरीकृत खुदा है.
 
-### Pavitra granthōn kī tarkātmak vyākhyā kī vidhi
+### पवित्र ग्रन्थ्ōन की तर्कात्मक व्याख्या की विधि
 
-**Averroes**: discourse ke teen star hain — rhetorical (janatā ke liye), dialectical (theologians ke liye), demonstrative (dārśanikōñ ke liye). Qur'ān teenoñ starōñ par ek sāth boltā hai. Falsafā dharm kī dushman naheen — yah uskā sarvochch star hai.
+**वेर्रोएस्**: discourse के तेएन स्तर हैन — rhetorical (जनता के लिये), dialectical (theologians के लिये), demonstrative (दार्शनिक्ōं के लिये). उर'आन तेएनों स्तर्ōं पर एक साथ बोल्ता है. अल्सआ धर्म की दुस्ह्मन नहेएन — यह उस्का सर्वोछ्छ स्तर है.
 
-**Maimonides**: *Guide for the Perplexed* ek vyākhyātmak manual hai jo shābdik arth (*peshat*) ko dārśanik arth se alag kartā hai. Creation, prophecy aur miracles kī baiblī kathāōñ ko dārśanik roop se paṛhnā hai, shābdik naheen.
+**अइमोनिदेस्**: *Guide for the Perplexed* एक व्याख्यात्मक manual है जो स्हाब्दिक अर्थ (*peshat*) को दार्शनिक अर्थ से अलग कर्ता है. Creation, prophecy और miracles की बैब्ली कथाōं को दार्शनिक रोओप से पऋह्ना है, स्हाब्दिक नहेएन.
 
-**Europe mein iska pariṇām**: Spinoza *Tractatus Theologico-Politicus* (1670) mein **ādhunik baiblī ālocnā** khojtā hai. Uski vidhi — Scripture ko « sirf Scripture se » vyākhyāt karnā, use aitihāsik dastāvez ke roop mein leṅ — maimonidī hermenutics ka āmūlīkarṇ hai, jo svayṁ averroist vidhi kī vārīs hai.
+**उरोपे में इस्क परिणाम्**: Spinoza *Tractatus Theologico-Politicus* (1670) में **आधुनिक बैब्ली आलोच्ना** खोज्ता है. उस्कि विधि — Scripture को « सिर्f Scripture से » व्याख्यात कर्ना, उसे अइतिहासिक दस्तावेz के रोओप में लेङ — मैमोनिदी हेर्मेनुतिच्स क आमूलीकर्ण है, जो स्वय्ं averroist विधि की वारीस है.
 
-### Rājnīti aur dharm ka pṛthakkaraṇ
+### राज्नीति और धर्म क पृथक्करण
 
-**Averroes**: falsafā ko theologians ke hastakṣep se mukt honā chahiye. Caliphs ko dogmatic jurists ke viruddh dārśanikōñ kī rakṣā karnī chahiye.
+**वेर्रोएस्**: अल्सआ को theologians के हस्तक्षेप से मुक्त होना छहिये. Caliphs को dogmatic jurists के विरुद्ध दार्शनिक्ōं की रक्षा कर्नी छहिये.
 
-**Maimonides**: nabī kī bhūmikā ādhyātmik utnī hī rājnītik hai. Law tarkātmak prashāsan ka auzār hai, sirf muktī ka naheen.
+**अइमोनिदेस्**: नबी की भूमिका आध्यात्मिक उत्नी ही राज्नीतिक है. Law तर्कात्मक प्रस्हासन क अउआर है, सिर्f मुक्ती क नहेएन.
 
-**Europe mein iska pariṇām**: dharmnirpekṣatā. Church aur State ka pṛthakkaraṇ averroist vibhed (dārśanik satya aur theological satya ke bīch) ka rājnītik parinām hai.
+**उरोपे में इस्क परिणाम्**: धर्म्निर्पेक्षता. Church और State क पृथक्करण averroist विभेद (दार्शनिक सत्य और theological सत्य के बीच) क राज्नीतिक परिनाम है.
 
-## 3. Hastaantaran kī do dhārāyeṁ {#s3}
+## 3. हस्तअन्तरन की do धारायें {#s3}
 
-### Averroist vanshāvalī: Kordobā -> Paris -> Padua -> Enlightenment
-
-```
-Averroes (Kordobā, 12vīñ śatābdī)
-    -> laitīn anuvād (Toledo, Michael Scot)
-        -> laitīn averroism (Siger of Brabant, Paris, 13vīñ śatābdī)
-            -> 1277 kī sazāeṁ (vishāl prabhāv ka pramāṇ)
-                -> Paduan averroism (Pomponazzi, 16vīñ śatābdī)
-                    -> naturalism, ātmā kī mṛtyu
-                        -> Spinoza (Amsterdam, 17vīñ śatābdī)
-                            -> Enlightenment (18vīñ śatābdī)
-```
-
-**Virodhābhās**: Averroes, islāmī duniyā mein asvíkṛt aur jalāyā gayā, īsāī vishvavidyālayōñ ka *vah* dārśanik ban jātā hai. 1255 mein, Aristotle par uske ṭīke Paris mein *āvaśyak* hain. Thomas Aquinas Averroes ke *viruddh* likhte hain — lekin us framework mein jo Averroes ne tay kiya. Vahī Averroes hai jo bahs ke niyam tay kartā hai.
-
-### Maimonidī vanshāvalī: Kordobā -> Provence -> Amsterdam -> Enlightenment
+### Averroist वन्स्हावली: कोर्दोबा -> Paris -> Padua -> Enlightenment
 
 ```
-Maimonides (Kordobā -> Cairo, 12vīñ śatābdī)
-    -> Guide ka ibrānī mein anuvād (Samuel ibn Tibbon, Provence, 1204)
-        -> maimonidī vivād (13vīñ śatābdī)
-            -> itālī yahūdī falsafā (15vīñ-16vīñ śatābdī)
-                -> Amsterdam kī sefardī samudāy (17vīñ śatābdī)
-                    -> Spinoza (Guide valī library)
-                        -> TTP (1670): baiblī ālocnā
+Averroes (कोर्दोबा, 12वीं शताब्दी)
+    -> लैतीन अनुवाद (Toledo, Michael Scot)
+        -> लैतीन averroism (Siger ओf Brabant, Paris, 13वीं शताब्दी)
+            -> 1277 की सआएं (विस्हाल प्रभाव क प्रमाण)
+                -> Paduan averroism (Pomponazzi, 16वीं शताब्दी)
+                    -> naturalism, आत्मा की मृत्यु
+                        -> Spinoza (Amsterdam, 17वीं शताब्दी)
+                            -> Enlightenment (18वीं शताब्दी)
+```
+
+**इरोधाभास्**: Averroes, इस्लामी दुनिया में अस्वíकृत और जलाया गया, ईसाई विस्ह्वविद्यालय्ōं क *vah* दार्शनिक बन जाता है. 1255 में, Aristotle पर उस्के टीके Paris में *āvaśyak* हैन. Thomas Aquinas Averroes के *viruddh* लिख्ते हैन — लेकिन उस framework में जो Averroes ने तय किय. वही Averroes है जो बह्स के नियम तय कर्ता है.
+
+### मैमोनिदी वन्स्हावली: कोर्दोबा -> Provence -> Amsterdam -> Enlightenment
+
+```
+Maimonides (कोर्दोबा -> Cairo, 12वीं शताब्दी)
+    -> Guide क इब्रानी में अनुवाद (Samuel ibn Tibbon, Provence, 1204)
+        -> मैमोनिदी विवाद (13वीं शताब्दी)
+            -> इताली यहूदी अल्सआ (15वीं-16वीं शताब्दी)
+                -> Amsterdam की सेअर्दी समुदाय (17वीं शताब्दी)
+                    -> Spinoza (Guide वली library)
+                        -> TTP (1670): बैब्ली आलोच्ना
                             -> Enlightenment
 ```
 
-**Bhautik pramāṇ**: Spinoza kī library ke inventory mein *Guide for the Perplexed* hai. TTP spasht roop se Maimonides ko cite kartā hai. Yeh koī vikīrṇ prabhāv naheen — yah ek seedhā aur pramāṇit vansh hai.
+**हौतिक प्रमाण्**: Spinoza की library के inventory में *Guide for the Perplexed* है. TTP स्पस्ह्त रोओप से Maimonides को चिते कर्ता है. येह कोई विकीर्ण प्रभाव नहेएन — यह एक सेएधा और प्रमाणित वन्स्ह है.
 
-## 4. Europe par Kordobā ka ṛṇ — sārāṁś sāranī {#s4}
+## 4. Europe पर कोर्दोबा क ऋण — सारांश सारनी {#s4}
 
-| Enlightenment ka sangyā | Kordobī srot | Madhyasth vyakti | Parinām |
+| Enlightenment क सन्ग्या | कोर्दोबी स्रोत | मध्यस्थ व्यक्ति | परिनाम |
 |------------------------|--------------|------------------|---------|
-| Tark ki svāyattatā | Averroes: double truth | Laitīn averroism, Padua | Kant: *Sapere aude* |
-| Avyakti naheen Khudā | Maimonides: negative theology | Itālī yahūdī falsafā | Spinoza: *Deus sive Natura* |
-| Baiblī ālocnā | Maimonides: tarkātmak hermenutics | Sefardī diáspora | Spinoza: TTP (1670) |
-| Śraddhā/tark ka pṛthakkaraṇ | Averroes: discourse ke teen star | Thomas Aquinas (ālocnātmak vārīs) | Dharmnirpekṣatā |
-| Dharmī sahiṣṇutā | Maimonides + Averroes: rāstōñ kī bahul śakti | Servetus (śahīd), Castellio | Locke, Voltaire |
-| Vaigyān̄ik vidhi | Ibn al-Haytham (prakāśikī), Averroes (anubhavvād) | Roger Bacon | Galileo, Newton |
-| Vishvavidyālay sansthā ke roop mein | Aristotle Paris mein āvaśyak (Averroes ke dvārā) | Escolástica | Ādhunik vishvavidyālay vyavasthā |
+| तर्क कि स्वायत्तता | Averroes: double truth | लैतीन averroism, Padua | Kant: *Sapere aude* |
+| अव्यक्ति नहेएन खुदा | Maimonides: negative theology | इताली यहूदी अल्सआ | Spinoza: *Deus sive Natura* |
+| बैब्ली आलोच्ना | Maimonides: तर्कात्मक हेर्मेनुतिच्स | सेअर्दी दिáस्पोर | Spinoza: TTP (1670) |
+| Śरद्धा/तर्क क पृथक्करण | Averroes: discourse के तेएन स्तर | Thomas Aquinas (आलोच्नात्मक वारीस) | धर्म्निर्पेक्षता |
+| धर्मी सहिष्णुता | Maimonides + Averroes: रास्त्ōं की बहुल शक्ति | Servetus (शहीद), Castellio | Locke, Voltaire |
+| वैग्यान̄इक विधि | Ibn al-Haytham (प्रकाशिकी), Averroes (अनुभव्वाद) | Roger Bacon | Galileo, Newton |
+| विस्ह्वविद्यालय सन्स्था के रोओप में | Aristotle Paris में आवश्यक (Averroes के द्वारा) | एस्चोलáस्तिच | Āधुनिक विस्ह्वविद्यालय व्यवस्था |
 
-## 5. Teen vākhyōñ mein pakṣa {#s5}
+## 5. तेएन वाख्य्ōं में पक्ष {#s5}
 
-Europe akelā naheen sochegā. Yūropī enlightenment 12vīñ śatābdī ke Kordobā mein ek muslim aur ek yahūdī dvārā kholī gayī bahs ka secularīkarṇ hai. Averroes aur Maimonides ko enlightenment kī kathā se mitā denā aise hai jaise kisi imārat kī buniyād mitā kar ye da'vā kiya jaye ki vo havā mein ṭikī hai.
+Europe अकेला नहेएन सोछेगा. यूरोपी enlightenment 12वीं शताब्दी के कोर्दोबा में एक muslim और एक यहूदी द्वारा खोली गयी बह्स क सेचुलरीकर्ण है. Averroes और Maimonides को enlightenment की कथा से मिता देना अइसे है जैसे किसि इमारत की बुनियाद मिता कर ये द'वआ किय जये कि वो हवा में टिकी है.
 
-## 6. Bachī huī savāl {#s6}
+## 6. बछी हुई सवाल {#s6}
 
-Agar Averroes aur Maimonides ek hi jagah par ek hi samasyā se shurū karte hain, to maimonidī vansh Spinoza kyun paida kartā hai jabki averroist vansh muslim duniyā mein iske tulya kuchh naheen banātā?
+अगर Averroes और Maimonides एक हि जगह पर एक हि समस्या से स्हुरू कर्ते हैन, तो मैमोनिदी वन्स्ह Spinoza क्युन पैद कर्ता है जब्कि averroist वन्स्ह muslim दुनिया में इस्के तुल्य कुछ्ह नहेएन बनाता?
 
-Jawāb — gair-essentialist lekin aitihāsik:
+जवाब — गैर-essentialist लेकिन अइतिहासिक:
 
-1. **Yahūdī diáspora** granth ko le jātī hai. Yahūdī, ek Book ke People bina territory ke, ṭīkā ke dvārā surakshit aur sanvāhit karte hain. Pustikeṅ unke sāth yātrā kartī hain.
-2. **Islāmī kendrīkaraṇ** bahs ko dabātā hai. Mamluks aur phir Ottomans dvārā majbūt kiya gayā Ash'arite Sunnism, *falsafa* ko hāśiye par rakhta hai.
-3. **Printing press**: *Guide for the Perplexed* 1520 mein (Rome) chhapī, phir vyāpak roop se prasārit. Averroes ke ṭīke Venice mein chhape. Ottoman duniyā 18vīñ śatābdī tak arabī akṣarōñ mein chhāpnā mana kartī hai.
-4. **Dutch sahiṣṇutā**: Spinoza TTP ko (chhupen nām se) Amsterdam mein prakāśit kar saktā hai. Islāmī duniyā mein koī tulya sthal naheen.
+1. **अहूदी दिáस्पोर** ग्रन्थ को ले जाती है. यहूदी, एक Book के People बिन territory के, टीका के द्वारा सुरक्स्हित और सन्वाहित कर्ते हैन. पुस्तिकेङ उन्के साथ यात्रा कर्ती हैन.
+2. **स्लामी केन्द्रीकरण्** बह्स को दबाता है. Mamluks और फिर Ottomans द्वारा मज्बूत किय गया अस्ह'अरिते Sunnism, *falsafa* को हाशिये पर रख्त है.
+3. **रिन्तिन्ग प्रेस्स्**: *Guide for the Perplexed* 1520 में (Rome) छ्हपी, फिर व्यापक रोओप से प्रसारित. Averroes के टीके Venice में छ्हपे. Ottoman दुनिया 18वीं शताब्दी तक अरबी अक्षर्ōं में छ्हाप्ना मन कर्ती है.
+4. **उत्छ सहिष्णुता**: Spinoza TTP को (छ्हुपेन नाम से) Amsterdam में प्रकाशित कर सक्ता है. इस्लामी दुनिया में कोई तुल्य स्थल नहेएन.
 
-Averroes ka vansh bach jātā hai — lekin yeh *yūrop mein* bachta hai, muslim duniyā mein naheen. Laitīn averroism hi enlightenment tak le jātā hai, koī islāmī averroism jo kabhī vikas naheen kar sakā.
+Averroes क वन्स्ह बछ जाता है — लेकिन येह *yūrop mein* बछ्त है, muslim दुनिया में नहेएन. लैतीन averroism हि enlightenment तक ले जाता है, कोई इस्लामी averroism जो कभी विकस नहेएन कर सका.
 
-## 7. Pārsparik sandarbh {#s7}
+## 7. पार्स्परिक सन्दर्भ {#s7}
 
-- Spinoza vansh: [Maimonides, vo Spinoza jo islāmī duniyā mein kabhī naheen huā?](../maimonides-spinoza/)
-- Tark aur dharmnirpekṣatā: [Semitic duniyā mein dharmnirpekṣatā aur tark](../semitic-reason/)
-- Aitihāsik sandarbh: [Islām, yūrop aur Mongol: miln kī kālabaddhatā](../islam-europe-chronology/)
-- Rahasyavād: [Zohar — yūropī punarjaagaran kī mātṛkā ke roop mein Kordobā ka rahasyavād](../zohar-cordoba-mysticism/)
-- Chhupāv: [Ṛṇ ka chhupāv — yūrop ne Kordobā ko apnī kathā se kaise mitāyā](../debt-concealment/)
+- Spinoza वन्स्ह: [Maimonides, vo Spinoza jo islāmī duniyā mein kabhī naheen huā?](../maimonides-spinoza/)
+- तर्क और धर्म्निर्पेक्षता: [Semitic duniyā mein dharmnirpekṣatā aur tark](../semitic-reason/)
+- अइतिहासिक सन्दर्भ: [Islām, yūrop aur Mongol: miln kī kālabaddhatā](../islam-europe-chronology/)
+- रहस्यवाद: [Zohar — yūropī punarjaagaran kī mātṛkā ke roop mein Kordobā ka rahasyavād](../zohar-cordoba-mysticism/)
+- छ्हुपाव: [Ṛṇ ka chhupāv — yūrop ne Kordobā ko apnī kathā se kaise mitāyā](../debt-concealment/)

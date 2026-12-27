@@ -1,5 +1,5 @@
 ---
-title: "Al-Ghazālī: falsafa ke khilāf ek title"
+title: "Al-हआली: falsafa के खिलाf एक title"
 lang: hi
 pair: ghazali-title-against-philosophy
 category: philosophy
@@ -9,126 +9,126 @@ tags: ["Ghazali", "Falsafa", "Takfir", "K-F-R", "Kāfir", "Mongols", "Sunnisme",
 draft: false
 author: "Gregory L."
 date: 2026-12-26
-description: "Al-Ghazālī ki Tahāfut ka title poori falsafa ki nindā karta hai aur kāfir shabd falsafa ke logon ko dīn se khārj karta hai: 1258 ke baad sunnī duniyā ek darvāza band kartī hai jise Europe dobāra kholta hai."
+description: "Al-हआली कि अहाउत क title पोओरि falsafa कि निन्दा कर्त है और काइर स्हब्द falsafa के लोगोन को दीन से खार्ज कर्त है: 1258 के बअद सुन्नी दुनिया एक दर्वाअ बन्द कर्ती है जिसे Europe दोबार खोल्त है."
 ---
 
-**Sār.** Takrīban 1095 mein, al-Ghazālī ne falsafa ke khilāf ek kitāb likhī. Uska title, *Tahāfut al-falāsifa*, « falsāfiyon ki ghalatī », poori falsafa ki nindā karta hai, hālānki kitāb mein sirf bees nazariye bahas hoti hain. Akhir mein vah *kāfir* ki baat karta hai, yaanī un logon ki jo in mein se teen nazariye sikhāte hain. 1258 mein Mongol Baghdād ko tabāh kar dete hain. Sunnī duniyā svayam mein simat jātī hai, aur āzād falsafa dīnī talīm mein apnā sthān kho baithtā hai. Al-Ghazālī ka title pehle se hi is darvāze ko band karne ka bahāna deta tha. Europe ne, dūsrī or, in vidvānōn ko tarjumā kiya aur unke savālōn ko aage baḍhāyā, Galileo aur Spinoza tak.
+**आर.** तक्रीबन 1095 में, al-घआली ने falsafa के खिलाf एक किताब लिखी. उस्क title, *Tahāfut al-falāsifa*, « अल्साइयोन कि घलती », पोओरि falsafa कि निन्दा कर्त है, हालान्कि किताब में सिर्f बेएस नअरिये बहस होति हैन. अखिर में वह *kāfir* कि बअत कर्त है, यअनी उन लोगोन कि जो in में से तेएन नअरिये सिखाते हैन. 1258 में मोन्गोल बघ्दाद को तबाह कर देते हैन. सुन्नी दुनिया स्वयम में सिमत जाती है, और आआद falsafa दीनी तलीम में अप्ना स्थान खो बैथ्ता है. Al-घआली क title पेह्ले से हि is दर्वाए को बन्द कर्ने क बहान देत थ. Europe ने, दूस्री or, in विद्वान्ōन को तर्जुमा किय और उन्के सवाल्ōन को अअगे बढाया, Galileo और Spinoza तक.
 
-## 1. Title poori falsafa ki nindā karta hai {#s1}
+## 1. Title पोओरि falsafa कि निन्दा कर्त है {#s1}
 
-*Tahāfut al-falāsifa* ka matlab hai « falsāfiyon ki ghalatī ». Kuch falsāfiyon ki nahi: **sab** falsāfiyon ki.
+*Tahāfut al-falāsifa* क मत्लब है « अल्साइयोन कि घलती ». कुछ अल्साइयोन कि नहि: **सब्** अल्साइयोन कि.
 
-Kitāb apne title se zyāda sateek hai. Al-Ghazālī us mein bees nazariye dekhte hain. Un mein se satrah galat aur sahī aqidah ke khilāf, aur teen islām ke sāth na-mumkin hain. Vah na riyāzī ko radd karta hai, na mantiq ko, na falakiyāt ko. Yahan tak ki vah likhte hain ki dīn ke nām par grahan ki scientific tafsīr se kampān karna dīn ko nuksān pahuñchātā hai.
+किताब अप्ने title से याद सतेएक है. Al-घआली उस में बेएस नअरिये देख्ते हैन. उन में से सत्रह गलत और सही अइदह के खिलाf, और तेएन इस्लाम के साथ न-मुम्किन हैन. वह न रियाई को रद्द कर्त है, न मन्तिq को, न अलकियात को. यहन तक कि वह लिख्ते हैन कि दीन के नाम पर ग्रहन कि scientific तसीर से कम्पान कर्न दीन को नुक्सान पहुंछाता है.
 
-Lekin ek title ek kitāb se zyāda yaad rehta hai. Jo sirf title jānta hai, vah samajhtā hai: falsafa galat hai, aur falsāfī galat hain. Title isliye kitāb se zyāda nindā karta hai.
+लेकिन एक title एक किताब से याद यअद रेह्त है. जो सिर्f title जान्त है, वह समझ्ता है: falsafa गलत है, और अल्साई गलत हैन. Title इस्लिये किताब से याद निन्दा कर्त है.
 
-## 2. Falsāfiyon par lagāyā gayā shabd *kāfir* {#s2}
+## 2. अल्साइयोन पर लगाया गया स्हब्द *kāfir* {#s2}
 
-Is nindā ke sāth ek shabd judtā hai: *kāfir*. Al-Ghazālī ise un logon par lagāte hain jo sikhāte hain ki:
+Is निन्दा के साथ एक स्हब्द जुद्ता है: *kāfir*. Al-घआली इसे उन लोगोन पर लगाते हैन जो सिखाते हैन कि:
 
-1. duniyā abadī hai;
-2. Allāh kulli qawānīn jānta hai, lekin har khusūsī vāqiʿā nahi jānta;
-3. jisme murde dobārā zinda nahi honge.
+1. दुनिया अबदी है;
+2. अल्लाह कुल्लि अवानीन जान्त है, लेकिन हर खुसूसी वाइʿआ नहि जान्त;
+3. जिस्मे मुर्दे दोबारा इन्द नहि होन्गे.
 
-Jadd **K-F-R** ka matlab hai « dhaknā ». *Kāfir* vah hai jo sach ko dhak deta hai. Qur'ān mein yahi lafz kisan ko bhi kehte hain, jo beej ko mitti se dhak deta hai (57:20).
+जद्द **K-F-र्** क मत्लब है « धक्ना ». *Kāfir* वह है जो सछ को धक देत है. Qur'आन में यहि लfz किसन को भि केह्ते हैन, जो बेएज को मित्ति से धक देत है (57:20).
 
-Falsāfiyon par lagāyā gayā, yeh shabd bahas ki iniyat badal deta hai. « Tum galat ho » jawāb māngtā hai. « Tum *kāfir* ho » bahas khatam kar deta hai, kyonki falsāfī ab ek galat muslim nahi raha: vah islām se bāhar hai. Al-Ghazālī ke nazdīk, use maut ke ghāt utārā ja sakta hai.
+अल्साइयोन पर लगाया गया, येह स्हब्द बहस कि इनियत बदल देत है. « तुम गलत हो » जवाब मान्ग्ता है. « तुम *kāfir* हो » बहस खतम कर देत है, क्यों्कि अल्साई अब एक गलत muslim नहि रह: वह इस्लाम से बाहर है. Al-घआली के नदीक, उसे मौत के घात उतारा ज सक्त है.
 
-*Falāsifa* shabd khud yūnānī *philosophia* se āyā hai. Dono shabd milkar falsāfī ko do dafā ajnabī banāte hain: us nām se jo vah rakhtā hai aur us īmān se jo us se chhīn liyā jātā hai.
+*Falāsifa* स्हब्द खुद यूनानी *philosophia* से आया है. दोनो स्हब्द मिल्कर अल्साई को do दआ अज्नबी बनाते हैन: उस नाम से जो वह रख्ता है और उस ईमान से जो उस से छ्हीन लिया जाता है.
 
-## 3. Mongolon se pehle: al-Ghazālī aur Averroes {#s3}
+## 3. मोन्गोलोन से पेह्ले: al-घआली और Averroes {#s3}
 
-| Tārīkh | Vāqiʿā |
+| तारीख | वाइʿआ |
 |---|---|
-| 1058 | Al-Ghazālī ka janm, Fārs mein |
-| takrīban 1095 | *Tahāfut al-falāsifa* |
-| 1111 | Al-Ghazālī ka inteqāl |
-| takrīban 1180 | Averroes unka jawāb dete hain, Cordoba mein |
-| 1236 | Cordoba īsāiyon ke haath lag jātā hai |
-| **1258** | **Mongol Baghdād ko tabāh karte hain** |
-| 1259 | Mongol hukmarānī ke taht Maragha ka marasad banāyā jātā hai |
+| 1058 | Al-घआली क जन्म, आर्स में |
+| तक्रीबन 1095 | *Tahāfut al-falāsifa* |
+| 1111 | Al-घआली क इन्तेआल |
+| तक्रीबन 1180 | Averroes उन्क जवाब देते हैन, Cordoba में |
+| 1236 | Cordoba ईसाइयोन के हअथ लग जाता है |
+| **1258** | **ओन्गोल बघ्दाद को तबाह कर्ते हैन्** |
+| 1259 | मोन्गोल हुक्मरानी के तह्त Maragha क मरसद बनाया जाता है |
 
-Al-Ghazālī is tarah Baghdād ki tabāhī se poora saal **pehle** jeete rahe. Vah is shehar mein parhāte the jab vah ab bhi ilm ka ek barra markaz thā. Unke zamāne mein falsafa ab bhi apnā difāʿ kar sakti hai. Averroes takrīban 1180 mein *Tahāfut al-Tahāfut* mein aisa karte hain. Vah yeh bhi kehte hain ki kisi falsāfī ko *kāfir* yaqīnan declare nahi kiya ja sakta, kyonki ulamā in savālōn par hamesha ek mat nahi rahe.
+Al-घआली is तरह बघ्दाद कि तबाही से पोओर सअल **पेह्ले** जेएते रहे. वह is स्हेहर में पर्हाते the जब वह अब भि इल्म क एक बर्र मर्कz था. उन्के अमाने में falsafa अब भि अप्ना दिआʿ कर सक्ति है. Averroes तक्रीबन 1180 में *Tahāfut al-Tahāfut* में अइस कर्ते हैन. वह येह भि केह्ते हैन कि किसि अल्साई को *kāfir* यईनन देच्लरे नहि किय ज सक्त, क्यों्कि उलमा in सवाल्ōन पर हमेस्ह एक मत नहि रहे.
 
-## 4. 1258 ke baad: darvāza band hota hai {#s4}
+## 4. 1258 के बअद: दर्वाअ बन्द होत है {#s4}
 
-1258 mein Mongol Baghdād lete hain aur khalīfā ko qatl kar dete hain. Arab sunnī duniyā apnā dār al-khilāfa aur kuch kitābkhāne kho baithtī hai. Cordoba bāīs saal pehle hi gir chukā thā. Arab falsafa ke do barhe markaz mit chuke the.
+1258 में मोन्गोल बघ्दाद लेते हैन और खलीआ को अत्ल कर देते हैन. Arab सुन्नी दुनिया अप्ना dār al-खिलाअ और कुछ किताब्खाने खो बैथ्ती है. Cordoba बाईस सअल पेह्ले हि गिर छुका था. Arab falsafa के do बर्हे मर्कz मित छुके the.
 
-Ek khatre mein do duniyā pehle bachāv chahti hai. Cairo mein mamālīk ke taht, jo jamāʿat ko ekjutta karta hai vah mehfooz kiya jātā hai: qānūn, hadīs, aqidah. Falsafa, jo savāl uṭhātī hai, khatarnāk lagti hai.
+एक खत्रे में do दुनिया पेह्ले बछाव छह्ति है. Cairo में ममालीक के तह्त, जो jamāʿat को एक्जुत्त कर्त है वह मेह्ओओz किय जाता है: आनून, हदीस, अइदह. Falsafa, जो सवाल उठाती है, खतर्नाक लग्ति है.
 
-Tabhī al-Ghazālī ka title poori taqat hasil karta hai. Ye ek tayyār jawāb deta hai: falsāfī pehle se refute ho chuke hain, aur sab se zyāda moʿtabar sunnī ālim ke zariye. Ab unhe parhnā zaroori nahi raha.
+तभी al-घआली क title पोओरि तअत हसिल कर्त है. ये एक तय्यार जवाब देत है: अल्साई पेह्ले से रेउते हो छुके हैन, और सब से याद मोʿतबर सुन्नी आलिम के अरिये. अब उन्हे पर्ह्ना अरोओरि नहि रह.
 
-Shakk Mongolon se pehle shuru ho chukā thā. Ibn al-Salāh, hadīs ka ālim jo 1245 mein marā, sultān se darkhāst kar chukā thā ki dīnī madāris se un logon ko nikālā jaye jo falsafa parhāte hain. 1258 ki tabāhī ne isliye yeh rad-e-amal paida nahi kiya. Us ne ise mazboot kiya.
+स्हक्क मोन्गोलोन से पेह्ले स्हुरु हो छुका था. Ibn al-सलाह, हदीस क आलिम जो 1245 में मरा, सुल्तान से दर्खास्त कर छुका था कि दीनी मदारिस से उन लोगोन को निकाला जये जो falsafa पर्हाते हैन. 1258 कि तबाही ने इस्लिये येह रद-ए-अमल पैद नहि किय. उस ने इसे मबोओत किय.
 
-## 5. Kya poori tarah band? {#s5}
+## 5. क्य पोओरि तरह बन्द? {#s5}
 
-Band honā sach hai, lekin poori tarah nahi.
+बन्द होना सछ है, लेकिन पोओरि तरह नहि.
 
-**Kya band hota hai.** Arab sunnī talīm mein falsafa ab āzād aur salīm-shuda shuda shoba nahi rahā. Averroes ke yahan takrīban koi vāris nahi. Uske qārī zyāda tar yahūdī aur īsāī hain, Europe mein.
+**य बन्द होत है.** Arab सुन्नी तलीम में falsafa अब आआद और सलीम-स्हुद स्हुद स्होब नहि रहा. Averroes के यहन तक्रीबन कोइ वारिस नहि. उस्के आरी याद तर यहूदी और ईसाई हैन, Europe में.
 
-**Kya jārī rehta hai.** Maragha ka marasad Fārs mein Baghdād girne ke ek saal baad banāyā jātā hai, Mongolon ke apne paise se. 14vīñ sadī mein Damascus mein Ibn al-Shatir sayyāron ki harakat ke naye model banāte hain. Mantiq ab bhi parhāyā jātā hai, aur falsafa Fārs mein jārī hai.
+**य जारी रेह्त है.** Maragha क मरसद आर्स में बघ्दाद गिर्ने के एक सअल बअद बनाया जाता है, मोन्गोलोन के अप्ने पैसे से. 14वीं सदी में Damascus में Ibn al-Shatir सय्यारोन कि हरकत के नये मोदेल बनाते हैन. मन्तिq अब भि पर्हाया जाता है, और falsafa आर्स में जारी है.
 
-Ilm isliye jārī rehta hai, lekin har savāl poochhne ki āzādī kam ho jātī hai. Sayyāron ka chalna hisāb kiya ja sakta hai; yeh khatarnāk ho jātā hai ki poochha jaye ki duniyā abadī hai ya koi muqaddas nas kitni tarah banī.
+इल्म इस्लिये जारी रेह्त है, लेकिन हर सवाल पोओछ्ह्ने कि आआदी कम हो जाती है. सय्यारोन क छल्न हिसाब किय ज सक्त है; येह खतर्नाक हो जाता है कि पोओछ्ह जये कि दुनिया अबदी है य कोइ मुअद्दस नस कित्नि तरह बनी.
 
-## 6. Jo yahan band hota hai vah wahan khulta hai: Galileo se Spinoza tak {#s6}
+## 6. जो यहन बन्द होत है वह वहन खुल्त है: Galileo से Spinoza तक {#s6}
 
-Jab falsafa arab sunnī talīm mein apnā sthān kho baithtā hai, Europe islāmī zamīn ke vidvānōn ko parh rahā hota hai.
+जब falsafa arab सुन्नी तलीम में अप्ना स्थान खो बैथ्ता है, Europe इस्लामी अमीन के विद्वान्ōन को पर्ह रहा होत है.
 
-Tarjume 1258 se pehle shuru ho chuke the. 12vīñ sadī ke Toledo mein Gerard of Cremona aur dūsron ne uloom aur falsafa ki kitāben arabī se lātīnī mein tarjumā kīn. Averroes ko takrīban 1220-1230 mein tarjumā kiya gayā, uski maut ke takrīban tees saal baad. Europe ke varsity use « the Commentator » kehte hain. Tabīʿī falsafa, nafs ka mutāla aur mābarā'ī ilāhiyāt is se tabdīl huī.
+तर्जुमे 1258 से पेह्ले स्हुरु हो छुके the. 12वीं सदी के Toledo में Gerard ओf Cremona और दूस्रोन ने उलोओम और falsafa कि किताबेन arabī से लातीनी में तर्जुमा कीन. Averroes को तक्रीबन 1220-1230 में तर्जुमा किय गया, उस्कि मौत के तक्रीबन तेएस सअल बअद. Europe के वर्सित्य उसे « the Commentator » केह्ते हैन. तबीʿई falsafa, नस क मुताल और माबरा'ई इलाहियात is से तब्दील हुई.
 
-Band hone ne isliye yeh intiqāl paida nahi kiya. Is ne is ka asar badal diyā. Jo savāl arab sunnī madāris mein ab salīm-shuda sthān nahi rakhte the, woh īsāī varsityon aur yahūdī jamāʿaton mein zinda rahe. Mushtarak virāsat ne wahan apne sab se āzād vāris paye.
+बन्द होने ने इस्लिये येह इन्तिआल पैद नहि किय. Is ने is क असर बदल दिया. जो सवाल arab सुन्नी मदारिस में अब सलीम-स्हुद स्थान नहि रख्ते the, वोह ईसाई वर्सित्योन और यहूदी jamāʿअतोन में इन्द रहे. मुस्ह्तरक विरासत ने वहन अप्ने सब से आआद वारिस पये.
 
-Do misālēn:
+Do मिसाल्ēन:
 
-- **Galileo (1564-1642).** Takrīban 1590 mein Pisa mein unhōne jism ki harakat par likhā. Woh bahs jis se unhe virāsat mili us mein Aristotle ka muqāblā Ibn Bajja se hotā hai, lātīniyon ka Avempace, Zaragoza ka falsāfī jo 1138 mein marā. Europe Ibn Bajja ke afkār jānta hai kyonki Averroes ne un par bahs ki. Kuch murakkhīn Galileo ke pehli daon ko Ibn Bajja ke afkār se jorhte hain.
-- **Spinoza (1632-1677).** Unhōne Maimonides ko parhā, jo Cordoba mein paida hue, jinhōne apnī *Guide for the Perplexed* arabī mein likhī aur Al-Farabi aur Avicenna se ghizā liya. Unhōne apnī *Theological-Political Treatise* (1670) mein unka zikr kiya aur naqd kī. Wahan woh kehte hain ki Bible ko ek aisi nas ke taur par parhā jaye jis ki ek tārīkh ho. 1672 mein Johannes Bouwmeester, jo unhe jānta thā, ne bahut sambhav hai ki Ibn Tufayl ke falsafī novel *Hayy ibn Yaqzan* ka Dutch mein tarjumā kiya.
+- **अलिलेओ (1564-1642).** तक्रीबन 1590 में Pisa में उन्ह्ōने जिस्म कि हरकत पर लिखा. वोह बह्स जिस से उन्हे विरासत मिलि उस में Aristotle क मुआब्ला Ibn Bajja से होता है, लातीनियोन क Avempace, Zaragoza क अल्साई जो 1138 में मरा. Europe Ibn Bajja के अकार जान्त है क्यों्कि Averroes ने उन पर बह्स कि. कुछ मुरक्खीन Galileo के पेह्लि दओन को Ibn Bajja के अकार से जोर्ह्ते हैन.
+- **पिनोअ (1632-1677).** उन्ह्ōने Maimonides को पर्हा, जो Cordoba में पैद हुए, जिन्ह्ōने अप्नी *Guide for the Perplexed* arabī में लिखी और Al-Farabi और Avicenna से घिआ लिय. उन्ह्ōने अप्नी *Theological-Political Treatise* (1670) में उन्क इक्र किय और नद की. वहन वोह केह्ते हैन कि Bible को एक अइसि नस के तौर पर पर्हा जये जिस कि एक तारीख हो. 1672 में Johannes Bouwmeester, जो उन्हे जान्त था, ने बहुत सम्भव है कि Ibn Tufayl के अल्सई novel *Hayy ibn Yaqzan* क Dutch में तर्जुमा किय.
 
-Galileo scientific revolution se talluq rakhta hai, aur Spinoza enlightenment ki taiyārī karta hai. Dono ko bhi sazā milī: Galileo ko 1633 mein Church ne, Spinoza ko 1656 mein uski jamāʿat ne. Europe bhi darvāze band karta thā. Lekin wahan koi taqat sab madāris, sab shehar aur sab printing press ko control nahi kartī thī: yahan band karda ek nazariya dūsrī jagah publish ho sakta thā.
+Galileo scientific revolution से तल्लुq रख्त है, और Spinoza enlightenment कि तैयारी कर्त है. दोनो को भि सआ मिली: Galileo को 1633 में Church ने, Spinoza को 1656 में उस्कि jamāʿat ने. Europe भि दर्वाए बन्द कर्त था. लेकिन वहन कोइ तअत सब मदारिस, सब स्हेहर और सब printing press को चोन्त्रोल नहि कर्ती थी: यहन बन्द कर्द एक नअरिय दूस्री जगह पुब्लिस्ह हो सक्त था.
 
-Enlightenment ke aur bhi asbāb hain: printing press, Reform, dīnī jungēn, nayī uloom. Woh sirf Arabon ko parhne se paida nahi hua. Lekin is par unka qarz hai, aur Europe aksar ise bhūl jātā hai.
+Enlightenment के और भि अस्बाब हैन: printing press, रेओर्म, दीनी जुन्ग्ēन, नयी उलोओम. वोह सिर्f अरबोन को पर्ह्ने से पैद नहि हुअ. लेकिन is पर उन्क अर्z है, और Europe अक्सर इसे भूल जाता है.
 
-## 7. Natīja: kitāb ki dīn ya jamāʿat ki dīn? {#s7}
+## 7. नतीज: किताब कि दीन य jamāʿat कि दीन? {#s7}
 
-Ek dīn ko do tarīqōn se define kiya ja sakta hai.
+एक दीन को do तरीqōन से देइने किय ज सक्त है.
 
-- **Ek kitāb se.** Mo'min parhta hai, muqāblā karta hai, ta'vīl karta hai. Jo galat ho use argument se durust kiya jātā hai.
-- **Ek jamāʿat se.** Mo'min woh hai jo dūsron ki tarah sochta hai. Jo alag sochta hai use khārj kiya jātā hai.
+- **क किताब से.** मो'मिन पर्ह्त है, मुआब्ला कर्त है, त'वईल कर्त है. जो गलत हो उसे argument से दुरुस्त किय जाता है.
+- **क jamāʿat से.** मो'मिन वोह है जो दूस्रोन कि तरह सोछ्त है. जो अलग सोछ्त है उसे खार्ज किय जाता है.
 
-Sunniyat apne nām mein dono rakhti hai: *ahl al-sunna wa-l-jamāʿa*, « sunnat aur jamāʿat ke log ». Jab *kāfir* shabd kisi nazariye ka jawāb ban jātā hai, jamāʿat kitāb par ghālib ho jātī hai.
+सुन्नियत अप्ने नाम में दोनो रख्ति है: *ahl al-sunna wa-l-jamāʿa*, « सुन्नत और jamāʿat के लोग ». जब *kāfir* स्हब्द किसि नअरिये क जवाब बन जाता है, jamāʿat किताब पर घालिब हो जाती है.
 
-Dīnī tārīkh is se zyāda mutassir hotī hai, bajuz falakiyāt ke. Murakkhīn poochhta hai ki koi nas kab likhī gayī, kis ne likhī, kis hālāt mein. Agar use jawāb mile « kya tum ab bhi muslim ho? », toh uska kaam namumkin ho jātā hai. 1995 mein Cairo mein ek adālat ne Nasr Hamid Abu Zayd ko murtad declare kiya, ek university scholar jo dīnī nasoos ko tanqīdī nazar se parhta thā. Uske afkār ko refute nahi kiya gaya: uske nikāh ko mansūkh kar diyā gayā.
+दीनी तारीख is से याद मुतस्सिर होती है, बजुz अलकियात के. मुरक्खीन पोओछ्ह्त है कि कोइ नस कब लिखी गयी, किस ने लिखी, किस हालात में. अगर उसे जवाब मिले « क्य तुम अब भि muslim हो? », तोह उस्क कअम नमुम्किन हो जाता है. 1995 में Cairo में एक अदालत ने Nasr Hamid Abu Zayd को मुर्तद देच्लरे किय, एक उनिवेर्सित्य scholar जो दीनी नसोओस को तन्ईदी नअर से पर्ह्त था. उस्के अकार को रेउते नहि किय गय: उस्के निकाह को मन्सूख कर दिया गया.
 
-Yeh sirf islām ka masla nahi. Paris ne 1277 mein Averroes se āye hue theses ki sazā dī, aur Amsterdam ki yahūdī jamāʿat ne 1656 mein Spinoza ko khārj kiya.
+येह सिर्f इस्लाम क मस्ल नहि. Paris ने 1277 में Averroes से आये हुए theses कि सआ दी, और Amsterdam कि यहूदी jamāʿat ने 1656 में Spinoza को खार्ज किय.
 
-## 8. Natīja {#s8}
+## 8. नतीज {#s8}
 
-Al-Ghazālī ki kitāb mein bees nazariye bahas huī. Uska title ne poori falsafa ki nindā kī, aur *kāfir* shabd ne falsāfiyon ko islām se bāhar kar diyā. Baghdād ki tabāhī ke baad, ek kamzor sunnī duniyā ne wahan se yeh bahānā payā ki ab unhe na sunā jaye.
+Al-घआली कि किताब में बेएस नअरिये बहस हुई. उस्क title ने पोओरि falsafa कि निन्दा की, और *kāfir* स्हब्द ने अल्साइयोन को इस्लाम से बाहर कर दिया. बघ्दाद कि तबाही के बअद, एक कम्ओर सुन्नी दुनिया ने वहन से येह बहाना पया कि अब उन्हे न सुना जये.
 
-Savāl, khud, gayab nahi hue. Unhōne Cordoba se Toledo, phir Pisa se Amsterdam ka safar kiya. Isliye muqaddas nasoos ki tanqīdī tārīkh islāmī zamīn se ajnabī nahi: is ke kuch jadon yahin hain.
+सवाल, खुद, गयब नहि हुए. उन्ह्ōने Cordoba से Toledo, फिर Pisa से Amsterdam क सअर किय. इस्लिये मुअद्दस नसोओस कि तन्ईदी तारीख इस्लामी अमीन से अज्नबी नहि: is के कुछ जदोन यहिन हैन.
 
-Darvāza dobārā kholne ke liye sunniyat chhodna zaroori nahi. Kitāb ko uske title se aage parhnā kāfī hai, aur jamāʿat ke bajāye Kitāb ki taraf lautnā. *Kāfir* bhi ek boya hai: jo us ne dhakā hai woh ab bhi ug sakta hai.
+दर्वाअ दोबारा खोल्ने के लिये सुन्नियत छ्होद्न अरोओरि नहि. किताब को उस्के title से अअगे पर्ह्ना काई है, और jamāʿat के बजाये किताब कि तरf लौत्ना. *Kāfir* भि एक बोय है: जो उस ने धका है वोह अब भि उग सक्त है.
 
-## 9. Sabūt ki satah {#s9}
+## 9. सबूत कि सतह {#s9}
 
-| Dāvā | Haisiyat |
+| दावा | हैसियत |
 |---|---|
-| *Tahāfut* ka content, teen nazariye jo *kufr* qarār dī gayī, tārīkhēn | Established |
-| Title ne kitāb se zyāda nindā kī | Tafsīr |
-| 1258 ke baad title ne falsafa ke rad-e-amal ko justify karne ke liye istemaal hua | Farz, us zamāne ke nasoos se sābit karna hai |
-| Baghdād ki tabāhī ne islām mein ilm khatam kar diyā | Ma'āsir murakkhīn is par shakk karte hain; yahan is ki taiyīd nahi |
-| Arabī se lātīnī mein tarjume aur Europe mein Averroes ka asar | Established |
-| Spinoza as Maimonides ka qārī | Established |
-| Galileo aur Ibn Bajja ka rishtā, Averroes ke zarīe | Wāsitī asar, murakkhīn ke nazdīk |
-| Band hone ne Europe ko un savālōn ke liye sab se barra āzād markāz banā diyā | Tafsīr; tarjume 1258 se pehle shuru ho chuke the |
-| Falsāfī as boya | Midrashī reading |
+| *Tahāfut* क content, तेएन नअरिये जो *kufr* अरार दी गयी, तारीख्ēन | Established |
+| Title ने किताब से याद निन्दा की | तसीर |
+| 1258 के बअद title ने falsafa के रद-ए-अमल को justify कर्ने के लिये इस्तेमअल हुअ | अर्z, उस अमाने के नसोओस से साबित कर्न है |
+| बघ्दाद कि तबाही ने इस्लाम में इल्म खतम कर दिया | म'आसिर मुरक्खीन is पर स्हक्क कर्ते हैन; यहन is कि तैयीद नहि |
+| Arabī से लातीनी में तर्जुमे और Europe में Averroes क असर | Established |
+| Spinoza as Maimonides क आरी | Established |
+| Galileo और Ibn Bajja क रिस्ह्ता, Averroes के अरीए | वासिती असर, मुरक्खीन के नदीक |
+| बन्द होने ने Europe को उन सवाल्ōन के लिये सब से बर्र आआद मर्काz बना दिया | तसीर; तर्जुमे 1258 से पेह्ले स्हुरु हो छुके the |
+| अल्साई as बोय | Midrashī reading |
 
-## 10. Hawāle {#s10}
+## 10. हवाले {#s10}
 
-- Al-Ghazālī, *Tahāfut al-falāsifa*, [grahan ke bāre mein extract](https://www.vaticanobservatory.org/wp-content/uploads/2018/10/Incoherence.pdf), M. Marmura ke 1997 tarjume ke mutābiq.
+- Al-घआली, *Tahāfut al-falāsifa*, [grahan ke bāre mein extract](https://www.vaticanobservatory.org/wp-content/uploads/2018/10/Incoherence.pdf), म. Marmura के 1997 तर्जुमे के मुताबिq.
 - Averroes, [*Decisive Treatise*](https://users.manchester.edu/Facstaff/SSNaragon/Online/texts/316/ibn-Rushd,%20DecisiveTreatise.pdf), § 14-19.
 - ["al-Ghazali", *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/al-ghazali/).
-- M. Sheibani, [« Ibn al-Ṣalāḥ's fatwā »](https://islamiclaw.blog/2018/10/09/ibn-al-%E1%B9%A3ala%E1%B8%A5s-fatwa/), 2018.
-- [Baghdād ka muhāsarā](https://en.wikipedia.org/wiki/Siege_of_Baghdad), [Maragha marasad](https://en.wikipedia.org/wiki/Maragheh_observatory) aur [Nasr Abu Zayd](https://en.wikipedia.org/wiki/Nasr_Abu_Zayd): enciclopedia articles, scholarly studies se takmīl kiye jānē hain.
+- म. Sheibani, [« Ibn al-Ṣalāḥ's fatwā »](https://islamiclaw.blog/2018/10/09/ibn-al-%E1%B9%A3ala%E1%B8%A5s-fatwa/), 2018.
+- [Baghdād ka muhāsarā](https://en.wikipedia.org/wiki/Siege_of_Baghdad), [Maragha marasad](https://en.wikipedia.org/wiki/Maragheh_observatory) और [Nasr Abu Zayd](https://en.wikipedia.org/wiki/Nasr_Abu_Zayd): एन्चिच्लोपेदिअ articles, scholarly studies से तक्मील किये जान्ē हैन.
 - [« Influence of Arabic and Islamic Philosophy on the Latin West », *Stanford Encyclopedia of Philosophy*](https://plato.stanford.edu/entries/arabic-islamic-influence/).
-- E. Moody, « Galileo and Avempace », *Journal of the History of Ideas*, 1951 (mutāla ke liye; yahan second-hand zikr kiya gaya); [« Ibn Bâjja », *Stanford Encyclopedia*](https://plato.stanford.edu/archives/sum2020/entries/ibn-bajja/).
-- [Johannes Bouwmeester](https://en.wikipedia.org/wiki/Johannes_Bouwmeester): 1672 ka tarjumā, baghair mu'allif ke nām ke publish hua.
+- ए. Moody, « Galileo and Avempace », *Journal of the History of Ideas*, 1951 (मुताल के लिये; यहन second-hand इक्र किय गय); [« Ibn Bâjja », *Stanford Encyclopedia*](https://plato.stanford.edu/archives/sum2020/entries/ibn-bajja/).
+- [Johannes Bouwmeester](https://en.wikipedia.org/wiki/Johannes_Bouwmeester): 1672 क तर्जुमा, बघैर मु'अल्लिf के नाम के पुब्लिस्ह हुअ.

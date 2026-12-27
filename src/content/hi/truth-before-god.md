@@ -1,305 +1,305 @@
 ---
-title: "Ishvar ke sāmne satya: teen ekeshvaravādōṁ kā mānacitraṇa aur frānsī laisite kī sthiti"
+title: "स्ह्वर के साम्ने सत्य: तेएन एकेस्ह्वरवाद्ōं का मानचित्रण और रान्सी लैसिते की स्थिति"
 lang: hi
 pair: truth-before-god
 category: philosophy
-description: "Svatantr, abhinn, utpann yā vilupt: Ishvar ke sāmne satya kī sthiti ke chār uttar, teen ekeshvaravādōṁ mein mānacitrit aur laisite par lāgū."
+description: "वतन्त्र, अभिन्न, उत्पन्न या विलुप्त: स्ह्वर के साम्ने सत्य की स्थिति के छार उत्तर, तेएन एकेस्ह्वरवाद्ōं में मानचित्रित और लैसिते पर लागू."
 format: essay
 traditions: [judaism, christianity, islam, modernity]
 tags: ["Euthyphron", "Volontarisme", "Ash'arisme", "Laïcité", "Tawhid", "Sécularisation"]
 date: 2026-12-17
 ---
 
-**Sārāṃś**
+**आराṃश्**
 
-Ishvar ke sāmne satya kī sthiti ka praśn chār uttar deta hai: satya Ishvar se svatantr hai, usse abhinn hai, uske dvārā utpann hai, yā phir praśn hi vilupt ho jātā hai. Pehlī tīn pratham-koti ke uttar hain. Chauthā ek meta-uttar hai, jo dāñche ko anupayukta ghoshit kartā hai. Svatantratā kī śākhā do sthitiōṁ mein vibhājit hotī hai jinhe āmator par ek samajh liyā jātā hai: ontological pūrvatā (ek dūsarā śāśvat, dvaitavādī hone ke kāraṇa asvīkṛt) aur niyāmak svatantratā (satya aur śubh buddhi dvārā jñey hain aur Ishvar ko bhi bāndhtē hain, bina pratidvandvī vastu hue), jo mu'taziliyōṁ, Saadia yā Grotius mein pūrṇa orthoḍoks hai. Yeh lekh yahūdī dharm, īsāī dharm aur islām mein in sthitiōṁ kā mānacitraṇa sthāpit kartā hai (bhāg I), phir islām mein pratyek school ke anusār pramukh tarkōṁ kā viśleṣaṇa kartā hai (bhāg II). Bhāg III is grila ko yooropī saikularīkaraṇa aur frānsī laisite par lāgū kartā hai. Lekh ka tark hai ki laisite praśn ke sāmne ek udāsīn sthiti nahin hai. Yeh tark aur adhikārōṁ ke liye abhinn śākhā, dhanātmik kānūn ke liye utpann śākhā, aur prakāśit satya ke liye rakṣāṇa milātī hai. Īśvarī ichchā-vād isakā āvaśyak parantu paryāpt kāraṇa nahin hai: ash'arivād, ichchā-vādī hokar bhi laisite utpann nahin huā. Nirṇāyak kāraka Ishvar se rājya ke sarvochcha viṣaya tak saattā kā sthaantantraṇa hai, jo laitin īsāī dharm mein ek apnī saṃsthānātmak itihās ke dvārā sambhav huā.
+इस्ह्वर के साम्ने सत्य की स्थिति क प्रश्न छार उत्तर देत है: सत्य इस्ह्वर से स्वतन्त्र है, उस्से अभिन्न है, उस्के द्वारा उत्पन्न है, या फिर प्रश्न हि विलुप्त हो जाता है. पेह्ली तीन प्रथम-कोति के उत्तर हैन. छौथा एक meta-उत्तर है, जो दांछे को अनुपयुक्त घोस्हित कर्ता है. स्वतन्त्रता की शाखा do स्थितिōं में विभाजित होती है जिन्हे आमतोर पर एक समझ लिया जाता है: ontological पूर्वता (एक दूसरा शाश्वत, द्वैतवादी होने के कारण अस्वीकृत) और नियामक स्वतन्त्रता (सत्य और शुभ बुद्धि द्वारा ज्ंएय हैन और इस्ह्वर को भि बान्ध्त्ē हैन, बिन प्रतिद्वन्द्वी वस्तु हुए), जो मु'तइलियōं, Saadia या Grotius में पूर्ण ओर्थोडोक्स है. येह लेख यहूदी धर्म, ईसाई धर्म और इस्लाम में in स्थितिōं का मानचित्रण स्थापित कर्ता है (भाग इ), फिर इस्लाम में प्रत्येक school के अनुसार प्रमुख तर्क्ōं का विश्लेषण कर्ता है (भाग इI). भाग III is ग्रिल को योओरोपी सैकुलरीकरण और रान्सी लैसिते पर लागू कर्ता है. लेख क तर्क है कि लैसिते प्रश्न के साम्ने एक उदासीन स्थिति नहिन है. येह तर्क और अधिकार्ōं के लिये अभिन्न शाखा, धनात्मिक कानून के लिये उत्पन्न शाखा, और प्रकाशित सत्य के लिये रक्षाण मिलाती है. Īश्वरी इछ्छा-वाद इसका आवश्यक परन्तु पर्याप्त कारण नहिन है: अस्ह'अरिवआद, इछ्छा-वादी होकर भि लैसिते उत्पन्न नहिन हुआ. निर्णायक कारक इस्ह्वर से राज्य के सर्वोछ्छ विषय तक सअत्ता का स्थअन्तन्त्रण है, जो लैतिन ईसाई धर्म में एक अप्नी सṃस्थानात्मक इतिहास के द्वारा सम्भव हुआ.
 
-**Pramukh śabd** : falsafa, kalām, mu'tazila, ash'arivād, tawhid, Euthyphron ka dilema, ichchā-vād, miḥna, 1905 ka kānūn, saikularīkaraṇa, satya.
+**रमुख शब्द्** : falsafa, कलाम, मु'तइल, अस्ह'अरिवआद, tawhid, Euthyphron क दिलेम, इछ्छा-वाद, मिःन, 1905 क कानून, सैकुलरीकरण, सत्य.
 
-**Yojanā.** I. Teen ekeshvaravādōṁ mein sthitiōṁ kā mānacitraṇa. II. Islām mein, school-dar-school tark. III. Yooropī saikularīkaraṇa aur frānsī laisite is grila par paḍhī gayīṁ.
+**ओजना.** इ. तेएन एकेस्ह्वरवाद्ōं में स्थितिōं का मानचित्रण. इI. इस्लाम में, school-dar-school तर्क. III. योओरोपी सैकुलरीकरण और रान्सी लैसिते is ग्रिल पर पढी गयीं.
 
-## 1. Parichay {#s1}
+## 1. परिछय {#s1}
 
-Har paramparā jo ek Ishvar ko māntī hai, use ek aise praśn ka uttar denā paḍtā hai jise usne khud nahin chuna. Satya, jo vastutah reality kī buddhigamya sanracanā aur śubh ke rup mein samajhī jātī hai, kya Ishvar ke bāhar hai, Ishvar mein hai, Ishvar dvārā hai, yā is sambandh ke bāhar? Praśn scholastic lagtā hai, lekin hai nahin. Diye gaye uttar ke anusār, vijñān sambhav hai yā anishchit, īśvarī svatantratā pūrṇ hai yā sīmit, rājyādhikār ādhārit hai yā samjhautaperast, aur rājya mein dharm kī jagah alag tarīke se paribhāṣit hotī hai.
+Har परम्परा जो एक इस्ह्वर को मान्ती है, उसे एक अइसे प्रश्न क उत्तर देना पड्ता है जिसे उस्ने खुद नहिन छुन. सत्य, जो वस्तुतह reality की बुद्धिगम्य सन्रचना और शुभ के रुप में समझी जाती है, क्य इस्ह्वर के बाहर है, इस्ह्वर में है, इस्ह्वर द्वारा है, या is सम्बन्ध के बाहर? प्रश्न scholastic लग्ता है, लेकिन है नहिन. दिये गये उत्तर के अनुसार, विज्ंआन सम्भव है या अनिस्ह्छित, ईश्वरी स्वतन्त्रता पूर्ण है या सीमित, राज्याधिकार आधारित है या सम्झौतपेरस्त, और राज्य में धर्म की जगह अलग तरीके से परिभाषित होती है.
 
-Yeh praśn ek seema ka praśn bhi hai. Jab Ghazali *Tahāfut al-falāsifa* ko yah ghoshit karke samāpt kartā hai ki falāsifa kuffār (كفّار) hain teen nuktōṁ par (duniya kī śāśvatatā, vyaktigat cheezōṁ ke bāre mein īśvarī ajñānatā, śārīrik punarutthān kī asvīkṛti), to vah satya par sthitiōṁ ko is ādhār par vargīkṛt kartā hai ki ve ḥaqq (الحقّ) ko "dhak"tī hain yā nahin. Isliye neeche dī gayī mānacitraṇa takfīr kī bhi ek mānacitraṇa hai: har paramparā usme un seemāōṁ ko rekhaankit kartī hai jinke pare satya par koī thesis samudāya ke bāhar nikal jātī hai.
+येह प्रश्न एक सेएम क प्रश्न भि है. जब Ghazali *Tahāfut al-falāsifa* को यह घोस्हित कर्के समाप्त कर्ता है कि अलासिअ कुfआर (كفّار) हैन तेएन नुक्त्ōं पर (दुनिय की शाश्वतता, व्यक्तिगत छेएzōं के बारे में ईश्वरी अज्ंआनता, शारीरिक पुनरुत्थान की अस्वीकृति), तो वह सत्य पर स्थितिōं को is आधार पर वर्गीकृत कर्ता है कि वे ḥaqq (الحقّ) को "धक"ती हैन या नहिन. इस्लिये नेएछे दी गयी मानचित्रण तक्ईर की भि एक मानचित्रण है: har परम्परा उस्मे उन सेएमाōं को रेखअन्कित कर्ती है जिन्के परे सत्य पर कोई thesis समुदाय के बाहर निकल जाती है.
 
-Praśn kā pehlā prāyogik prayogshālā yūnānī hai: yah Euthyphron dilema hai (Platon, *Euthyphron* 10a). Kya pavitra vaha hai jise devatā priya rakhte hain kyonki vah pavitra hai, yā vah pavitra isliye hai kyonki devatā use priya rakhte hain? Madhyakālīn islām ne isakā sabse adhik viksit svarup diyā, kyonki falsafa aur do pratidvandvī īśvaravād, mu'tazilī aur ash'arī, yahān seedhe takarāe. Ghazali aur Averroès ke beech vivaad yahān ek bifurcation point ka kaam kartā hai. Īsake samaan parantu abhinn rup laitin īsāī dharm mein (Thomas d'Aquin vs Ockham, phir Leibniz vs Descartes) aur yahūdī dharm mein (Saadia aur Maïmonide vs kalām, Spinoza vs ichchā kī īśvaravād) milte hain.
+प्रश्न का पेह्ला प्रायोगिक प्रयोग्स्हाला यूनानी है: यह Euthyphron दिलेम है (प्लतोन, *Euthyphron* 10अ). क्य पवित्र वह है जिसे देवता प्रिय रख्ते हैन क्यों्कि वह पवित्र है, या वह पवित्र इस्लिये है क्यों्कि देवता उसे प्रिय रख्ते हैन? मध्यकालीन इस्लाम ने इसका सब्से अधिक विक्सित स्वरुप दिया, क्यों्कि falsafa और do प्रतिद्वन्द्वी ईश्वरवाद, मु'तइलई और अस्ह'अरई, यहान सेएधे तकराए. Ghazali और अवेर्रोèस के बेएछ विवअद यहान एक bifurcation point क कअम कर्ता है. Īसके समअन परन्तु अभिन्न रुप लैतिन ईसाई धर्म में (Thomas द'Aउइन vs Ockham, फिर Leibniz vs Descartes) और यहूदी धर्म में (Saadia और मïमोनिदे vs कलाम, Spinoza vs इछ्छा की ईश्वरवाद) मिल्ते हैन.
 
-Lekh teen charanon mein āge baḍhtā hai. Bhāg I mānacitraṇa sthāpit kartā hai: paribhāṣāen, sthitiōṁ kī sāraṇī, kṣetra kī niyamitatāen. Bhāg II un tarkōṁ kā viśleṣaṇa kartā hai jo islām mein pratyek śākhā par vargīkaraṇa ko nyāyayukt banāte hain, yah dikhāte hue ki ek hī siddhānt, tawhid, viparīt niṣkarṣ deta hai. Bhāg III grila ko yooropī saikularīkaraṇa par sthaantārit kartā hai. Yeh īśvaravād kī nirantartā kī thesis vs uske pratidvandviyōṁ ki charcha kartā hai, rajīmōṁ kī ek prakārīkarṇa prastut kartā hai, aur spṣṭ kartā hai ki frānsī laisite ko kya alag kartā hai. Rakṣā kī gayī thesis nimnalikhit hai: laisite laitin īsāī mātṛkā ke sambhav niṣkarṣōṁ mein se ek hai, parantu akele ichchā-vād ke dvārā nahin. Yeh ichchā kī īśvaravād aur adhikārōṁ kī alag hone kī ek saṃsthānātmak itihās kī milāvat se utpann hotī hai. Niṣkarṣa samakālīn praśn, prakṛti ke niyamōṁ ka, par khultā hai.
+लेख तेएन छरनोन में आगे बढ्ता है. भाग इ मानचित्रण स्थापित कर्ता है: परिभाषाएन, स्थितिōं की सारणी, क्षेत्र की नियमितताएन. भाग इI उन तर्क्ōं का विश्लेषण कर्ता है जो इस्लाम में प्रत्येक शाखा पर वर्गीकरण को न्याययुक्त बनाते हैन, यह दिखाते हुए कि एक ही सिद्धान्त, tawhid, विपरीत निष्कर्ष देत है. भाग III ग्रिल को योओरोपी सैकुलरीकरण पर स्थअन्तारित कर्ता है. येह ईश्वरवाद की निरन्तर्ता की thesis vs उस्के प्रतिद्वन्द्विय्ōं कि छर्छ कर्ता है, रजीम्ōं की एक प्रकारीकर्ण प्रस्तुत कर्ता है, और स्प्ष्ट कर्ता है कि रान्सी लैसिते को क्य अलग कर्ता है. रक्षा की गयी thesis निम्नलिखित है: लैसिते लैतिन ईसाई मातृका के सम्भव निष्कर्ष्ōं में से एक है, परन्तु अकेले इछ्छा-वाद के द्वारा नहिन. येह इछ्छा की ईश्वरवाद और अधिकार्ōं की अलग होने की एक सṃस्थानात्मक इतिहास की मिलावत से उत्पन्न होती है. निष्कर्ष समकालीन प्रश्न, प्रकृति के नियम्ōं क, पर खुल्ता है.
 
-## 2. Bhāg I — Sthitiōṁ kā mānacitraṇa {#s2}
+## 2. भाग इ — स्थितिōं का मानचित्रण {#s2}
 
-### 1. Śabdōṁ kī paribhāṣā
+### 1. Śabdōṁ की परिभाषा
 
-- **Ontological satya** : sattā kī buddhigamya sanracanā, jo cheezōṁ ko jñey banātī hai aur socha ko upayukta banātī hai.
-- **Prastāvātmak satya** : vākya kī cheeza se upayuktatā; yah pahle par nirbhar kartī hai.
-- **Niyāmak satya** : śubh aur nyāya, Euthyphron ke praśn kī viṣaya.
-- **Kṣetra** : ek hī lekhak alag-alag śākhāōṁ par ho saktā hai is ādhār par ki vah tarkik satyaōṁ, prakṛtik vyavasthā, naitik niyamōṁ yā prakāśit satya kī charchā kare. Vargīkaraṇa isliye kṣetra ke anusār hona chahiye, lekhak ke anusār nahin.
+- **न्तोलोगिचल सत्य** : सत्ता की बुद्धिगम्य सन्रचना, जो छेएzōं को ज्ंएय बनाती है और सोछ को उपयुक्त बनाती है.
+- **रस्तावात्मक सत्य** : वाक्य की छेएअ से उपयुक्तता; यह पह्ले पर निर्भर कर्ती है.
+- **इयामक सत्य** : शुभ और न्याय, Euthyphron के प्रश्न की विषय.
+- **षेत्र** : एक ही लेखक अलग-अलग शाखाōं पर हो सक्ता है is आधार पर कि वह तर्किक सत्यōं, प्रकृतिक व्यवस्था, नैतिक नियम्ōं या प्रकाशित सत्य की छर्छा करे. वर्गीकरण इस्लिये क्षेत्र के अनुसार होन छहिये, लेखक के अनुसार नहिन.
 
-Chār uttar :
+छार उत्तर :
 
-- **Svatantr** : satya īśvarī ichchā par nirbhar nahin hai. Yeh ontological pūrvatā dvārā (ek alag śāśvat siddhānt) yā niyāmak svatantratā dvārā (śubh buddhi dvārā jñey hai aur Ishvar ko bāndhtā hai) ho saktā hai.
-- **Abhinn** : satya īśvarī sār ya īśvarī buddhi hai.
-- **Utpann** : satya īśvarī ichchā ka prabhāv hai.
-- **Vilupt** : praśn galat tarīke se poochhā gayā hai, kyonki Satya duniya se ek model ke uske pratirup jaise sambandh nahin rakhatā.
+- **वतन्त्र्** : सत्य ईश्वरी इछ्छा पर निर्भर नहिन है. येह ontological पूर्वता द्वारा (एक अलग शाश्वत सिद्धान्त) या नियामक स्वतन्त्रता द्वारा (शुभ बुद्धि द्वारा ज्ंएय है और इस्ह्वर को बान्ध्ता है) हो सक्ता है.
+- **भिन्न्** : सत्य ईश्वरी सार य ईश्वरी बुद्धि है.
+- **त्पन्न्** : सत्य ईश्वरी इछ्छा क प्रभाव है.
+- **इलुप्त्** : प्रश्न गलत तरीके से पोओछ्हा गया है, क्यों्कि सत्य दुनिय से एक model के उस्के प्रतिरुप जैसे सम्बन्ध नहिन रखता.
 
-"Utpann" inflexion : satya prakṛti dvārā Ishvar se nikalatā hai, ichchā dvārā nahin (Nicée : *genitum, non factum*). Yeh abhinn śākhā kī ek variant hai, jo trinitarian īsāī dharm kī khāsiyat hai. Isakā ek islāmī samaan hanbalī thesis, Coran kī asṛṣṭatā mein hai.
+"उत्पन्न" इन्लेइओन : सत्य प्रकृति द्वारा इस्ह्वर से निकलता है, इछ्छा द्वारा नहिन (निचéए : *genitum, non factum*). येह अभिन्न शाखा की एक variant है, जो trinitarian ईसाई धर्म की खासियत है. इसका एक इस्लामी समअन हन्बली thesis, चोरन की असृष्टता में है.
 
-### 2. Samagra sāraṇī
+### 2. समग्र सारणी
 
-Sāraṇī 1. Ishvar ke sāmne satya: teen ekeshvaravādōṁ mein sthitiān
+सारणी 1. इस्ह्वर के साम्ने सत्य: तेएन एकेस्ह्वरवाद्ōं में स्थितिआन
 
-| Śākhā | Islām | Yahūdī dharm | Īsāī dharm | Sthiti |
+| Śआखा | इस्लाम | यहूदी धर्म | Īसाई धर्म | स्थिति |
 |---------|-------|----------|---------------|--------|
-| Svatantr: ontological pūrvatā (ek dūsarā śāśvat) | Abū Bakr al-Rāzī : paanch śāśvat (Sr̥ṣṭā, ātmā, padārtha, kāla, ākāśa) | Koi sthiti svīkṛt nahin | Jñān-vād, Marcion, kathār | Dvaitavādī hone ke kāraṇa bahiṣkṛt (shirk, vidharm) |
-| Svatantr: niyāmak svatantratā (śubh tarkik hai aur Ishvar ko bāndhtā hai) | Mu'tazila : al-ḥusn wa-l-qubḥ ʿaqliyyān (ʿAbd al-Jabbār) ; naitikta mein maturidivād | Saadia Gaon : tarkik ādeś (ʿaqliyyāt) | Grotius (*etiamsi daremus*), Cudworth ; prakṛtik niyam ke liye Thomas d'Aquin | Orthoḍoks, lekin alpamat ya vivādit |
-| Abhinn (satya īśvarī sār ya buddhi hai) | Falsafa : Fārābī, Avicenne, Averroès ; kalām mein, mu'tazilī thesis ki viśeṣatāen sār hain (ʿayn al-dhāt) | Maïmonide (ańśataḥ), Léon l'Hébreu ; Spinoza ek āvaśyakatāvādī rup mein | Augustin (īśvarī buddhi mein vichār), Thomas d'Aquin (Ia, q. 16), Leibniz | Darshan mein pramukh |
-| Abhinn, "utpann" inflexion | Hanbalivād: asṛṣṭ Coran | Koi sthiti nahin | Nicée : Logos utpann, asṛṣṭ | Dogmātik |
-| Utpann (satya ichchā ka kṛtya hai) | Ash'arivād : al-Ashʿarī, Juwaynī, Ghazali (kuch nuksānōṁ ke sāth) ; āsmāʿīlivād ańśataḥ (Intellect *amr* dvārā sthāpit) | Prakāśit ādeś (samʿiyyāt), ḥuqūq ; Leibowitz | Ockham ; Décalogue kī dūsrī śreṇī ke liye Duns Scot ; śāśvat satyaōṁ ke liye Descartes ; Boyle | Sunnī īśvaravād mein pramukh |
-| Vilupt (Satya chhupta hai aur prakaṭ hota hai) | Ibn Arabi (aʿyān thābita kī rakṣāṇa ke sāth), āsmāʿīlivād (do nakār) | Maïmonide kī nakārātmak īśvaravād ; ańśataḥ Kabbale | Pseudo-Denys, Palamas, Eckhart | Rahasyavādī, dogmātik nahin |
+| स्वतन्त्र: ontological पूर्वता (एक दूसरा शाश्वत) | अबू Bakr al-राई : पअन्छ शाश्वत (स्र̥ष्टा, आत्मा, पदार्थ, काल, आकाश) | कोइ स्थिति स्वीकृत नहिन | ज्ंआन-वाद, Marcion, कथार | द्वैतवादी होने के कारण बहिष्कृत (shirk, विधर्म) |
+| स्वतन्त्र: नियामक स्वतन्त्रता (शुभ तर्किक है और इस्ह्वर को बान्ध्ता है) | मु'तइल : al-ḥusn व-ल-qubḥ ʿअलिय्यान (ʿAbd al-जब्बार) ; नैतिक्त में मतुरिदिवाद | Saadia Gaon : तर्किक आदेश (ʿअलिय्यात) | Grotius (*etiamsi daremus*), Cudworth ; प्रकृतिक नियम के लिये Thomas द'Aउइन | ओर्थोडोक्स, लेकिन अल्पमत य विवादित |
+| अभिन्न (सत्य ईश्वरी सार य बुद्धि है) | Falsafa : आराबी, अविचेन्ने, अवेर्रोèस ; कलाम में, मु'तइलई thesis कि विशेषताएन सार हैन (ʿayn al-धात) | मïमोनिदे (अńशतः), लéon ल'Héब्रेउ ; Spinoza एक आवश्यकतावादी रुप में | अउगुस्तिन (ईश्वरी बुद्धि में विछार), Thomas द'Aउइन (इअ, q. 16), Leibniz | दर्स्हन में प्रमुख |
+| अभिन्न, "उत्पन्न" इन्लेइओन | हन्बलिवाद: asṛṣṭ चोरन | कोइ स्थिति नहिन | निचéए : Logos उत्पन्न, asṛṣṭ | दोग्मातिक |
+| उत्पन्न (सत्य इछ्छा क कृत्य है) | अस्ह'अरिवआद : al-Ashʿअरी, Juwaynī, Ghazali (कुछ नुक्सान्ōं के साथ) ; आस्माʿईलिवाद अńशतः (Intellect *amr* द्वारा स्थापित) | प्रकाशित आदेश (samʿइय्यात), ःउऊq ; Leibowitz | Ockham ; दéचलोगुए की दूस्री श्रेणी के लिये Duns स्चोत ; शाश्वत सत्यōं के लिये Descartes ; Boyle | सुन्नी ईश्वरवाद में प्रमुख |
+| विलुप्त (सत्य छ्हुप्त है और प्रकट होत है) | Ibn Arabi (अʿयान थाबित की रक्षाण के साथ), आस्माʿईलिवाद (do नकार) | मïमोनिदे की नकारात्मक ईश्वरवाद ; अńशतः कब्बले | Pseudo-देन्य्स, Palamas, Eckhart | रहस्यवादी, दोग्मातिक नहिन |
 
-Sāraṇī par tippaṇiyān :
+सारणी पर तिप्पणियान :
 
-1. Al-Kindi ko abhinn śākhā par nahin rakha gayā. Vah *ex nihilo* sṛṣṭi aur guzre hue kāla kī seemat (*Fī al-falsafa al-ūlā*) ki pushti kartā hai, jo use kalām ke qareeb lātā hai.
-2. Ibn Taymiyya ichchā-vādī nahin hain. Vah dvitīya kāraṇōṁ (*asbāb*), īśvarī karmōṁ kī uddeshyatā (*taʿlīl*, *ḥikma*) aur śubh kī prakṛtik jñān (*fiṭra*) ki pushti kartā hai. Vah niyāmak svatantratā aur utpatti ke beech ek madhyavartī sthiti rakhtā hai.
-3. Maïmonide do śākhāōṁ par vibhājit hai. Vah Aristotle ke khilāf ichchā dvārā sṛṣṭi ka pakṣa leta hai (*Dalālat al-ḥā'irīn* II, 13-25), aur usakī nakārātmak īśvaravād (*Dalālat al-ḥā'irīn* I, 50-60) use vilupt śākhā ke qareeb lātī hai.
-4. Ibn Arabi praśn ko pūrī tarah vilupt nahin kartā. Usakī sūtra ke anusār, vijñān viṣaya ka anusaraṇ kartā hai (*al-ʿilm tābiʿ li-l-maʿlūm*), aur sthāyī sattāen (*aʿyān thābita*) yah nirdhārit kartī hain ki Ishvar har cheeza ko kya detā hai.
-5. Halévi (*Kuzari*) ko vargīkṛt nahin kiya gayā. Itihāsik anubhav aur *amr ilāhī* ke nām par darshan kī usakī ālochana chārōṁ śākhāōṁ mein se kisi se sambandh nahin rakhatī.
-6. Augustin do śākhāōṁ ko poshan deta hai. Vah apnī īśvarī vichārōṁ kī siddhānt ke kāraṇa abhinn śākhā se sambandh rakhtā hai, lekin vah ichchā aur kṛpā kī prathamtā kā srot bhi hai, jo Luther aur Jansénius kī ichchā-vādī rekha ko sinchit kartī hai.
+1. Al-Kindi को अभिन्न शाखा पर नहिन रख गया. वह *ex nihilo* सृष्टि और गुरे हुए काल की सेएमत (*Fī al-falsafa al-ūlā*) कि पुस्ह्ति कर्ता है, जो उसे कलाम के अरेएब लाता है.
+2. Ibn Taymiyya इछ्छा-वादी नहिन हैन. वह द्वितीय कारण्ōं (*asbāb*), ईश्वरी कर्म्ōं की उद्देस्ह्यता (*taʿlīl*, *ḥikma*) और शुभ की प्रकृतिक ज्ंआन (*fiṭra*) कि पुस्ह्ति कर्ता है. वह नियामक स्वतन्त्रता और उत्पत्ति के बेएछ एक मध्यवर्ती स्थिति रख्ता है.
+3. मïमोनिदे do शाखाōं पर विभाजित है. वह Aristotle के खिलाf इछ्छा द्वारा सृष्टि क पक्ष लेत है (*Dalālat al-ḥā'irīn* इI, 13-25), और उसकी नकारात्मक ईश्वरवाद (*Dalālat al-ḥā'irīn* इ, 50-60) उसे विलुप्त शाखा के अरेएब लाती है.
+4. Ibn Arabi प्रश्न को पूरी तरह विलुप्त नहिन कर्ता. उसकी सूत्र के अनुसार, विज्ंआन विषय क अनुसरण कर्ता है (*al-ʿilm tābiʿ li-l-maʿlūm*), और स्थायी सत्ताएन (*aʿyān thābita*) यह निर्धारित कर्ती हैन कि इस्ह्वर har छेएअ को क्य देता है.
+5. हलéवि (*Kuzari*) को वर्गीकृत नहिन किय गया. इतिहासिक अनुभव और *amr ilāhī* के नाम पर दर्स्हन की उसकी आलोछन छार्ōं शाखाōं में से किसि से सम्बन्ध नहिन रखती.
+6. अउगुस्तिन do शाखाōं को पोस्हन देत है. वह अप्नी ईश्वरी विछार्ōं की सिद्धान्त के कारण अभिन्न शाखा से सम्बन्ध रख्ता है, लेकिन वह इछ्छा और कृपा की प्रथम्ता का स्रोत भि है, जो Luther और जन्सéनिउस की इछ्छा-वादी रेख को सिन्छित कर्ती है.
 
-### 3. Kṣetra kī sanracanā
+### 3. क्षेत्र की सन्रचना
 
-**Pahalī niyamitatā: jīvant vivaad do dhruvōṁ ko virodhī banātī hai.** Jīvant vivaad kabhī chār śākhāōṁ ka virodh nahin, balkī do dhruvōṁ ka: satya kī īśvarī buddhi se abhinnatā, aur ichchā dvārā usakī utpatti. Ontological pūrvatā ek bāharī seema hai, jo un sthitiōṁ se bhari hai jinhe har paramparā ne paida karke phir bahiṣkṛt kiya. Niyāmak svatantratā ek madhyavartī sthiti hai, jo Euthyphron dilema ko yah kahkar asvīkar kartī hai ki Ishvar śubh ko isliye chahtā hai kyonki vah śubh hai, aur śubh isliye uske bāhar nahin hai. Vilupt śākhā ek bahiṣkram ka rāstā hai: vah kisi ko khāradit nahin kartī, vah dāñche ko anupayukta ghoshit kartī hai.
+**अहली नियमितता: जीवन्त विवअद do ध्रुव्ōं को विरोधी बनाती है.** जीवन्त विवअद कभी छार शाखाōं क विरोध नहिन, बल्की do ध्रुव्ōं क: सत्य की ईश्वरी बुद्धि से अभिन्नता, और इछ्छा द्वारा उसकी उत्पत्ति. Ontological पूर्वता एक बाहरी सेएम है, जो उन स्थितिōं से भरि है जिन्हे har परम्परा ने पैद कर्के फिर बहिष्कृत किय. नियामक स्वतन्त्रता एक मध्यवर्ती स्थिति है, जो Euthyphron दिलेम को यह कह्कर अस्वीकर कर्ती है कि इस्ह्वर शुभ को इस्लिये छह्ता है क्यों्कि वह शुभ है, और शुभ इस्लिये उस्के बाहर नहिन है. विलुप्त शाखा एक बहिष्क्रम क रास्ता है: वह किसि को खारदित नहिन कर्ती, वह दांछे को अनुपयुक्त घोस्हित कर्ती है.
 
-**Dūsarī niyamitatā: samaantartāen, ek akelī sanracanā nahin.** Ghazali vs Averroès, Ockham vs Thomas, Descartes vs Leibniz ek samaantartā dikhāte hain: intellectualism ke khilāf ichchā-vād. Lekin ve ek hī sanracanā kī teen ghaṭnāen nahin hain. Har vivaad alag kṣetra par hai: Ghazali mein prakṛtik kāraṇatā, Ockham mein sārvajanik aur naitikta, Descartes mein gaṇitīya satya. Madhyakālīn yahūdī dharm koi samaan jodi prastut nahin kartā, kyonki Saadia ek mu'tazilī tarkavādī hai, ichchā-vādī nahin. Falsafa teenōṁ dharmōṁ ke beech arabi mein ghūmtī hai: Maïmonide arabi mein likhte hain aur Avicenne ko paḍhte hain, aur Thomas Avicenne aur Averroès ko uddhṛt karte hain.
+**ऊसरी नियमितता: समअन्तर्ताएन, एक अकेली सन्रचना नहिन.** Ghazali vs अवेर्रोèस, Ockham vs Thomas, Descartes vs Leibniz एक समअन्तर्ता दिखाते हैन: intellectualism के खिलाf इछ्छा-वाद. लेकिन वे एक ही सन्रचना की तेएन घट्नाएन नहिन हैन. Har विवअद अलग क्षेत्र पर है: Ghazali में प्रकृतिक कारणता, Ockham में सार्वजनिक और नैतिक्त, Descartes में गणितीय सत्य. मध्यकालीन यहूदी धर्म कोइ समअन जोदि प्रस्तुत नहिन कर्ता, क्यों्कि Saadia एक मु'तइलई तर्कवादी है, इछ्छा-वादी नहिन. Falsafa तेएन्ōं धर्म्ōं के बेएछ arabi में घूम्ती है: मïमोनिदे arabi में लिख्ते हैन और अविचेन्ने को पढ्ते हैन, और Thomas अविचेन्ने और अवेर्रोèस को उद्धृत कर्ते हैन.
 
-**Tīsrī niyamitatā: vilupt śākhā par abhisaraṇa.** Akbarī sūfivād, yahūdī nakārātmak īśvaravād aur īsāī apophātik īśvaravād kahte hain ki satya ko duniya se ek yojanā ke uske pratirup jaise sambandh mein nahin lāyā ja saktā, aur yah chhupta hai aur prakaṭ hota hai (*ḥijāb* aur *tajallī*). Yeh teenōṁ ekeshvaravādōṁ ke sarvādhik abhisaraṇa ka bindu hai, aur yah rahasya-vādī hai, dogmātik nahin.
+**ईस्री नियमितता: विलुप्त शाखा पर अभिसरण.** Akbarī सूइवाद, यहूदी नकारात्मक ईश्वरवाद और ईसाई अपोफातिक ईश्वरवाद कह्ते हैन कि सत्य को दुनिय से एक योजना के उस्के प्रतिरुप जैसे सम्बन्ध में नहिन लाया ज सक्ता, और यह छ्हुप्त है और प्रकट होत है (*ḥijāb* और *tajallī*). येह तेएन्ōं एकेस्ह्वरवाद्ōं के सर्वाधिक अभिसरण क बिन्दु है, और यह रहस्य-वादी है, दोग्मातिक नहिन.
 
-**Īsāī viśeṣatā.** Teen paramparāen Ishvar ko satya se granth ke shabdōṁ dvārā pahchānantī hain. Yahūdī dharm ke liye: « YHWH Elohim satya hain » (Yirmeyāh 10, 10), aur « Pavitra, dhanya, usakā mohar satya hai » (חותמו של הקדוש ברוך هو אמת, *Shabbat* 55a ; *Yoma* 69b). Islām ke liye: Allāh huwa al-ḥaqq (الله هو الحقّ, Qur'ān 22, 6 ; 24, 25). Īsāī dharm ke liye: « Main mārg, satya aur jīvan hoon » (Yūhanān 14, 6). Isliye īsāī viśeṣatā Ishvar kī Satya se abhinnatā nahin hai. Yeh Avatār hai: ek satya-vyakti, jo itihās mein utarī, aur ek utpann aur asṛṣṭ Logos. Is viśeṣatā ke pariṇām bhāg III mein dekhe gaye hain.
+**Īसाई विशेषता.** तेएन परम्पराएन इस्ह्वर को सत्य से ग्रन्थ के स्हब्द्ōं द्वारा पह्छानन्ती हैन. यहूदी धर्म के लिये: « YHWH Elohim सत्य हैन » (यिर्मेयाह 10, 10), और « पवित्र, धन्य, उसका मोहर सत्य है » (חותמו של הקדוש ברוך هو אמת, *Shabbat* 55अ ; *Yoma* 69ब). इस्लाम के लिये: अल्लाह huwa al-ḥaqq (الله هو الحقّ, Qur'आन 22, 6 ; 24, 25). Īसाई धर्म के लिये: « Main मार्ग, सत्य और जीवन होओन » (यूहनान 14, 6). इस्लिये ईसाई विशेषता इस्ह्वर की सत्य से अभिन्नता नहिन है. येह अवतार है: एक सत्य-व्यक्ति, जो इतिहास में उतरी, और एक उत्पन्न और asṛṣṭ Logos. Is विशेषता के परिणाम भाग III में देखे गये हैन.
 
-### 4. Śabdakośīya tippaṇī
+### 4. Śअब्दकोशीय तिप्पणी
 
-Teen paramparāōṁ kī bhāṣāen satya ko ek hī tarīke se nahin kaṭtī.
+तेएन परम्पराōं की भाषाएन सत्य को एक ही तरीके से नहिन कट्ती.
 
-- **Arabi aur hibrū.** Arabi *ḥaqq* (حقّ : satya, adhikār, deya, vastavik) apnī mūl hibrū *ḥāqaq* (חקק : khudnā, kānūn banānā) se sāñjha kartā hai, jahān se *ḥoq* (חֹק : niyam, ādeś) aur *meḥoqeq* (מְחֹקֵק : kānūn nirmātā, Utpatti 49, 10) āte hain. Satya yahān sabse pahle vaha hai jo khudā yā niyamit kiya gayā ho. Hibrū *ʾemet* (אמת, *ʾamint-* se) apnī mūl *ʾemunah* (אמונה : śraddhā) aur *amen* se sāñjha kartā hai, jaise arabi *īmān* (إيمان) aur *amāna* (أمانة) : satya aur śraddhā ek hī sthiratā kī avadhāraṇā se sambandh rakhte hain. Yūnānī *a-lētheia* (ἀλήθεια) iske viparīt anāvṛta hona artha rakhtā hai.
-- **Kufr / alētheia joda.** Yadi *kafara* (كفر : dhaknā, jis se *kufr*, aur hibrū *kippur*, כִּפּוּר) dhakne ko darshātā hai, to *alētheia* anāvṛta ko darshātī hai. Śraddhā aur tark ke beech virodh, jo bhāg III mein kendrit hai, ek laitin śreṇī hai, jo sāmī śabdkoś mein mushkil se sochanī jātī hai, jahān satya aur śraddhā ek hī mūl se hain.
+- **रबि और हिब्रू.** Arabi *ḥaqq* (حقّ : सत्य, अधिकार, देय, वस्तविक) अप्नी मूल हिब्रू *ḥāqaq* (חקק : खुद्ना, कानून बनाना) से सांझ कर्ता है, जहान से *ḥoq* (חֹק : नियम, आदेश) और *meḥoqeq* (מְחֹקֵק : कानून निर्माता, उत्पत्ति 49, 10) आते हैन. सत्य यहान सब्से पह्ले वह है जो खुदा या नियमित किय गया हो. हिब्रू *ʾemet* (אמת, *ʾamint-* से) अप्नी मूल *ʾemunah* (אמונה : श्रद्धा) और *amen* से सांझ कर्ता है, जैसे arabi *īmān* (إيمان) और *amāna* (أمانة) : सत्य और श्रद्धा एक ही स्थिरता की अवधारणा से सम्बन्ध रख्ते हैन. यूनानी *a-lētheia* (ἀλήθεια) इस्के विपरीत अनावृत होन अर्थ रख्ता है.
+- **उर / अल्ēथेइअ जोद.** यदि *kafara* (كفر : धक्ना, जिस से *kufr*, और हिब्रू *kippur*, כִּפּוּר) धक्ने को दर्स्हाता है, तो *alētheia* अनावृत को दर्स्हाती है. Śरद्धा और तर्क के बेएछ विरोध, जो भाग III में केन्द्रित है, एक लैतिन श्रेणी है, जो सामी शब्द्कोश में मुस्ह्किल से सोछनी जाती है, जहान सत्य और श्रद्धा एक ही मूल से हैन.
 
-## 3. Bhāg II — Islām mein tark {#s3}
+## 3. भाग इI — इस्लाम में तर्क {#s3}
 
-### 1. Abhinn śākhā: falsafa
+### 1. अभिन्न शाखा: falsafa
 
-**1.1 Sambhāvyatā dvārā pramāṇa.** Avicenne ka kendrit tark sambhāvyatā ka hai (*dalīl al-mumkin*). Jo kuchh bhi astitva mein hai, vah ya to svataḥ āvaśyak hai, ya svataḥ sambhāvy. Sambhāvy, jisakī astitva usakī sār se nahin nikalatī, ek kāraṇa ki mang kartā hai. Kāraṇōṁ kī śrrnkhalā anant nahin ho sakatī: isliye ek svataḥ āvaśyak astitva mein hai. Ab satya kī paribhāṣā sattā se hotī hai (*Ilāhiyyāt* I, 8), aur āvaśyak kī sār astitva hai. Īśvarī sār isliye pratham satya hai. Sattā kī āvaśyak sanracanā is baat se nikalatī hai ki Ishvar kya hai: satya utpann nahin ho saktā, kyonki yah usakī sār kī nirdhāraṇa hī hai.
+**1.1 सम्भाव्यता द्वारा प्रमाण.** अविचेन्ने क केन्द्रित तर्क सम्भाव्यता क है (*dalīl al-mumkin*). जो कुछ्ह भि अस्तित्व में है, वह य तो स्वतः आवश्यक है, य स्वतः सम्भाव्य. सम्भाव्य, जिसकी अस्तित्व उसकी सार से नहिन निकलती, एक कारण कि मन्ग कर्ता है. कारण्ōं की श्र्र्न्खला अनन्त नहिन हो सकती: इस्लिये एक स्वतः आवश्यक अस्तित्व में है. अब सत्य की परिभाषा सत्ता से होती है (*Ilāhiyyāt* इ, 8), और आवश्यक की सार अस्तित्व है. Īश्वरी सार इस्लिये प्रथम सत्य है. सत्ता की आवश्यक सन्रचना is बअत से निकलती है कि इस्ह्वर क्य है: सत्य उत्पन्न नहिन हो सक्ता, क्यों्कि यह उसकी सार की निर्धारण ही है.
 
-**1.2 Īśvarī vijñān kī acalatā.** Yadi Ishvar vyaktigat cheezōṁ ko is rup mein jānntā jin rup mein ve badaltī hain, to usakā vijñān unke sāth badal jātā. Ab parivartan ek asampūrṇatā hai, jo āvaśyak ke sāth asangati hai. Ishvar isliye vyaktigat cheezōṁ ko keval « ek sārvajanik tarīke se », unke kāraṇōṁ dvārā jānntā hai.
+**1.2 Īश्वरी विज्ंआन की अचलता.** यदि इस्ह्वर व्यक्तिगत छेएzōं को is रुप में जान्न्ता जिन रुप में वे बदल्ती हैन, तो उसका विज्ंआन उन्के साथ बदल जाता. अब परिवर्तन एक असम्पूर्णता है, जो आवश्यक के साथ असन्गति है. इस्ह्वर इस्लिये व्यक्तिगत छेएzōं को केवल « एक सार्वजनिक तरीके से », उन्के कारण्ōं द्वारा जान्न्ता है.
 
-**1.3 Ghazali kī āpati.** Yeh sthiti duniya kī śāśvatatā ko siddh kartī hai aur sṛṣṭi ko ek āvaśyak pravāh mein ghata detī hai, jahān Ishvar chunta nahin. Īśvarī śakti ek prakṛtik āvaśyaktā ban jātī hai, chamatkār asambhav ho jātā hai, aur svatantr sṛṣṭikār kṛtya ghāyab ho jātā hai. Ghazali falāsifa ko in teen nuktōṁ par, jinmein vyaktigat cheezōṁ ke bāre mein īśvarī ajñānatā bhi hai, kufr ka niṣkarṣa nikaaltā hai. Abhinn śākhā kī kīmat Ishvar kī svatantratā hai.
+**1.3 Ghazali की आपति.** येह स्थिति दुनिय की शाश्वतता को सिद्ध कर्ती है और सृष्टि को एक आवश्यक प्रवाह में घत देती है, जहान इस्ह्वर छुन्त नहिन. Īश्वरी शक्ति एक प्रकृतिक आवश्यक्ता बन जाती है, छमत्कार असम्भव हो जाता है, और स्वतन्त्र सृष्टिकार कृत्य घायब हो जाता है. Ghazali अलासिअ को in तेएन नुक्त्ōं पर, जिन्में व्यक्तिगत छेएzōं के बारे में ईश्वरी अज्ंआनता भि है, kufr क निष्कर्ष निकअल्ता है. अभिन्न शाखा की कीमत इस्ह्वर की स्वतन्त्रता है.
 
-### 2. Niyāmak svatantratā kī śākhā: mu'tazila
+### 2. नियामक स्वतन्त्रता की शाखा: मु'तइल
 
-**2.1 Tarkik śubh.** Mu'taziliyōṁ ke liye, śubh aur burā kisi bhi prakāśan se pahle tark dvārā jñey hain (*al-ḥusn wa-l-qubḥ ʿaqliyyān*). Anyāya svataḥ burā hai. Ishvar, nyāyī (*ʿadl*) hone ke nātē, use nahin kartā. Vah āvaśyakatā se apnī sṛṣṭi ke liye sarvottam (*al-aṣlaḥ*) kartā hai (ʿAbd al-Jabbār, *al-Mughnī*).
+**2.1 तर्किक शुभ.** मु'तइलियōं के लिये, शुभ और बुरा किसि भि प्रकाशन से पह्ले तर्क द्वारा ज्ंएय हैन (*al-ḥusn wa-l-qubḥ ʿaqliyyān*). अन्याय स्वतः बुरा है. इस्ह्वर, न्यायी (*ʿadl*) होने के नात्ē, उसे नहिन कर्ता. वह आवश्यकता से अप्नी सृष्टि के लिये सर्वोत्तम (*al-aṣlaḥ*) कर्ता है (ʿAbd al-जब्बार, *al-Mughnī*).
 
-**2.2 Viśeṣatāōṁ kī abhinnatā.** Īśvaravād mein, mu'tazila kahatī hai ki īśvarī viśeṣatāen sār hī hain (*ʿayn al-dhāt*), taaki ekatā bachī rahe. Vah isliye ontology ke liye abhinn śākhā par aur naitikta ke liye niyāmak svatantratā kī śākhā par hai.
+**2.2 विशेषताōं की अभिन्नता.** Īश्वरवाद में, मु'तइल कहती है कि ईश्वरी विशेषताएन सार ही हैन (*ʿayn al-dhāt*), तअकि एकता बछी रहे. वह इस्लिये ontology के लिये अभिन्न शाखा पर और नैतिक्त के लिये नियामक स्वतन्त्रता की शाखा पर है.
 
-**2.3 Miḥna kī parīkṣā.** Caliph al-Ma'mūn (833-848) dvārā lagāī gayī, Coran kī sṛṣṭi kī siddhānt īśvarī vāṇī ko ek utpann vastutah banātī hai. Isakā asafal hona, aur Ahmad ibn Hanbal dvārā asṛṣṭ Coran kī rakṣā, ka saṃsthānātmak pariṇāma hai: caliph *ʿulamāʾ* ke lābh mein doctrinātmak adhikār kho baithā hai. Yahān īśvar aur dhārmik satya ke beech ek prakār ka vibhedan hai, islām ke andar (Lapidus, 1975).
+**2.3 मिःन की परीक्षा.** Caliph al-म'मऊन (833-848) द्वारा लगाई गयी, चोरन की सृष्टि की सिद्धान्त ईश्वरी वाणी को एक उत्पन्न वस्तुतह बनाती है. इसका असअल होन, और अह्मद ibn हन्बल द्वारा asṛṣṭ चोरन की रक्षा, क सṃस्थानात्मक परिणाम है: caliph *ʿulamāʾ* के लाभ में दोच्त्रिनात्मक अधिकार खो बैथा है. यहान ईश्वर और धार्मिक सत्य के बेएछ एक प्रकार क विभेदन है, इस्लाम के अन्दर (Lapidus, 1975).
 
-### 3. Utpann śākhā: ash'arivād
+### 3. उत्पन्न शाखा: अस्ह'अरिवआद
 
-**3.1 Śakti kā tawhid.** Ekatā ka artha hai ki koī vastutah svataḥ kaam nahin kartī. Yadi aag prakṛti se jalatī, to ek gair-īśvarī śakti astitva mein hotī, isliye Ishvar kā ek sāthī. Saī kāraṇatā keval Ishvar kī hai, aur duniya kī niyamitatāen uske karm hain, har kṣaṇ ek aadat (*ʿāda*) ke anusār navīn. Naitik mūlya bhi utpann hai: śubh vahi hai jo Ishvar ādeś detā hai. Qur'ānī ādhār hain « Ishvar vahi kartā hai jo vah chahtā hai » (Qur'ān 14, 27 : *wa-yafʿalu mā yashāʾ*), « Vah vahi pūrā kartā hai jo vah chahtā hai » (11, 107 ; 85, 16) aur « Usse uske karmōṁ ke bāre mein nahin poochhā jātā » (21, 23).
+**3.1 Śअक्ति का tawhid.** एकता क अर्थ है कि कोई वस्तुतह स्वतः कअम नहिन कर्ती. यदि अअग प्रकृति से जलती, तो एक गैर-ईश्वरी शक्ति अस्तित्व में होती, इस्लिये इस्ह्वर का एक साथी. सई कारणता केवल इस्ह्वर की है, और दुनिय की नियमितताएन उस्के कर्म हैन, har क्षण एक अअदत (*ʿāda*) के अनुसार नवीन. नैतिक मूल्य भि उत्पन्न है: शुभ वहि है जो इस्ह्वर आदेश देता है. Qur'आनी आधार हैन « इस्ह्वर वहि कर्ता है जो वह छह्ता है » (Qur'आन 14, 27 : *wa-yafʿalu mā yashāʾ*), « वह वहि पूरा कर्ता है जो वह छह्ता है » (11, 107 ; 85, 16) और « उस्से उस्के कर्म्ōं के बारे में नहिन पोओछ्हा जाता » (21, 23).
 
-**3.2 Utpatti kī seemaen.** Ash'arliyōṁ ke liye bhi, har satya utpann nahin hai. Īśvarī śakti asambhav (*al-muḥāl*) par nahin lagatī, aur Ghazali tark (*Miʿyār al-ʿilm*, *al-Qisṭās al-mustaqīm*) kī rakṣā kartā hai. Jo utpann hai, vah duniya kī ākasmik vyavasthā aur naitik mūlya hai, virodh-niyam nahin.
+**3.2 उत्पत्ति की सेएमएन.** अस्ह'अर्लियōं के लिये भि, har सत्य उत्पन्न नहिन है. Īश्वरी शक्ति असम्भव (*al-muḥāl*) पर नहिन लगती, और Ghazali तर्क (*Miʿyār al-ʿilm*, *al-Qisṭās al-mustaqīm*) की रक्षा कर्ता है. जो उत्पन्न है, वह दुनिय की आकस्मिक व्यवस्था और नैतिक मूल्य है, विरोध-नियम नहिन.
 
-**3.3 Vyaktigat cheezōṁ ka īśvarī vijñān.** Falāsifa ke khilāf, Ghazali kahatā hai ki Ishvar vyaktigat cheezōṅ ko jānntā hai. Vah parivartan kī āpati ka uttar deta hai: jab ghaṭnā guzar jātī hai, to keval vijñān aur uske viṣaya ke beech sambandh badaltā hai, īśvarī vijñān svayam nahin, jo śāśvat hai.
+**3.3 व्यक्तिगत छेएzōं क ईश्वरी विज्ंआन.** अलासिअ के खिलाf, Ghazali कहता है कि इस्ह्वर व्यक्तिगत छेएzōङ को जान्न्ता है. वह परिवर्तन की आपति क उत्तर देत है: जब घट्ना गुअर जाती है, तो केवल विज्ंआन और उस्के विषय के बेएछ सम्बन्ध बदल्ता है, ईश्वरी विज्ंआन स्वयम नहिन, जो शाश्वत है.
 
-**3.4 Chamatkār.** Qur'ān chamatkārōṁ kī pushti kartā hai, jo aam vyavasthā mein tod hain. Ek āvaśyak vyavasthā chamatkār ko asambhav banā detī hai; isliye duniya kī vyavasthā ek revokable aadat hai. Ghazali phir bhi, *Tahāfut* kī satrahvīṁ praśn mein, ek dūsrā vikalp svīkar kartā hai: cheezōṁ kī prakṛtiyān hotī hain, jinhe Ishvar nilambit kar saktā hai (Griffel, 2009). Ghazali ka ichchā-vād isliye kathin occasionnalisme se adhik nuksān hai.
+**3.4 छमत्कार.** Qur'आन छमत्कार्ōं की पुस्ह्ति कर्ता है, जो अअम व्यवस्था में तोद हैन. एक आवश्यक व्यवस्था छमत्कार को असम्भव बना देती है; इस्लिये दुनिय की व्यवस्था एक रेवोकब्ले अअदत है. Ghazali फिर भि, *Tahāfut* की सत्रह्वीं प्रश्न में, एक दूस्रा विकल्प स्वीकर कर्ता है: छेएzōं की प्रकृतियान होती हैन, जिन्हे इस्ह्वर निलम्बित कर सक्ता है (Griffel, 2009). Ghazali क इछ्छा-वाद इस्लिये कथिन ओच्चसिओन्नलिस्मे से अधिक नुक्सान है.
 
-**3.5 Averroès kī āpati.** Kāraṇātmak āvaśyakatā ke bina, koī pramāṇa tik nahin paatā, yahān tak ki Ishvar kī astitva ka bhi. Utpann śākhā śakti ko bachātī hai lekin use siddh karne vāle upakaraṇa ko vilupt kar detī hai. Averroès isase, *Faṣl al-maqāl* mein, pramāṇa aur prakāśan ke beech sahamati kī ek thesis nikaaltā hai: « satya satya ka virodh nahin kartā ». Utpann śākhā kī kīmat vijñān kī sthiratā hai.
+**3.5 अवेर्रोèस की आपति.** कारणात्मक आवश्यकता के बिन, कोई प्रमाण तिक नहिन पअता, यहान तक कि इस्ह्वर की अस्तित्व क भि. उत्पन्न शाखा शक्ति को बछाती है लेकिन उसे सिद्ध कर्ने वाले उपकरण को विलुप्त कर देती है. अवेर्रोèस इससे, *Faṣl al-maqāl* में, प्रमाण और प्रकाशन के बेएछ सहमति की एक thesis निकअल्ता है: « सत्य सत्य क विरोध नहिन कर्ता ». उत्पन्न शाखा की कीमत विज्ंआन की स्थिरता है.
 
-**3.6 Maturidivād aur hanbalivād.** Maturidivād īśvarī buddhimattā (*ḥikma*) aur śubh kī tarkik jñān ki pushti kartā hai. Naitikta mein, vah ash'arliyōṁ se adhik mu'taziliyōṁ ke qareeb hai. Hanbalivād, aur khaas taur par Ibn Taymiyya, mu'tazilī tarkavād aur ash'arī occasionnalisme dono ko asvīkar kartā hai. Vah dvitīya kāraṇōṁ aur īśvarī karmōṁ kī uddeshyatā ki pushti kartā hai, aur kahatā hai ki svachch tark aur prakāśan ek dūsrē ka virodh nahin karte (*Darʾ taʿāruḍ al-ʿaql wa-l-naql*).
+**3.6 मतुरिदिवाद और हन्बलिवाद.** मतुरिदिवाद ईश्वरी बुद्धिमत्ता (*ḥikma*) और शुभ की तर्किक ज्ंआन कि पुस्ह्ति कर्ता है. नैतिक्त में, वह अस्ह'अर्लियōं से अधिक मु'तइलियōं के अरेएब है. हन्बलिवाद, और खअस तौर पर Ibn Taymiyya, मु'तइलई तर्कवाद और अस्ह'अरई ओच्चसिओन्नलिस्मे दोनो को अस्वीकर कर्ता है. वह द्वितीय कारण्ōं और ईश्वरी कर्म्ōं की उद्देस्ह्यता कि पुस्ह्ति कर्ता है, और कहता है कि स्वछ्छ तर्क और प्रकाशन एक दूस्र्ē क विरोध नहिन कर्ते (*Darʾ taʿāruḍ al-ʿaql wa-l-naql*).
 
-### 4. Ontological pūrvatā kī śākhā: Abū Bakr al-Rāzī
+### 4. Ontological पूर्वता की शाखा: अबू Bakr al-राई
 
-Abū Bakr Muḥammad ibn Zakariyyāʾ al-Rāzī (m. 925 yā 935), jise ash'arī Fakhr al-Dīn al-Rāzī se bhoolna nahin chahiye, paanch śāśvat siddhānt rakhta hai: Sr̥ṣṭā, ātmā, padārtha, param kāla aur param ākāś. Teen tark unakī pushti karte hain. Param shūnya se utpatti virodhi hai, isliye padārtha Ishvar ke sāth śāśvat hai. Burāī ātmā kī padārtha ke prati icchā se samajhī jātī hai, jise Ishvar vyavasthit kartā hai bina use chahe. Ant mein, ākāś aur kāla na to shurū ho sakte hain na sṛṣṭ kiye ja sakte hain.
+अबू Bakr मुःअम्मद ibn Zakariyyāʾ al-राई (म. 925 या 935), जिसे अस्ह'अरई Fakhr al-दीन al-राई से भोओल्न नहिन छहिये, पअन्छ शाश्वत सिद्धान्त रख्त है: स्र̥ष्टा, आत्मा, पदार्थ, परम काल और परम आकाश. तेएन तर्क उनकी पुस्ह्ति कर्ते हैन. परम स्हून्य से उत्पत्ति विरोधि है, इस्लिये पदार्थ इस्ह्वर के साथ शाश्वत है. बुराई आत्मा की पदार्थ के प्रति इच्छा से समझी जाती है, जिसे इस्ह्वर व्यवस्थित कर्ता है बिन उसे छहे. अन्त में, आकाश और काल न तो स्हुरू हो सक्ते हैन न सृष्ट किये ज सक्ते हैन.
 
-Yeh dhyan dena chahiye ki padārtha kī śāśvatatā, sakht shabdōṁ mein, satya kī pūrvatā nahin hai: yah padārtha par ek thesis hai, buddhigamya par nahin. Al-Rāzī ontology dvārā svatantratā kī śākhā se sambandh rakhtā hai, niyāmakatā dvārā nahin. Usakī sthitiōṁ hamein zyādātār uske āsmāʿīlī pratidvandviyōṁ, Abū Ḥātim al-Rāzī (*Aʿlām al-nubuwwa*) aur Nāṣir-i Khusraw (*Zād al-musāfirīn*) ke dvārā pātī jātī hain. Usakī kufr kī reputation darasal paanch śāśvatōṁ se adhik usakī nabūvat kī ālochana se ātī hai.
+येह ध्यन देन छहिये कि पदार्थ की शाश्वतता, सख्त स्हब्द्ōं में, सत्य की पूर्वता नहिन है: यह पदार्थ पर एक thesis है, बुद्धिगम्य पर नहिन. Al-राई ontology द्वारा स्वतन्त्रता की शाखा से सम्बन्ध रख्ता है, नियामकता द्वारा नहिन. उसकी स्थितिōं हमें यादातार उस्के आस्माʿईली प्रतिद्वन्द्विय्ōं, अबू Ḥātim al-राई (*Aʿlām al-nubuwwa*) और नाषिर-इ Khusraw (*Zād al-musāfirīn*) के द्वारा पाती जाती हैन. उसकी kufr की reputation दरसल पअन्छ शाश्वत्ōं से अधिक उसकी नबूवत की आलोछन से आती है.
 
-Asvīkṛti tawhid par ādhārit hai: ek dūsarā śāśvat ekatā ko todtā hai aur Ishvar ko ek aisi padārtha dvārā virodhī rājā banā detā hai jo uske ādeś ka pālan nahin kartī. Ontological pūrvatā kī śākhā sanrachanaātmaka rup se dvaitavād kī hai. Isī kāraṇa se jñān-vād, manīkheevād aur kathārivād ko īsāī dharm mein nindit kiya gayā.
+अस्वीकृति tawhid पर आधारित है: एक दूसरा शाश्वत एकता को तोद्ता है और इस्ह्वर को एक अइसि पदार्थ द्वारा विरोधी राजा बना देता है जो उस्के आदेश क pālan नहिन कर्ती. Ontological पूर्वता की शाखा सन्रछनआत्मक रुप से द्वैतवाद की है. Isī कारण से ज्ंआन-वाद, मनीखेएवाद और कथारिवाद को ईसाई धर्म में निन्दित किय गया.
 
-### 5. Vilupt śākhā: Ibn Arabi
+### 5. विलुप्त शाखा: Ibn Arabi
 
-Do tark is sthiti kī pushti karte hain.
+Do तर्क is स्थिति की पुस्ह्ति कर्ते हैन.
 
-- **Nām.** Al-Ḥaqq, Satya, Qur'ān mein Ishvar ka ek nām hai. Satya isliye cheezōṁ kī ek viśeṣatā nahin, Ishvar svayam hai, aur duniya vaha sthal hai jahān Satya rupōṁ mein prakaṭ hota hai (*tajallī*).
-- **Āīna.** Satya, ek hone ke nātē, keval apne āp ko nihārkar hi ja saktā hai, aur duniya yah āīna hai.
+- **आम.** Al-Ḥaqq, सत्य, Qur'आन में इस्ह्वर क एक नाम है. सत्य इस्लिये छेएzōं की एक विशेषता नहिन, इस्ह्वर स्वयम है, और दुनिय वह स्थल है जहान सत्य रुप्ōं में प्रकट होत है (*tajallī*).
+- **Āईन.** सत्य, एक होने के नात्ē, केवल अप्ने आप को निहार्कर हि ज सक्ता है, और दुनिय यह आईन है.
 
-Yeh praśn ki satya Ishvar se pahle, usmein yā uske dvārā hai, do starōṁ ko milā detā hai: Satya duniya se sambandh nahin rakhatā, vah apne āp se sambandh rakhatā hai. Vilopan phir bhi pūrī tarah nahin hai. Īśvarī vijñān mein, sthāyī sattāen (*al-aʿyān al-thābita*) nirdhārit kartī hain ki Ishvar har cheeza ko kya detā hai: yahī Eintrag predestination (*sirr al-qadar*) hai. Ibn Arabi is prakār vilupt śākhā ke madhy mein ek majabūt thesis ko phir se pravesh karātā hai, jo abhinn śākhā ke qareeb hai. Īśvaravādātmak āpati Sr̥ṣṭā aur sṛṣṭi kī abhinnatā (*ittiḥād*) ka khatrā hai, jise dogmā kī akṣarashah nakār kartī hai aur adhyātmak abhyās svīkāra kartā hai.
+येह प्रश्न कि सत्य इस्ह्वर से पह्ले, उस्में या उस्के द्वारा है, do स्तर्ōं को मिला देता है: सत्य दुनिय से सम्बन्ध नहिन रखता, वह अप्ने आप से सम्बन्ध रखता है. विलोपन फिर भि पूरी तरह नहिन है. Īश्वरी विज्ंआन में, स्थायी सत्ताएन (*al-aʿyān al-thābita*) निर्धारित कर्ती हैन कि इस्ह्वर har छेएअ को क्य देता है: यही एइन्त्रग predestination (*sirr al-qadar*) है. Ibn Arabi is प्रकार विलुप्त शाखा के मध्य में एक मजबूत thesis को फिर से प्रवेस्ह कराता है, जो अभिन्न शाखा के अरेएब है. Īश्वरवादात्मक आपति स्र̥ष्टा और सृष्टि की अभिन्नता (*ittiḥād*) क खत्रा है, जिसे दोग्मा की अक्षरस्हह नकार कर्ती है और अध्यात्मक अभ्यास स्वीकार कर्ता है.
 
-### 6. Sankshepa: ek hī siddhānt, viparīt niṣkarṣa
+### 6. सन्क्स्हेप: एक ही सिद्धान्त, विपरीत निष्कर्ष
 
-Tawhid alag-alag schoolōṁ ke anusār viparīt bāten siddh kartā hai:
+Tawhid अलग-अलग schoolōṁ के अनुसार विपरीत बातेन सिद्ध कर्ता है:
 
-- mu'tazila ke liye viśeṣatāōṁ kī sār se abhinnatā ;
-- falsafa ke liye sattā kī āvaśyakatā, kyonki ākasmik svataḥ paryāpt nahin ho saktā ;
-- ash'arivād ke liye pūrṇ utpatti, kyonki Ishvar ke bāhar koī śakti astitva mein nahin hai.
+- मु'तइल के लिये विशेषताōं की सार से अभिन्नता ;
+- falsafa के लिये सत्ता की आवश्यकता, क्यों्कि आकस्मिक स्वतः पर्याप्त नहिन हो सक्ता ;
+- अस्ह'अरिवआद के लिये पूर्ण उत्पत्ति, क्यों्कि इस्ह्वर के बाहर कोई शक्ति अस्तित्व में नहिन है.
 
-Chamatkār, isi tarah, Ghazali ke liye Ishvar kī svatantratā aur Averroès ke liye prakāśan ka manushya kī kṣamtāōṁ ke anurup hone ka ādhār banta hai. Tark kī sanracanā isliye unake pratham dhāraṇāōṁ se adhik us siddhānt par nirbhar kartī hai jise unhe paḍhne ke liye adhikār siddhānt chuna gayā. School Ishvar par alag nahin hain: ve is baat par alag hain ki tark ko uske bāre mein kya kahne kī ijāzat hai. Yahi praśn, na ki pahla, yooropī saikularīkaraṇa phir se kholega.
+छमत्कार, इसि तरह, Ghazali के लिये इस्ह्वर की स्वतन्त्रता और अवेर्रोèस के लिये प्रकाशन क मनुस्ह्य की क्षम्ताōं के अनुरुप होने क आधार बन्त है. तर्क की सन्रचना इस्लिये उनके प्रथम धारणाōं से अधिक उस सिद्धान्त पर निर्भर कर्ती है जिसे उन्हे पढ्ने के लिये अधिकार सिद्धान्त छुन गया. School इस्ह्वर पर अलग नहिन हैन: वे is बअत पर अलग हैन कि तर्क को उस्के बारे में क्य कह्ने की इजाअत है. यहि प्रश्न, न कि पह्ल, योओरोपी सैकुलरीकरण फिर से खोलेग.
 
-## 4. Bhāg III — Satya ke sāmne yooropī saikularīkaraṇa {#s4}
+## 4. भाग III — सत्य के साम्ने योओरोपी सैकुलरीकरण {#s4}
 
-### 1. Samasyā
+### 1. समस्या
 
-Yooropī saikularīkaraṇa rājya dvārā dhārmik viśvāsōṁ se peechhe hatne ke rup mein prastut hota hai. Frānsī laisite isakā sabse spṣṭ rup hai. Yeh kānūnī rup se 9 disambar 1905 ke kānūn dvārā paribhāṣit hai, jisake anusār gantantra « kisi dharm ko manyatā, vetan nahin aur sahāyatā nahin deta » (article 2), phir 1946 aur 1958 mein sanvaidhānīkṛt (article 1). Bhāg I aur II kī grila yah dikhāne ke liye hai ki yah peechhe hatnā udāsīn sthiti nahin, balkī kṣetra mein ek sthiti hai. Ab bhi yah dekhna baakī hai ki yah kahān se aayā hai.
+योओरोपी सैकुलरीकरण राज्य द्वारा धार्मिक विश्वास्ōं से पेएछ्हे हत्ने के रुप में प्रस्तुत होत है. रान्सी लैसिते इसका सब्से स्प्ष्ट रुप है. येह कानूनी रुप से 9 दिसम्बर 1905 के कानून द्वारा परिभाषित है, जिसके अनुसार गन्तन्त्र « किसि धर्म को मन्यता, वेतन नहिन और सहायता नहिन देत » (article 2), फिर 1946 और 1958 में सन्वैधानीकृत (article 1). भाग इ और इI की ग्रिल यह दिखाने के लिये है कि यह पेएछ्हे हत्ना उदासीन स्थिति नहिन, बल्की क्षेत्र में एक स्थिति है. अब भि यह देख्न बअकी है कि यह कहान से अअया है.
 
-### 2. Utpatti par teen pratidvandvī thesis
+### 2. उत्पत्ति पर तेएन प्रतिद्वन्द्वी thesis
 
-- **Nirantartā.** Carl Schmitt ke liye, « rājya ke ādhunik siddhānt ke sabhi pramukh avadhāraṇāen saikularīkṛt īśvaravādātmak avadhāraṇaen hain » (*Politische Theologie*, 1922). Karl Löwith ke liye, ādhunik itihās ka darshan ek saikularīkṛt ant-kāl-vād hai (*Meaning in History*, 1949). Michael Gillespie (*The Theological Origins of Modernity*, 2008) aur Brad Gregory (*The Unintended Reformation*, 2012) utpatti ko naamavād, skotavād kī ekavacanatā aur sudhār-andolan mein dhoondhte hain. Marcel Gauchet īsāī dharm ko « dharm se bahiṣkram kī dharm » kahte hain (*Duniya kā nirmohan*, 1985).
-- **Pratikriyā.** Hans Blumenberg maanta hai ki naamavād nirṇāyak hai, lekin vah ādhunikta mein īśvarī nirankushatā ke khilāf « svayaṃ-siddhi » dekhata hai, na ki usakī uttarādhikārī (*Die Legitimität der Neuzeit*, 1966). Charles Taylor un « nikās kī kahaniyōṁ » ko asvīkar karte hain jo ādhunikta ko vah bāqī bachne vālī cheeza banātī hain jab dharm ko hatā diyā jātā hai (*A Secular Age*, 2007).
-- **Sah-nirmāṇa.** Talal Asad ke liye, laukik vah nahin hai jo dharm ke baad bachtā hai: vah usi waqt nirdhārit hota hai jab « dharm » kī ādhunik śreṇī nirdhārit hotī hai (*Formations of the Secular*, 2003).
+- **इरन्तर्ता.** Carl Schmitt के लिये, « राज्य के आधुनिक सिद्धान्त के सभि प्रमुख अवधारणाएन सैकुलरीकृत ईश्वरवादात्मक अवधारणएन हैन » (*Politische Theologie*, 1922). Karl लöwith के लिये, आधुनिक इतिहास क दर्स्हन एक सैकुलरीकृत अन्त-काल-वाद है (*Meaning in History*, 1949). Michael Gillespie (*The Theological Origins of Modernity*, 2008) और Brad Gregory (*The Unintended Reformation*, 2012) उत्पत्ति को नअमवाद, स्कोतवाद की एकवचनता और सुधार-अन्दोलन में धोओन्ध्ते हैन. Marcel Gauchet ईसाई धर्म को « धर्म से बहिष्क्रम की धर्म » कह्ते हैन (*Duniya kā nirmohan*, 1985).
+- **रतिक्रिया.** Hans Blumenberg मअन्त है कि नअमवाद निर्णायक है, लेकिन वह आधुनिक्त में ईश्वरी निरन्कुस्हता के खिलाf « स्वयṃ-सिद्धि » देखत है, न कि उसकी उत्तराधिकारी (*Die Legitimität der Neuzeit*, 1966). Charles Taylor उन « निकास की कहनिय्ōं » को अस्वीकर कर्ते हैन जो आधुनिक्त को वह बाई बछ्ने वाली छेएअ बनाती हैन जब धर्म को हता दिया जाता है (*A Secular Age*, 2007).
+- **अह-निर्माण.** Talal Asad के लिये, लौकिक वह नहिन है जो धर्म के बअद बछ्ता है: वह उसि वत निर्धारित होत है जब « धर्म » की आधुनिक श्रेणी निर्धारित होती है (*Formations of the Secular*, 2003).
 
-**Is lekh kī sthiti.** Yeh nirantartā kī thesis se sahamat hai, lekin ek spṣṭ bindu par, jise islām ke sāth tulnā dvārā sthāpit kiya ja saktā hai. Nirantartā akele ichchā-vād ke dvārā nahin guzartī, kyonki ash'arivād ichchā-vādī hai aur usne laisite utpann nahin kī. Islām mein, ichchā-vād iske viparīt īśvarī dhanātmik kānūn ka ādhār banta hai: śubh vahi hai jo Ishvar ādeś detā hai. George Hourani is bāre mein « īśvaravādī viṣayatāvād » ki baat karte hain. Ichchā-vād isliye saikularīkaraṇa ke prati udāsīn hai. Usse laisite tak pahunchne ke liye, ek dūsrī sharta zaroori hai: sarvochcha viṣaya ka Ishvar se ek maanav sanstha tak sthaantarraṇa. Yahi dūsrī sharta aage ke sectionōṁ ka viṣaya hai. Yeh lekh Gauchet mein jo jodtā hai vah tulnātmak satyāpana hai: teen ekeshvaravādōṁ kī grila laitin īsāī dharm mein us chīza ko alag karne ki anumati detī hai jisne sthaantarraṇa ko sambhav banāyā.
+**स लेख की स्थिति.** येह निरन्तर्ता की thesis से सहमत है, लेकिन एक स्प्ष्ट बिन्दु पर, जिसे इस्लाम के साथ तुल्ना द्वारा स्थापित किय ज सक्ता है. निरन्तर्ता अकेले इछ्छा-वाद के द्वारा नहिन गुअर्ती, क्यों्कि अस्ह'अरिवआद इछ्छा-वादी है और उस्ने लैसिते उत्पन्न नहिन की. इस्लाम में, इछ्छा-वाद इस्के विपरीत ईश्वरी धनात्मिक कानून क आधार बन्त है: शुभ वहि है जो इस्ह्वर आदेश देता है. George Hourani is बारे में « ईश्वरवादी विषयतावाद » कि बअत कर्ते हैन. इछ्छा-वाद इस्लिये सैकुलरीकरण के प्रति उदासीन है. उस्से लैसिते तक पहुन्छ्ने के लिये, एक दूस्री स्हर्त अरोओरि है: सर्वोछ्छ विषय क इस्ह्वर से एक मअनव सन्स्थ तक स्थअन्तर्रण. यहि दूस्री स्हर्त अअगे के सेच्तिओन्ōं क विषय है. येह लेख Gauchet में जो जोद्ता है वह तुल्नात्मक सत्यापन है: तेएन एकेस्ह्वरवाद्ōं की ग्रिल लैतिन ईसाई धर्म में उस छीअ को अलग कर्ने कि अनुमति देती है जिस्ने स्थअन्तर्रण को सम्भव बनाया.
 
-### 3. Pahalī sharta: ichchā kī īśvaravād
+### 3. पहली स्हर्त: इछ्छा की ईश्वरवाद
 
-Duns Scot, phir Guillaume d'Ockham, kahte hain ki Ishvar ek dūsrā naitik vyavasthā sthāpit kar saktā thā, kam se kam Scot ke anusār Décalogue kī dūsrī śreṇī ke liye. Param śakti (*potentia absoluta*) aur vyavasthit śakti (*potentia ordinata*) ke beech antar, haalaanki, prabhāvī vyavasthā ko sthir karne ki anumati detā hai. Ockham ka naamavād, jisake anusār sārvajanik tark mein hi astitva hai, ek svatantr tarkik thesis hai, ichchā-vād ka pariṇāma nahin. Scot, khud, vaastavik hai.
+Duns स्चोत, फिर गुइल्लौमे द'च्खम, कह्ते हैन कि इस्ह्वर एक दूस्रा नैतिक व्यवस्था स्थापित कर सक्ता था, कम से कम स्चोत के अनुसार दéचलोगुए की दूस्री श्रेणी के लिये. परम शक्ति (*potentia absoluta*) और व्यवस्थित शक्ति (*potentia ordinata*) के बेएछ अन्तर, हअलअन्कि, प्रभावी व्यवस्था को स्थिर कर्ने कि अनुमति देता है. Ockham क नअमवाद, जिसके अनुसार सार्वजनिक तर्क में हि अस्तित्व है, एक स्वतन्त्र तर्किक thesis है, इछ्छा-वाद क परिणाम नहिन. स्चोत, खुद, वअस्तविक है.
 
-Ichchā-vād aur ādhunik vijñān ke beech sambandh par charcha kī jātī hai. Yeh thesis ki ek ākasmik vyavasthā keval anubhav dvārā jānī ja sakatī hai, Duhem, M. B. Foster (1934), Francis Oakley aur Amos Funkenstein dvārā vyakt kī gayī. Aaj use nuksān ke sāth pesh kiya jātā hai (Harrison, 2002). Yeh Boyle ke liye aur Newton ke liye satya hai. Yeh Descartes ke liye usakī śāśvat satyaōṁ kī sṛṣṭi kī siddhānt mein satya hai: Ishvar aisa kar saktā thā ki do aur do chār na hon (Mersenne ko patra, april-may 1630). Yeh Galileo ke liye satya nahin, jo maanav gaṇitīya jñān ko īśvarī jñān ke « taīvar » mein barābar maanta hai, na hi Leibniz ke liye, jo use ladhta hai. Ichchā-vād isliye ādhunik vijñān kī ek dhārā hai, usakā akelā mūl nahin.
+इछ्छा-वाद और आधुनिक विज्ंआन के बेएछ सम्बन्ध पर छर्छ की जाती है. येह thesis कि एक आकस्मिक व्यवस्था केवल अनुभव द्वारा जानी ज सकती है, Duhem, म. ब. Foster (1934), Francis Oakley और Amos Funkenstein द्वारा व्यक्त की गयी. अअज उसे नुक्सान के साथ पेस्ह किय जाता है (Harrison, 2002). येह Boyle के लिये और Newton के लिये सत्य है. येह Descartes के लिये उसकी शाश्वत सत्यōं की सृष्टि की सिद्धान्त में सत्य है: इस्ह्वर अइस कर सक्ता था कि do और do छार न होन (Mersenne को पत्र, april-may 1630). येह Galileo के लिये सत्य नहिन, जो मअनव गणितीय ज्ंआन को ईश्वरी ज्ंआन के « तईवर » में बराबर मअन्त है, न हि Leibniz के लिये, जो उसे लध्त है. इछ्छा-वाद इस्लिये आधुनिक विज्ंआन की एक धारा है, उसका अकेला मूल नहिन.
 
-### 4. Dūsrī sharta: sarvochcha viṣaya ka sthaantarraṇa
+### 4. दूस्री स्हर्त: सर्वोछ्छ विषय क स्थअन्तर्रण
 
-- **Injīlī granth.** « Kaisar ko jo Kaisar ka hai vah do, aur Ishvar ko jo Ishvar ka hai vah do » (Markos 12, 17) aur « Mera rājya is duniya ka nahin hai » (Yūhanān 18, 36) ek aise rājyādhikār ko sochanīya banāte hain jo satya par nirṇaya nahin kartā. Tertullian inase dhārmik svatantratā kī pahalie spṣṭ ghoshit karta hai (*Ad Scapulam* 2). Lekin in granthōṁ ko pañdrah shatābdiyōṁ tak hiyerokraitik tarīke se paḍhā gayā. Sikkā par Kaisar kī mūrat hai, aadmi par Ishvar kī. Gélase pontifex ke pavitra adhikār kī utkrṣṭatā ki pushti kartā hai, aur bul *Unam sanctam* (1302) use usakī seema tak pahunchātā hai. Alagaav vālī paṭhan ek der se hone vālī utpatti hai, na ki ek mūl mātṛkā.
-- **Saṃsthānātmak itihās.** Sthaantarraṇa laitin īsāī dharm kī ek apnī itihās ke dvārā sambhav hota hai: Investiture ka jhagḍā, rājyeya kānūn ke khilāf ek svatantr kānūnī adhikār kī rachanā, phir dharm yuddh, jo rājya kī dharm-nirpekshatā ko shānti kī sharta banāte hain (Bodin, phir Nantes ka edict).
-- **Sāmānya ichchā.** Hobbes mein, dhanātmik kānūn sarvochcha kī ichchā se utpann hota hai: *auctoritas, non veritas, facit legem*. Hobbes haalaanki prakṛti ke niyamōṁ ko tark ke theorem maanta hai. Rousseau mein, sāmānya ichchā « hamesha sahi hotī hai » aur sāmānya kalyāṇ kī ora baḍhtī hai. Usakī vaṃśāvali Pascal aur Malebranche se guzartī hai, jo vyavasthā kī īśvaravād hai ichchā kī nahin (Riley, 1986). *Sāmājik saṃvidā* to dharmik nagrik dharm par samāpt hotī hai (IV, 8). Īśvarī ichchā-vād se rājyeya sanstha tak ka sthaantarraṇa isliye na seedhā hai na pūrṇ.
+- **न्जीली ग्रन्थ.** « कैसर को जो कैसर क है वह do, और इस्ह्वर को जो इस्ह्वर क है वह do » (मर्कोस 12, 17) और « मेर राज्य is दुनिय क नहिन है » (यूहनान 18, 36) एक अइसे राज्याधिकार को सोछनीय बनाते हैन जो सत्य पर निर्णय नहिन कर्ता. Tertullian इनसे धार्मिक स्वतन्त्रता की पहलिए स्प्ष्ट घोस्हित कर्त है (*Ad Scapulam* 2). लेकिन in ग्रन्थ्ōं को पंद्रह स्हताब्दिय्ōं तक हियेरोक्रैतिक तरीके से पढा गया. सिक्का पर कैसर की मूरत है, अअद्मि पर इस्ह्वर की. गéलसे पोन्तिएx के पवित्र अधिकार की उत्क्र्ष्टता कि पुस्ह्ति कर्ता है, और बुल *Unam sanctam* (1302) उसे उसकी सेएम तक पहुन्छाता है. अलगअव वाली पठन एक der से होने वाली उत्पत्ति है, न कि एक मूल मातृका.
+- **अṃस्थानात्मक इतिहास.** स्थअन्तर्रण लैतिन ईसाई धर्म की एक अप्नी इतिहास के द्वारा सम्भव होत है: Investiture क झग्डा, राज्येय कानून के खिलाf एक स्वतन्त्र कानूनी अधिकार की रछना, फिर धर्म युद्ध, जो राज्य की धर्म-निर्पेक्स्हता को स्हान्ति की स्हर्त बनाते हैन (Bodin, फिर Nantes क edict).
+- **आमान्य इछ्छा.** Hobbes में, धनात्मिक कानून सर्वोछ्छ की इछ्छा से उत्पन्न होत है: *auctoritas, non veritas, facit legem*. Hobbes हअलअन्कि प्रकृति के नियम्ōं को तर्क के थेओरेम मअन्त है. Rousseau में, सामान्य इछ्छा « हमेस्ह सहि होती है » और सामान्य कल्याण की ओर बढ्ती है. उसकी वṃशावलि Pascal और Malebranche से गुअर्ती है, जो व्यवस्था की ईश्वरवाद है इछ्छा की नहिन (Riley, 1986). *Sāmājik saṃvidā* तो धर्मिक नग्रिक धर्म पर समाप्त होती है (इV, 8). Īश्वरी इछ्छा-वाद से राज्येय सन्स्थ तक क स्थअन्तर्रण इस्लिये न सेएधा है न पूर्ण.
 
-### 5. Islām aur yahūdī dharm ka maamala: sthaantarraṇa ke bina vibhedan
+### 5. इस्लाम और यहूदी धर्म क मअमल: स्थअन्तर्रण के बिन विभेदन
 
-Tulnā ek aise alagaav kī avadhāraṇa ko nuksān pahunchāne ki majboori deti hai jo īsāī dharm ke bāhar agyāt ho.
+तुल्ना एक अइसे अलगअव की अवधारण को नुक्सान पहुन्छाने कि मज्बोओरि देति है जो ईसाई धर्म के बाहर अग्यात हो.
 
-- **Yahūdī dharm.** Siddhānt « rājya ka kānūn kānūn hai » (*dina de-malkhuta dina*, דמלכותא דינא ; *Shmuel*, *Nedarim* 28a, *Bava Qamma* 113a) aur Yirmeyāh kī āgyā (« śahar kī shānti khojo », 29, 7) ek gair-dhārmik rājyeya vyavasthā kī vaidhānatā ko manyatā dete hain. Yeshayahu Leibowitz 20vin śatābdī mein ek charam ichchā-vād (ādeśon ko shuddh īśvarī niyam ke rup mein) aur dharm aur rājya ke beech alagaav kī rakṣā ko jodta hai.
-- **Islām.** Miḥna kī asafalatā caliph ko doctrinātmak adhikār se vanchit kar detī hai. Ottoman kānūn sarvochcha ka kānūn (*kanun*) aur dhārmik kānūn (*sharīʿa*) mein antar kartā hai, aur *siyāsa sharʿiyya* kī siddhānt rājā ko apnā nirṇaya lene ka kṣetra detī hai. 20vin śatābdī mein, ʿAlī ʿAbd al-Rāziq islām ke nām par hi alagaav kī rakṣā kartā hai (*al-Islām wa-uṣūl al-ḥukm*, الإسلام وأصول الحكم, 1925).
-- **Bhārat.** Ashoka ke edict (12vin śilā lekh) aur Akbar kī « sārvajanik shānti » (*ṣulḥ-i kull*, صلح کل) īsāī monotheism ke bāhar rājya kī dharm-nirpekshatā ka siddhānt dikhāte hain.
+- **अहूदी धर्म.** सिद्धान्त « राज्य क कानून कानून है » (*dina de-malkhuta dina*, דמלכותא דינא ; *Shmuel*, *Nedarim* 28अ, *Bava Qamma* 113अ) और यिर्मेयाह की आग्या (« शहर की स्हान्ति खोजो », 29, 7) एक गैर-धार्मिक राज्येय व्यवस्था की वैधानता को मन्यता देते हैन. Yeshayahu Leibowitz 20विन शताब्दी में एक छरम इछ्छा-वाद (आदेशोन को स्हुद्ध ईश्वरी नियम के रुप में) और धर्म और राज्य के बेएछ अलगअव की रक्षा को जोद्त है.
+- **स्लाम.** मिःन की असअलता caliph को दोच्त्रिनात्मक अधिकार से वन्छित कर देती है. Ottoman कानून सर्वोछ्छ क कानून (*kanun*) और धार्मिक कानून (*sharīʿa*) में अन्तर कर्ता है, और *siyāsa sharʿiyya* की सिद्धान्त राजा को अप्ना निर्णय लेने क क्षेत्र देती है. 20विन शताब्दी में, ʿAlī ʿAbd al-राइq इस्लाम के नाम पर हि अलगअव की रक्षा कर्ता है (*al-Islām wa-uṣūl al-ḥukm*, الإسلام وأصول الحكم, 1925).
+- **हारत.** Ashoka के edict (12विन शिला लेख) और Akbar की « सार्वजनिक स्हान्ति » (*ṣulḥ-i kull*, صلح کل) ईसाई monotheism के बाहर राज्य की धर्म-निर्पेक्स्हता क सिद्धान्त दिखाते हैन.
 
-Isliye yooropī maamala ko alag karne vālī cheeza anya jagah jānī jānī dhārmik aur rājyeya ka vibhedan nahin hai. Yeh is vibhedan ka ichchā kī īśvaravād ke sāth milāp hai jo maanav ichchā ko dhanātmik kānūn ka akelā srot banāne ki anumati detā hai.
+इस्लिये योओरोपी मअमल को अलग कर्ने वाली छेएअ अन्य जगह जानी जानी धार्मिक और राज्येय क विभेदन नहिन है. येह is विभेदन क इछ्छा की ईश्वरवाद के साथ मिलाप है जो मअनव इछ्छा को धनात्मिक कानून क अकेला स्रोत बनाने कि अनुमति देता है.
 
-### 6. Yooropī model: alag-alag rajīm
+### 6. योओरोपी model: अलग-अलग रजीम
 
-Sāraṇī 2. Rājya aur dharmōṁ ke beech sambandh ke rajīmōṁ kī prakārīkarṇa
+सारणी 2. राज्य और धर्म्ōं के बेएछ सम्बन्ध के रजीम्ōं की प्रकारीकर्ण
 
-| Rajīm | Udāharaṇ | Siddhānt | Dhārmik satya kī vyavasthā ka tareeka |
+| रजीम | उदाहरण | सिद्धान्त | धार्मिक सत्य की व्यवस्था क तरेएक |
 |--------|----------|----------|------------------------------------------|
-| Ripablikan alagaav | 1905 ke baad se France (Alsace-Moselle ko chhodkar, jo Concordat dvārā shāsit hai, aur Guyane) ; Geneva (1907) aur Neuchâtel ke canton | Rājya kisi dharm ko manyatā nahin deta aur muft vyāyām ki gārṇṭī deta hai | Rakṣāṇa: sārvajanik vyavasthā ke bāhar relegation |
-| Pluralist alagaav | Sanyukt Rājya Amrīkā (Pratham Sanshodhan, 1791) | Rājya koi Girjā sthāpit nahin kartā ; dharm saivik samāj ka viṣaya hai | Alagaav dharmōṁ ko rājya se bachātī hai |
-| Sthāpit Girjā | England, Denmark ; Sweden 2000 tak ; Norway 2012-2017 tak | Ek rāṣṭrīya dharm rājya mein śāmil hai | Prashāsanik ekīkaraṇa |
-| Sahayog aur manyatā | Germany, Austria, Italy (1929 aur 1984 ke concordat), Spain ; Belgium (vetanśīl dharm aur « vyavasthit laisite » ko āsthā ke rup mein manyatā) | Rājya kai dharmōṁ ko manyatā deta hai aur vittaposhit kartā hai | Sārvajanik sevā ka pratinidhitva |
-| Stambhīkaraṇa | Netherlands 1960 ke dashak tak (1983 mein vittīya alagaav pūrī huī) | Samāj dhārmik aur laukik stambhōṁ mein sanrachit hota hai | Sāmdāyik svāyattatā |
-| Rājya niyantran | Turkey (Diyanet), Napoleonic France, gallikan model par | Rājya dharm ka prashāsan kartā hai | Ghrelūkaran |
-| Rājya nirīśvaravād | USSR, Albania (1967) | Rājya dharm se ladtā hai | Nakār |
+| रिपब्लिकन अलगअव | 1905 के बअद से France (Alsace-Moselle को छ्होद्कर, जो Concordat द्वारा स्हासित है, और गुयने) ; Geneva (1907) और नेउछ्âतेल के चन्तोन | राज्य किसि धर्म को मन्यता नहिन देत और मुत व्यायाम कि गार्ण्टी देत है | रक्षाण: सार्वजनिक व्यवस्था के बाहर relegation |
+| Pluralist अलगअव | सन्युक्त राज्य अम्रीका (प्रथम सन्स्होधन, 1791) | राज्य कोइ गिर्जा स्थापित नहिन कर्ता ; धर्म सैविक समाज क विषय है | अलगअव धर्म्ōं को राज्य से बछाती है |
+| स्थापित गिर्जा | England, Denmark ; Sweden 2000 तक ; Norway 2012-2017 तक | एक राष्ट्रीय धर्म राज्य में शामिल है | प्रस्हासनिक एकीकरण |
+| सहयोग और मन्यता | Germany, Austria, Italy (1929 और 1984 के concordat), Spain ; Belgium (वेतन्शील धर्म और « व्यवस्थित लैसिते » को आस्था के रुप में मन्यता) | राज्य कै धर्म्ōं को मन्यता देत है और वित्तपोस्हित कर्ता है | सार्वजनिक सेवा क प्रतिनिधित्व |
+| स्तम्भीकरण | Netherlands 1960 के दस्हक तक (1983 में वित्तीय अलगअव पूरी हुई) | समाज धार्मिक और लौकिक स्तम्भ्ōं में सन्रछित होत है | साम्दायिक स्वायत्तता |
+| राज्य नियन्त्रन | Turkey (Diyanet), Napoleonic France, गल्लिकन model पर | राज्य धर्म क प्रस्हासन कर्ता है | घ्रेलूकरन |
+| राज्य निरीश्वरवाद | USSR, Albania (1967) | राज्य धर्म से लद्ता है | नकार |
 
-France isliye is sāraṇī kī « adhikatam » variant nahin hai: rājya nirīśvaravād aur adhik door jātā hai, aur rājya niyantran kahīn aur jātā hai. Vah rakṣāṇa kī sabse adhik pramāṇik variant hai, arthāt ek aisa rājya jo Ishvar ko nakār nahin kartā lekin use sāmānya vyavasthā ke liye anupayukta ghoshit kartā hai.
+France इस्लिये is सारणी की « अधिकतम » variant नहिन है: राज्य निरीश्वरवाद और अधिक दोओर जाता है, और राज्य नियन्त्रन कहीन और जाता है. वह रक्षाण की सब्से अधिक प्रमाणिक variant है, अर्थात एक अइस राज्य जो इस्ह्वर को नकार नहिन कर्ता लेकिन उसे सामान्य व्यवस्था के लिये अनुपयुक्त घोस्हित कर्ता है.
 
-Sārvajanik vivaad btw is rajīm-sambandhī nahin hain. Sahayog ke rajīmōṁ ke bhi apne vivaad hain: Bavaria mein crucifix (Sanvaidhānik Nyāyālaya, 1995), Germany mein foulard (2003, 2015), Italy mein crucifix (*Lautsi v. Italie*, CEDH, 2011), Switzerland mein minār (2009). Sārvajanik sthal mein dharm kī vāpasī ek yooropī ghaṭnā hai, jise har rajīm apne vyavasthā ke tareeke ke anusār vyakt kartā hai.
+सार्वजनिक विवअद ब्त्व is रजीम-सम्बन्धी नहिन हैन. सहयोग के रजीम्ōं के भि अप्ने विवअद हैन: Bavaria में crucifix (सन्वैधानिक न्यायालय, 1995), Germany में ओउलर्द (2003, 2015), Italy में crucifix (*Lautsi v. Italie*, च्EDH, 2011), Switzerland में मिनार (2009). सार्वजनिक स्थल में धर्म की वापसी एक योओरोपी घट्ना है, जिसे har रजीम अप्ने व्यवस्था के तरेएके के अनुसार व्यक्त कर्ता है.
 
-### 7. Frānsī maamala
+### 7. रान्सी मअमल
 
-France vah desh hai jahān Girjā aur rājya ke beech sangharṣa sabse adhik lagātār chalā: dharm yuddh, Nantes ka edict aur usakā nirastkaraṇa, enlightenment, krānti, clergy kī nagrik sanvaidhāna, Concordat, Dreyfus affair, phir 1905 ka kānūn. 1905 kī laisite ko do srot poshan dete hain.
+France वह देस्ह है जहान गिर्जा और राज्य के बेएछ सन्घर्ष सब्से अधिक लगातार छला: धर्म युद्ध, Nantes क edict और उसका निरस्त्करण, enlightenment, क्रान्ति, clergy की नग्रिक सन्वैधान, Concordat, Dreyfus affair, फिर 1905 क कानून. 1905 की लैसिते को do स्रोत पोस्हन देते हैन.
 
-- **Andaruni virodh** Voltaire se, Comte ke positivism se, materialism se aur franc-maçonrī se prapt hota hai. Yeh clergy ko ek sansthā ke rup mein ladtā hai (« Cléricalisme, voilà l'ennemi », Gambetta, 1877).
-- **Udarvād protestant dharm** laukik school ko apne kuch cadre aur apnī śabdāvalī deta hai, Ferdinand Buisson ke sāth, « laukik śraddhā » aur dogmā ke bina naitikta (Cabanel, 2003).
+- **न्दरुनि विरोध्** Voltaire से, Comte के positivism से, materialism से और रन्च-मçओन्री से प्रप्त होत है. येह clergy को एक सन्स्था के रुप में लद्ता है (« च्लéरिचलिस्मे, वोइलà ल'एन्नेमि », Gambetta, 1877).
+- **दर्वाद protestant धर्म्** लौकिक school को अप्ने कुछ चद्रे और अप्नी शब्दावली देत है, Ferdinand Buisson के साथ, « लौकिक श्रद्धा » और दोग्मा के बिन नैतिक्त (Cabanel, 2003).
 
-Yeh dūsrā srot īsāī nirantartā ke pakṣ mein sabse majabūt tark hai. 1905 ka kānūn khud Aristide Briand dvārā taiyār kiya gayā ek udarvād samjhautā hai: isakā article 4 sampattiyōṁ ko un dhārmik associationōṁ ko saumpata hai jo pratyek dharm kī apnī vyavasthā ka sammān kartī hain.
+येह दूस्रा स्रोत ईसाई निरन्तर्ता के पक्ष में सब्से मजबूत तर्क है. 1905 क कानून खुद Aristide Briand द्वारा तैयार किय गया एक उदर्वाद सम्झौता है: इसका article 4 सम्पत्तिय्ōं को उन धार्मिक अस्सोचिअतिओन्ōं को सौम्पत है जो प्रत्येक धर्म की अप्नी व्यवस्था क सम्मान कर्ती हैन.
 
-### 8. Grila par frānsī rajīm kī sthiti
+### 8. ग्रिल पर रान्सी रजीम की स्थिति
 
-Bhāg I kī grila par, frānsī rajīm teen manchōṁ ke anusār vargīkṛt hota hai.
+भाग इ की ग्रिल पर, रान्सी रजीम तेएन मन्छ्ōं के अनुसार वर्गीकृत होत है.
 
-- **Adhikārōṁ aur sāmānya tark ke liye: abhinn śākhā.** 1789 kī ghoshana "prākṛtik, alag-nahi-kiye-ja-sakne-vāle aur pavitra" adhikār ghoshit kartī hai, aur unhe banātī nahin. Vah yah « Param Ishvar kī upasthiti mein aur unkī kṛpā se » kartī hai. 1971 kī nirṇaya ke baad se sanvaidhānīkatā niyantran kānūn ko in siddhāntōṁ ke adheen rakhtā hai. Sārvajanik school apnī ora se vaigyānika satyaōṁ ko jñān ke rup mein, ādeś ke rup mein nahin, preshit kartī hai. Frānsī epistemology phir bhi adhiktr conventionnalisme (Poincaré, Duhem) phir aitihāsik (Bachelard, Canguilhem) rahi hai, jo is abhinnatā ko nuksān pahunchātā hai.
-- **Dhanātmik kānūn ke liye: utpann śākhā.** Kānūn « sāmānya ichchā kī abhivyaktikta » hai (ghoshana ka article 6) ; yah dūsrā ho saktā thā aur sansad dvārā modifiable hai.
-- **Prakāśit satya ke liye: rakṣāṇa.** Ishvar ko nakār nahin kiya jātā ; use sāmānya vyavasthā ke liye anupayukta ghoshit kiya jātā hai.
+- **धिकार्ōं और सामान्य तर्क के लिये: अभिन्न शाखा.** 1789 की घोस्हन "प्राकृतिक, अलग-नहि-किये-ज-सक्ने-वाले और पवित्र" अधिकार घोस्हित कर्ती है, और उन्हे बनाती नहिन. वह यह « परम इस्ह्वर की उपस्थिति में और उन्की कृपा से » कर्ती है. 1971 की निर्णय के बअद से सन्वैधानीकता नियन्त्रन कानून को in सिद्धान्त्ōं के अधेएन रख्ता है. सार्वजनिक school अप्नी ओर से वैग्यानिक सत्यōं को ज्ंआन के रुप में, आदेश के रुप में नहिन, प्रेस्हित कर्ती है. रान्सी epistemology फिर भि अधिक्त्र चोन्वेन्तिओन्नलिस्मे (Poincaré, Duhem) फिर अइतिहासिक (Bachelard, Canguilhem) रहि है, जो is अभिन्नता को नुक्सान पहुन्छाता है.
+- **हनात्मिक कानून के लिये: उत्पन्न शाखा.** कानून « सामान्य इछ्छा की अभिव्यक्तिक्त » है (घोस्हन क article 6) ; यह दूस्रा हो सक्ता था और सन्सद द्वारा मोदिइअब्ले है.
+- **रकाशित सत्य के लिये: रक्षाण.** इस्ह्वर को नकार नहिन किय जाता ; उसे सामान्य व्यवस्था के लिये अनुपयुक्त घोस्हित किय जाता है.
 
-Frānsī laisite isliye teen manchōṁ vālā ek vyavasthā hai. Tanāv pahle do ke beech hai. Yadi adhikār ghoshit kiye jātē hain aur banāye nahin, to unka virodh karne vālī kānūn ek pūrvavartī niyāmak sanracanā ka ullanghan kartī hai. Yadi kānūn shuddh ichchā hai, to vah ek din adhikārōṁ ko apne ādeś ke adheen kar saktī hai. Frānsī sanvaidhānīk itihās, adhikansh, is tanāv kī itihās hai. Yeh wahi aporia hai jise lekh *Na Ishvar na sankhyā* varṇit kartā hai: ghoshit sārvajanik aur sankhyā kī ichchā ek dūsrē ko śreṇībaddha kiye bina sāth nahin rakh sakte.
+रान्सी लैसिते इस्लिये तेएन मन्छ्ōं वाला एक व्यवस्था है. तनाव पह्ले do के बेएछ है. यदि अधिकार घोस्हित किये जात्ē हैन और बनाये नहिन, तो उन्क विरोध कर्ने वाली कानून एक पूर्ववर्ती नियामक सन्रचना क उल्लन्घन कर्ती है. यदि कानून स्हुद्ध इछ्छा है, तो वह एक दिन अधिकार्ōं को अप्ने आदेश के अधेएन कर सक्ती है. रान्सी सन्वैधानीक इतिहास, अधिकन्स्ह, is तनाव की इतिहास है. येह वहि aporia है जिसे लेख *Na Ishvar na sankhyā* वर्णित कर्ता है: घोस्हित सार्वजनिक और सन्ख्या की इछ्छा एक दूस्र्ē को श्रेणीबद्ध किये बिन साथ नहिन रख सक्ते.
 
-### 9. Āpatiyān aur uttar
+### 9. Āपतियान और उत्तर
 
-**Āpati 1: saikularīkaraṇa īsāī sanskriti ke bāhar bhi astitva mein hai (Turkey, Tunisia, Bhārat).** Uttar yah hai ki rājyeya aur dhārmik ka vibhedan sachmuch anya jagah bhi astitva mein hai. Ottoman sudhār, Tanzimat (1839) se 1856 tak, kī andrūnī jadden hain, *kanun* aur *sharīʿa* ke dvait ke sāth (Berkes, 1964). Tunisia ka 1861 ka sanvaidhāna, Khayr al-Dīn al-Tūnisī (*Aqwam al-masālik*, 1867) aur Ṭāhar al-Ḥaddād (1930) hain. Bhārat mein Ashoka aur Akbar hain. Thesis isliye alagaav par nahin, apitu us vishesh milāp par hai jo ichchā kī īśvaravād aur sarvochchatā ke sthaantarraṇa kī hai, jaisā laitin yoorop mein huā aur jaisā phir videsh niryāt huā.
+**Āपति 1: सैकुलरीकरण ईसाई सन्स्क्रिति के बाहर भि अस्तित्व में है (Turkey, Tunisia, भारत).** उत्तर यह है कि राज्येय और धार्मिक क विभेदन सछ्मुछ अन्य जगह भि अस्तित्व में है. Ottoman सुधार, Tanzimat (1839) से 1856 तक, की अन्द्रूनी जद्देन हैन, *kanun* और *sharīʿa* के द्वैत के साथ (Berkes, 1964). Tunisia क 1861 क सन्वैधान, Khayr al-दीन al-तूनिसी (*Aqwam al-masālik*, 1867) और Ṭāhar al-Ḥअद्दाद (1930) हैन. भारत में Ashoka और Akbar हैन. Thesis इस्लिये अलगअव पर नहिन, अपितु उस विस्हेस्ह मिलाप पर है जो इछ्छा की ईश्वरवाद और सर्वोछ्छता के स्थअन्तर्रण की है, जैसा लैतिन योओरोप में हुआ और जैसा फिर विदेस्ह निर्यात हुआ.
 
-**Āpati 2: frānsī laisite virodhī hogī, isliye apnī sanracanā mein gair-īsāī.** Andaruni virodh ke srot gair-īsāī hain (Voltaire, Comte, materialism), aur lekh iske khilāf nahin kahatā. Yeh kahatā hai ki 1905 kī laisite in srot aur ek udarvād protestant srot ko milātī hai, aur usakī teen-manchī sanracanā laitin avadhāraṇātmak architecture ko dublicate kartī hai.
+**Āपति 2: रान्सी लैसिते विरोधी होगी, इस्लिये अप्नी सन्रचना में गैर-ईसाई.** अन्दरुनि विरोध के स्रोत गैर-ईसाई हैन (Voltaire, Comte, materialism), और लेख इस्के खिलाf नहिन कहता. येह कहता है कि 1905 की लैसिते in स्रोत और एक उदर्वाद protestant स्रोत को मिलाती है, और उसकी तेएन-मन्छी सन्रचना लैतिन अवधारणात्मक architecture को दुब्लिचते कर्ती है.
 
-**Āpati 3: thesis apratirodhy hogī, kyonki har laukik cheeza īsāī ghoshit kī jātī.** Is chakravyūh se bachne ke liye, lekh ek kharadij kī kasautī ghoshit kartā hai. Thesis galat siddh hogī yadi koī gair-īsāī sanskriti milī jo apne āp se, bina udhār liye, ek aisa rājya utpann kare jisakī dhanātmik kānūn keval maanav ichchā kī utpatti ho aur prakāśit satya sārvajanik vyavasthā ke bāhar relegate kiya jāe. Akbar ka *ṣulḥ-i kull* aur Ashoka ka rājya sabse qareeb case hain. Ve pahale kasautī par alag hain, kyonki vahān sarvochcha ab bhi ek vyavasthā (*dharma*, īśvarī buddhi) ka garant rahata hai jise vah utpann nahin kartā. Thesis isliye kharadij ke yogya hai, na ki usse roop milī hai. Vah janan-virodhī tark se bhi bachāv kartā hai: kisi yukti kī īsāī utpatti usakī vaidhānatā yā vidhi ko nirdhārit nahin kartī.
+**Āपति 3: thesis अप्रतिरोध्य होगी, क्यों्कि har लौकिक छेएअ ईसाई घोस्हित की जाती.** Is छक्रव्यूह से बछ्ने के लिये, लेख एक खरदिज की कसौती घोस्हित कर्ता है. Thesis गलत सिद्ध होगी यदि कोई गैर-ईसाई सन्स्क्रिति मिली जो अप्ने आप से, बिन उधार लिये, एक अइस राज्य उत्पन्न करे जिसकी धनात्मिक कानून केवल मअनव इछ्छा की उत्पत्ति हो और प्रकाशित सत्य सार्वजनिक व्यवस्था के बाहर रेलेगते किय जाए. Akbar क *ṣulḥ-i kull* और Ashoka क राज्य सब्से अरेएब case हैन. वे पहले कसौती पर अलग हैन, क्यों्कि वहान सर्वोछ्छ अब भि एक व्यवस्था (*dharma*, ईश्वरी बुद्धि) क गरन्त रहत है जिसे वह उत्पन्न नहिन कर्ता. Thesis इस्लिये खरदिज के योग्य है, न कि उस्से रोओप मिली है. वह जनन-विरोधी तर्क से भि बछाव कर्ता है: किसि युक्ति की ईसाई उत्पत्ति उसकी वैधानता या विधि को निर्धारित नहिन कर्ती.
 
-## 5. Niṣkarṣa {#s5}
+## 5. निष्कर्ष {#s5}
 
-Ishvar ke sāmne satya ke praśn ke uttarōṁ kā mānacitraṇa islām ko prakāśit kartā hai, lekin teen ekeshvaravādōṁ ko bhi, aur un ādhunik yuktiyōṁ ko bhi jo khud ko kṣetra ke bāhar samajhtī hain. Euthyphron dilema isakī pṛṣṭhabhūmi kī sanracanā deta hai. Niyāmak svatantratā, abhinnatā aur utpatti isakī teen pramukh uttar hain, ontological pūrvatā isakī bahiṣkṛt seema, aur rahasya-vādī vilopan isakā sāmānya bahiṣkram.
+इस्ह्वर के साम्ने सत्य के प्रश्न के उत्तर्ōं का मानचित्रण इस्लाम को प्रकाशित कर्ता है, लेकिन तेएन एकेस्ह्वरवाद्ōं को भि, और उन आधुनिक युक्तिय्ōं को भि जो खुद को क्षेत्र के बाहर समझ्ती हैन. Euthyphron दिलेम इसकी पृष्ठभूमि की सन्रचना देत है. नियामक स्वतन्त्रता, अभिन्नता और उत्पत्ति इसकी तेएन प्रमुख उत्तर हैन, ontological पूर्वता इसकी बहिष्कृत सेएम, और रहस्य-वादी विलोपन इसका सामान्य बहिष्क्रम.
 
-Is grila par paḍhī gayī, frānsī laisite teen manchōṁ se bani hai: adhikārōṁ ke liye abhinnatā, kānūn ke liye utpatti, śraddhā ke liye rakṣāṇa. Usakī vaṃśāvali akele ichchā-vād se nahin guzartī, jise ash'arivād ne laisite nikle bina jānā tha. Vah is ichchā-vād aur laitin īsāī dharm kī ek apnī saṃsthānātmak itihās kī milāvat se guzartī hai, jisne Ishvar se rājya tak sarvochchatā ke sthaantarraṇa ko sambhav banāyā. Saikularīkṛt yoorop isliye īsāī sanskriti ka viparīt nahin hai ; yah usakī sambhav niṣkarṣōṁ mein se ek hai, aur akelā nahin.
+Is ग्रिल पर पढी गयी, रान्सी लैसिते तेएन मन्छ्ōं से बनि है: अधिकार्ōं के लिये अभिन्नता, कानून के लिये उत्पत्ति, श्रद्धा के लिये रक्षाण. उसकी वṃशावलि अकेले इछ्छा-वाद से नहिन गुअर्ती, जिसे अस्ह'अरिवआद ने लैसिते निक्ले बिन जाना थ. वह is इछ्छा-वाद और लैतिन ईसाई धर्म की एक अप्नी सṃस्थानात्मक इतिहास की मिलावत से गुअर्ती है, जिस्ने इस्ह्वर से राज्य तक सर्वोछ्छता के स्थअन्तर्रण को सम्भव बनाया. सैकुलरीकृत योओरोप इस्लिये ईसाई सन्स्क्रिति क विपरीत नहिन है ; यह उसकी सम्भव निष्कर्ष्ōं में से एक है, और अकेला नहिन.
 
-Anusandhān ke liye teen praśn khule hain.
+अनुसन्धान के लिये तेएन प्रश्न खुले हैन.
 
-1. Vijñān jo prakṛti ke niyam batātā hai, kya ve khoje gaye hain (abhinn śākhā) yā sthāpit karke sthir kiye gaye hain (utpann śākhā), aur kya anubhav unke beech nirṇaya kar saktā hai?
-2. Jo rājya adhikār ghoshit kartā hai aur kānūn banātā hai, kya vah dono manchōṁ ko stāyī rup se rakh saktā hai, yā tanāv ko ek ko dūsrē ke adheen karke hal kiya jānā chahiye?
-3. Teen paramparāōṁ kī rahasya-vādī vilupt śākhā par abhisaraṇa ek tarkik bahiṣkram hai yā ek vastavik anubhav? Kya sūfivād, nakārātmak īśvaravād aur īsāī apophātism bhāṣā kī seema ko darshāte hain yā vastutah reality kī seema ko? Kufr / alētheia joda, dhaknā aur anāvṛta karna, isakī vyākaraṇa prastut kar saktā hai.
+1. विज्ंआन जो प्रकृति के नियम बताता है, क्य वे खोजे गये हैन (अभिन्न शाखा) या स्थापित कर्के स्थिर किये गये हैन (उत्पन्न शाखा), और क्य अनुभव उन्के बेएछ निर्णय कर सक्ता है?
+2. जो राज्य अधिकार घोस्हित कर्ता है और कानून बनाता है, क्य वह दोनो मन्छ्ōं को स्तायी रुप से रख सक्ता है, या तनाव को एक को दूस्र्ē के अधेएन कर्के हल किय जाना छहिये?
+3. तेएन परम्पराōं की रहस्य-वादी विलुप्त शाखा पर अभिसरण एक तर्किक बहिष्क्रम है या एक वस्तविक अनुभव? क्य सूइवाद, नकारात्मक ईश्वरवाद और ईसाई अपोफातिस्म भाषा की सेएम को दर्स्हाते हैन या वस्तुतह reality की सेएम को? Kufr / अल्ēथेइअ जोद, धक्ना और अनावृत कर्न, इसकी व्याकरण प्रस्तुत कर सक्ता है.
 
-## 6. Sandarbh {#s6}
+## 6. सन्दर्भ {#s6}
 
-**Arabi aur fārsī srot**
+**रबि और आर्सी स्रोत्**
 
 - Al-Kindī, *Fī al-falsafa al-ūlā* ; *Fī al-ḥīla li-dafʿ al-aḥzān*.
-- Al-Fārābī, *Ārāʾ ahl al-madīna al-fāḍila*.
-- Avicenne, *Kitāb al-Shifāʾ*, *al-Ilāhiyyāt*, I, 8 aur VIII-IX.
-- ʿAbd al-Jabbār, *al-Mughnī fī abwāb al-tawḥīd wa-l-ʿadl*.
-- Al-Ashʿarī, *Kitāb al-Lumaʿ* ; al-Juwaynī, *al-Irshād*.
-- Al-Ghazālī, *Tahāfut al-falāsifa* (1095) ; *Fayṣal al-tafriqa* ; *Miʿyār al-ʿilm*.
-- Averroès, *Faṣl al-maqāl* ; *Tahāfut al-tahāfut* (lagbhag 1180).
+- Al-आराबी, *Ārāʾ ahl al-madīna al-fāḍila*.
+- अविचेन्ने, *Kitāb al-Shifāʾ*, *al-Ilāhiyyāt*, इ, 8 और VIII-इX.
+- ʿAbd al-जब्बार, *al-Mughnī fī abwāb al-tawḥīd wa-l-ʿadl*.
+- Al-Ashʿअरी, *Kitāb al-Lumaʿ* ; al-Juwaynī, *al-Irshād*.
+- Al-घआली, *Tahāfut al-falāsifa* (1095) ; *Fayṣal al-tafriqa* ; *Miʿyār al-ʿilm*.
+- अवेर्रोèस, *Faṣl al-maqāl* ; *Tahāfut al-tahāfut* (लग्भग 1180).
 - Ibn ʿArabī, *Fuṣūṣ al-ḥikam* (*Sagiyon ke ratna*) ; *al-Futūḥāt al-makkiyya* (*Mecca kī prakāśanāen*).
-- Abū Bakr al-Rāzī, *Rasāʾil falsafiyya*, sampā. P. Kraus, 1939 ; Abū Ḥātim al-Rāzī, *Aʿlām al-nubuwwa* ; Nāṣir-i Khusraw, *Zād al-musāfirīn*.
+- अबू Bakr al-राई, *Rasāʾil falsafiyya*, सम्पा. प. Kraus, 1939 ; अबू Ḥātim al-राई, *Aʿlām al-nubuwwa* ; नाषिर-इ Khusraw, *Zād al-musāfirīn*.
 - Ibn Taymiyya, *Darʾ taʿāruḍ al-ʿaql wa-l-naql*.
-- ʿAlī ʿAbd al-Rāziq, *al-Islām wa-uṣūl al-ḥukm*, 1925.
+- ʿAlī ʿAbd al-राइq, *al-Islām wa-uṣūl al-ḥukm*, 1925.
 
-**Yahūdī srot**
+**अहूदी स्रोत्**
 
 - Saadia Gaon, *Kitāb al-Amānāt wa-l-Iʿtiqādāt*.
-- Yehuda Halévi, *Kuzari*.
-- Maïmonide, *Dalālat al-ḥā'irīn*, arabi mein likhā gayā, lagbhag 1190.
-- Babylonī Talmud, *Shabbat* 55a, *Nedarim* 28a.
+- येहुद हलéवि, *Kuzari*.
+- मïमोनिदे, *Dalālat al-ḥā'irīn*, arabi में लिखा गया, लग्भग 1190.
+- बब्य्लोनी Talmud, *Shabbat* 55अ, *Nedarim* 28अ.
 - Spinoza, *Ethica*.
-- Y. Leibowitz, *Yahadut, am Yehudi u-medinat Yisrael*.
+- य. Leibowitz, *Yahadut, am Yehudi u-medinat Yisrael*.
 
-**Īsāī aur ādhunik srot**
+**Īसाई और आधुनिक स्रोत्**
 
-- Platon, *Euthyphron*.
-- Tertullien, *Ad Scapulam*.
-- Augustin, *De civitate Dei* (413-426) ; *De diversis quaestionibus* 83, q. 46.
-- Thomas d'Aquin, *Summa theologiae*, Ia, q. 16.
-- Duns Scot, *Ordinatio* ; Guillaume d'Ockham, *Quodlibeta*.
-- Descartes, Mersenne ko patra (1630).
+- प्लतोन, *Euthyphron*.
+- तेर्तुल्लिएन, *Ad Scapulam*.
+- अउगुस्तिन, *De civitate Dei* (413-426) ; *De diversis quaestionibus* 83, q. 46.
+- Thomas द'Aउइन, *Summa theologiae*, इअ, q. 16.
+- Duns स्चोत, *Ordinatio* ; गुइल्लौमे द'च्खम, *Quodlibeta*.
+- Descartes, Mersenne को पत्र (1630).
 - Grotius, *De jure belli ac pacis* (1625).
 - Leibniz, *Essais de théodicée*.
 - Rousseau, *Sāmājik saṃvidā* (1762).
-- Manushya aur nagrik ke adhikārōṁ kī ghoshana (1789) ; 9 disambar 1905 ka kānūn.
+- मनुस्ह्य और नग्रिक के अधिकार्ōं की घोस्हन (1789) ; 9 दिसम्बर 1905 क कानून.
 
-**Adhyayan**
+**ध्ययन्**
 
-- A. al-Azmeh, *al-ʿIlmāniyya min manẓūr mukhtalif*, 1992.
-- A. al-Masīrī, *al-ʿIlmāniyya al-juzʾiyya wa-l-ʿilmāniyya al-shāmila*, 2002.
-- P. Adamson, *Al-Razi*, 2021.
-- T. Asad, *Formations of the Secular*, 2003.
-- J. Baubérot, *7 frānsī laisitēṁ*, 2015.
-- N. Berkes, *The Development of Secularism in Turkey*, 1964.
-- H. Blumenberg, *Die Legitimität der Neuzeit*, 1966.
-- P. Cabanel, *Gantantra kā Ishvar*, 2003.
-- J. Casanova, *Public Religions in the Modern World*, 1994.
-- M. B. Foster, « The Christian Doctrine of Creation and the Rise of Modern Natural Science », *Mind*, 1934.
-- A. Funkenstein, *Theology and the Scientific Imagination*, 1986.
-- M. Gauchet, *Duniya kā nirmohan*, 1985.
-- M. Gillespie, *The Theological Origins of Modernity*, 2008.
-- B. Gregory, *The Unintended Reformation*, 2012.
+- अ. al-Azmeh, *al-ʿIlmāniyya min manẓūr mukhtalif*, 1992.
+- अ. al-मसीरी, *al-ʿIlmāniyya al-juzʾiyya wa-l-ʿilmāniyya al-shāmila*, 2002.
+- प. Adamson, *Al-Razi*, 2021.
+- त. Asad, *Formations of the Secular*, 2003.
+- ज. Baubérot, *7 frānsī laisitēṁ*, 2015.
+- न. Berkes, *The Development of Secularism in Turkey*, 1964.
+- ह. Blumenberg, *Die Legitimität der Neuzeit*, 1966.
+- प. Cabanel, *Gantantra kā Ishvar*, 2003.
+- ज. Casanova, *Public Religions in the Modern World*, 1994.
+- म. ब. Foster, « The Christian Doctrine ओf Creation and the Rise ओf Modern Natural Science », *Mind*, 1934.
+- अ. Funkenstein, *Theology and the Scientific Imagination*, 1986.
+- म. Gauchet, *Duniya kā nirmohan*, 1985.
+- म. Gillespie, *The Theological Origins of Modernity*, 2008.
+- ब. Gregory, *The Unintended Reformation*, 2012.
 - F. Griffel, *Al-Ghazali's Philosophical Theology*, 2009.
-- W. Hallaq, *The Impossible State*, 2013.
-- P. Harrison, « Voluntarism and Early Modern Science », *History of Science*, 40, 2002.
-- G. Hourani, *Reason and Tradition in Islamic Ethics*, 1985.
-- I. Lapidus, « The Separation of State and Religion in the Development of Early Islamic Society », *IJMES*, 1975.
-- K. Löwith, *Meaning in History*, 1949.
-- A. MacIntyre, *Whose Justice? Which Rationality?*, 1988.
-- A. An-Na'im, *Islam and the Secular State*, 2008.
-- P. Riley, *The General Will before Rousseau*, 1986.
-- O. Roy, *Laisite ka islām se sāmnā*, 2005.
-- C. Schmitt, *Politische Theologie*, 1922.
-- C. Taylor, *A Secular Age*, 2007.
+- व. Hallaq, *The Impossible State*, 2013.
+- प. Harrison, « Voluntarism and Early Modern Science », *History of Science*, 40, 2002.
+- ग. Hourani, *Reason and Tradition in Islamic Ethics*, 1985.
+- इ. Lapidus, « The Separation ओf State and Religion in the Development ओf Early Islamic Society », *IJMES*, 1975.
+- क. लöwith, *Meaning in History*, 1949.
+- अ. MacIntyre, *Whose Justice? Which Rationality?*, 1988.
+- अ. अन-न'इम, *Islam and the Secular State*, 2008.
+- प. Riley, *The General Will before Rousseau*, 1986.
+- ओ. Roy, *Laisite ka islām se sāmnā*, 2005.
+- च. Schmitt, *Politische Theologie*, 1922.
+- च. Taylor, *A Secular Age*, 2007.

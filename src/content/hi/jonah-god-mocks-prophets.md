@@ -1,343 +1,343 @@
 ---
-title: "Yonā kī pustak: jab Ishvar nabiyon ka mazhāk uḍātā hai"
+title: "ओना की पुस्तक: जब स्ह्वर नबियोन क महाक उडाता है"
 lang: hi
 pair: jonah-god-mocks-prophets
 category: hermeneutics
-description: "Paanch hibrū śabd Ninive ko badal dete hain, aur yah safalta Yonā ko maut tak pahunchne wale krodh mein ḍubā detī hai. Yonā kī pustak ka kālānukram, viṣayātmak aur mūl-parivār paṭh."
+description: "अअन्छ हिब्रू शब्द Ninive को बदल देते हैन, और यह सअल्त ओना को मौत तक पहुन्छ्ने वले क्रोध में डुबा देती है. ओना की पुस्तक क कालानुक्रम, विषयात्मक और मूल-परिवार पठ."
 format: essay
 traditions: [judaism, christianity, islam]
 tags: ["Jonas", "Yonah", "Ninive", "K-F-R", "Prophétie", "Teshuvah"]
 date: 2026-12-16
 ---
 
-**Sārāṃś**
+**आराṃश्**
 
-Bible kā sabse prabhāvī nabī vahī hai jo sabse adhik upahāsyukt hai: paanch hibrū śabd ek rājdhānī ko badal dete hain, aur yah safalta unke lekhak ko maut tak pahunchne wale krodh mein ḍubō detī hai. Yonā kī pustak (Yonah, יונה, 48 āyāt) nabī-vād kī śailī ko ulat detī hai: gair-yahūdī prārthanā karte hain, jānvar upavās rakhte hain, Ishvar paścāttāp karte hain, sirf nabī virodh kartā hai. Paramparā ise Yom Kippur ke Minḥā upavās mein paḍhtī hai (b. Megillah 31a), hālānki mūl K-P-R kahin nahin ātā. Śīrṣak «Jab Ishvar nabiyon ka mazhāk uḍātā hai» yahān paṛhne ka kon maānā jātā hai: is śīrṣak se koī prakāśit granth nahin milā.
+Bible का सब्से प्रभावी नबी वही है जो सब्से अधिक उपहास्युक्त है: पअन्छ हिब्रू शब्द एक राज्धानी को बदल देते हैन, और यह सअल्त उन्के लेखक को मौत तक पहुन्छ्ने वले क्रोध में डुब्ō देती है. योना की पुस्तक (Yonah, יונה, 48 आयात) नबी-वाद की शैली को उलत देती है: गैर-यहूदी प्रार्थना कर्ते हैन, जान्वर उपवास रख्ते हैन, इस्ह्वर पश्चात्ताप कर्ते हैन, सिर्f नबी विरोध कर्ता है. परम्परा इसे Yom Kippur के Minḥā उपवास में पढ्ती है (ब. Megillah 31अ), हालान्कि मूल क-प-र कहिन नहिन आता. Śईर्षक «जब इस्ह्वर नबियोन क महाक उडाता है» यहान पऋह्ने क कोन maānā जाता है: is शीर्षक से कोई प्रकाशित ग्रन्थ नहिन मिला.
 
-**Yojanā.** I. Kālānukram paṭh. II. Viṣayātmak viśleṣaṇ. III. Vidhi: mūl, vibhinn rup aur mātrakā. IV. Mukhya śabdon ke mūl-parivār, unke sab vibhinn rupon aur vyutpatti sahit. V. Tulnātmak samāntar. Granth-sūcī, niṣkarṣ aur sambandhit praśn.
+**ओजना.** इ. कालानुक्रम पठ. इI. विषयात्मक विश्लेषण. III. विधि: मूल, विभिन्न रुप और मात्रका. इV. मुख्य शब्दोन के मूल-परिवार, उन्के सब विभिन्न रुपोन और व्युत्पत्ति सहित. व. तुल्नात्मक समान्तर. ग्रन्थ-सूची, निष्कर्ष और सम्बन्धित प्रश्न.
 
-**Akṣarāntaraṇ.** ‘ = ayin, ’ = aleph, ḥ = ḥet, ṣ/ts = tsadé, š/sh = shin. Mūl bade akṣaron mein (G-D-L) likhe jate hain.
+**क्षरान्तरण.** ‘ = ayin, ’ = aleph, ः = ःएत, ष/त्स = त्सदé, š/स्ह = shin. मूल बदे अक्षरोन में (ग-द-ल) लिखे जते हैन.
 
-## 1. Parichay {#s1}
+## 1. परिछय {#s1}
 
-Kahānī do-doharī gati ka anusaraṇ kartī hai: Yonā niche utartā hai (adhyāy 1-2), phir Ishvar use vāpas lākar usse apnī karuṇā ke sāmne kharā kartā hai (adhyāy 3-4). Har kadam nabī-vād ke classik gun ko usi ke khilāf mod detā hai.
+कहानी do-दोहरी गति क अनुसरण कर्ती है: योना निछे उतर्ता है (अध्याय 1-2), फिर इस्ह्वर उसे वापस लाकर उस्से अप्नी करुणा के साम्ने खरा कर्ता है (अध्याय 3-4). हर कदम नबी-वाद के च्लस्सिक गुन को उसि के खिलाf मोद देता है.
 
-**Nām.** Yonah ben Amittai, «kabūtar, satya (emet) ka beta», 2 R 14,25 ke Jero boam II ke adhīn rāṣṭravādī nabī hai. Os 7,11 Efraïm ko «ek naive kabūtar, bina dimāg ke» (ke-yonah fotah ein lev) se tulnā kartā hai. «Satya ka beta» ko dar lagtā hai ki kahin uski vāṇī pūrī na ho (Dt 18,22).
+**आम.** Yonah ben Amittai, «कबूतर, सत्य (emet) क बेत», 2 र 14,25 के जेरो बोअम इI के अधीन राष्ट्रवादी नबी है. ओस 7,11 एरïम को «एक नैवे कबूतर, बिन दिमाग के» (के-yonah fotah ein lev) से तुल्ना कर्ता है. «सत्य क बेत» को दर लग्ता है कि कहिन उस्कि वाणी पूरी न हो (द्त 18,22).
 
-## 2. Kālānukram paṭh {#s2}
+## 2. कालानुक्रम पठ {#s2}
 
-### Adhyāy 1: bhāg aur avarohaṇ
+### अध्याय 1: भाग और अवरोहण
 
-**1,2.** Qum lekh el-Ninveh ha-‘ir ha-gedolah… ki ‘aletah ra‘atam lefanay : «Uṭho, Ninive jao… kyonki unkī burāī mere sāmne chaḍh āī hai.» Burāī upar chaḍhtī hai, Yonā neeche utartā hai.
+**1,2.** Qum lekh एल-Ninveh ह-‘इर ह-gedolah… कि ‘aletah र‘atam lefanay : «उठो, Ninive जओ… क्यों्कि उन्की बुराई मेरे साम्ने छढ आई है.» बुराई उपर छढ्ती है, योना नेएछे उतर्ता है.
 
-**1,3.** Va-yaqom Yonah livroaḥ : vah «uṭhtā» hai, lekin bhāgne ke liye, pashchim ki Tarsis ki ora, mi-lifnei YHWH. Pehlā avarohaṇ: va-yaired Yafo.
+**1,3.** व-yaqom Yonah livroaḥ : वह «उठ्ता» है, लेकिन भाग्ने के लिये, पस्ह्छिम कि तर्सिस कि ओर, मि-lifnei YHWH. पेह्ला अवरोहण: व-यैरेद Yafo.
 
-**1,4-5.** Ishvar «phenkta» hai (heṭil) ek baḍā vāyu; naav «ṭūṭne ko soche» hai (ḥishvah lehishaver), nabī se adhik buddhimān. Yonā naav ke tal-ghar mein utartā hai (yarad el-yarketei ha-sefinah) aur so jātā hai (va-yeradam).
+**1,4-5.** इस्ह्वर «फेन्क्त» है (हेटिल) एक बडा वायु; नअव «टूट्ने को सोछे» है (ḥishvah lehishaver), नबी से अधिक बुद्धिमान. योना नअव के तल-घर में उतर्ता है (yarad एल-yarketei ह-sefinah) और so जाता है (व-yeradam).
 
-**1,6.** Païen Jahāz-mālik use daivik ādeś doharātā hai : mah lekha nirdam ? qum qera… Vah ulay, «śāyad» jodtā hai. Païen nabī ban jātā hai.
+**1,6.** पïएन जहाz-मालिक उसे दैविक आदेश दोहराता है : mah lekha nirdam ? qum qera… वह ulay, «शायद» जोद्ता है. पïएन नबी बन जाता है.
 
-**1,9.** «Main svarg ke Ishvar se daratā hoon, jisne samudra aur sthūl bhūmi banāī» : vah samudra se samudra ke Ishvar se bhāgtā hai.
+**1,9.** «मैन स्वर्ग के इस्ह्वर से दरता होओन, जिस्ने समुद्र और स्थूल भूमि बनाई» : वह समुद्र से समुद्र के इस्ह्वर से भाग्ता है.
 
-**1,10-16.** Nāvoñ kī dar teen charanon mein chaḍhtī hai, yahān tak ki va-yir’u… et-YHWH yir’ah gedolah (1,16), baliyān aur pratigyāon ke sāth. Veñ «nirdoṣ rakt» (dam naqi, 1,14) bahne se inkār karte hain.
+**1,10-16.** नावों की दर तेएन छरनोन में छढ्ती है, यहान तक कि व-yir’उ… एत-YHWH yir’अह gedolah (1,16), बलियान और प्रतिग्याओन के साथ. वें «निर्दोष रक्त» (dam naqi, 1,14) बह्ने से इन्कार कर्ते हैन.
 
-### Adhyāy 2: machhalī aur bhajan
+### अध्याय 2: मछ्हली और भजन
 
-**2,1.** Va-yeman YHWH dag gadol : Ishvar ek baḍī machhalī «niyukt» kartā hai ; teen din teen rāt. Machhalī 2,1 mein pumaan (dag) hai, 2,2 mein maadā (dagah).
+**2,1.** व-yeman YHWH dag gadol : इस्ह्वर एक बडी मछ्हली «नियुक्त» कर्ता है ; तेएन दिन तेएन रात. मछ्हली 2,1 में पुमअन (dag) है, 2,2 में मअदा (dagah).
 
-**2,3-10.** Ek kṛtajñatā ka bhajan, jo uddharaṇon se bana hai (Ps 18 ; 42,8 ; 69 ; 120). Sabse neeche ka bindu: le-qitsvei harim yardti (2,7), phir va-ta‘al mi-shaḥat ḥayyay, «tune merī jān ko garte se vāpas lāyā».
+**2,3-10.** एक कृतज्ंअता क भजन, जो उद्धरणोन से बन है (प्स 18 ; 42,8 ; 69 ; 120). सब्से नेएछे क बिन्दु: ले-qitsvei harim yardti (2,7), फिर व-त‘al मि-स्हःअत ḥayyay, «तुने मेरी जान को गर्ते से वापस लाया».
 
-**2,9.** Vah un logon ko tucchh samajhtā hai jo «apnī vafādārī chhod dete hain» (ḥasdam), hālānki mūrtipūjak nāvik abhī pratigyāen le chuke hain.
+**2,9.** वह उन लोगोन को तुच्छ्ह समझ्ता है जो «अप्नी वआदारी छ्होद देते हैन» (ḥasdam), हालान्कि मूर्तिपूजक नाविक अभी प्रतिग्याएन ले छुके हैन.
 
-**2,10.** Asher nadarti ashallemah : «jis pratigyā ko maine maana hai, use main pūrā karūngā».
+**2,10.** Asher nadarti ashallemah : «जिस प्रतिग्या को मैने मअन है, उसे मैन पूरा करून्गा».
 
-**2,11.** Machhalī use «ugaltī» hai (va-yaqe’). J. A. Miles (1975) yahān is udār dharmikta par kathākār ka nirṇay paṛhte hain.
+**2,11.** मछ्हली उसे «उगल्ती» है (व-yaqe’). ज. अ. Miles (1975) यहान is उदार धर्मिक्त पर कथाकार क निर्णय पऋह्ते हैन.
 
-### Adhyāy 3: Ninive paścāttāp kartī hai
+### अध्याय 3: Ninive पश्चात्ताप कर्ती है
 
-**3,1.** Shenit, «dūsri bār» : Ishvar phir shurū kartā hai.
+**3,1.** Shenit, «दूस्रि बार» : इस्ह्वर फिर स्हुरू कर्ता है.
 
-**3,3-4.** Śahar teen din ki yātrā māngtā hai ; Yonā ek din kartā hai aur paanch śabd sunātā hai : ‘od arba‘im yom ve-Ninveh nehpakhet. Na koī daivik nām, na paścāttāp ka āhvān. Hafakh Sodom ka kriyāpad hai (Gn 19,25), lekin parivartan ka bhi (1 S 10,6). Rashi is dohare arth par dhyan dilātā hai : Ninive «muḍ j.logbī», parivartan se.
+**3,3-4.** Śअहर तेएन दिन कि यात्रा मान्ग्ता है ; योना एक दिन कर्ता है और पअन्छ शब्द सुनाता है : ‘ओद arba‘इम yom वे-Ninveh nehpakhet. न कोई दैविक नाम, न पश्चात्ताप क आह्वान. Hafakh Sodom क क्रियापद है (ग्न 19,25), लेकिन परिवर्तन क भि (1 स 10,6). Rashi is दोहरे अर्थ पर ध्यन दिलाता है : Ninive «मुड ज.लोग्बी», परिवर्तन से.
 
-**3,5-9.** Ninive ke log viśvās karte hain (va-ya’aminu… be-’lohim). Rājā apne singhāsan (kisse’) se uṭhtā hai, sāk se dhak jātā hai (va-yekhas saq), upavās ka ādeś jānvar sahit deta hai, ha-ḥamas asher be-khappeihem, «unke hatheliyon mein jo hinsā hai» (3,8) chhodne ka ādeś deta hai. Mi yodea‘ yashuv ve-niḥam ha-’elohim (3,9).
+**3,5-9.** Ninive के लोग विश्वास कर्ते हैन (व-य’aminu… be-’lohim). राजा अप्ने सिन्घासन (kisse’) से उठ्ता है, साक से धक जाता है (व-yekhas saq), उपवास क आदेश जान्वर सहित देत है, ह-ḥamas asher be-khappeihem, «उन्के हथेलियोन में जो हिन्सा है» (3,8) छ्होद्ने क आदेश देत है. मि yodea‘ yashuv वे-निःअम ह-’elohim (3,9).
 
-**3,10.** Ishvar unke karmon ko dekhkar va-yinnaḥem… ‘al-ha-ra‘ah.
+**3,10.** इस्ह्वर उन्के कर्मोन को देख्कर व-यिन्नःएम… ‘al-ह-र‘अह.
 
-### Adhyāy 4: krodh, ricin, praśn
+### अध्याय 4: क्रोध, रिचिन, प्रश्न
 
-**4,1.** Va-yera‘ el-Yonah ra‘ah gedolah va-yiḥar lo : Ninive se hatāyā «burāī» Yonā par gir jātī hai.
+**4,1.** व-yera‘ एल-Yonah र‘अह gedolah व-यिःअर लो : Ninive से हताया «बुराई» योना पर गिर जाती है.
 
-**4,2.** Yonā Ishvar ke khilāf Ex 34,6 (aur Jl 2,13) ka sūtr uddhrit kartā hai : el-ḥannun ve-raḥum, erekh appayim ve-rav-ḥesed ve-niḥam ‘al-ha-ra‘ah. Śraddhā-us sūtr ārop ban jātā hai.
+**4,2.** योना इस्ह्वर के खिलाf एx 34,6 (और ज्ल 2,13) क सूत्र उद्ध्रित कर्ता है : एल-ḥannun वे-रःउम, erekh appayim वे-rav-ḥesed वे-निःअम ‘al-ह-र‘अह. Śरद्धा-उस सूत्र आरोप बन जाता है.
 
-**4,3 aur 4,8.** Ṭov moti me-ḥayyay : Eliya ki parody (1 R 19,4), jo ek asafalatā se marnā chāhtā tha ; Yonā ek safalatā se marnā chāhtā hai.
+**4,3 और 4,8.** Ṭओव moti मे-ḥayyay : एलिय कि parody (1 र 19,4), जो एक असअलता से मर्ना छाह्ता tha ; योना एक सअलता से मर्ना छाह्ता है.
 
-**4,4 aur 4,9.** Ha-heiṭev ḥarah lakh ? : daivik uttar ek praśn hai.
+**4,4 और 4,9.** ह-हेइटेव ḥarah lakh ? : दैविक उत्तर एक प्रश्न है.
 
-**4,5-8.** Apnī jhopṛī (sukkah) ke neeche, Yonā intezaar kartā hai. Ishvar ek qiqayon niyukt kartā hai «chhāyā (tsel) banne ke liye… use uski burāī se bachāne ke liye (le-hatsil)», phir ek kīṛā, phir ek jalti pūrva disha ki vāyu.
+**4,5-8.** अप्नी झोपृई (sukkah) के नेएछे, योना इन्तेअअर कर्ता है. इस्ह्वर एक qiqayon नियुक्त कर्ता है «छ्हाया (tsel) बन्ने के लिये… उसे उस्कि बुराई से बछाने के लिये (ले-hatsil)», फिर एक कीऋआ, फिर एक जल्ति पूर्व दिस्ह कि वायु.
 
-**4,10-11.** «Tumne ricin par taras khāyā… aur main Ninive par taras na khāūñ… jahān ek lakh bees hajār se adhik manushya hain jo apne dāyen aur bāyen ko nahin pehchānte, aur bahut se jānvar hain ?» Pustak is praśn par samāpt hotī hai, Yonā ka koī uttar nahin.
+**4,10-11.** «तुम्ने रिचिन पर तरस खाया… और मैन Ninive पर तरस न खाऊं… जहान एक lakh बेएस हजार से अधिक मनुस्ह्य हैन जो अप्ने दायेन और बायेन को नहिन पेह्छान्ते, और बहुत से जान्वर हैन ?» पुस्तक is प्रश्न पर समाप्त होती है, योना क कोई उत्तर नहिन.
 
-## 3. Viṣayātmak viśleṣaṇ {#s3}
+## 3. विषयात्मक विश्लेषण {#s3}
 
-Nau viṣay pustak ko dhārate hain ; sab ek nabī-vacan kī satya aur daivik karuṇā ke beech sangharṣ ki ora sankendrit hote hain.
+नौ विषय पुस्तक को धारते हैन ; सब एक नबी-वचन की सत्य और दैविक करुणा के बेएछ सन्घर्ष कि ओर सन्केन्द्रित होते हैन.
 
-1. **Nabī ka upahās.** Āhvān ke baad bhāg hai, upadeś safal hotā hai aur safalatā skainḍal ban jātī hai, prārthanā uddharaṇon ka sangrah hai, krodh Ishvar se nabī tak chala jātā hai. E. M. Good (1965) aur J. A. Miles (1975) dvārā sthāpit, A. J. Band (1990) dvārā carcit parodyātmak paṭh.
-2. **Asambhav bhāg.** Ps 139,7-10 («main tumhari sannidhi se kahān bhāgūñ? … yadi main narak mein utarūñ, to tum vahān ho») ko shābdik rup se jiyā jātā hai. Lambavat akṣa: burāī upar chaḍhtī hai (1,2), Yonā chār bār neeche utartā hai, Ishvar use vāpas lātā hai (2,7) aur ricin ko upar uṭhātā hai (4,6).
-3. **Nāv, rāṣṭron ke salekh.** Ve prārthanā karte hain, «nirdoṣ rakt» se inkār karte hain, apne khatre ko bachāne ke liye rām chalatay hain, prabhū ke liye balidān dete hain. Ve Ninive ki sūchnā dete hain.
-4. **Machhalī, mukti ka upakaraṇ.** Vah «niyukt» hai, daṇḍātmak nahin. Pirqé de-Rabbi Eliezer 10 ise ek naav banātā hai jo Yonā ko gehraiyon aur Leviathan dikhātī hai. Ninive ka kyoonīphārm logogram (NINA) ek machhalī (ḪA) ko ek ghere mein likhtā hai : sambhāvit ākhya, pramāṇit nahin.
-5. **Ninive kī teshuvah.** Tatkāl, sāmūhik, YHWH ke nām ke bina, jānvaron tak vistrit, sanskārit se adhik naitik. Mishna ise ujagar kartī hai : «Kahā nahin gaya: Ishvar ne unka sāk aur upavās dekha, bulkī: Ishvar ne unke karmon ko dekha» (m. Ta‘anit 2,1).
-6. **Satya vs karuṇā.** Emet (Amittai) vs raḥamim. Mekhilta (Bo, Pisḥa 1) : Yonā isliye bhāgtā hai ki rāṣṭra, paścāttāp mein tatpar, Israel ko tulnā se daṇḍit karenge ; vah «beta ke sammān ko pita ke sammān ke khilāf» bachātā hai. Yerushalmi (Sanhédrin 11,5) : use dar hai ki vah jhūṭhā nabī kahalāe.
-7. **Ricin, vastu dvārā śikṣā.** Qal va-ḥomer tark: jo kuchh kharch nahin hua us par taras (ḥus) sau hajār jīvon par taras ki buniyād ban jātī hai.
-8. **Ishvar ka paścāttāp.** 1 S 15,29 (lo adam hu le-hinnaḥem) ke khilāf, Yonā Jr 18,7-8 kī śartī nabūvat ko darshātā hai : vachan ek chetaunī hai jo pūrā na hone ke liye kahī jātī hai.
-9. **Sāṃskritik samay.** Yom Kippur ka paṭh ; Ninive ke logon ka koptik aur siriyāī upavās (Ṣawm Nīnawā, Bā‘ūthā d-Nīnwāyē), śuddh upavās se teen din pahle. Pustak prāyaśchit ka sanskāritak paradigam hai, bina uske takanik śabdāvalī ke.
+1. **अबी क उपहास.** Āह्वान के बअद भाग है, उपदेश सअल होता है और सअलता स्कैन्डल बन जाती है, प्रार्थना उद्धरणोन क सन्ग्रह है, क्रोध इस्ह्वर से नबी तक छल जाता है. ए. म. Good (1965) और ज. अ. Miles (1975) द्वारा स्थापित, अ. ज. Band (1990) द्वारा चर्चित परोद्यात्मक पठ.
+2. **सम्भव भाग.** प्स 139,7-10 («मैन तुम्हरि सन्निधि से कहान भागूं? … यदि मैन नरक में उतरूं, तो तुम वहान हो») को स्हाब्दिक रुप से जिया जाता है. लम्बवत अक्ष: बुराई उपर छढ्ती है (1,2), योना छार बार नेएछे उतर्ता है, इस्ह्वर उसे वापस लाता है (2,7) और रिचिन को उपर उठाता है (4,6).
+3. **आव, राष्ट्रोन के सलेख.** वे प्रार्थना कर्ते हैन, «निर्दोष रक्त» से इन्कार कर्ते हैन, अप्ने खत्रे को बछाने के लिये राम छलतय हैन, प्रभू के लिये बलिदान देते हैन. वे Ninive कि सूछ्ना देते हैन.
+4. **अछ्हली, मुक्ति क उपकरण.** वह «नियुक्त» है, दण्डात्मक नहिन. Pirqé दे-Rabbi Eliezer 10 इसे एक नअव बनाता है जो योना को गेह्रैयोन और Leviathan दिखाती है. Ninive क क्योओनीफार्म logogram (NINA) एक मछ्हली (Ḫअ) को एक घेरे में लिख्ता है : सम्भावित आख्य, प्रमाणित नहिन.
+5. **इनिवे की teshuvah.** तत्काल, सामूहिक, YHWH के नाम के बिन, जान्वरोन तक विस्त्रित, सन्स्कारित से अधिक नैतिक. मिस्ह्न इसे उजगर कर्ती है : «कहा नहिन गय: इस्ह्वर ने उन्क साक और उपवास देख, बुल्की: इस्ह्वर ने उन्के कर्मोन को देख» (म. त‘anit 2,1).
+6. **अत्य vs करुणा.** Emet (Amittai) vs रःअमिम. Mekhilta (बो, पिस्ःअ 1) : योना इस्लिये भाग्ता है कि राष्ट्र, पश्चात्ताप में तत्पर, Israel को तुल्ना से दण्डित करेन्गे ; वह «बेत के सम्मान को पित के सम्मान के खिलाf» बछाता है. Yerushalmi (Sanhédrin 11,5) : उसे दर है कि वह झूठा नबी कहलाए.
+7. **इचिन, वस्तु द्वारा शिक्षा.** Qal व-ḥomer तर्क: जो कुछ्ह खर्छ नहिन हुअ उस पर तरस (ःउस) सौ हजार जीवोन पर तरस कि बुनियाद बन जाती है.
+8. **स्ह्वर क पश्चात्ताप.** 1 स 15,29 (लो अदम हु ले-हिन्नःएम) के खिलाf, योना ज्र 18,7-8 की शर्ती नबूवत को दर्स्हाता है : वछन एक छेतौनी है जो पूरा न होने के लिये कही जाती है.
+9. **आṃस्क्रितिक समय.** Yom Kippur क पठ ; Ninive के लोगोन क कोप्तिक और सिरियाई उपवास (Ṣawm नीनवा, बा‘ऊथा द-नीन्वाय्ē), शुद्ध उपवास से तेएन दिन पह्ले. पुस्तक प्रायश्छित क सन्स्कारितक परदिगम है, बिन उस्के तकनिक शब्दावली के.
 
-## 4. Vidhi: mūl, vibhinn rup aur mātrakā {#s4}
+## 4. विधि: मूल, विभिन्न रुप और मात्रका {#s4}
 
-Parivāron dvārā viśleṣaṇ teen staron ki sāmānyatā ko alag kartā hai, sabse surakshit se lekar sabse kalpanik tak ; bhāg IV ki har praveśī apnā star dhārate hai.
+परिवारोन द्वारा विश्लेषण तेएन स्तरोन कि सामान्यता को अलग कर्ता है, सब्से सुरक्स्हित से लेकर सब्से कल्पनिक तक ; भाग इV कि हर प्रवेशी अप्ना स्तर धारते है.
 
-| Star | Paribhāṣā | Vidvān paramparā | Udāharaṇ |
+| स्तर | परिभाषा | विद्वान परम्परा | उदाहरण |
 |---|---|---|---|
-| A. Sthāpit vyutpatti | Ek hī trilitr mūl, niyamit vyutpann, sāmī bhāṣāon ke samarthak dhvani sambandhon dvārā | Yĕhūdah Ḥayyūj (10vin śatābdī), trilitrility ke sansthāpak ; Gesenius, HALOT, Lane śabdakoś | gadol, gedulah, migdal ; ar. jadda |
-| B. Bilitr mūl | Do sāmānya vyanjan, teesrā parivartī (G-D → G-D-L, GD-D, G-D-‘, G-D-R…) ek sāmānya mūl arth ke sāth | Menaḥem ben Saruq (Maḥberet, 10vin śatābdī), bilitr mūl ; Ibn Ezra ; Gesenius, Thesaurus | G-D «kāṭnā, seemā nirdhārit karnā» : gadad, gada‘, gader |
-| C. Mātrakā aur parivartan | Doosre kram mein ek hī vyanjan (D-G / G-D), ya ek hī articulatory varg ke vyanjan, ek sāmānya arthik maan rakhenge | Ibn Jinnī, al-Khaṣā’iṣ, «mahān vyutpatti» (al-ishtiqāq al-akbar) ; Georges Bohas, *Matrices, étymons, racines* (1997) | dag (machhalī) aur gadol (baḍā) |
+| अ. स्थापित व्युत्पत्ति | एक ही त्रिलित्र मूल, नियमित व्युत्पन्न, सामी भाषाओन के समर्थक ध्वनि सम्बन्धोन द्वारा | यĕहूदह Ḥअय्यूज (10विन शताब्दी), त्रिलित्रिलित्य के सन्स्थापक ; Gesenius, HALOT, Lane शब्दकोश | gadol, gedulah, migdal ; अर. jadda |
+| ब. बिलित्र मूल | Do सामान्य व्यन्जन, तेएस्रा परिवर्ती (ग-द → ग-द-ल, ग्D-द, ग-द-‘, ग-द-र…) एक सामान्य मूल अर्थ के साथ | मेनःएम ben Saruq (मःबेरेत, 10विन शताब्दी), बिलित्र मूल ; Ibn Ezra ; Gesenius, Thesaurus | ग-द «काट्ना, सेएमा निर्धारित कर्ना» : gadad, gada‘, gader |
+| च. मात्रका और परिवर्तन | दोओस्रे क्रम में एक ही व्यन्जन (द-ग / ग-द), य एक ही articulatory वर्ग के व्यन्जन, एक सामान्य अर्थिक मअन रखेन्गे | Ibn Jinnī, al-Khaṣā’इष, «महान व्युत्पत्ति» (al-इस्ह्तिआq al-akbar) ; Georges Bohas, *Matrices, étymons, racines* (1997) | dag (मछ्हली) और gadol (बडा) |
 
-Star C etihaasik arth mein ek vyutpatti nahin hai: yah ek artha-vijñān sambandhit parikalpanā hai, ya dhvaniyon ka khel (paronmās) jise baibilik lekhak istemāl kartā hai. Yahī vah star hai jahān mūlon ka artha-vijñān granth kī kavitātmakatā se miltā hai.
+स्तर च एतिहअसिक अर्थ में एक व्युत्पत्ति नहिन है: यह एक अर्थ-विज्ंआन सम्बन्धित परिकल्पना है, य ध्वनियोन क खेल (परोन्मास) जिसे बैबिलिक लेखक इस्तेमाल कर्ता है. यही वह स्तर है जहान मूलोन क अर्थ-विज्ंआन ग्रन्थ की कवितात्मकता से मिल्ता है.
 
-**Ādarśik udāharaṇ: dag gadol (2,1).** Vyanjan D-G | G-D-L dete hain : ek palindromik vyanjan śrrānkhla. Machhalī apnī baḍāī ko āine mein «dhāre» hai. Dag (D-G) aur gadol (G-D-L) etihaasik arth mein koī sāmānya mūl nahin rakhte (star A), lekin lekhak unhe jān-būjhakar jodtā hai : yah star C ka prabhāv hai.
+**Āदर्शिक उदाहरण: dag gadol (2,1).** व्यन्जन द-ग | ग-द-ल देते हैन : एक पलिन्द्रोमिक व्यन्जन श्र्रान्ख्ल. मछ्हली अप्नी बडाई को आइने में «धारे» है. Dag (द-ग) और gadol (ग-द-ल) एतिहअसिक अर्थ में कोई सामान्य मूल नहिन रख्ते (स्तर अ), लेकिन लेखक उन्हे जान-बूझकर जोद्ता है : यह स्तर च क प्रभाव है.
 
-## 5. Mukhya śabdon ke mūl-parivār {#s5}
+## 5. मुख्य शब्दोन के मूल-परिवार {#s5}
 
-Har parivār Yonā ke śabd se shurū hotā hai, phir uske sab vibhinn rup detā hai : ek hī mūl ke vyutpann (A), ek hī bilitr mūl ke mūl (B), parivartan aur paronmās (C). Arāmī, siriyāī, arbi aur akkadī samarthak har table ke baad āte hain.
+हर परिवार योना के शब्द से स्हुरू होता है, फिर उस्के सब विभिन्न रुप देता है : एक ही मूल के व्युत्पन्न (अ), एक ही बिलित्र मूल के मूल (ब), परिवर्तन और परोन्मास (च). अरामी, सिरियाई, अर्बि और अक्कदी समर्थक हर table के बअद आते हैन.
 
-### 5.1. D-G / G-D : dag (machhalī) aur gadol (baḍā)
+### 5.1. द-ग / ग-द : dag (मछ्हली) और gadol (बडा)
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| dag, dagah | D-G(H) | machhalī (puṃ. / strī.) | A | 2,1 (dag), 2,2 (dagah) : ling badlāv midrash ko poshit kartā hai |
-| va-yidgu la-rov | D-G-H | «machhaliyon ki tarah baḍhnā» (Gn 48,16) | A | machhalī bhīḍ ka pratik, jaise Ninive |
-| dagan ; Dagon | D-G-N | anāj ; philistī devatā | B | vastavik vyutpatti : Ug. Dagan, anāj ka devatā ; Rashi aur Radak (1 S 5,4) «dev-fish» (lokpriya vyutpatti) paṛhte hain |
-| da’ag, de’agah | D-’-G | chintit hona, vyākul hona | B | paani ke neeche Yonā kī vyākulatā |
-| dagar | D-G-R | andā dena (Jr 17,11) | B | midrash kī machhalī-mātrakā |
-| degel | D-G-L | jhaṇḍā (Nb 2 ; Ct 2,4) | C | GD-L ka sankshep parivartan |
-| gadal, gadol, gedulah, migdal, giddel | G-D-L | baḍhnā, baḍā, baḍāī, minār, ucca karnā | A | gadol ke 14 udāharaṇ : śahar, vāyu, tūphān, dar, machhalī, Ninive ke pramukh log, burāī, ānand |
-| gad | G-D(D) | bhāgy, devatā Gad (Gn 30,11 ; Is 65,11) | A | nāvoñ dvārā ḍālā gayā bhāgyāṅk (goralot, 1,7) |
-| gad | G-D | dhaniyā (Ex 16,31) | B | man «dhaniye ke beej ki tarah» : manah ke sāth pratidhvani (parivār 5) |
-| gadad, hitgoded, gedud | G-D-D | chīrnā, katev lagānā (1 R 18,28), tolī | B | Baal ke purohiton ke vidhi, Ninive ki rakt-viheen teshuvah ke viparīt |
-| gada‘, Gid’on | G-D-‘ | kāṭnā, tarāśnā | B | mūl «kāṭnā» |
-| gader, gederah | G-D-R | dīvār, gher | B | gherī huī śahar, NINA logogram |
-| giddef, giddufim | G-D-F | apmān karnā, nindā karnā | B | neeche jaddafa arbi samarthak dekhen |
-| gedi | G-D-Y | bakrī ka bachchā | B | jānvar jo upavās rakhte hain (3,7) |
+| dag, dagah | द-ग(ह) | मछ्हली (पुṃ. / स्त्री.) | अ | 2,1 (dag), 2,2 (dagah) : लिन्ग बद्लाव midrash को पोस्हित कर्ता है |
+| व-yidgu ल-rov | द-ग-ह | «मछ्हलियोन कि तरह बढ्ना» (ग्न 48,16) | अ | मछ्हली भीड क प्रतिक, जैसे Ninive |
+| dagan ; Dagon | द-ग-न | अनाज ; फिलिस्ती देवता | ब | वस्तविक व्युत्पत्ति : उग. Dagan, अनाज क देवता ; Rashi और Radak (1 स 5,4) «देव-fish» (लोक्प्रिय व्युत्पत्ति) पऋह्ते हैन |
+| द’अग, दे’agah | द-’-ग | छिन्तित होन, व्याकुल होन | ब | पअनि के नेएछे योना की व्याकुलता |
+| dagar | द-ग-र | andā देन (ज्र 17,11) | ब | midrash की मछ्हली-मात्रका |
+| degel | द-ग-ल | झण्डा (न्ब 2 ; च्त 2,4) | च | ग्D-ल क सन्क्स्हेप परिवर्तन |
+| gadal, gadol, gedulah, migdal, giddel | ग-द-ल | बढ्ना, बडा, बडाई, मिनार, उच्च कर्ना | अ | gadol के 14 उदाहरण : शहर, वायु, तूफान, दर, मछ्हली, Ninive के प्रमुख लोग, बुराई, आनन्द |
+| gad | ग-द(द) | भाग्य, देवता Gad (ग्न 30,11 ; Is 65,11) | अ | नावों द्वारा डाला गया भाग्याङ्क (goralot, 1,7) |
+| gad | ग-द | धनिया (एx 16,31) | ब | man «धनिये के बेएज कि तरह» : manah के साथ प्रतिध्वनि (परिवार 5) |
+| gadad, hitgoded, gedud | ग-द-द | छीर्ना, कतेव लगाना (1 र 18,28), तोली | ब | Baal के पुरोहितोन के विधि, Ninive कि रक्त-विहेएन teshuvah के विपरीत |
+| gada‘, Gid’on | ग-द-‘ | काट्ना, तराश्ना | ब | मूल «काट्ना» |
+| gader, gederah | ग-द-र | दीवार, घेर | ब | घेरी हुई शहर, NINA logogram |
+| giddef, giddufim | ग-द-F | अप्मान कर्ना, निन्दा कर्ना | ब | नेएछे jaddafa अर्बि समर्थक देखेन |
+| gedi | ग-द-य | बक्री क बछ्छा | ब | जान्वर जो उपवास रख्ते हैन (3,7) |
 
-**Samarthak.** Ar. jadd «bhāgy» aur «dādā» (= hibr. gad) ; jadda «kāṭnā, nayā hona» (jadīd, jo abhī kātā gaya ho), «gambhīr hona» ; jadala «kasa kar moṛnā, majbūt banānā», kai śabdakośon dvārā G-D-L ke sāth jodā jātā hai ; jada‘a «vikrit karnā» (= gada‘) ; jidār «dīvār» (= gader) ; jady «bakrī ka bachchā» (= gedi). Jaddafa, tajdīf : «upakār ko tucchh samajhnā», kufr al-ni‘ma dvārā vyākhyā (Lisān al-‘Arab, s.v. J-D-F mein jānch len) . Yah G-D-F (nindā) aur K-F-R (kritaghnatā) ke beech ek apratyāśit pul hai. Ug. dg «machhalī». Arbi mein dag nahin hai : vah samak, ḥūt (Coran 37,142), nūn (Dhū l-Nūn, 21,87) kahtā hai ; arāmī aur siriyāī nūnā kahte hain (Targum 2,1 : nuna rabba).
+**अमर्थक.** अर. jadd «भाग्य» और «दादा» (= हिब्र. gad) ; jadda «काट्ना, नया होन» (jadīd, जो अभी काता गय हो), «गम्भीर होन» ; jadala «कस कर मोऋना, मज्बूत बनाना», कै शब्दकोशोन द्वारा ग-द-ल के साथ जोदा जाता है ; jada‘अ «विक्रित कर्ना» (= gada‘) ; जिदार «दीवार» (= gader) ; jady «बक्री क बछ्छा» (= gedi). Jaddafa, तज्दीf : «उपकार को तुच्छ्ह समझ्ना», kufr al-नि‘म द्वारा व्याख्या (लिसान al-‘Arab, स.व. ज-द-F में जान्छ लेन) . यह ग-द-F (निन्दा) और क-F-र (क्रितघ्नता) के बेएछ एक अप्रत्याशित पुल है. उग. द्ग «मछ्हली». अर्बि में dag नहिन है : वह samak, ःऊत (चोरन 37,142), नून (धू ल-नून, 21,87) कह्ता है ; अरामी और सिरियाई नूना कह्ते हैन (Targum 2,1 : nuna rabba).
 
-**Paṭh.** Mūl G-D do dhruvon ko dhārate hai : «kāṭnā, seemā nirdhārit karnā» (G-D-D, G-D-‘, G-D-R) aur «baḍhnā» (G-D-L). Yonā don par khel kartā hai : Ninive kī baḍāī har seema se adhik hai jise nabī use nirdhārit karnā chāhtā hai.
+**अठ.** मूल ग-द do ध्रुवोन को धारते है : «काट्ना, सेएमा निर्धारित कर्ना» (ग-द-द, ग-द-‘, ग-द-र) और «बढ्ना» (ग-द-ल). योना दोन पर खेल कर्ता है : Ninive की बडाई हर सेएम से अधिक है जिसे नबी उसे निर्धारित कर्ना छाह्ता है.
 
-### 5.2. R-‘ : ra‘ah (burāī)
+### 5.2. र-‘ : र‘अह (बुराई)
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| ra‘, ra‘ah, ro‘a, hera‘ | R-‘-‘ | burā, burāī, durghaṭnā, burā karnā | A | 1,2 ; 1,7-8 ; 3,8.10 ; 4,1.2.6 : burāī Ninive se Ishvar tak phir Yonā tak ghoomtī hai |
-| ra‘a‘ | R-‘-‘ (II) | todnā (Ps 2,9 ; Jr 15,12) ; arām. r‘‘ (Dn 2,40) | A | burāī ek toṭ ke rup mein ; naav jo «ṭūṭne ko soche» (le-hishaver, 1,4) se tulnā |
-| ra‘ah, ro‘eh, re‘a, re‘ut | R-‘-Y | charānā, gaddarī, saathī | B | Ishvar Ninive ke «aur bahut se jānvaron ke» charvāhā (4,11) |
-| heria‘, teru‘ah | R-W-‘ | pukārnā, shofar kī āvāz | B | jubilī ka shofar Yom Kippur par bajtā hai (Lv 25,9) |
-| ra‘av | R-‘-B | bhūkh | B | Ninive ka upavās |
-| ra‘ash, ra‘ad, ra‘am | R-‘-Š, R-‘D, R-‘-M | bhūkamp, kampan, garaj | B | tūphān |
-| ra‘anan | R-‘-N | hariyālī | B | ricin, ek rāt kī hariyālī |
+| र‘, र‘अह, रो‘अ, hera‘ | र-‘-‘ | बुरा, बुराई, दुर्घट्ना, बुरा कर्ना | अ | 1,2 ; 1,7-8 ; 3,8.10 ; 4,1.2.6 : बुराई Ninive से इस्ह्वर तक फिर योना तक घोओम्ती है |
+| र‘अ‘ | र-‘-‘ (इI) | तोद्ना (प्स 2,9 ; ज्र 15,12) ; अराम. र‘‘ (द्न 2,40) | अ | बुराई एक तोट के रुप में ; नअव जो «टूट्ने को सोछे» (ले-hishaver, 1,4) से तुल्ना |
+| र‘अह, रो‘एह, रे‘अ, रे‘उत | र-‘-य | छराना, गद्दरी, सअथी | ब | इस्ह्वर Ninive के «और बहुत से जान्वरोन के» छर्वाहा (4,11) |
+| heria‘, teru‘अह | र-व-‘ | पुकार्ना, shofar की आवाz | ब | जुबिली क shofar Yom Kippur पर बज्ता है (ल्व 25,9) |
+| र‘अव | र-‘-ब | भूख | ब | Ninive क उपवास |
+| र‘ash, र‘अद, र‘am | र-‘-Š, र-‘द, र-‘-म | भूकम्प, कम्पन, गरज | ब | तूफान |
+| र‘anan | र-‘-न | हरियाली | ब | रिचिन, एक रात की हरियाली |
 
-**Samarthak.** Ar. ra‘ā «charānā», ra‘iyya «prajā», ri‘āya «dekhbhāl» (= R-‘-Y) ; ra‘d «garaj», ra‘asha «kampnā», ra‘ā‘ «janatā, nichle log». Akk. rē’û «gaddarī».
+**अमर्थक.** अर. र‘आ «छराना», र‘iyya «प्रजा», रि‘आय «देख्भाल» (= र-‘-य) ; र‘द «गरज», र‘asha «कम्प्ना», र‘आ‘ «जनता, निछ्ले लोग». Akk. र्ē’û «गद्दरी».
 
-**Paṭh.** Mūl R-‘ hilne-dulne ka bhāv jagātā hai (todnā, kampnā, garaj, pukārnā). Ra‘ah burāī ka koī tattva nahin : yah ek toṭ hai jise marammat kiya ja sakta hai, jo teshuvah kartī hai.
+**अठ.** मूल र-‘ हिल्ने-दुल्ने क भाव जगाता है (तोद्ना, कम्प्ना, गरज, पुकार्ना). र‘अह बुराई क कोई तत्त्व नहिन : यह एक तोट है जिसे मरम्मत किय ज सक्त है, जो teshuvah कर्ती है.
 
-### 5.3. Q-M / Q-W-M : qum (uṭhnā)
+### 5.3. Q-म / Q-व-म : qum (उठ्ना)
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| qum, heqim, qiyyem | Q-WM | uṭhnā, sthāpit karnā, ek vachan pūrā karnā | A | 1,2.3.6 ; 3,2.3.6 : kriyāpada āgyāpālān ko māptā hai ; Is 40,8 devar Eloheinu yaqum, vachan «uṭhtā» hai, pūrā hotā hai |
-| maqom, haMaqom | Q-WM | sthal ; «Vah Sthān», Ishvar ka rabbinik nām | A | uske chehre se «dūr» bhāgnā jisne sthal ko nām diyā |
-| qomah, qamah | Q-WM | lambāī ; khet mein khada anāj | A | |
-| yequm | Q-WM | har jīvit prāṇī (Gn 7,4.23) | A | |
-| tequmah, qimah | Q-WM | pratirodh ; uṭhne kī kriya | A | mahāpralay ka śabdāvalī |
+| qum, heqim, qiyyem | Q-व्M | उठ्ना, स्थापित कर्ना, एक वछन पूरा कर्ना | अ | 1,2.3.6 ; 3,2.3.6 : क्रियापद आग्यापालान को माप्ता है ; Is 40,8 devar Eloheinu yaqum, वछन «उठ्ता» है, पूरा होता है |
+| maqom, haMaqom | Q-व्M | स्थल ; «वह स्थान», इस्ह्वर क रब्बिनिक नाम | अ | उस्के छेह्रे से «dūr» भाग्ना जिस्ने स्थल को नाम दिया |
+| qomah, qamah | Q-व्M | लम्बाई ; खेत में खद अनाज | अ | |
+| yequm | Q-व्M | हर जीवित प्राणी (ग्न 7,4.23) | अ | |
+| tequmah, qimah | Q-व्M | प्रतिरोध ; उठ्ने की क्रिय | अ | महाप्रलय क शब्दावली |
 
-**Samarthak.** Aram. qeyam «sthitī, sandhi» (Dn 6,8) ; syr. qyāmā «sandhi», bnay qyāmā «sandhi ke putra». Ar. qāma, qiyām, qiyāma (punarutthān), maqām, qayyūm (daivik nām),-istiqāma, qīma (mūlya), aur sabse zyaadā qawm «log» : qawm Yūnus (Coran 10,98).
+**अमर्थक.** Aram. qeyam «स्थिती, सन्धि» (द्न 6,8) ; syr. यामा «सन्धि», bnay यामा «सन्धि के पुत्र». अर. आम, इयाम, इयाम (पुनरुत्थान), मआम, अय्यूम (दैविक नाम),-इस्तिआम, ईम (मूल्य), और सब्से यअदा qawm «लोग» : qawm यूनुस (चोरन 10,98).
 
-**Paṭh.** Arbi mein, «log» vah hai jo kharā hota hai : Yūnus ka qawm kharā hota hai jabki uska nabī bhāgtā hai.
+**अठ.** अर्बि में, «लोग» वह है जो खरा होत है : यूनुस क qawm खरा होत है जब्कि उस्क नबी भाग्ता है.
 
-### 5.4. Y-R-D / R-D : yarad (neeche utarnā)
+### 5.4. य-र-द / र-द : yarad (नेएछे उतर्ना)
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| yarad, morad | Y-R-D | neeche utarnā, ḍhalān | A | 1,3 (×2) ; 1,5 ; 2,7 |
-| Yarden, Yered | Y-R-D | Yardana nadī («jo neeche utartī hai»), Yéred (Gn 5,15) | A | |
-| nirdam, tardemah | R-D-M | neend mein ḍūbnā, susti (Gn 2,21 ; 15,12) | B | |
-| radah | R-D-Y | prabhutva karnā (Gn 1,28) | B | |
-| radaf | R-D-F | peechā karnā | B | 1,5-6 : avarohaṇ neend ban jātā hai |
+| yarad, morad | य-र-द | नेएछे उतर्ना, ढलान | अ | 1,3 (×2) ; 1,5 ; 2,7 |
+| Yarden, Yered | य-र-द | यर्दन नदी («जो नेएछे उतर्ती है»), यéरेद (ग्न 5,15) | अ | |
+| nirdam, tardemah | र-द-म | नेएन्द में डूब्ना, सुस्ति (ग्न 2,21 ; 15,12) | ब | |
+| radah | र-द-य | प्रभुत्व कर्ना (ग्न 1,28) | ब | |
+| radaf | र-द-F | पेएछा कर्ना | ब | 1,5-6 : अवरोहण नेएन्द बन जाता है |
 
-**Samarthak.** Akk. (w)arādu «neeche utarnā». Ar. warada «paani ke sthal par pahunchana», wird «stuti», mawrid «srot» ; radiya, taraddā «girnā, nashṭ honā» (Coran 92,11 : idhā taraddā, «jab vah giregā») ; radda «asvīkar karnā, vāpas bhejanā», jisse ridda «apostāsī».
+**अमर्थक.** Akk. (व)अरादु «नेएछे उतर्ना». अर. warada «पअनि के स्थल पर पहुन्छन», wird «स्तुति», mawrid «स्रोत» ; radiya, taraddā «गिर्ना, नस्ह्ट होना» (चोरन 92,11 : idhā taraddā, «जब वह गिरेगा») ; radda «अस्वीकर कर्ना, वापस भेजना», जिस्से ridda «अपोस्तासी».
 
-**Paṭh.** Mūl R-D avarohaṇ, susti aur arbi mein asvīkṛti ko jodtā hai : Yonā kī bhāg ek ridda ka rup leti hai jise Ishvar ulat detā hai.
+**अठ.** मूल र-द अवरोहण, सुस्ति और अर्बि में अस्वीकृति को जोद्ता है : योना की भाग एक ridda क रुप लेति है जिसे इस्ह्वर उलत देता है.
 
-### 5.5. M-N : manah (niyukt karnā)
+### 5.5. म-न : manah (नियुक्त कर्ना)
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| manah, minnah | M-N-Y | gin'nā, niyukt karnā | A | 2,1 ; 4,6.7.8 : Ishvar machhalī, ricin, kīṛā, vāyu niyukt kartā hai |
-| manah, maneh, minyan | M-N-Y | bhāg, mīn (bhār), koram | A | |
-| mene | M-N-Y | «ginā gayā» (Dn 5,25) | A | ek sāmrājya ka nirṇay, jaise Ninive |
-| man | M-N | man, manne (Ex 16,15 : man hu, «yah kya hai ?») | C | man «dhaniye ki tarah» (gad) hai : parivār 1 |
+| manah, minnah | म-न-य | गिन'नआ, नियुक्त कर्ना | अ | 2,1 ; 4,6.7.8 : इस्ह्वर मछ्हली, रिचिन, कीऋआ, वायु नियुक्त कर्ता है |
+| manah, maneh, minyan | म-न-य | भाग, मीन (भार), कोरम | अ | |
+| mene | म-न-य | «गिना गया» (द्न 5,25) | अ | एक साम्राज्य क निर्णय, जैसे Ninive |
+| man | म-न | man, मन्ने (एx 16,15 : man हु, «यह क्य है ?») | च | man «धनिये कि तरह» (gad) है : परिवार 1 |
 
-**Samarthak.** Syr. mnā «gin'nā». Akk. manû «gin'nā». Ar. manā «nirdhārit karnā», maniyya «niyati, maut», umniyya «icchhā», Manāt (niyati kī devī, Coran 53,20) ; manna «upakār», al-Mannān (daivik nām), mann «manne».
+**अमर्थक.** Syr. म्ना «गिन'नआ». Akk. manû «गिन'नआ». अर. manā «निर्धारित कर्ना», maniyya «नियति, मौत», umniyya «इच्छ्हा», मनात (नियति की देवी, चोरन 53,20) ; manna «उपकार», al-मन्नान (दैविक नाम), mann «मन्ने».
 
-**Paṭh.** M-N gin'nā, bhāgy aur maut ko jodtā hai : Yonā maut (mawt) māngtā hai, Ishvar use jīvan «niyukt» kartā hai.
+**अठ.** म-न गिन'नआ, भाग्य और मौत को जोद्ता है : योना मौत (mawt) मान्ग्ता है, इस्ह्वर उसे जीवन «नियुक्त» कर्ता है.
 
-### 5.6. Š-B : shuv (vāpas ānā)
+### 5.6. Š-ब : shuv (वापस आना)
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| shuv, heshiv, teshuvah | Š-W-B | vāpas ānā, lānā, vāapsī, paścāttāp | A | 1,13 ; 3,8.9.10 : manushya aur Ishvar ek hī kriyāpada se «vāpas» āte hain |
-| meshuvah | Š-W-B | apostāsī (Jr 3,22) | A | ek hī kriyāpada vāpsī aur bhatakāv dono kahahai |
-| shevut, shevi | Š-B-Y / ŠW-B | bandī banānā, punarsthāpanā | B | |
-| shavar | Š-B-R | todnā (1,4) | C | |
-| shavat, shabbat | Š-B-T | virām | C | |
-| sheva‘, nishba‘ | Š-B-‘ | sāt, śapath khānā | C | hinsā jo band ho |
+| shuv, heshiv, teshuvah | Š-व-ब | वापस आना, लाना, वाअप्सी, पश्चात्ताप | अ | 1,13 ; 3,8.9.10 : मनुस्ह्य और इस्ह्वर एक ही क्रियापद से «वापस» आते हैन |
+| meshuvah | Š-व-ब | अपोस्तासी (ज्र 3,22) | अ | एक ही क्रियापद वाप्सी और भतकाव दोनो कहहै |
+| shevut, shevi | Š-ब-य / Šव-ब | bandī बनाना, पुनर्स्थापना | ब | |
+| shavar | Š-ब-र | तोद्ना (1,4) | च | |
+| shavat, shabbat | Š-ब-त | विराम | च | |
+| sheva‘, nishba‘ | Š-ब-‘ | sāt, शपथ खाना | च | हिन्सा जो band हो |
 
-**Samarthak.** Aram. tuv, tiyuvta (Targum teshuvah ko tiyuvta se vyākhyā kartā hai) ; syr. tāb, tyābūtā. Ar. thāba «vāpas ānā», thawāb «pratikār», mathāba «vāpsī ka sthal» : yah niyamit samarthak hai (hibr. sh = ar. th). Arbi tāba, tawba ko aksar arāmī tuv se udhār maana jātā hai (jānch: A. Jeffery, *The Foreign Vocabulary of the Qur'ān*, 1938).
+**अमर्थक.** Aram. tuv, tiyuvta (Targum teshuvah को tiyuvta से व्याख्या कर्ता है) ; syr. ताब, त्याबूता. अर. थाब «वापस आना», थवाब «प्रतिकार», मथाब «वाप्सी क स्थल» : यह नियमित समर्थक है (हिब्र. स्ह = अर. थ). अर्बि ताब, tawba को अक्सर अरामी tuv से उधार मअन जाता है (जान्छ: अ. Jeffery, *The Foreign Vocabulary of the Qur'ān*, 1938).
 
-**Paṭh.** Yadi parikalpanā tikī, to Coran ka tawba seedha arāmī teshuvah se, yaani Ninive kī śabdāvalī se, virāsat mein milā hai.
+**अठ.** यदि परिकल्पना तिकी, तो चोरन क tawba सेएध अरामी teshuvah से, यअनि Ninive की शब्दावली से, विरासत में मिला है.
 
-### 5.7. N-Ḥ : niḥam (paścāttāp karnā)
+### 5.7. न-Ḥ : निःअम (पश्चात्ताप कर्ना)
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| niḥam, hitneḥem, neḥamah | N-Ḥ-M | pachhatāvā karnā, man badalnā, santvan denā, santvan | A | 3,9.10 ; 4,2 |
-| Naḥum, Menaḥem, Neḥemiah | N-Ḥ-M | vyaktigat nām | A | Nahoum Ninive ke patan kī nabūvat kartā hai : canon ka anti-Yonā |
-| nuaḥ, manoaḥ, menuḥah | N-WḤ | vishrām karnā, vishrām | B | Noaḥ ka kabūtar «vishrām na pāyā» (manoaḥ, Gn 8,9) |
-| Noaḥ | N-WḤ | Noaḥ (Gn 5,29 : zeh yenaḥamenu, «yah hamein santvan dega») | B | |
-| reaḥ niḥoaḥ | N-WḤ | shāntikār gandh (Gn 8,21) | B | mahāpralay ke baad balidān ; nāvoñ ka balidān (1,16) |
+| निःअम, हित्नेःएम, नेःअमह | न-Ḥ-म | पछ्हतावा कर्ना, man बदल्ना, सन्त्वन देना, सन्त्वन | अ | 3,9.10 ; 4,2 |
+| नःउम, मेनःएम, नेःएमिअह | न-Ḥ-म | व्यक्तिगत नाम | अ | नहोउम Ninive के पतन की नबूवत कर्ता है : canon क anti-योना |
+| nuaḥ, manoaḥ, मेनुःअह | न-वḤ | विस्ह्राम कर्ना, विस्ह्राम | ब | Noaḥ क कबूतर «विस्ह्राम न पाया» (manoaḥ, ग्न 8,9) |
+| Noaḥ | न-वḤ | Noaḥ (ग्न 5,29 : zeh येनःअमेनु, «यह हमें सन्त्वन देग») | ब | |
+| reaḥ निःओअः | न-वḤ | स्हान्तिकार गन्ध (ग्न 8,21) | ब | महाप्रलय के बअद बलिदान ; नावों क बलिदान (1,16) |
 
-**Samarthak.** Ar. naḥama «hānphnā, sānsein bharna» (pachhatāve ka pratham śārīrik arth) ; nāḥa, nawḥ «vilāp karnā» ; Nūḥ. Ug. nḥm.
+**अमर्थक.** अर. नःअम «हान्फ्ना, सान्सेइन भर्न» (पछ्हतावे क प्रथम शारीरिक अर्थ) ; नाःअ, nawḥ «विलाप कर्ना» ; नूः. उग. न्ःम.
 
-**Paṭh.** Ek noachik nakshatra Yonā se guzartā hai : yonah (kabūtar), ḥamas (Gn 6,11), chālīs din, niḥam. Ninive mahāpralay kī ek pīḍhī hai jo mahāpralay se bach jātī hai.
+**अठ.** एक नोअछिक नक्स्हत्र योना से गुअर्ता है : yonah (कबूतर), ḥamas (ग्न 6,11), छालीस दिन, निःअम. Ninive महाप्रलय की एक पीढी है जो महाप्रलय से बछ जाती है.
 
-### 5.8. Ḥ-M-S / Ḥ-M-Ṣ : ḥamas (hinsā)
+### 5.8. Ḥ-म-स / Ḥ-म-Ṣ : ḥamas (हिन्सा)
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| ḥamas | Ḥ-M-S | hinsā, anyāy | A | 3,8 : Ninive kī ekamātr nāmhit dosh ; Gn 6,11.13 |
-| ḥamas (kriyāpada) | Ḥ-M-S | luṭnā, cheen lenā | A | Lm 2,6 : va-yaḥmos ka-gan sukko, «usne merī jhopṛī ko bagīche ki tarah luṭ liyā» : sukkah aur Yonā ka paudhā (4,5-7) |
-| ḥamets, ḥomets, ḥamots | Ḥ-M-Ṣ | khamīr, sirka, atyāchārī (Is 1,17) | B | |
-| ḥom, ḥemah | Ḥ-MM | garamī, krodh | B | sūraj aur Yonā ka krodh (4,8) |
+| ḥamas | Ḥ-म-स | हिन्सा, अन्याय | अ | 3,8 : Ninive की एकमात्र नाम्हित दोस्ह ; ग्न 6,11.13 |
+| ḥamas (क्रियापद) | Ḥ-म-स | लुट्ना, छेएन लेना | अ | ल्म 2,6 : व-यःमोस क-gan sukko, «उस्ने मेरी झोपृई को बगीछे कि तरह लुट लिया» : sukkah और योना क पौधा (4,5-7) |
+| ḥamets, ḥomets, ḥamots | Ḥ-म-Ṣ | खमीर, सिर्क, अत्याछारी (Is 1,17) | ब | |
+| ःओम, ḥemah | Ḥ-म्M | गरमी, क्रोध | ब | सूरज और योना क क्रोध (4,8) |
 
-**Samarthak.** Ar. ḥamāsa «utsāh, bahādūrī» (ḥamas ke sāth jodā jānch ke yogya) ; ḥamuḍa «khaTTā hona» (= ḥamets).
+**अमर्थक.** अर. ःअमास «उत्साह, बहादूरी» (ḥamas के साथ जोदा जान्छ के योग्य) ; ःअमुड «खTआ होन» (= ḥamets).
 
-**Paṭh.** Hinsā, khaTTāpan aur garamī ek hī kṣetra banāte hain : Yonā kī «jalti krodh» (ḥarah) us ḥamas ko dohrātī hai jise usne daṇḍit kiya tha.
+**अठ.** हिन्सा, खTआपन और गरमी एक ही क्षेत्र बनाते हैन : योना की «जल्ति क्रोध» (ḥarah) उस ḥamas को दोह्राती है जिसे उस्ने दण्डित किय tha.
 
-### 5.9. Ḥ-S-D : ḥesed (vafādārī)
+### 5.9. Ḥ-स-द : ḥesed (वआदारी)
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| ḥesed, ḥasid | Ḥ-S-D | vafādārī, dayā, dharmik | A | 2,9 ; 4,2 |
-| ḥesed (II) | Ḥ-S-D | apmān (Lv 20,17 ; Pr 14,34) | A | ek hī śabd dayā aur sharm dono kahahai |
-| ḥasidah | Ḥ-S-D | sāras, «dharmik pakshī» (b. Ḥullin 63a) | A | |
+| ḥesed, ḥasid | Ḥ-स-द | वआदारी, दया, धर्मिक | अ | 2,9 ; 4,2 |
+| ḥesed (इI) | Ḥ-स-द | अप्मान (ल्व 20,17 ; प्र 14,34) | अ | एक ही शब्द दया और स्हर्म दोनो कहहै |
+| ḥasidah | Ḥ-स-द | सारस, «धर्मिक पक्स्ही» (ब. Ḥullin 63अ) | अ | |
 
-**Samarthak.** Aram. aur syr. ḥsd «apmān karnā», ḥesdā «apmān». Ar. ḥasada «irshyā karnā», ḥasad «irshyā» (sambandh jānch ke yogya).
+**अमर्थक.** Aram. और syr. ःस्द «अप्मान कर्ना», ḥesdā «अप्मान». अर. ḥasada «इर्स्ह्या कर्ना», ḥasad «इर्स्ह्या» (सम्बन्ध जान्छ के योग्य).
 
-**Paṭh.** Varnakram dayā se irshyā tak jātā hai : Yonā Ishvar par uske ḥesed (4,2) ka ārop lagātā hai, us vyakti ki ḥasad ke sāth jo doosre ko dayā milti dekhkar jaltā hai.
+**अठ.** वर्नक्रम दया से इर्स्ह्या तक जाता है : योना इस्ह्वर पर उस्के ḥesed (4,2) क आरोप लगाता है, उस व्यक्ति कि ḥasad के साथ जो दोओस्रे को दया मिल्ति देख्कर जल्ता है.
 
-### 5.10. Ḥ-S : ḥus (taras khānā)
+### 5.10. Ḥ-स : ःउस (तरस खाना)
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| ḥus | Ḥ-W-S | taras khānā, bachānā | A | 4,10-11 : ant ka śabd |
-| ḥasah, maḥseh, ḥasut | Ḥ-S-Y | sharaṇ lenā, sharaṇ | B | Ps 36,8 aur 57,2 : «tumhari pankhiyon ki chhāyā (tsel) mein main sharaṇ letā hoon (eḥseh)» : ricin kī chhāyā |
+| ःउस | Ḥ-व-स | तरस खाना, बछाना | अ | 4,10-11 : अन्त क शब्द |
+| ḥasah, मःसेह, ḥasut | Ḥ-स-य | स्हरण लेना, स्हरण | ब | प्स 36,8 और 57,2 : «तुम्हरि पन्खियोन कि छ्हाया (tsel) में मैन स्हरण letā होओन (एःसेह)» : रिचिन की छ्हाया |
 
-**Samarthak.** Aram. ḥas «bachānā». Arbi samarthak anishchit.
+**अमर्थक.** Aram. ḥas «बछाना». अर्बि समर्थक अनिस्ह्छित.
 
-**Paṭh.** Taras khānā matlab sharaṇ denā : Ishvar Yonā ke liye, ricin dvārā, wahi kartā hai jo vah Ninive ke liye kartā hai.
+**अठ.** तरस खाना मत्लब स्हरण देना : इस्ह्वर योना के लिये, रिचिन द्वारा, वहि कर्ता है जो वह Ninive के लिये कर्ता है.
 
-### 5.11. Ṣ-L : tsel (chhāyā) aur hatsil (mukti)
+### 5.11. Ṣ-ल : tsel (छ्हाया) और hatsil (मुक्ति)
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| tsel, tselel | Ṣ-L-L | chhāyā, chhāyāyukt hona | A | 4,5.6 |
-| tsalal | Ṣ-L-L (II) | ḍūbnā (Ex 15,10 : «ve sise ki tarah neeche ḍūb gaye») | A | samudra mein avarohaṇ |
-| tselem, tsalmavet | Ṣ-L-M | pratikṛti ; gahrī andheriyān | B | akk. ṣalmu «mūrti», ṣalāmu «kālā hona» ; tsalmavet ko lokpriya vyutpatti se «maut kī chhāyā» (tsel + mavet) paḍhā jātā hai |
-| hatsil | N-Ṣ-L | mukt karnā | C | tsel / hatsil ki paronmās (4,6) |
+| tsel, tselel | Ṣ-ल-ल | छ्हाया, छ्हायायुक्त होन | अ | 4,5.6 |
+| tsalal | Ṣ-ल-ल (इI) | डूब्ना (एx 15,10 : «वे सिसे कि तरह नेएछे डूब गये») | अ | समुद्र में अवरोहण |
+| tselem, tsalmavet | Ṣ-ल-म | प्रतिकृति ; गह्री अन्धेरियान | ब | akk. ṣalmu «मूर्ति», ṣalāmu «काला होन» ; tsalmavet को लोक्प्रिय व्युत्पत्ति से «मौत की छ्हाया» (tsel + mavet) पढा जाता है |
+| hatsil | न-Ṣ-ल | मुक्त कर्ना | च | tsel / hatsil कि परोन्मास (4,6) |
 
-**Samarthak.** Ar. ẓill «chhāyā», ẓulla «bādal-jhopṛī» (yawm al-ẓulla, Coran 26,189) ; ẓalām, ẓulumāt «andheriyān» aur ẓulm «anyāy» (Ẓ-L-M). Dhū l-Nūn kī prārthanā unhe jodtī hai : fa-nādā fī l-ẓulumāti… innī kuntu mina l-ẓālimīn (21,87), «usne andheron mein pukārā… main un mein se tha jo anyāy karte hain».
+**अमर्थक.** अर. ẓill «छ्हाया», ẓulla «बादल-झोपृई» (yawm al-ẓulla, चोरन 26,189) ; ẓअलाम, ẓउलुमात «अन्धेरियान» और ẓulm «अन्याय» (Ẓ-ल-म). धू ल-नून की प्रार्थना उन्हे जोद्ती है : अ-नादा ई ल-ẓउलुमाति… innī kuntu mina ल-ẓआलिमीन (21,87), «उस्ने अन्धेरोन में पुकारा… मैन उन में से tha जो अन्याय कर्ते हैन».
 
-**Dhyan dein.** Ṣ-L-M (pratikṛti, andheriyān) S-L-M (Š-L-M, shānti) se alag hai : sisakāriyān alag hain.
+**ह्यन देइन.** Ṣ-ल-म (प्रतिकृति, अन्धेरियान) स-ल-म (Š-ल-म, स्हान्ति) से अलग है : सिसकारियान अलग हैन.
 
-### 5.12. H-P-K : nehpakhet (ulatnā)
+### 5.12. ह-प-क : nehpakhet (उलत्ना)
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| hafakh, nehpakh | H-P-K | ulatnā, badalnā | A | 3,4 : vināś yā parivartan |
-| mahpekhah | H-P-K | Sodom kī durghaṭnā (Dt 29,22) | A | |
-| tahpukhot | H-P-K | vikṛti | A | |
+| hafakh, nehpakh | ह-प-क | उलत्ना, बदल्ना | अ | 3,4 : विनाश या परिवर्तन |
+| mahpekhah | ह-प-क | Sodom की दुर्घट्ना (द्त 29,22) | अ | |
+| tahpukhot | ह-प-क | विकृति | अ | |
 
-**Samarthak.** Aram. hfk. Ar. ifaka «jhooth bolnā, hatānā», ifk «kalaṅk», mu’tafikāt «ulṭe hue śahar» (Coran 9,70 ; 69,9) : metathesis dvārā sambandh jānch ke yogya.
+**अमर्थक.** Aram. hfk. अर. ifaka «झोओथ बोल्ना, हताना», ifk «कलङ्क», मु’तइकात «उल्टे हुए शहर» (चोरन 9,70 ; 69,9) : metathesis द्वारा सम्बन्ध जान्छ के योग्य.
 
-**Paṭh.** Arbi mein, ek hī śabd-faasā ulatne aur jhooth ki kahānī kahatā hai : Yonā kī nabūvat «jhoothī» lagtī hai kyonki śahar alag tarīke se ulat gayā.
+**अठ.** अर्बि में, एक ही शब्द-अअसा उलत्ने और झोओथ कि कहानी कहता है : योना की नबूवत «झोओथी» लग्ती है क्यों्कि शहर अलग तरीके से उलत गया.
 
-### 5.13. Y-N aur ’-M-N : Yonah ben Amittai
+### 5.13. य-न और ’-म-न : Yonah ben Amittai
 
-| Rup | Mūl | Arth | Star | Yonā mein pratibimb |
+| रुप | मूल | अर्थ | स्तर | योना में प्रतिबिम्ब |
 |---|---|---|---|---|
-| yonah | Y-W-N | kabūtar | A | nabī ka nām ; Noaḥ ka kabūtar «vāpas āyā» (va-tashov, Gn 8,9) |
-| honah, ona’ah | Y-N-H | atyāchār karnā, dhokhā denā (Lv 25,14) | C | ha-‘ir ha-yonah, «atyāchārī śahar» (So 3,1), Yerushalayim ke baare mein |
-| emet, Amittai | ’-M-N | satya | A | nabī ke pita ka nām |
-| va-ya’aminu | ’-M-N | «unhoñ ne viśvās kiya» (3,5) | A | Ninive ke log nabī ke pita ke nām ko pūrā karte hain |
-| emunah, amen, omen | ’-M-N | vafādārī, amen, pālan-poshan karne vālā | A | |
+| yonah | य-व-न | कबूतर | अ | नबी क नाम ; Noaḥ क कबूतर «वापस आया» (व-tashov, ग्न 8,9) |
+| honah, ona’अह | य-न-ह | अत्याछार कर्ना, धोखा देना (ल्व 25,14) | च | ह-‘इर ह-yonah, «अत्याछारी शहर» (So 3,1), येरुस्हलयिम के बअरे में |
+| emet, Amittai | ’-म-न | सत्य | अ | नबी के पित क नाम |
+| व-य’aminu | ’-म-न | «उन्हों ने विश्वास किय» (3,5) | अ | Ninive के लोग नबी के पित के नाम को पूरा कर्ते हैन |
+| emunah, amen, omen | ’-म-न | वआदारी, amen, pālan-पोस्हन कर्ने वाला | अ | |
 
-**Samarthak.** Gr. Iōnas ; syr. Yawnān ; ar. Yūnus, Mattā (Amittai ke liye). Ar. āmana, īmān, amāna, amīn, mu'min : fa-āmanū (Coran 37,148).
+**अमर्थक.** ग्र. इōनस ; syr. यव्नान ; अर. यूनुस, Mattā (Amittai के लिये). अर. āmana, ईमान, अमान, अमीन, मु'मिन : अ-āmanū (चोरन 37,148).
 
-**Paṭh.** Satya (emet) jise Yonā bachānā chāhtā hai, Ninive ke logon ke īmān (emunah) mein pūrā hotī hai, jo usse ek hī mūl sāñjha karte hain.
+**अठ.** सत्य (emet) जिसे योना बछाना छाह्ता है, Ninive के लोगोन के ईमान (emunah) में पूरा होती है, जो उस्से एक ही मूल सांझ कर्ते हैन.
 
-### 5.14. Gaun śabd
+### 5.14. गौन शब्द
 
-**qiqayon** : sambhāvatāḥ misrī kiki se udhār, (ricin ; Hérodote II, 94 ; m. Shabbat 2,1 shemen qiq), jo koptik kiki mein guzarā. Septuagint kolokynthē, Jérôme hedera, Peshitta qar‘ā, Coran yaqṭīn (37,146).
+**इअयोन्** : सम्भावताः मिस्री kiki से उधार, (रिचिन ; हéरोदोते इI, 94 ; म. Shabbat 2,1 shemen qiq), जो कोप्तिक kiki में गुअरा. Septuagint kolokynthē, जéरôमे hedera, Peshitta qar‘आ, चोरन यटीन (37,146).
 
-**qi’** (Q-Y-’), «ugalnā» (2,11) : dhartī apne asuddh nivāsiyon ko «ugal deti» hai (Lv 18,25.28) ; ar. qā’a.
+**इ’** (Q-य-’), «उगल्ना» (2,11) : धर्ती अप्ने असुद्ध निवासियोन को «उगल देति» है (ल्व 18,25.28) ; अर. आ’अ.
 
-**goral** (G-R-L), «bhāgyāṅk» (1,7) ; ar. sahm, «teer, bhāg, bhāgyāṅk» : fa-sāhama (37,141).
+**गोरल्** (ग-र-ल), «भाग्याङ्क» (1,7) ; अर. sahm, «तेएर, भाग, भाग्याङ्क» : अ-साहम (37,141).
 
-## 6. Tulnātmak samāntar {#s6}
+## 6. तुल्नात्मक समान्तर {#s6}
 
-Purānī anuvād granth kī dhārmiktā ko sudhārte hain ; Coran antim virodh ko hatā detā hai.
+पुरानी अनुवाद ग्रन्थ की धार्मिक्ता को सुधार्ते हैन ; चोरन अन्तिम विरोध को हता देता है.
 
-| Paramparā | Viśiṣṭ lakṣaṇ | Paṭh ke liye arth |
+| परम्परा | विशिष्ट लक्षण | पठ के लिये अर्थ |
 |---|---|---|
-| Targum Jonathan (arāmī) | Yonā «prabhu ke nām se nabūvat karne se» «uske chehre se» dūr nahin bhāgtā ; 3,8 mein, ḥamas «unke hāthon mein jo laoot hai» ban jātā hai ; nuna rabba (2,1) | ek aise Ishvar se bachata hai jisse bhāgā ja sakatā hai (smṛti se uddharaṇ : Sperber sanskaraṇ mein jānch len) |
-| Septuagint (grek) | 3,4 : chalis din ke bajāy «ab teen din» ; ricin ke liye kolokynthē | adhik tatparatā, chalis dinon kī pratikṛti mitā dī gaī |
-| Peshitta (siriyāī) | chalis din ; qarʿā (kaddū) ; Yawnān | Ephrem the Syrian, Yonā aur Ninive ke logon par memra, Bāʿūthā upavās kī utpatti |
-| Vulgate (laṭin) | hedera (bel) | Oea ka āndolan, Augustine-Jérôme vivād (Augustin, Ep. 71 aur 82 ; Jérôme, Ep. 112) |
-| Midrash | Pirqé de-Rabbi Eliezer 10 (samudra ke neeche yātrā) aur 43 (Ninive ka rājā Exodus ka Fir'aun hai) ; Bereshit Rabbah 98,11 aur y. Sukkah 5,1 (Yonā, Sarepta kī vidhvā ka beta, isliye ben Amittai, cf. 1 R 17,24) ; Midrash Yonah (dag aur dagah) | granth ko teshuvah ke nātya ke rup mein |
-| Coran 37,139-148 | idh abaqa ilā l-fulki l-mashḥūn (abaqa : ghulām kī bhāg) ; fasāhama ; wa-huwa mulīm ; yaqṭīn ; «ek lakh ya adhik» ; faāmanū | nabī doṣī lekin mukt kiye gaye |
-| Coran 21,87-88 | Dhū l-Nūn, mughāḍiban ; lā ilāha illā anta subḥānaka innī kuntu mina l-ẓālimīn | andheron (ẓulumāt) mein avowal |
-| Coran 68,48-50 | wa-lā takun ka-ṣāḥibi l-ḥūt | Yūnus dhairya ka pratirūp |
-| Coran 10,98 | qawm Yūnus : ekamātr log jinki der se āī śraddhā kaam āī ; kashafnā ‘anhum | K-F-R ke khilāf K-Š-F |
-| Hadith aur exegesis | lā yanbaghī li-‘abdin an yaqūla anā khayrun min Yūnus ibn Mattā (Bukhārī) ; Ṭabarī, al-Tha‘labī (‘Arāʾis al-majālis), al-Kisāʾī (Qiṣaṣ al-anbiyāʾ), Rūmī (Masnavī) | nabī ko apmān se bachātā hai ; exegesis krodh ko phir se praveś karātī hai |
+| Targum Jonathan (अरामी) | योना «प्रभु के नाम से नबूवत कर्ने से» «उस्के छेह्रे से» dūr नहिन भाग्ता ; 3,8 में, ḥamas «उन्के हाथोन में जो लओओत है» बन जाता है ; nuna rabba (2,1) | एक अइसे इस्ह्वर से बछत है जिस्से भागा ज सकता है (स्मृति से उद्धरण : Sperber सन्स्करण में जान्छ लेन) |
+| Septuagint (ग्रेक) | 3,4 : छलिस दिन के बजाय «अब तेएन दिन» ; रिचिन के लिये kolokynthē | अधिक तत्परता, छलिस दिनोन की प्रतिकृति मिता दी गई |
+| Peshitta (सिरियाई) | छलिस दिन ; qarʿआ (कद्दू) ; यव्नान | Ephrem the Syrian, योना और Ninive के लोगोन पर memra, बाʿऊथा उपवास की उत्पत्ति |
+| Vulgate (लटिन) | hedera (बेल) | Oea क आन्दोलन, Augustine-जéरôमे विवाद (अउगुस्तिन, एप. 71 और 82 ; जéरôमे, एप. 112) |
+| Midrash | Pirqé दे-Rabbi Eliezer 10 (समुद्र के नेएछे यात्रा) और 43 (Ninive क राजा Exodus क इर'अउन है) ; Bereshit Rabbah 98,11 और य. Sukkah 5,1 (योना, Sarepta की विध्वा क बेत, इस्लिये ben Amittai, च्f. 1 र 17,24) ; Midrash Yonah (dag और dagah) | ग्रन्थ को teshuvah के नात्य के रुप में |
+| चोरन 37,139-148 | idh abaqa इला ल-fulki ल-मस्ह्ःऊन (abaqa : घुलाम की भाग) ; असाहम ; व-huwa मुलीम ; यटीन ; «एक lakh य अधिक» ; अआमनू | नबी doṣī लेकिन मुक्त किये गये |
+| चोरन 21,87-88 | धू ल-नून, मुघाडिबन ; ला इलाह illā anta सुब्ःआनक innī kuntu mina ल-ẓआलिमीन | अन्धेरोन (ẓउलुमात) में अवोवल |
+| चोरन 68,48-50 | व-ला takun क-ṣāḥibi ल-ःऊत | यूनुस धैर्य क प्रतिरूप |
+| चोरन 10,98 | qawm यूनुस : एकमात्र लोग जिन्कि देर से आई श्रद्धा कअम आई ; kashafnā ‘anhum | क-F-र के खिलाf क-Š-F |
+| Hadith और exegesis | ला yanbaghī लि-‘abdin अन यऊल अना khayrun min यूनुस ibn Mattā (बुखारी) ; Ṭabarī, al-Tha‘labī (‘अराʾis al-मजालिस), al-Kisāʾई (इषष al-anbiyāʾ), रूमी (Masnavī) | नबी को अप्मान से बछाता है ; exegesis क्रोध को फिर से प्रवेश कराती है |
 
-**Pramukh antar :** Coran na to Yonā ke karuṇā ke khilāf krodh ko, na hi hatāye gaye ricin ko batātā hai. Yaqṭīn bachātā hai lekin koī sabak nahin detā. Viśuddhatā, jo hibrū granth ka hriday hai, khatm ho jātī hai.
+**रमुख अन्तर :** चोरन न तो योना के करुणा के खिलाf क्रोध को, न हि हताये गये रिचिन को बताता है. यटीन बछाता है लेकिन कोई सबक नहिन देता. विशुद्धता, जो हिब्रू ग्रन्थ क ह्रिदय है, खत्म हो जाती है.
 
-## 7. Granth-sūcī {#s7}
+## 7. ग्रन्थ-सूची {#s7}
 
-Smṛti se uddhrit granth, jānch ke yogya ; pahunch yadi gyaat hai to batāyā gayā hai.
+स्मृति से उद्ध्रित ग्रन्थ, जान्छ के योग्य ; पहुन्छ यदि ग्यअत है तो बताया गया है.
 
-**Yonā par ṭīkāen aur adhyayan.** Uriel Simon, *Jonah*, JPS Bible Commentary, 1999 (mūl hibrū, Mikra le-Yisrael, 1992). Adhikār surakshit. Jack M. Sasson, *Jonah*, Anchor Bible 24B, 1990. Adhikār surakshit. Phyllis Trible, *Rhetorical Criticism: Context, Method, and the Book of Jonah*, 1994. Adhikār surakshit. André et Pierre-Emmanuel Lacocque, *Le complexe de Jonas*, Cerf, 1989. Adhikār surakshit. Jacques Ellul, *Le livre de Jonas*, Cahiers bibliques de Foi et Vie, 1952. Adhikār surakshit. Yvonne Sherwood, *A Biblical Text and Its Afterlives*, Cambridge, 2000. Adhikār surakshit. Edwin M. Good, *Irony in the Old Testament*, 1965. Aksar archive.org par upalabdh. John A. Miles, « Laughing at the Bible: Jonah as Parody », *Jewish Quarterly Review* 65, 1975. JSTOR. Arnold J. Band, « Swallowing Jonah: The Eclipse of Parody », *Prooftexts* 10, 1990. JSTOR.
+**ओना पर टीकाएन और अध्ययन.** Uriel Simon, *Jonah*, JPS Bible Commentary, 1999 (मूल हिब्रू, Mikra ले-Yisrael, 1992). अधिकार सुरक्स्हित. Jack म. Sasson, *Jonah*, Anchor Bible 24ब, 1990. अधिकार सुरक्स्हित. Phyllis Trible, *Rhetorical Criticism: Context, Method, and the Book of Jonah*, 1994. अधिकार सुरक्स्हित. André एत Pierre-Emmanuel Lacocque, *Le complexe de Jonas*, Cerf, 1989. अधिकार सुरक्स्हित. Jacques Ellul, *Le livre de Jonas*, Cahiers bibliques दे Foi एत Vie, 1952. अधिकार सुरक्स्हित. Yvonne Sherwood, *A Biblical Text and Its Afterlives*, Cambridge, 2000. अधिकार सुरक्स्हित. Edwin म. Good, *Irony in the Old Testament*, 1965. अक्सर archive.org पर उपलब्ध. John अ. Miles, « Laughing at the Bible: Jonah as Parody », *Jewish Quarterly Review* 65, 1975. JSTOR. Arnold ज. Band, « Swallowing Jonah: The Eclipse ओf Parody », *Prooftexts* 10, 1990. JSTOR.
 
-**Mūl, śabdakoś, mātrakā siddhānt.** Georges Bohas, *Matrices, étymons, racines : éléments d'une théorie lexicologique du vocabulaire arabe*, Peeters, 1997. Adhikār surakshit. Ibn Jinnī, *al-Khaṣāʾiṣ*, al-ishtiqāq al-akbar par adhyāy. Purānī sanskaraṇ khulī pahunch mein. Menaḥem ben Saruq, *Maḥberet* (bilitr mūl) ; Yĕhūdah Ḥayyūj, kamzor kriyāon par granth (trilitrility). Koehler-Baumgartner, HALOT ; Gesenius, *Thesaurus* aur *Handwörterbuch* (purānī sanskaraṇ archive.org par) ; Lane, *Arabic-English Lexicon* (khulī pahunch) ; Ibn Manẓūr, *Lisān al-ʿArab* (khulī pahunch). Arthur Jeffery, *The Foreign Vocabulary of the Qur'ān*, 1938 (archive.org).
+**ऊल, शब्दकोश, मात्रका सिद्धान्त.** Georges Bohas, *Matrices, étymons, racines : éléments d'une théorie lexicologique du vocabulaire arabe*, Peeters, 1997. अधिकार सुरक्स्हित. Ibn Jinnī, *al-Khaṣāʾiṣ*, al-इस्ह्तिआq al-akbar पर अध्याय. पुरानी सन्स्करण खुली पहुन्छ में. मेनःएम ben Saruq, *Maḥberet* (बिलित्र मूल) ; यĕहूदह Ḥअय्यूज, कम्ओर क्रियाओन पर ग्रन्थ (त्रिलित्रिलित्य). Koehler-Baumgartner, HALOT ; Gesenius, *Thesaurus* और *Handwörterbuch* (पुरानी सन्स्करण archive.org पर) ; Lane, *Arabic-English Lexicon* (खुली पहुन्छ) ; Ibn Manẓऊर, *Lisān al-ʿArab* (खुली पहुन्छ). Arthur Jeffery, *The Foreign Vocabulary of the Qur'ān*, 1938 (archive.org).
 
-**Khulī pahunch mein mūl granth.** Masoretic granth, Targum, Rashi, Ibn Ezra, Radak, Abravanel, Mekhilta, Pirqé de-Rabbi Eliezer : Sefaria. Coran aur tafsīr (Ṭabarī, Rāzī, Qurṭubī) : quran.com, altafsir.com. Śīrṣak jānchne ke liye dekhe gaye prishṭh : BibleProject, World History Encyclopedia, Aleteia.
+**हुली पहुन्छ में मूल ग्रन्थ.** Masoretic ग्रन्थ, Targum, Rashi, Ibn Ezra, Radak, Abravanel, Mekhilta, Pirqé दे-Rabbi Eliezer : Sefaria. चोरन और तसीर (Ṭabarī, राई, उर्टुबी) : quran.com, altafsir.com. Śईर्षक जान्छ्ने के लिये देखे गये प्रिस्ह्ठ : BibleProject, World History Encyclopedia, Aleteia.
 
-## 8. Niṣkarṣ aur sambandhit praśn {#s8}
+## 8. निष्कर्ष और सम्बन्धित प्रश्न {#s8}
 
-Yonā mein, Ishvar nabī ka mazhāk nirdaiatā se nahin, balkī nabūvat kī us dhāraṇā ka mazhāk uḍātā hai jahān satya ek aisa niyam ho jis ka pūrā honā zaroori ho. Nabī-vachan iske viparīt utnā hī adhik mulyavān hai jitnā vah apne pūrā hone ko anāvaśyak banā de. Mūl-parivāron dvārā viśleṣaṇ iski puṣṭi kartā hai : emet emunah (’-M-N) mein pūrā hotā hai, ra‘ah shuv se marammat hotā hai, aur nabī ant mein vyākhyātmak kāfir kī sthiti mein pahunch jātā hai, vah jo upakār ko dhakta hai. Pustak ka ekamātr chukānā (Š-L-M) ek vachan hai jo gahrii mein diyā gayā.
+योना में, इस्ह्वर नबी क महाक निर्दैअता से नहिन, बल्की नबूवत की उस धारणा क महाक उडाता है जहान सत्य एक अइस नियम हो जिस क पूरा होना अरोओरि हो. नबी-वछन इस्के विपरीत उत्ना ही अधिक मुल्यवान है जित्ना वह अप्ने पूरा होने को अनावश्यक बना दे. मूल-परिवारोन द्वारा विश्लेषण इस्कि पुष्टि कर्ता है : emet emunah (’-म-न) में पूरा होता है, र‘अह shuv से मरम्मत होता है, और नबी अन्त में व्याख्यात्मक काइर की स्थिति में पहुन्छ जाता है, वह जो उपकार को धक्त है. पुस्तक क एकमात्र छुकाना (Š-ल-म) एक वछन है जो गह्रिइ में दिया गया.
 
-**Sambandhit praśn.**
+**अम्बन्धित प्रश्न.**
 
-1. **«Na Ishvar na sankhyā».** Ninive, yahān «ek lakh bees hajār manushya» hain : sankhyā. Ishvar unke karmon ke sāmne apnā niyam badaltā hai. Kya Yonā dikhātā hai ki na to Ishvar ka jamā huā vachan na hi bhīḍ adhikār ko sthāpit kartī hai, kyonki yah ek sambandh, vastutah teshuvah, jo nirṇay ko nilambit kartā hai ?
-2. **Swayam ko kharāb karne vālī nabūvat.** Kya Yonā ko «swayam-virodhī nabūvaton» (Merton, Popper) aur kalām ke vivād se jodā ja sakatā hai jahān waʿd aur waʿīd (kya Ishvar apnī dhamkī ko tal sakatā hai ?), muʿtaziliton aur ashʿariton ke beech ?
-3. **Avowal aur dhaknā.** Dhū l-Nūn kī prārthanā mein, avowal (innī kuntu mina l-ẓālimīn) kufr ka viparīt hai. Kya avowal / dhaknā ka joda K-F-R ke liye īmān / kufr ke jode se adhik mulbhūt hai ?
-4. **Mātrakā siddhānt vidhi ke rup mein.** Ibn Jinnī kī «mahān vyutpatti» aur Bohas kī mātrakāen K-F-R aur S-L-M kī artha-vijñān ko kitnī dūr tak sthāpit kar saktī hain bina kalpanik vyutpatti bane ?
+1. **«न इस्ह्वर न सन्ख्या».** Ninive, यहान «एक lakh बेएस हजार मनुस्ह्य» हैन : सन्ख्या. इस्ह्वर उन्के कर्मोन के साम्ने अप्ना नियम बदल्ता है. क्य योना दिखाता है कि न तो इस्ह्वर क जमा हुआ वछन न हि भीड अधिकार को स्थापित कर्ती है, क्यों्कि यह एक सम्बन्ध, वस्तुतह teshuvah, जो निर्णय को निलम्बित कर्ता है ?
+2. **वयम को खराब कर्ने वाली नबूवत.** क्य योना को «स्वयम-विरोधी नबूवतोन» (Merton, Popper) और कलाम के विवाद से जोदा ज सकता है जहान वʿद और वʿईद (क्य इस्ह्वर अप्नी धम्की को तल सकता है ?), मुʿतइलितोन और ashʿअरितोन के बेएछ ?
+3. **वोवल और धक्ना.** धू ल-नून की प्रार्थना में, अवोवल (innī kuntu mina ल-ẓआलिमीन) kufr क विपरीत है. क्य अवोवल / धक्ना क जोद क-F-र के लिये ईमान / kufr के जोदे से अधिक मुल्भूत है ?
+4. **आत्रका सिद्धान्त विधि के रुप में.** Ibn Jinnī की «महान व्युत्पत्ति» और Bohas की मात्रकाएन क-F-र और स-ल-म की अर्थ-विज्ंआन को कित्नी dūr तक स्थापित कर सक्ती हैन बिन कल्पनिक व्युत्पत्ति बने ?
 
-**Uddharaṇ se pahle jānchne yogya bindu :** Targum ka vakya-rūp (Sperber sanskaraṇ), Lisān al-ʿArab kī J-D-F praveśī (tajdīf = kufr al-niʿma), tawba kī arāmī utpatti (Jeffery).
+**द्धरण से पह्ले जान्छ्ने योग्य बिन्दु :** Targum क वक्य-रूप (Sperber सन्स्करण), लिसान al-ʿArab की ज-द-F प्रवेशी (तज्दीf = kufr al-निʿम), tawba की अरामी उत्पत्ति (Jeffery).

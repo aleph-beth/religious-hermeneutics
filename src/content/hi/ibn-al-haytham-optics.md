@@ -1,10 +1,10 @@
 ---
-title: "Ibn al-Haytham kī prakāśikī — prayōgātmak vidhi islāmī virāsat ke roop mein"
+title: "Ibn al-Haytham की प्रकाशिकी — प्रय्ōगात्मक विधि इस्लामी विरासत के रोओप में"
 lang: hi
 pair: ibn-al-haytham-optics
 category: philosophy
 dossier: cordoue-lumieres
-description: "Lagbhag 1020 mein, Ibn al-Haytham ka Book of Optics prayōgātmak vidhi kī buniyād rakhī; laitīn mein anuvād hokar, yeh Roger Bacon, Kepler aur Newton ko Francis Bacon se chhah śatābdī pehle poshtā hai."
+description: "अग्भग 1020 में, Ibn al-Haytham क Book ओf Optics प्रय्ōगात्मक विधि की बुनियाद रखी; लैतीन में अनुवाद होकर, येह Roger Bacon, Kepler और Newton को Francis Bacon से छ्हह शताब्दी पेह्ले पोस्ह्ता है."
 order: 6
 format: dossier-part
 traditions: [islam, modernity]
@@ -12,118 +12,118 @@ tags: ["Ibn al-Haytham", "Optique", "Méthode expérimentale", "Roger Bacon"]
 date: 2026-08-28
 ---
 
-**Prakār**: Rājanītik viśleṣaṇ — vaigyān̄ik hastaantaran
-**Pakṣa**: Prayōgātmak vidhi — jise yūrop « vigyān » kehta hai — Galileo ya Bacon ke sāth janm naheen huā. Yeh **Ibn al-Haytham** (Alhazen, 965-1040) ke sāth janm letā hai, jinki *Kitab al-Manazir* (Book of Optics) pehlī kṛti hai jisne niyantrit prayōg, parikalpanā kī gayī kalpanā aur anubhavik satyāpan ko vyavasthit kiya. Laitīn mein *De Aspectibus* ke nām se anuvād hokar, yah madhyayugīn ka sabse prabhāvalī vaigyān̄ik granth hai — aur Roger Bacon, Kepler aur Newton ka seedhā srot.
+**रकार्**: राजनीतिक विश्लेषण — वैग्यान̄इक हस्तअन्तरन
+**अक्ष**: प्रय्ōगात्मक विधि — जिसे यूरोप « विग्यान » केह्त है — Galileo य Bacon के साथ जन्म नहेएन हुआ. येह **ब्न al-हय्थम्** (Alhazen, 965-1040) के साथ जन्म letā है, जिन्कि *Kitab al-Manazir* (Book ओf Optics) पेह्ली कृति है जिस्ने नियन्त्रित प्रय्ōग, परिकल्पना की गयी कल्पना और अनुभविक सत्यापन को व्यवस्थित किय. लैतीन में *De Aspectibus* के नाम से अनुवाद होकर, यह मध्ययुगीन क सब्से प्रभावली वैग्यान̄इक ग्रन्थ है — और Roger Bacon, Kepler और Newton क सेएधा स्रोत.
 
 ---
 
 ## 1. Ibn al-Haytham (Alhazen, 965-1040) {#s1}
 
-| | Vivaraṇ |
+| | विवरण |
 |---|---|
-| **Poora nām** | Abu Ali al-Hasan ibn al-Hasan ibn al-Haytham |
-| **Janm** | Basra (Iraq), 965 |
-| **Kāryakṣetra** | Cairo (Fatimids ke under) |
-| **Pramukh kṛti** | *Kitab al-Manazir* (Book of Optics), 7 khand, ~1011-1021 |
-| **Laitīn anuvād** | *De Aspectibus* yā *Perspectiva*, 12vīñ śatābdī ke ant-prārambh, 13vīñ ke shurū mein |
-| **Laitīn nām** | Alhazen |
+| **ओओर नाम्** | Abu Ali al-Hasan ibn al-Hasan ibn al-Haytham |
+| **अन्म्** | Basra (Iraq), 965 |
+| **आर्यक्षेत्र** | Cairo (Fatimids के under) |
+| **रमुख कृति** | *Kitab al-Manazir* (Book ओf Optics), 7 खन्द, ~1011-1021 |
+| **अइतीन अनुवाद्** | *De Aspectibus* या *Perspectiva*, 12वीं शताब्दी के अन्त-प्रारम्भ, 13वीं के स्हुरू में |
+| **अइतीन नाम्** | Alhazen |
 
-Hālānki Ibn al-Haytham Kordobā se naheen hain, vo islāmī gyān ko Toledo aur Italy ke dvārā yūrop tak pahunchāne vālī vyavasthā se poori tarah judā hai — vahi channel jisse kordobī kṛtiyāṅ jātī hain.
+हालान्कि Ibn al-Haytham कोर्दोबा से नहेएन हैन, वो इस्लामी ग्यान को Toledo और Italy के द्वारा यूरोप तक पहुन्छाने वाली व्यवस्था से पोओरि तरह जुदा है — वहि channel जिस्से कोर्दोबी कृतियाङ जाती हैन.
 
-## 2. Ibn al-Haytham kī tīn krāntiyāṁ {#s2}
+## 2. Ibn al-Haytham की तीन क्रान्तियां {#s2}
 
-### Dr̥ṣṭi: utsarjan se grahan tak
+### Dr̥ष्टि: उत्सर्जन से ग्रहन तक
 
-**Ibn al-Haytham se pehle**: do siddhānt anturyug se takarā rahe the:
-- **Emission theory** (Euclid, Ptolemy): āñkh se kirneṅ nikalti hain jo vastuoñ ko « chhooti » hain
-- **Intromission theory** (atomists, Aristotle ānśik): vastuen āñkh kī or chitr bhejtī hain
+**ब्न al-Haytham से पेह्ले**: do सिद्धान्त अन्तुर्युग से तकरा रहे the:
+- **मिस्सिओन थेओर्य्** (Euclid, Ptolemy): आंख से किर्नेङ निकल्ति हैन जो वस्तुओं को « छ्होओति » हैन
+- **न्त्रोमिस्सिओन थेओर्य्** (atomists, Aristotle आन्शिक): वस्तुएन आंख की or छित्र भेज्ती हैन
 
-**Jo Ibn al-Haytham siddh karte hain**: prakāś vastuoñ se āñkh tak yātrā kartā hai, bindu-dar-bindu, kiran-dar-kiran. Har bindu se prakāś sab diśāōñ mein nikalta hai. Āñkh in kirnōñ ko grahan karke ek chitr banātī hai.
+**ओ Ibn al-Haytham सिद्ध कर्ते हैन्**: प्रकाश वस्तुओं से आंख तक यात्रा कर्ता है, बिन्दु-दर-बिन्दु, किरन-दर-किरन. हर बिन्दु से प्रकाश सब दिशाōं में निकल्त है. Āंख in किर्न्ōं को ग्रहन कर्के एक छित्र बनाती है.
 
-Unhone **camera obscura** ke prayōg se ise siddh kiya: andherē kamre mein ek chhed se praveś kartā prakāś ek ultī chitr project kartā hai — iska pramāṇ ki prakāś vast se seedh rek hā mein yātrā kartā hai.
+उन्होने **चमेर ओब्स्चुर** के प्रय्ōग से इसे सिद्ध किय: अन्धेर्ē कम्रे में एक छ्हेद से प्रवेश कर्ता प्रकाश एक उल्ती छित्र प्रोजेच्त कर्ता है — इस्क प्रमाण कि प्रकाश वस्त से सेएध रेक हा में यात्रा कर्ता है.
 
-### Prayōgātmak vidhi
+### प्रय्ōगात्मक विधि
 
-Yeh sabse gehri krānti hai. Ibn al-Haytham spasht roop se ek vidhi sthāpit karte hain:
+येह सब्से गेह्रि क्रान्ति है. Ibn al-Haytham स्पस्ह्त रोओप से एक विधि स्थापित कर्ते हैन:
 
-| Charan | Ibn al-Haytham kī vyākhyā | Ādhunik samānārthak |
+| छरन | Ibn al-Haytham की व्याख्या | Āधुनिक समानार्थक |
 |-------|---------------------------|---------------------|
-| 1. **Nirīkṣaṇ** | Pariśīl ko saṭīk nirīkṣaṇ | Nirīkṣaṇ |
-| 2. **Samasyā** | Praśn ko spasht roop se prastut karnā | Samasyākaran |
-| 3. **Parikalpanā** | Ek vyākhyā prastut karnā (*i'tibar*) | Parikalpanā |
-| 4. **Prayōg** | Parikalpanā kī jānch ke liye prayōg taiyār karnā | Prayōgātmak protocol |
-| 5. **Viśleṣaṇ** | Pariṇām māpkar satyāpit karnā | Dhenā viśleṣaṇ |
-| 6. **Niṣkarṣ** | Parikalpanā svīkār ya asvīkār karnā | Niṣkarṣ |
-| 7. **Adhikāriyōñ kī ālocnā** | Kisi pariṇām ko isliye svīkār na karnā ki koī prācīn ne kahā | Vidhigat śaṅkā |
+| 1. **इरीक्षण्** | परिशील को सटीक निरीक्षण | निरीक्षण |
+| 2. **अमस्या** | प्रश्न को स्पस्ह्त रोओप से प्रस्तुत कर्ना | समस्याकरन |
+| 3. **अरिकल्पना** | एक व्याख्या प्रस्तुत कर्ना (*i'tibar*) | परिकल्पना |
+| 4. **रय्ōग्** | परिकल्पना की जान्छ के लिये प्रय्ōग तैयार कर्ना | प्रय्ōगात्मक protocol |
+| 5. **इश्लेषण्** | परिणाम माप्कर सत्यापित कर्ना | धेना विश्लेषण |
+| 6. **इष्कर्ष्** | परिकल्पना स्वीकार य अस्वीकार कर्ना | निष्कर्ष |
+| 7. **धिकारिय्ōं की आलोच्ना** | किसि परिणाम को इस्लिये स्वीकार न कर्ना कि कोई प्राचीन ने कहा | विधिगत शङ्का |
 
-*Kitab al-Manazir* mein unkī vyākhyā:
+*Kitab al-Manazir* में उन्की व्याख्या:
 
 > *"Jo vyakti vidvānōn kī likhī huī kitābōñ kī jānch kartā hai, agar uski lakshya satya ka gyān hai, to use jo kuchh vo paṛhtā hai, apnā śatru banānā chahiye, aur use har tarah se ākramit karnā chahiye. Use apne ālocnātmak parīkṣaṇ mein khud par bhi śaṅkā karnī chahiye, taaki pūrvagrah ya santosh mein na phanse."*
 
-Yeh granth — lagbhag 1020 mein likhā gayā — ādhunik vaigyān̄ik vidhi ka Ghoshṇāpatra hai, Francis Bacon (*Novum Organum*, 1620) se chhah śatābdī pehle.
+येह ग्रन्थ — लग्भग 1020 में लिखा गया — आधुनिक वैग्यान̄इक विधि क घोस्ह्णापत्र है, Francis Bacon (*Novum Organum*, 1620) से छ्हह शताब्दी पेह्ले.
 
-### Yathārth ka gaṇitīkaraṇ
+### यथार्थ क गणितीकरण
 
-Ibn al-Haytham sirf nirīkṣaṇ naheen karte: vo **māpte** hain aur **hisāb lagāte** hain. Unke prakāśikī prayōg kṛtrim jyāmitī pramāṇōñ ke sāth āte hain. Ve vyavasthit roop se bhautikī par gaṇit lagāte hain — jo Galileo pāñch śatābdī baad yātrā-vigyān mein karenge.
+Ibn al-Haytham सिर्f निरीक्षण नहेएन कर्ते: वो **माप्ते** हैन और **हिसाब लगाते** हैन. उन्के प्रकाशिकी प्रय्ōग कृत्रिम ज्यामिती प्रमाण्ōं के साथ आते हैन. वे व्यवस्थित रोओप से भौतिकी पर गणित लगाते हैन — जो Galileo पांछ शताब्दी बअद यात्रा-विग्यान में करेन्गे.
 
-## 3. Hastaantaran kī śṛṅkhalā {#s3}
+## 3. हस्तअन्तरन की शृङ्खला {#s3}
 
 ```
 Ibn al-Haytham (Cairo, ~1020)
     -> Kitab al-Manazir (arabī)
-        -> laitīn anuvād: De Aspectibus (~1200, shaayad Toledo yā Sicily)
-            -> Robert Grosseteste (Oxford, ~1230): pehlā laitīn paṭhak
-                -> Roger Bacon (Oxford, ~1260): Opus Majus — Alhazen ko vistṛt cite kartā hai
-                    -> Witelo (Silesia, ~1270): Perspectiva — vyavasthit punarlekhan
-                        -> Peckham (Canterbury, ~1280): Perspectiva communis — vishvavidyālay pustak
-                            -> Lorenzo Ghiberti (Florence, ~1450): kalātmak perspective mein prayōg
-                                -> Leonardo da Vinci: camera obscura, āñkh kī śarīr-rachanā
-                                    -> Kepler (1604): Astronomiae Pars Optica — dr̥ṣṭi ka ādhunik siddhānt
-                                        -> Newton (1704): Opticks — antim sañśleṣaṇ
+        -> लैतीन अनुवाद: दे Aspectibus (~1200, स्हअयद Toledo या Sicily)
+            -> Robert Grosseteste (Oxford, ~1230): पेह्ला लैतीन पठक
+                -> Roger Bacon (Oxford, ~1260): Opus Majus — Alhazen को विस्तृत चिते कर्ता है
+                    -> Witelo (Silesia, ~1270): Perspectiva — व्यवस्थित पुनर्लेखन
+                        -> Peckham (Canterbury, ~1280): Perspectiva communis — विस्ह्वविद्यालय पुस्तक
+                            -> Lorenzo Ghiberti (Florence, ~1450): कलात्मक perspective में प्रय्ōग
+                                -> Leonardo द Vinci: camera obscura, आंख की शरीर-रछना
+                                    -> Kepler (1604): Astronomiae Pars Optica — dr̥ष्टि क आधुनिक सिद्धान्त
+                                        -> Newton (1704): Opticks — अन्तिम संश्लेषण
 ```
 
-## 4. Roger Bacon: madhyasth {#s4}
+## 4. Roger Bacon: मध्यस्थ {#s4}
 
-Roger Bacon (1214-1294), Oxford mein Franciscan friar, Ibn al-Haytham ka pramukh yūropī vārīs hai. Apne *Opus Majus* (1267) mein vo:
+Roger Bacon (1214-1294), Oxford में Franciscan friar, Ibn al-Haytham क प्रमुख यूरोपी वारीस है. अप्ने *Opus Majus* (1267) में वो:
 
-- Alhazen ko prakāśikī mein sarvochch adhikārī ke roop mein cite kartā hai
-- Unkī prayōgātmak vidhi ko *scientia experimentalis* ke nām se apnātā hai
-- Vigyān ke liye arabī paṛhnī ko zarūrī batākar uski rakṣā kartā hai
-- Alhazen kī prakāśikī ko vyāvahārik samasyāōñ (lens, āine) par lāgū kartā hai
+- Alhazen को प्रकाशिकी में सर्वोछ्छ अधिकारी के रोओप में चिते कर्ता है
+- उन्की प्रय्ōगात्मक विधि को *scientia experimentalis* के नाम से अप्नाता है
+- विग्यान के लिये arabī पऋह्नी को अरूरी बताकर उस्कि रक्षा कर्ता है
+- Alhazen की प्रकाशिकी को व्यावहारिक समस्याōं (लेन्स, आइने) पर लागू कर्ता है
 
-Ironī: Roger Bacon ko aksar yūrop mein prayōgātmak vidhi ka « pitā » kahā jātā hai — lekin vo khud mānta hai ki uski vidhi Alhazen se āyī hai. Is svīkṛti ko baad mein mitā denā, ṛṇ chhupāne ka ek clāsik case hai.
+इरोनी: Roger Bacon को अक्सर यूरोप में प्रय्ōगात्मक विधि क « पिता » कहा जाता है — लेकिन वो खुद मान्त है कि उस्कि विधि Alhazen से आयी है. Is स्वीकृति को बअद में मिता देना, ऋण छ्हुपाने क एक च्लासिक case है.
 
-## 5. Prakāśikī aur perspective: vigyān se kalā tak {#s5}
+## 5. प्रकाशिकी और perspective: विग्यान से कला तक {#s5}
 
-Hastaantaran vigyān tak seemit naheen. Ibn al-Haytham kī prakāśikī — Bacon, Witelo aur Peckham ke dvārā — punarjaagaran ke **perspective** kī buniyād rakhī:
+हस्तअन्तरन विग्यान तक सेएमित नहेएन. Ibn al-Haytham की प्रकाशिकी — Bacon, Witelo और Peckham के द्वारा — पुनर्जअगरन के **पेर्स्पेच्तिवे** की बुनियाद रखी:
 
-| Kalākār/siddhāntkār | Tārīkh | Yogdān | Alhazen se sambandh |
+| कलाकार/सिद्धान्त्कार | तारीख | योग्दान | Alhazen से सम्बन्ध |
 |---------------------|--------|--------|-------------------|
-| **Ghiberti** | ~1450 | Arabī prakāśikī par ṭīkā | De Aspectibus seedh paṛhtā hai |
-| **Alberti** | 1435 | *De Pictura* — rek hāīya perspective kī pehlī codīkaraṇ | Alhazen se virāsat mein milī prakāśikī jyāmiti |
-| **Leonardo da Vinci** | ~1490 | Camera obscura aur āñkh kī śarīr-rachanā par adhyayan | Alhazen ke prayōg punarutpann karte hain |
-| **Brunelleschi** | ~1420 | Rek hāīya perspective ka pradarśan (Florence ka Baptistery) | Prakāśikī ka vāstuvid śilp prayōg |
+| **हिबेर्ति** | ~1450 | Arabī प्रकाशिकी पर टीका | दे Aspectibus सेएध पऋह्ता है |
+| **ल्बेर्ति** | 1435 | *De Pictura* — रेक हाईय perspective की पेह्ली चोदीकरण | Alhazen से विरासत में मिली प्रकाशिकी ज्यामिति |
+| **एओनर्दो द विन्चि** | ~1490 | Camera obscura और आंख की शरीर-रछना पर अध्ययन | Alhazen के प्रय्ōग पुनरुत्पन्न कर्ते हैन |
+| **रुनेल्लेस्छि** | ~1420 | रेक हाईय perspective क प्रदर्शन (Florence क Baptistery) | प्रकाशिकी क वास्तुविद शिल्प प्रय्ōग |
 
-**Perspective** — jise yūrop punarjaagaran kī sarvochch kalātmak vijay māntā hai — ek arabī prakāśikī siddhānt par tiki huī hai.
+**एर्स्पेच्तिवे** — जिसे यूरोप पुनर्जअगरन की सर्वोछ्छ कलात्मक विजय मान्ता है — एक arabī प्रकाशिकी सिद्धान्त पर तिकि हुई है.
 
-## 6. Alhazen kī samasyā {#s6}
+## 6. Alhazen की समस्या {#s6}
 
-« Alhazen's problem » (srot aur nirīkṣak kī sthiti diye gaye golīya āine par parāvartan bindu khojnā) ek gaṇitīya samasyā hai jiska poora hal 21vīñ śatābdī tak naheen huā. Yeh Ibn al-Haytham kī gaṇitīya paripakvatā ke star ka pramāṇ hai — ek star j tak yūrop kaī śatābdiyōñ baad pahunch pāyā.
+« अल्हएन'स problem » (स्रोत और निरीक्षक की स्थिति दिये गये गोलीय आइने पर परावर्तन बिन्दु खोज्ना) एक गणितीय समस्या है जिस्क पोओर हल 21वीं शताब्दी तक नहेएन हुआ. येह Ibn al-Haytham की गणितीय परिपक्वता के स्तर क प्रमाण है — एक स्तर ज तक यूरोप कई शताब्दिय्ōं बअद पहुन्छ पाया.
 
-## 7. Upaniveśik ironī {#s7}
+## 7. उपनिवेशिक इरोनी {#s7}
 
-Jab yūropī śaktiyāṁ 19vīñ śatābdī mein muslim duniyā ka upaniveś kartī hain, to ve apne « vaigyān̄ik śreṣṭhatā » se apne adhikār ko uchit ṭharāte hain — ek vigyān jo prayōgātmak vidhi par buniyād hai. Lekin yeh vidhi pehle ek muslim vidvān ne sūchit kī thī.
+जब यूरोपी शक्तियां 19वीं शताब्दी में muslim दुनिया क उपनिवेश कर्ती हैन, तो वे अप्ने « वैग्यान̄इक श्रेष्ठता » से अप्ने अधिकार को उछित ठराते हैन — एक विग्यान जो प्रय्ōगात्मक विधि पर बुनियाद है. लेकिन येह विधि पेह्ले एक muslim विद्वान ने सूछित की थी.
 
-Vigyān jise yūrop apnī sabhyatāgat śreṣṭhatā ka pramāṇ batātā hai, svayam us duniyā kī virāsat hai jise vo sabhy banāne ka da'vā kartā hai. Ernest Renan (1883) kehta hai ki « vigyān poori tarah ek yūropī chīz hai » — ek jhatke mein Alhazen, al-Khwarizmi, al-Biruni aur saikṛōn anya logōñ se ṛṇ mitā diyā.
+विग्यान जिसे यूरोप अप्नी सभ्यतागत श्रेष्ठता क प्रमाण बताता है, स्वयम उस दुनिया की विरासत है जिसे वो सभ्य बनाने क द'वआ कर्ता है. Ernest Renan (1883) केह्त है कि « विग्यान पोओरि तरह एक यूरोपी छीz है » — एक झत्के में Alhazen, al-Khwarizmi, al-Biruni और सैकृōन अन्य लोग्ōं से ऋण मिता दिया.
 
-## 8. Teen vākhyōñ mein pakṣa {#s8}
+## 8. तेएन वाख्य्ōं में पक्ष {#s8}
 
-Ibn al-Haytham lagbhag 1020 mein ādhunik prayōgātmak vidhi khojtā hai — Francis Bacon dvārā « punar khojī gayī » hone se chhah śatābdī pehle. Uski prakāśikī, Toledo ke dvārā hastaantarit hokar, Roger Bacon se Newton tak, Ghiberti se Leonardo da Vinci tak yūropī vigyān aur kalā ko sanrachit kartī hai. Yūropī « vaigyān̄ik krānti » koī janm naheen: yah ek uttarādhikār hai.
+Ibn al-Haytham लग्भग 1020 में आधुनिक प्रय्ōगात्मक विधि खोज्ता है — Francis Bacon द्वारा « पुनर खोजी गयी » होने से छ्हह शताब्दी पेह्ले. उस्कि प्रकाशिकी, Toledo के द्वारा हस्तअन्तरित होकर, Roger Bacon से Newton तक, Ghiberti से Leonardo द Vinci तक यूरोपी विग्यान और कला को सन्रछित कर्ती है. यूरोपी « वैग्यान̄इक क्रान्ति » कोई जन्म नहेएन: यह एक उत्तराधिकार है.
 
-## 9. Pārsparik sandarbh {#s9}
+## 9. पार्स्परिक सन्दर्भ {#s9}
 
-- Falsafā: [Averroes aur Maimonides — enlightenment ke ādhār ke roop mein Kordobā ka falsafā](../averroes-maimonides/)
-- Bārūd: Bārūd ulṭā — Hasan al-Rammah se upaniveśī topōñ tak
-- Kāghaz: Xàtiva ka kāghaz — islām ke dvārā cīn se Gutenberg tak
-- Chhupāv (Renan): ṛṇ ka chhupāv — yūrop ne Kordobā ko apnī kathā se kaise mitāyā
-- Yantr: [Prāpti-niṣkāsan-vijay yantr](../reception-expulsion-conquest-mechanism/)
+- अल्सआ: [Averroes aur Maimonides — enlightenment ke ādhār ke roop mein Kordobā ka falsafā](../averroes-maimonides/)
+- बारूद: बारूद उल्टा — Hasan al-Rammah से उपनिवेशी तोप्ōं तक
+- काघz: Xàतिव क काघz — इस्लाम के द्वारा चीन से Gutenberg तक
+- छ्हुपाव (Renan): ऋण क छ्हुपाव — यूरोप ने कोर्दोबा को अप्नी कथा से कैसे मिताया
+- यन्त्र: [Prāpti-niṣkāsan-vijay yantr](../reception-expulsion-conquest-mechanism/)

@@ -1,10 +1,10 @@
 ---
-title: "Prāpti-niṣkāsan-vijay yantr"
+title: "राप्ति-निष्कासन-विजय यन्त्र"
 lang: hi
 pair: reception-expulsion-conquest-mechanism
 category: philosophy
 dossier: cordoue-lumieres
-description: "Bārhavīñ se bīsvīñ śatābdī tak yūrop-islām sambandh ko sanrachit karne vālā tīn-avśthā pattern"
+description: "आर्हवीं से बीस्वीं शताब्दी तक यूरोप-इस्लाम सम्बन्ध को सन्रछित कर्ने वाला तीन-अव्श्था pattern"
 order: 2
 format: dossier-part
 traditions: [islam, christianity, modernity]
@@ -12,64 +12,64 @@ tags: ["Mécanisme", "Réception", "Expulsion", "Conquête"]
 date: 2026-08-28
 ---
 
-**Prakār**: Sanrachātmak viśleṣaṇ
-**Pakṣa**: Bārhavīñ aur bīsvīñ śatābdī ke bīch yūrop-islām sambandh ek aparivartanī tīn-avśthā pattern ka anusaran kartā hai: gyān kī prāpti -> sanvāhakōñ ka niṣkāsan -> prāpt auzārōñ se vijay.
+**रकार्**: सन्रछात्मक विश्लेषण
+**अक्ष**: बार्हवीं और बीस्वीं शताब्दी के बीच यूरोप-इस्लाम सम्बन्ध एक अपरिवर्तनी तीन-अव्श्था pattern क अनुसरन कर्ता है: ग्यान की प्राप्ति -> सन्वाहक्ōं क निष्कासन -> प्राप्त अउआर्ōं से विजय.
 
 ---
 
-## 1. Avasthā 1: Prāpti (12vīñ-15vīñ śatābdī) {#s1}
+## 1. अवस्था 1: प्राप्ति (12वीं-15वीं शताब्दी) {#s1}
 
-**Yantr**: Europe arabo-andalusī gyān ko anuvād, nakl aur avśoṣit kartā hai. Praveś bindu hain Toledo (1085 mein punarvijit), Palermo (Norman Sicily), Montpellier aur Salerno. Anuvādak adhikāṅśataḥ yahūdī hain — do yuddh sta duniyōñ ke bīch tīn-bhāṣī (arabī-ibrānī-laitīn) madhyasth.
+**अन्त्र्**: Europe arabo-andalusī ग्यान को अनुवाद, नक्ल और अव्शोषित कर्ता है. प्रवेश बिन्दु हैन Toledo (1085 में पुनर्विजित), Palermo (Norman Sicily), Montpellier और Salerno. अनुवादक अधिकाङ्शतः यहूदी हैन — do युद्ध स्त दुनिय्ōं के बीच तीन-भाषी (arabī-इब्रानी-लैतीन) मध्यस्थ.
 
-**Hastaantarit gyān**:
+**अस्तअन्तरित ग्यान्**:
 
-| Kṣetra | Gyān | Srot |
+| क्षेत्र | ग्यान | स्रोत |
 |-------|------|------|
-| Falsafā | Aristotle + Averroes ke ṭīkā | Kordobā -> Toledo -> Paris |
-| Jyotiṣ | Astrolabe, jyotiṣīy table | Al-Zarqali (Kordobā) -> Zacuto |
-| Gaṇit | Jabr, algorithm, śūnya, base 10 | Al-Khwarizmi (Baghdād) -> Al-Andalus |
-| Nauvahan | Lateen sail, portolan mānavijñān | Arab dhow -> caravel |
-| Sainik | Bārūd, topkhānā | Cīn -> Hasan al-Rammah -> Al-Andalus |
-| Cikitsā | Avicenna ka Canon, Abulcasis kī śalyacikitsā | Toledo aur Salerno mein anuvād |
-| Prakāśikī | Ibn al-Haytham (Alhazen) ka granth | 13vīñ śatābdī mein anuvād |
-| Rasāyan | Distillation, pharmacology | *Al-kimiya'* -> alchemy -> chemistry |
+| अल्सआ | Aristotle + Averroes के टीका | कोर्दोबा -> Toledo -> Paris |
+| ज्योतिष | Astrolabe, ज्योतिषीय तब्ले | Al-Zarqali (कोर्दोबा) -> Zacuto |
+| गणित | जब्र, algorithm, शून्य, base 10 | Al-Khwarizmi (बघ्दाद) -> Al-Andalus |
+| नौवहन | Lateen sail, portolan मानविज्ंआन | Arab धोव -> caravel |
+| सैनिक | बारूद, तोप्खाना | चीन -> Hasan al-Rammah -> Al-Andalus |
+| चिकित्सा | Avicenna क Canon, Abulcasis की शल्यचिकित्सा | Toledo और Salerno में अनुवाद |
+| प्रकाशिकी | Ibn al-Haytham (Alhazen) क ग्रन्थ | 13वीं शताब्दी में अनुवाद |
+| रसायन | Distillation, pharmacology | *Al-kimiya'* -> alchemy -> chemistry |
 
-**Avadhi**: lagbhag 300 varṣ ka vyavasthit hastaantaran.
+**वधि**: लग्भग 300 वर्ष क व्यवस्थित हस्तअन्तरन.
 
-## 2. Avasthā 2: Niṣkāsan (1492-1609) {#s2}
+## 2. अवस्था 2: निष्कासन (1492-1609) {#s2}
 
-**Yantr**: Ek bār gyān avśoṣit ho jaye, to Europe un samudāyōñ ko nikaaltā hai jo use sanvāhit karte the.
+**अन्त्र्**: एक बार ग्यान अव्शोषित हो जये, तो Europe उन समुदाय्ōं को निकअल्ता है जो उसे सन्वाहित कर्ते the.
 
-| Tārīkh | Ghaṭnā | Pariṇām |
+| तारीख | घट्ना | परिणाम |
 |--------|---------|---------|
-| 1492 | Spain se yahūdiyōñ ka niṣkāsan (Alhambra nirṇay) | 200,000 log, 1,000 varṣ kī upasthiti ka ant |
-| 1492 | Granada ka patan | Iberia mein ākhirī muslim rājya ka ant |
-| 1497 | Portugal se yahūdiyōñ ka niṣkāsan | Khud Zacuto bī nirvāsan mein chala jātā hai |
-| 1502 | Castile ke muslimōn ka balāt dharmāntaraṇ | kānūnī islāmī abhyās ka ant |
-| 1609 | Morisco ka niṣkāsan | lagbhag 300,000 log Maghreb kī or |
+| 1492 | Spain से यहूदिय्ōं क निष्कासन (Alhambra निर्णय) | 200,000 लोग, 1,000 वर्ष की उपस्थिति क अन्त |
+| 1492 | Granada क पतन | Iberia में आखिरी muslim राज्य क अन्त |
+| 1497 | Portugal से यहूदिय्ōं क निष्कासन | खुद Zacuto बी निर्वासन में छल जाता है |
+| 1502 | Castile के मुस्लिम्ōन क बलात धर्मान्तरण | कानूनी इस्लामी अभ्यास क अन्त |
+| 1609 | मोरिस्चो क निष्कासन | लग्भग 300,000 लोग Maghreb की or |
 
-**Mukhya bindu**: niṣkāsan avśoṣaṇ ke *baad* ātā hai. Europe ghar khālī karne ke baad darvāzā band kartā hai.
+**उख्य बिन्दु**: निष्कासन अव्शोषण के *baad* आता है. Europe घर खाली कर्ने के बअद दर्वाआ बन्द कर्ता है.
 
-## 3. Avasthā 3: Vijay (16vīñ-20vīñ śatābdī) {#s3}
+## 3. अवस्था 3: विजय (16वीं-20वीं शताब्दी) {#s3}
 
-**Yantr**: Europe prāpt auzārōñ ko un logōñ ke viruddh modtā hai jinhōñ ne unhe banāyā thā.
+**अन्त्र्**: Europe प्राप्त अउआर्ōं को उन लोग्ōं के विरुद्ध मोद्ता है जिन्ह्ōं ने उन्हे बनाया था.
 
-| Vijay | Islāmī mūl ke auzār |
+| विजय | इस्लामी मूल के अउआर |
 |-------|----------------------|
-| Amrika (1492-1550) | Nauvahan (astrolabe), bārūd, mānavijñān |
-| Purtagālī Bhārat (1510) | Zacuto kī table, nausainik topkhānā |
-| Ottoman Constantinople pratirodh kare phir kamzor ho | apne auzārōñ se majbūt yūrop ke viruddh |
-| Misr (1798) | Topkhānā (araby-cīnī bārūd), vigyān |
-| Algeria (1830) | Topkhānā, jahāj |
-| Tunisia (1881), Morocco (1912) | Samagra taknīkī śreṣṭhatā |
-| Madhyapūrv (mandate, 1920) | Poornā shastrāgār |
+| अम्रिक (1492-1550) | नौवहन (astrolabe), बारूद, मानविज्ंआन |
+| पुर्तगाली भारत (1510) | Zacuto की तब्ले, नौसैनिक तोप्खाना |
+| Ottoman Constantinople प्रतिरोध करे फिर कम्ओर हो | अप्ने अउआर्ōं से मज्बूत यूरोप के विरुद्ध |
+| मिस्र (1798) | तोप्खाना (अरब्य-चीनी बारूद), विग्यान |
+| Algeria (1830) | तोप्खाना, जहाज |
+| Tunisia (1881), Morocco (1912) | समग्र तक्नीकी श्रेष्ठता |
+| मध्यपूर्व (मन्दते, 1920) | पोओर्ना स्हस्त्रागार |
 
-## 4. Sanrachātmak virodābhās {#s4}
+## 4. सन्रछात्मक विरोदाभास {#s4}
 
-Prāpti-niṣkāsan-vijay pattern sirf yūrop-islām sambandh tak seemit naheen — yah gyān hastaantaran ka niyam hai:
+प्राप्ति-निष्कासन-विजय pattern सिर्f यूरोप-इस्लाम सम्बन्ध तक सेएमित नहेएन — यह ग्यान हस्तअन्तरन क नियम है:
 
-- **Yūnānī** apnā falsafā **arabōñ** ko dete hain -> arab ek pratidvandvī sabhyatā banāte hain
-- **Arab** us falsafā ko **yūropiyōñ** ko dete hain -> yūrop arab duniyā ka upaniveś kartā hai
-- **Yūrop** apnī taknīk **upaniveśōñ** ko detā hai -> upaniveś svayaṁ mukt ho jātī hain (20vīñ śatābdī)
+- **ऊनानी** अप्ना अल्सआ **अरब्ōं** को देते हैन -> arab एक प्रतिद्वन्द्वी सभ्यता बनाते हैन
+- **रब्** उस अल्सआ को **यूरोपिय्ōं** को देते हैन -> यूरोप arab दुनिया क उपनिवेश कर्ता है
+- **ऊरोप्** अप्नी तक्नीक **उपनिवेश्ōं** को देता है -> उपनिवेश स्वयं मुक्त हो जाती हैन (20वीं शताब्दी)
 
-Gyān ek astr hai jo kabhī apne nirmātā ke hāth mein naheen rahtā.
+ग्यान एक अस्त्र है जो कभी अप्ने निर्माता के हाथ में नहेएन रह्ता.
