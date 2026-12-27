@@ -324,36 +324,6 @@ tbody tr:hover {
   width: 100%;
 }
 
-/* ---- Language Toggle System ---- */
-[data-lang] {
-  display: none !important;
-}
-
-[data-lang].active {
-  display: block !important;
-}
-
-/* Inline language elements */
-h1 [data-lang], h2 [data-lang], h3 [data-lang], h4 [data-lang],
-a [data-lang], p [data-lang], span[data-lang],
-li [data-lang], nav [data-lang], div[data-lang-inline] {
-  display: none !important;
-}
-
-h1 [data-lang].active, h2 [data-lang].active, h3 [data-lang].active, h4 [data-lang].active,
-a [data-lang].active, p [data-lang].active, span[data-lang].active,
-li [data-lang].active, nav [data-lang].active, div[data-lang-inline].active {
-  display: inline !important;
-}
-
-div[data-lang-block] {
-  display: none !important;
-}
-
-div[data-lang-block].active {
-  display: block !important;
-}
-
 /* ---- Reading Progress Bar ---- */
 .reading-progress-bar {
   position: fixed;

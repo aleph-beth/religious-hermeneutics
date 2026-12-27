@@ -7,7 +7,7 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const ROOT = new URL('..', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
-const SITE = 'https://aleph-beth.github.io/religious-hermeneutics/';
+const SITE = 'https://midrash.academy/';
 
 function frontmatter(file) {
   const raw = readFileSync(file, 'utf8');
@@ -51,14 +51,14 @@ const lines = [];
 const standalone = rows.filter(r => !r.en.dossier).sort((a, b) => (b.en.date || '').localeCompare(a.en.date || ''));
 lines.push('### Essais / Essays', '', '| Date | FR | EN | Catégorie | Format | Tags |', '|---|---|---|---|---|---|');
 for (const r of standalone) {
-  lines.push(`| ${r.en.date || ''} | [${r.fr.title}](${SITE}articles/${r.slug}/) | [${r.en.title}](${SITE}articles/${r.slug}/) | ${categoryTitles[r.en.category] || r.en.category} | ${FORMAT_LABELS[r.en.format || 'essay'] || r.en.format} | ${tags(r.en)} |`);
+  lines.push(`| ${r.en.date || ''} | [${r.fr.title}](${SITE}fr/articles/${r.slug}/) | [${r.en.title}](${SITE}en/articles/${r.slug}/) | ${categoryTitles[r.en.category] || r.en.category} | ${FORMAT_LABELS[r.en.format || 'essay'] || r.en.format} | ${tags(r.en)} |`);
 }
 for (const [id, title] of Object.entries(dossierTitles)) {
   const parts = rows.filter(r => r.en.dossier === id).sort((a, b) => Number(a.en.order) - Number(b.en.order));
   if (parts.length === 0) continue;
-  lines.push('', `### Dossier — ${title}`, '', `[${SITE}dossiers/${id}/](${SITE}dossiers/${id}/)`, '', '| Volet | FR | EN | Tags |', '|---|---|---|---|');
+  lines.push('', `### Dossier — ${title}`, '', `[FR](${SITE}fr/dossiers/${id}/) · [EN](${SITE}en/dossiers/${id}/)`, '', '| Volet | FR | EN | Tags |', '|---|---|---|---|');
   for (const r of parts) {
-    lines.push(`| ${r.en.order} | [${r.fr.title}](${SITE}articles/${r.slug}/) | [${r.en.title}](${SITE}articles/${r.slug}/) | ${tags(r.en)} |`);
+    lines.push(`| ${r.en.order} | [${r.fr.title}](${SITE}fr/articles/${r.slug}/) | [${r.en.title}](${SITE}en/articles/${r.slug}/) | ${tags(r.en)} |`);
   }
 }
 

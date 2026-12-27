@@ -1,12 +1,13 @@
 ---
 /**
  * Global search: a button in the header and a dialog opened with Cmd+K / Ctrl+K (or "/").
- * The index (/search-index.json) is generated at build time and fetched on first opening.
+ * The index (/<lang>/search-index.json) is generated at build time and fetched on first opening.
  */
 import Icon from './Icon.astro';
 import L from './L.astro';
+import { homeOf, langOf } from '../lib/i18n';
 
-const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const home = homeOf(langOf(Astro.url));
 ---
 
 <button class="search-trigger" id="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog"
@@ -16,7 +17,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
   <kbd class="search-kbd" id="search-kbd">Ctrl K</kbd>
 </button>
 
-<dialog class="search-dialog" id="search-dialog" aria-labelledby="search-dialog-title" data-base={base}>
+<dialog class="search-dialog" id="search-dialog" aria-labelledby="search-dialog-title" data-home={home}>
   <div class="search-panel">
     <h2 class="visually-hidden" id="search-dialog-title">
       <L en="Search the site" fr="Rechercher dans le site" zh="站内搜索" es="Buscar en el sitio" hi="साइट में खोजें" />
@@ -41,16 +42,16 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 </dialog>
 
 <script>
-  type Texts = { en: string; fr: string };
   type Heading = { t: string; id?: string };
   type Entry = {
     type: 'article' | 'dossier';
     url: string;
-    title: Texts;
-    desc: Texts;
-    h2: { en: Heading[]; fr: Heading[] };
-    dossier: ({ id: string } & Texts) | null;
-    category: string | null;
+    title: string;
+    desc: string;
+    h2: Heading[];
+    /** Titles in French and English, so that a query in either finds the page. */
+    alt: string;
+    dossier: string | null;
     format: string;
     traditions: string[];
     tags: string[];
@@ -75,30 +76,29 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
   let active = -1;
 
   const uiLang = () => document.documentElement.getAttribute('data-lang') || 'fr';
-  const textLang = () => (uiLang() === 'fr' ? 'fr' : 'en') as 'fr' | 'en';
 
-  function loadIndex(base: string) {
+  function loadIndex(home: string) {
     if (index) return Promise.resolve(index);
-    loading ??= fetch(`${base}search-index.json`)
+    loading ??= fetch(`${home}search-index.json`)
       .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
       .then((data: Entry[]) => (index = data))
       .catch(err => { loading = null; throw err; });
     return loading;
   }
 
-  /** Every word of the query must appear somewhere (either language); the title weighs most. */
+  /** Every word of the query must appear somewhere (titles: also in French and English); the title weighs most. */
   function search(q: string): Hit[] {
     const words = q.split(/\s+/).map(norm).filter(Boolean);
     if (!index || !words.length) return [];
     const out: Hit[] = [];
     for (const e of index) {
       const fields: [string, number][] = [
-        [norm(`${e.title.fr} ${e.title.en}`), 10],
+        [norm(`${e.title} ${e.alt}`), 10],
         [norm(e.tags.join(' ')), 6],
-        [norm(e.dossier ? `${e.dossier.fr} ${e.dossier.en}` : ''), 4],
-        [norm([...e.h2.fr, ...e.h2.en].map(h => h.t).join(' ')), 3],
+        [norm(e.dossier ?? ''), 4],
+        [norm(e.h2.map(h => h.t).join(' ')), 3],
         [norm(e.traditions.join(' ')), 2],
-        [norm(`${e.desc.fr} ${e.desc.en}`), 2],
+        [norm(e.desc), 2],
       ];
       let score = 0;
       let all = true;
@@ -118,7 +118,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
       // The section whose heading matches the most words, to link straight to it.
       let heading: Heading | undefined;
       let headingWords = 0;
-      for (const h of e.h2[textLang()].length ? e.h2[textLang()] : e.h2.en) {
+      for (const h of e.h2) {
         const t = norm(h.t);
         const n = words.filter(w => t.includes(w)).length;
         if (n > headingWords) { headingWords = n; heading = h; }
@@ -132,25 +132,24 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
     return s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
   }
 
-  function href(base: string, h: Hit) {
-    return `${base}${h.e.url}${h.heading?.id ? `#${encodeURIComponent(h.heading.id)}` : ''}`;
+  function href(h: Hit) {
+    return `${h.e.url}${h.heading?.id ? `#${encodeURIComponent(h.heading.id)}` : ''}`;
   }
 
-  function render(base: string, q: string) {
+  function render(q: string) {
     const list = document.getElementById('search-results')!;
     const status = document.getElementById('search-status')!;
     const input = document.getElementById('search-input') as HTMLInputElement;
     const ui = UI[uiLang()] ?? UI.en;
-    const tl = textLang();
     active = hits.length ? 0 : -1;
     list.innerHTML = hits.map((h, i) => {
-      const kind = h.e.type === 'dossier' ? ui.dossier : h.e.format === 'tool' ? ui.tool : h.e.dossier ? h.e.dossier[tl] : '';
+      const kind = h.e.type === 'dossier' ? ui.dossier : h.e.format === 'tool' ? ui.tool : h.e.dossier ?? '';
       return `<li role="option" id="search-opt-${i}" aria-selected="${i === active}">
-        <a href="${escapeHtml(href(base, h))}" tabindex="-1">
+        <a href="${escapeHtml(href(h))}" tabindex="-1">
           <span class="sr-kind${h.e.type === 'dossier' ? ' is-dossier' : ''}">${escapeHtml(kind)}</span>
-          <span class="sr-title">${escapeHtml(h.e.title[tl])}</span>
+          <span class="sr-title">${escapeHtml(h.e.title)}</span>
           ${h.heading ? `<span class="sr-heading">§ ${escapeHtml(h.heading.t)}</span>` : ''}
-          <span class="sr-desc">${escapeHtml(h.e.desc[tl])}</span>
+          <span class="sr-desc">${escapeHtml(h.e.desc)}</span>
           ${h.e.tags.length ? `<span class="sr-tags">${h.e.tags.slice(0, 4).map(t => `<span>${escapeHtml(t)}</span>`).join('')}</span>` : ''}
         </a></li>`;
     }).join('');
@@ -172,7 +171,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
     const dialog = document.getElementById('search-dialog') as HTMLDialogElement | null;
     if (!dialog || dialog.dataset.ready) return;
     dialog.dataset.ready = '1';
-    const base = dialog.dataset.base || '/';
+    const home = dialog.dataset.home || '/';
     const input = document.getElementById('search-input') as HTMLInputElement;
     const status = document.getElementById('search-status')!;
 
@@ -180,15 +179,15 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
 
     const run = () => {
       const q = input.value;
-      if (q.trim().length < 2) { hits = []; render(base, q); return; }
+      if (q.trim().length < 2) { hits = []; render(q); return; }
       if (!index) {
         status.textContent = (UI[uiLang()] ?? UI.en).loading;
-        loadIndex(base).then(() => { hits = search(input.value); render(base, input.value); })
+        loadIndex(home).then(() => { hits = search(input.value); render(input.value); })
           .catch(() => { status.textContent = (UI[uiLang()] ?? UI.en).error; });
         return;
       }
       hits = search(q);
-      render(base, q);
+      render(q);
     };
 
     const open = () => {
@@ -198,7 +197,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
       input.focus();
       input.select();
       run();
-      loadIndex(base).catch(() => {});
+      loadIndex(home).catch(() => {});
     };
 
     document.getElementById('search-trigger')?.addEventListener('click', open);
@@ -211,7 +210,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
       else if (e.key === 'ArrowUp') { e.preventDefault(); setActive(active - 1); }
       else if (e.key === 'Enter' && active >= 0 && hits[active]) {
         e.preventDefault();
-        const url = href(base, hits[active]);
+        const url = href(hits[active]);
         dialog.close();
         location.href = url;
       }
@@ -247,7 +246,7 @@ const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL :
   }
   .search-trigger:hover { color: var(--text); border-color: var(--text-secondary); background: var(--bg-muted); }
   .search-trigger-label, .search-kbd { display: none; }
-  @media (min-width: 1100px) {
+  @media (min-width: 860px) and (max-width: 1219px) {
     .search-trigger-label { display: inline; }
     .search-kbd { display: inline-block; }
   }

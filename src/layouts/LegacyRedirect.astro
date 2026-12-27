@@ -1,0 +1,37 @@
+---
+/**
+ * Page kept at an address from before the per-language URLs (/, /articles/<slug>/, /dossiers/<id>/).
+ * GitHub Pages has no server redirects: browsers go to the reader's language when it exists there;
+ * the immediate meta refresh sends everyone else, crawlers included, to the English page.
+ */
+import { BASE, DEFAULT_LANG, LANG_NAMES, homeOf, type Lang } from '../lib/i18n';
+interface Props {
+  /** Path inside each language, e.g. 'articles/babel/'. */
+  path: string;
+  langs: Lang[];
+  title: string;
+}
+const { path, langs, title } = Astro.props;
+const target = `${homeOf(DEFAULT_LANG)}${path}`;
+---
+
+<!DOCTYPE html>
+<html lang={DEFAULT_LANG}>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <link rel="canonical" href={new URL(target, Astro.site).href} />
+  <script is:inline define:vars={{ base: BASE, path, langs, fallback: DEFAULT_LANG }}>
+    let saved = null;
+    try { saved = localStorage.getItem('midrash-lang'); } catch (e) {}
+    const wanted = [saved, ...(navigator.languages || [navigator.language])].filter(Boolean).map(l => l.slice(0, 2).toLowerCase());
+    const lang = wanted.find(l => langs.includes(l)) || fallback;
+    location.replace(base + lang + '/' + path + location.search + location.hash);
+  </script>
+  <meta http-equiv="refresh" content={`0;url=${target}`} />
+</head>
+<body>
+  <ul>{langs.map(l => <li><a href={`${homeOf(l)}${path}`} lang={l} hreflang={l}>{LANG_NAMES[l]}</a></li>)}</ul>
+</body>
+</html>

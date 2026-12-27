@@ -1,0 +1,399 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import FallbackNotice from '../../../components/FallbackNotice.astro';
+import Icon from '../../../components/Icon.astro';
+import { dossiers, readingTime, dossierCategories, dossierTexts, actOf } from '../../../data/dossiers';
+import { articleLinker, loadArticles, dossierFallbackNotice, FALLBACK_LANGS } from '../../../lib/articles';
+import { LANGS, homeOf } from '../../../lib/i18n';
+
+export function getStaticPaths() {
+  return LANGS.flatMap(lang => Object.keys(dossiers).map(id => ({ params: { lang, id }, props: { lang, id } })));
+}
+
+const { lang, id } = Astro.props;
+const meta = dossiers[id];
+const texts = dossierTexts(meta);
+const home = homeOf(lang);
+
+const all = await loadArticles();
+const articleHref = articleLinker(all, lang);
+const { en: enArticles, fr: frArticles, zh: zhArticles, es: esArticles, hi: hiArticles } = all;
+
+const parts = enArticles
+  .filter(a => a.data.dossier === id)
+  .sort((a, b) => (a.data.order || 0) - (b.data.order || 0));
+const frOf = (pair: string) => frArticles.find(f => f.data.pair === pair);
+const zhOf = (pair: string) => zhArticles.find(z => z.data.pair === pair);
+const esOf = (pair: string) => esArticles.find(e => e.data.pair === pair);
+const hiOf = (pair: string) => hiArticles.find(h => h.data.pair === pair);
+
+const cats = dossierCategories(parts);
+const missing = parts.filter(a => !all[lang].some(x => x.data.pair === a.data.pair)).length;
+const fallbackLang = FALLBACK_LANGS.find(l => l === lang);
+const fallbackMessage = fallbackLang && missing ? dossierFallbackNotice(fallbackLang, missing, parts.length) : undefined;
+const totalMinutesEn = parts.reduce((sum, a) => sum + readingTime(a.body), 0);
+const totalMinutesFr = parts.reduce((sum, a) => sum + readingTime(frOf(a.data.pair)?.body), 0);
+const totalMinutesZh = parts.reduce((sum, a) => sum + readingTime(zhOf(a.data.pair)?.body), 0);
+const totalMinutesEs = parts.reduce((sum, a) => sum + readingTime(esOf(a.data.pair)?.body), 0);
+const totalMinutesHi = parts.reduce((sum, a) => sum + readingTime(hiOf(a.data.pair)?.body), 0);
+const dossierJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: texts.title[lang],
+  description: texts.desc[lang],
+  inLanguage: lang,
+  mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+};
+---
+
+<BaseLayout title={`${texts.title[lang]} – Midrash`} description={texts.desc[lang]} langs={[...LANGS]} jsonLd={dossierJsonLd}>
+  <div class="dossier-page container-article">
+    <nav class="dossier-toolbar">
+      <a href={`${home}#library`} class="back-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        {lang === 'en' && <span>All dossiers</span>}
+        {lang === 'fr' && <span>Tous les dossiers</span>}
+        {lang === 'zh' && <span>所有专题</span>}
+        {lang === 'es' && <span>Todos los dosieres</span>}
+        {lang === 'hi' && <span>saare saṅgraha</span>}
+      </a>
+    </nav>
+
+    <header class="dossier-header">
+      <div class="meta-row">
+        {parts.length === 1 ? (
+          <span class="badge badge-dossier">
+            {lang === 'en' && <span>Ongoing investigation · Part 1</span>}
+            {lang === 'fr' && <span>Enquête en cours · Volet 1</span>}
+            {lang === 'zh' && <span>进行中的调查 · 第 1 篇</span>}
+            {lang === 'es' && <span>Investigación en curso · Parte 1</span>}
+            {lang === 'hi' && <span>jārī anveṣaṇ · bhāg 1</span>}
+          </span>
+        ) : (
+          <span class="badge badge-dossier">
+            {lang === 'en' && <span>Dossier · {parts.length} parts</span>}
+            {lang === 'fr' && <span>Dossier · {parts.length} volets</span>}
+            {lang === 'zh' && <span>专题 · {parts.length} 篇</span>}
+            {lang === 'es' && <span>Dosier · {parts.length} partes</span>}
+            {lang === 'hi' && <span>saṅgraha · {parts.length} bhāg</span>}
+          </span>
+        )}
+        {cats.map(c => (
+          <span class={`badge ${c.badgeClass}`}>
+            {lang === 'en' && <span>{c.titleEn}</span>}
+            {lang === 'fr' && <span>{c.titleFr}</span>}
+            {lang === 'zh' && <span>{c.titleZh}</span>}
+            {lang === 'es' && <span>{c.titleEs}</span>}
+            {lang === 'hi' && <span>{c.titleHi}</span>}
+          </span>
+        ))}
+      </div>
+      <h1 class="dossier-title">
+        <span class="dossier-icon glyph" aria-hidden="true">{meta.icon}</span>
+        {lang === 'en' && <span>{meta.titleEn}</span>}
+        {lang === 'fr' && <span>{meta.titleFr}</span>}
+        {lang === 'zh' && <span>{meta.titleZh}</span>}
+        {lang === 'es' && <span>{meta.titleEs}</span>}
+        {lang === 'hi' && <span>{meta.titleHi}</span>}
+      </h1>
+      <FallbackNotice message={fallbackMessage} />
+    </header>
+
+    <section class="dossier-summary" aria-label="Synthèse">
+      <p class="summary-label">
+        {lang === 'en' && <span>Central thesis</span>}
+        {lang === 'fr' && <span>Thèse centrale</span>}
+        {lang === 'zh' && <span>核心论点</span>}
+        {lang === 'es' && <span>Tesis central</span>}
+        {lang === 'hi' && <span>kendrīya thīsis</span>}
+      </p>
+      <p class="dossier-desc">
+        {lang === 'en' && <span>{meta.descEn}</span>}
+        {lang === 'fr' && <span>{meta.descFr}</span>}
+        {lang === 'zh' && <span>{meta.descZh}</span>}
+        {lang === 'es' && <span>{meta.descEs}</span>}
+        {lang === 'hi' && <span>{meta.descHi}</span>}
+      </p>
+      <dl class="summary-stats">
+        <div>
+          <dt>{lang === 'en' && <span>Parts</span>}{lang === 'fr' && <span>Volets</span>}{lang === 'zh' && <span>篇数</span>}{lang === 'es' && <span>Partes</span>}{lang === 'hi' && <span>bhāg</span>}</dt>
+          <dd>{parts.length}</dd>
+        </div>
+        {meta.acts && (
+          <div>
+            <dt>{lang === 'en' && <span>Acts</span>}{lang === 'fr' && <span>Actes</span>}{lang === 'zh' && <span>幕</span>}{lang === 'es' && <span>Actos</span>}{lang === 'hi' && <span>aṅk</span>}</dt>
+            <dd>{meta.acts.length}</dd>
+          </div>
+        )}
+        <div>
+          <dt>{lang === 'en' && <span>Reading time</span>}{lang === 'fr' && <span>Temps de lecture</span>}{lang === 'zh' && <span>阅读时长</span>}{lang === 'es' && <span>Tiempo de lectura</span>}{lang === 'hi' && <span>paṭhan samay</span>}</dt>
+          <dd>
+            {lang === 'en' && <span>{totalMinutesEn} min</span>}
+            {lang === 'fr' && <span>{totalMinutesFr} min</span>}
+            {lang === 'zh' && <span>{totalMinutesZh} 分钟</span>}
+            {lang === 'es' && <span>{totalMinutesEs} min</span>}
+            {lang === 'hi' && <span>{totalMinutesHi} min</span>}
+          </dd>
+        </div>
+      </dl>
+      {parts[0] && (
+        <a class="start-btn" href={articleHref(parts[0].data.pair)}>
+          {lang === 'en' && <span>Start with part 1</span>}
+          {lang === 'fr' && <span>Commencer au volet 1</span>}
+          {lang === 'zh' && <span>从第 1 篇开始</span>}
+          {lang === 'es' && <span>Empezar por la parte 1</span>}
+          {lang === 'hi' && <span>bhāg 1 se śurū kareṁ</span>}
+          →
+        </a>
+      )}
+    </section>
+
+    <ol class="parts-list">
+      {parts.map((a, i) => {
+        const fr = frOf(a.data.pair);
+        const zh = zhOf(a.data.pair);
+        const es = esOf(a.data.pair);
+        const hi = hiOf(a.data.pair);
+        const act = actOf(meta, a.data.order);
+        const startsAct = act && act !== actOf(meta, parts[i - 1]?.data.order);
+        return (
+          <>
+          {startsAct && (
+            <li class="act-heading">
+              {lang === 'en' && <span>{act.titleEn}</span>}
+              {lang === 'fr' && <span>{act.titleFr}</span>}
+              {lang === 'zh' && <span>{act.titleZh}</span>}
+              {lang === 'es' && <span>{act.titleEs}</span>}
+              {lang === 'hi' && <span>{act.titleHi}</span>}
+            </li>
+          )}
+          <li class="part-item">
+            <a href={articleHref(a.data.pair)} class="part-link">
+              <span class="part-number">{i + 1}</span>
+              <span class="part-body">
+                <span class="part-title">
+                  {lang === 'en' && <span>{a.data.title}</span>}
+                  {lang === 'fr' && <span>{fr?.data.title || a.data.title}</span>}
+                  {lang === 'zh' && <span>{zh?.data.title || a.data.title}</span>}
+                  {lang === 'es' && <span>{es?.data.title || a.data.title}</span>}
+                  {lang === 'hi' && <span>{hi?.data.title || a.data.title}</span>}
+                </span>
+                <span class="part-desc">
+                  {lang === 'en' && <span>{a.data.description}</span>}
+                  {lang === 'fr' && <span>{fr?.data.description || ''}</span>}
+                  {lang === 'zh' && <span>{zh?.data.description || a.data.description || ''}</span>}
+                  {lang === 'es' && <span>{es?.data.description || a.data.description || ''}</span>}
+                  {lang === 'hi' && <span>{hi?.data.description || a.data.description || ''}</span>}
+                </span>
+                <span class="part-meta">
+                  <Icon name="clock" size={12} /> {lang === 'en' && <span>{readingTime(a.body)} min read</span>}
+                  {lang === 'fr' && <span>{readingTime(fr?.body)} min de lecture</span>}
+                  {lang === 'zh' && <span>{readingTime(zh?.body)} 分钟阅读</span>}
+                  {lang === 'es' && <span>{readingTime(es?.body)} min de lectura</span>}
+                  {lang === 'hi' && <span>{readingTime(hi?.body)} min paṛhiye</span>}
+                  {lang === 'zh' && !zh && <span class="fallback-tag" title="以英文显示">EN</span>}
+                  {lang === 'es' && !es && <span class="fallback-tag" title="Se muestra en inglés">EN</span>}
+                  {lang === 'hi' && !hi && <span class="fallback-tag" title="अंग्रेज़ी में">EN</span>}
+                </span>
+              </span>
+            </a>
+          </li>
+          </>
+        );
+      })}
+    </ol>
+  </div>
+</BaseLayout>
+
+<style>
+  .dossier-summary {
+    margin-bottom: var(--space-xl);
+    padding: var(--space-lg);
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius-md);
+  }
+  .summary-label {
+    margin: 0 0 var(--space-xs);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
+  .dossier-summary .dossier-desc { margin-bottom: var(--space-md); }
+  .summary-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-lg);
+    margin: 0 0 var(--space-md);
+  }
+  .summary-stats dt {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .summary-stats dd { margin: 0; font-size: 1.15rem; font-weight: 600; font-family: var(--font-heading); }
+  .start-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.55rem 1.1rem;
+    border-radius: 9999px;
+    background: var(--text);
+    color: var(--bg);
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .start-btn:hover { background: var(--accent); }
+
+  .act-heading {
+    list-style: none;
+    margin: var(--space-lg) 0 var(--space-xs);
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    letter-spacing: 0.01em;
+  }
+  .act-heading:first-child { margin-top: 0; }
+
+  .fallback-tag {
+    margin-left: 0.4rem;
+    padding: 0 0.35rem;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+  }
+
+  .dossier-page {
+    padding-top: var(--space-xl);
+    padding-bottom: var(--space-2xl);
+  }
+
+  .dossier-toolbar {
+    margin-bottom: var(--space-xl);
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    text-decoration: none;
+  }
+  .back-link:hover { color: var(--accent); }
+
+  .dossier-header {
+    margin-bottom: var(--space-xl);
+    padding-bottom: var(--space-xl);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .meta-item {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .dossier-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: var(--space-md);
+  }
+
+  .dossier-icon {
+    margin-right: 0.5rem;
+    font-size: 1.6rem;
+    vertical-align: -0.1em;
+  }
+
+  .dossier-desc {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    font-family: var(--font-heading);
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+  }
+
+  .parts-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: var(--space-sm);
+  }
+
+  .part-link {
+    display: grid;
+    grid-template-columns: 2.5rem 1fr;
+    gap: var(--space-md);
+    padding: var(--space-md) var(--space-lg);
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    color: var(--text);
+    transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .part-link:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .part-number {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    line-height: 1;
+    padding-top: 0.1rem;
+  }
+
+  .part-body { display: flex; flex-direction: column; gap: 0.35rem; min-width: 0; }
+
+  .part-title {
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .part-desc {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+
+  .part-meta {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  @media (max-width: 640px) {
+    .dossier-title { font-size: 1.7rem; }
+    .part-link { grid-template-columns: 2rem 1fr; padding: var(--space-md); }
+  }
+</style>

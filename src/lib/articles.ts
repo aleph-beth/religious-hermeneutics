@@ -1,7 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { DEFAULT_LANG, LANGS, homeOf, type Lang } from './i18n';
 
 export type Article = CollectionEntry<'en'>;
-export type Lang = 'en' | 'fr' | 'zh' | 'es' | 'hi';
 /** Languages whose translations are partial: the site falls back to English for them. */
 export const FALLBACK_LANGS = ['zh', 'es', 'hi'] as const;
 export type FallbackLang = (typeof FALLBACK_LANGS)[number];
@@ -11,7 +11,7 @@ export type FallbackLang = (typeof FALLBACK_LANGS)[number];
  * A pair is a draft when its EN article has `draft: true`; drafts are visible
  * in `astro dev` and left out of the production build.
  */
-export async function loadArticles() {
+export async function loadArticles(): Promise<AllArticles> {
   const [en, fr, zh, es, hi] = await Promise.all(
     (['en', 'fr', 'zh', 'es', 'hi'] as const).map(l => getCollection(l) as Promise<Article[]>),
   );
@@ -20,12 +20,17 @@ export async function loadArticles() {
   return { en: en.filter(keep), fr: fr.filter(keep), zh: zh.filter(keep), es: es.filter(keep), hi: hi.filter(keep) };
 }
 
-/** Banner shown when a page falls back to English. */
-export const fallbackNotice: Record<FallbackLang, string> = {
-  zh: '本文尚未译成中文——以英文显示。',
-  es: 'Versión aún no traducida — se muestra en inglés.',
-  hi: 'यह संस्करण अभी अनूदित नहीं है — अंग्रेज़ी में दिखाया जा रहा है।',
-};
+export type AllArticles = Record<Lang, Article[]>;
+
+/** Languages in which an article exists. */
+export const langsOf = (all: AllArticles, pair: string): Lang[] =>
+  LANGS.filter(l => all[l].some(a => a.data.pair === pair));
+
+/** Link to an article from a page in `lang`: the same language when translated, English otherwise. */
+export function articleLinker(all: AllArticles, lang: Lang) {
+  const translated = new Set(all[lang].map(a => a.data.pair));
+  return (pair: string) => `${homeOf(translated.has(pair) ? lang : DEFAULT_LANG)}articles/${pair}/`;
+}
 
 /** Banner for a dossier where `n` of `total` parts fall back to English. */
 export function dossierFallbackNotice(lang: FallbackLang, n: number, total: number): string {

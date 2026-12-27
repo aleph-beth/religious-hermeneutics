@@ -1,0 +1,813 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { render } from 'astro:content';
+import Icon from '../../../components/Icon.astro';
+import L from '../../../components/L.astro';
+import { dossiers, categoryBadges, readingTime, actOf } from '../../../data/dossiers';
+import { articleLinker, langsOf, loadArticles, relatedArticles } from '../../../lib/articles';
+import { LANGS, OG_LOCALES, homeOf } from '../../../lib/i18n';
+
+/** One page per language in which the article exists. */
+export async function getStaticPaths() {
+  const all = await loadArticles();
+  const pairs = new Set(all.en.map(a => a.data.pair));
+  return LANGS.flatMap(lang => all[lang]
+    .filter(a => pairs.has(a.data.pair))
+    .map(a => ({ params: { lang, slug: a.data.pair }, props: { lang, pair: a.data.pair } })));
+}
+
+const { lang, pair } = Astro.props;
+const home = homeOf(lang);
+
+const all = await loadArticles();
+const articleHref = articleLinker(all, lang);
+const { en: enArticles, fr: frArticles, zh: zhArticles, es: esArticles, hi: hiArticles } = all;
+
+const article = all[lang].find(a => a.data.pair === pair)!;
+// Dossier, order, tags and date are read from the English version
+const enArticle = enArticles.find(a => a.data.pair === pair)!;
+const frOf = (a: typeof enArticle) => frArticles.find(f => f.data.pair === a.data.pair);
+const zhOf = (a: typeof enArticle) => zhArticles.find(z => z.data.pair === a.data.pair);
+const esOf = (a: typeof enArticle) => esArticles.find(e => e.data.pair === a.data.pair);
+const hiOf = (a: typeof enArticle) => hiArticles.find(h => h.data.pair === a.data.pair);
+
+// ---- Navigation context: inside a dossier, or among standalone essays of the same category
+const dossierId = enArticle.data.dossier;
+const dossierMeta = dossierId ? dossiers[dossierId] : null;
+
+const siblings = dossierId
+  ? enArticles
+      .filter(a => a.data.dossier === dossierId)
+      .sort((a, b) => (a.data.order || 0) - (b.data.order || 0))
+  : enArticles
+      .filter(a => !a.data.dossier && a.data.category === enArticle.data.category)
+      .sort((a, b) => (a.data.date || '').localeCompare(b.data.date || ''));
+
+const position = siblings.findIndex(a => a.data.pair === pair);
+const titleIn = (a: typeof enArticle) => ({
+  en: a.data.title, fr: frOf(a)?.data.title, zh: zhOf(a)?.data.title, es: esOf(a)?.data.title, hi: hiOf(a)?.data.title,
+});
+const descIn = (a: typeof enArticle) => ({
+  en: a.data.description || '', fr: frOf(a)?.data.description, zh: zhOf(a)?.data.description, es: esOf(a)?.data.description, hi: hiOf(a)?.data.description,
+});
+
+// ---- Dossier navigator (sidebar): every part, grouped by act when the dossier has acts
+const dossierNav = dossierId && dossierMeta && siblings.length > 1
+  ? siblings.map((a, i) => {
+      const act = actOf(dossierMeta, a.data.order);
+      const startsAct = act && act !== actOf(dossierMeta, siblings[i - 1]?.data.order) ? act : undefined;
+      return { pair: a.data.pair, n: i + 1, title: titleIn(a), current: a.data.pair === pair, startsAct };
+    })
+  : [];
+
+// ---- "Further reading": closest articles by shared tags and traditions, outside this dossier
+const related = relatedArticles(enArticle, enArticles, 3);
+const visualKind = enArticle.data.hasVisuals ? (enArticle.data.format === 'tool' ? 'timeline' : 'diagram') : undefined;
+const prevEn = position > 0 ? siblings[position - 1] : null;
+const nextEn = position >= 0 && position < siblings.length - 1 ? siblings[position + 1] : null;
+
+// ---- Rendering and table of contents (H2 only)
+const { Content, headings } = await render(article);
+const toc = headings.filter(h => h.depth === 2);
+const minutes = readingTime(article.body);
+
+function formatDate(iso: string | undefined, locale: string) {
+  if (!iso) return '';
+  const [y, m] = iso.split('-').map(Number);
+  return new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric' }).format(new Date(y, m - 1, 1));
+}
+const dateLabel = formatDate(enArticle.data.date, lang === 'en' ? 'en-GB' : OG_LOCALES[lang].replace('_', '-'));
+
+const catInfo = categoryBadges[enArticle.data.category] || { labelEn: 'Essay', labelFr: 'Essai', labelZh: '文章', labelEs: 'Ensayo', labelHi: 'nibandh', badgeClass: 'badge-hermeneutics' };
+
+const articleUrl = new URL(Astro.url.pathname, Astro.site).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: article.data.title,
+  description: article.data.description || undefined,
+  inLanguage: lang,
+  datePublished: enArticle.data.date || undefined,
+  author: { '@type': 'Person', name: 'Aleph Beth' },
+  publisher: { '@type': 'Organization', name: 'Midrash' },
+  mainEntityOfPage: articleUrl,
+  keywords: enArticle.data.tags?.join(', ') || undefined,
+};
+---
+
+<BaseLayout title={`${article.data.title} – Midrash`} description={article.data.description} langs={langsOf(all, pair)} type="article" published={enArticle.data.date} jsonLd={jsonLd}>
+  <div class="article-layout container-article">
+    <!-- Top Reading Toolbar -->
+    <nav class="reading-toolbar">
+      <a href={dossierId ? `${home}dossiers/${dossierId}/` : home} class="back-home-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        {dossierId ? (
+          <>
+            {lang === 'en' && <span>Back to the dossier</span>}
+            {lang === 'fr' && <span>Retour au dossier</span>}
+            {lang === 'zh' && <span>返回专题</span>}
+            {lang === 'es' && <span>Volver al dosier</span>}
+            {lang === 'hi' && <span>saṅgraha par vāpasa</span>}
+          </>
+        ) : (
+          <>
+            {lang === 'en' && <span>All essays</span>}
+            {lang === 'fr' && <span>Tous les essais</span>}
+            {lang === 'zh' && <span>所有文章</span>}
+            {lang === 'es' && <span>Todos los ensayos</span>}
+            {lang === 'hi' && <span>saare nibandh</span>}
+          </>
+        )}
+      </a>
+
+      <div class="toolbar-actions">
+        <div class="font-scaler">
+          <button type="button" id="font-decrease" class="scale-btn" aria-label="Réduire la taille du texte">A-</button>
+          <span id="font-scale-indicator" class="scale-indicator">100%</span>
+          <button type="button" id="font-increase" class="scale-btn" aria-label="Agrandir la taille du texte">A+</button>
+        </div>
+
+        <button type="button" id="share-btn" class="share-btn" aria-label="Copier le lien">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+          <span id="share-text" data-copied={{ en: 'Copied', fr: 'Lien copié', zh: '已复制', es: 'Enlace copiado', hi: 'लिंक कॉपी हो गया' }[lang]}>
+            {{ en: 'Copy link', fr: 'Copier le lien', zh: '复制链接', es: 'Copiar enlace', hi: 'लिंक कॉपी करें' }[lang]}
+          </span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Article Header -->
+    <header class="article-header">
+      <div class="header-meta-row">
+        <span class={`badge ${catInfo.badgeClass}`}>
+          {lang === 'en' && <span>{catInfo.labelEn}</span>}
+          {lang === 'fr' && <span>{catInfo.labelFr}</span>}
+          {lang === 'zh' && <span>{catInfo.labelZh}</span>}
+          {lang === 'es' && <span>{catInfo.labelEs}</span>}
+          {lang === 'hi' && <span>{catInfo.labelHi}</span>}
+        </span>
+
+        {dossierId && dossierMeta && siblings.length === 1 && (
+          <a href={`${home}dossiers/${dossierId}/`} class="badge badge-dossier badge-link">
+            {lang === 'en' && <span>Ongoing investigation · Part 1</span>}
+            {lang === 'fr' && <span>Enquête en cours · Volet 1</span>}
+            {lang === 'zh' && <span>进行中的调查 · 第 1 篇</span>}
+            {lang === 'es' && <span>Investigación en curso · Parte 1</span>}
+            {lang === 'hi' && <span>jārī anveṣaṇ · bhāg 1</span>}
+          </a>
+        )}
+
+        {dossierId && dossierMeta && siblings.length > 1 && (
+          <a href={`${home}dossiers/${dossierId}/`} class="badge badge-dossier badge-link">
+            {lang === 'en' && <span>Dossier · Part {position + 1} of {siblings.length}</span>}
+            {lang === 'fr' && <span>Dossier · Volet {position + 1} sur {siblings.length}</span>}
+            {lang === 'zh' && <span>专题 · 第 {position + 1} 篇，共 {siblings.length} 篇</span>}
+            {lang === 'es' && <span>Dosier · Parte {position + 1} de {siblings.length}</span>}
+            {lang === 'hi' && <span>saṅgraha · bhāg {position + 1} / {siblings.length}</span>}
+          </a>
+        )}
+
+        {visualKind && (
+          <span class="badge badge-visual">
+            <Icon name={visualKind} size={12} />
+            {visualKind === 'timeline'
+              ? <L en="Timeline" fr="Frise" zh="时间轴" es="Cronograma" hi="samay-rekhā" />
+              : <L en="Diagram" fr="Schéma" zh="图示" es="Esquema" hi="ārekh" />}
+          </span>
+        )}
+
+        <span class="meta-item">
+          <Icon name="clock" size={12} /> <L en={`${minutes} min read`} fr={`${minutes} min de lecture`} zh={`${minutes} 分钟阅读`} es={`${minutes} min de lectura`} hi={`${minutes} min paṛhiye`} />
+        </span>
+
+        {dateLabel && <span class="meta-item"><time datetime={enArticle.data.date}>{dateLabel}</time></span>}
+      </div>
+
+      {dossierId && dossierMeta && (
+        <p class="dossier-context">
+          <a href={`${home}dossiers/${dossierId}/`}>
+            <span class="glyph" aria-hidden="true">{dossierMeta.icon}</span>
+            {lang === 'en' && <span>{dossierMeta.titleEn}</span>}
+            {lang === 'fr' && <span>{dossierMeta.titleFr}</span>}
+            {lang === 'zh' && <span>{dossierMeta.titleZh}</span>}
+            {lang === 'es' && <span>{dossierMeta.titleEs}</span>}
+            {lang === 'hi' && <span>{dossierMeta.titleHi}</span>}
+          </a>
+        </p>
+      )}
+
+      <h1 class="article-title">{article.data.title}</h1>
+
+      <p class="article-subtitle">{article.data.description}</p>
+    </header>
+
+    <!-- Body grid: table of contents + text -->
+    <div class="article-body-grid">
+      <aside class="article-toc-aside">
+        <details class="article-toc" id="article-toc" open>
+          <summary>
+            {lang === 'en' && <span>Contents</span>}
+            {lang === 'fr' && <span>Sommaire</span>}
+            {lang === 'zh' && <span>目录</span>}
+            {lang === 'es' && <span>Contenido</span>}
+            {lang === 'hi' && <span>sūcī</span>}
+            <span class="toc-count">{toc.length}</span>
+          </summary>
+          <nav aria-label="Table of contents">
+            <ol class="toc-list">
+              {toc.map(h => (
+                <li><a href={`#${h.slug}`} data-target={h.slug}>{h.text}</a></li>
+              ))}
+            </ol>
+          </nav>
+        </details>
+
+        {dossierNav.length > 0 && dossierMeta && (
+          <details class="article-toc dossier-nav" id="dossier-nav" open>
+            <summary>
+              <L en="Parts of the dossier" fr="Volets du dossier" zh="专题各篇" es="Partes del dosier" hi="saṅgraha ke bhāg" />
+              <span class="toc-count">{dossierNav.length}</span>
+            </summary>
+            <nav aria-label="Dossier">
+              <ol class="toc-list dossier-nav-list">
+                {dossierNav.map(item => (
+                  <>
+                    {item.startsAct && <li class="dossier-nav-act"><L en={item.startsAct.titleEn} fr={item.startsAct.titleFr} zh={item.startsAct.titleZh} es={item.startsAct.titleEs} hi={item.startsAct.titleHi} /></li>}
+                    <li>
+                      <a href={articleHref(item.pair)} class={item.current ? 'active' : undefined} aria-current={item.current ? 'page' : undefined}>
+                        <span class="dossier-nav-n">{item.n}</span> <L {...item.title as any} />
+                      </a>
+                    </li>
+                  </>
+                ))}
+              </ol>
+            </nav>
+          </details>
+        )}
+      </aside>
+
+      <main class="article-main" id="article-main-body">
+        <div class="article-content">
+          <Content />
+        </div>
+      </main>
+    </div>
+
+    <!-- Pagination -->
+    <footer class="article-footer-nav">
+      {related.length > 0 && (
+        <section class="related" aria-labelledby="related-title">
+          <h2 class="related-title" id="related-title"><L en="Further reading" fr="Pour prolonger" zh="延伸阅读" es="Para seguir leyendo" hi="आगे पढ़िए" /></h2>
+          <div class="related-grid">
+            {related.map(a => (
+              <a class="related-card" href={articleHref(a.data.pair)}>
+                <span class="related-card-title"><L {...titleIn(a) as any} /></span>
+                <span class="related-card-desc"><L {...descIn(a) as any} /></span>
+                {a.data.tags && <span class="related-card-tags">{a.data.tags.slice(0, 3).join(' · ')}</span>}
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <div class="pagination-grid">
+        {prevEn ? (
+          <a href={articleHref(prevEn.data.pair)} class="pagination-card prev-card">
+            <span class="pagination-label">
+              ← {lang === 'en' && <span>{dossierId ? 'Previous part' : 'Previous essay'}</span>}
+              {lang === 'fr' && <span>{dossierId ? 'Volet précédent' : 'Essai précédent'}</span>}
+              {lang === 'zh' && <span>{dossierId ? '上一篇' : '上一篇文章'}</span>}
+              {lang === 'es' && <span>{dossierId ? 'Parte anterior' : 'Ensayo anterior'}</span>}
+              {lang === 'hi' && <span>{dossierId ? 'pichlā bhāg' : 'pichlā nibandh'}</span>}
+            </span>
+            <span class="pagination-title"><L {...titleIn(prevEn) as any} /></span>
+          </a>
+        ) : <div />}
+
+        {nextEn ? (
+          <a href={articleHref(nextEn.data.pair)} class="pagination-card next-card">
+            <span class="pagination-label">
+              {lang === 'en' && <span>{dossierId ? 'Next part' : 'Next essay'}</span>}
+              {lang === 'fr' && <span>{dossierId ? 'Volet suivant' : 'Essai suivant'}</span>}
+              {lang === 'zh' && <span>{dossierId ? '下一篇' : '下一篇文章'}</span>}
+              {lang === 'es' && <span>{dossierId ? 'Parte siguiente' : 'Ensayo siguiente'}</span>}
+              {lang === 'hi' && <span>{dossierId ? 'aglā bhāg' : 'aglā nibandh'}</span>} →
+            </span>
+            <span class="pagination-title"><L {...titleIn(nextEn) as any} /></span>
+          </a>
+        ) : <div />}
+      </div>
+
+      <div class="back-top-wrapper">
+        <button type="button" id="back-top-btn" class="back-top-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          {lang === 'en' && <span>Back to top</span>}
+          {lang === 'fr' && <span>Haut de page</span>}
+          {lang === 'zh' && <span>回到顶部</span>}
+          {lang === 'es' && <span>Volver arriba</span>}
+          {lang === 'hi' && <span>ūpar jāyeṁ</span>}
+        </button>
+      </div>
+    </footer>
+  </div>
+</BaseLayout>
+
+<script>
+  function initArticlePage() {
+    const header = document.querySelector('.site-header');
+    const headerOffset = () => (header ? header.getBoundingClientRect().height + 24 : 80);
+
+    // Anchor links (table of contents and in-text) scroll below the sticky header
+    document.querySelectorAll('.article-toc a[href^="#"], .article-content a[href^="#"]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const hash = link.getAttribute('href');
+        if (!hash || hash === '#') return;
+        const id = hash.slice(1);
+        const activeContent = document.querySelector('.article-content');
+        if (!activeContent) return;
+        const target = activeContent.querySelector(`#${CSS.escape(id)}`);
+        if (target) {
+          e.preventDefault();
+          const top = target.getBoundingClientRect().top + window.scrollY - headerOffset();
+          window.scrollTo({ top, behavior: 'smooth' });
+          history.replaceState(null, '', hash);
+        }
+      });
+    });
+
+    // Arriving with a #section (e.g. from the search): scroll below the sticky header.
+    if (location.hash.length > 1) {
+      const id = decodeURIComponent(location.hash.slice(1));
+      // After load (fonts and images settle the layout); 'instant' because the page has smooth scrolling.
+      const go = () => {
+        const target = document.querySelector('.article-content')?.querySelector(`#${CSS.escape(id)}`);
+        if (target) window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - headerOffset(), behavior: 'instant' });
+      };
+      if (document.readyState === 'complete') setTimeout(go, 0);
+      else window.addEventListener('load', () => setTimeout(go, 0), { once: true });
+    }
+
+    // Highlight the current section in the table of contents
+    const tocLinks = Array.from(document.querySelectorAll('.article-toc a[data-target]')) as HTMLAnchorElement[];
+    let observer: IntersectionObserver | null = null;
+
+    function observeActiveContent() {
+      observer?.disconnect();
+      const activeContent = document.querySelector('.article-content');
+      if (!activeContent || tocLinks.length === 0) return;
+      const sections = Array.from(activeContent.querySelectorAll('h2[id]')) as HTMLElement[];
+      if (sections.length === 0) return;
+
+      const setActive = (id: string) => {
+        tocLinks.forEach(a => a.classList.toggle('active', a.dataset.target === id));
+      };
+
+      observer = new IntersectionObserver(entries => {
+        const visible = entries.filter(en => en.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+        if (visible.length > 0) {
+          setActive((visible[0].target as HTMLElement).id);
+        }
+      }, { rootMargin: `-${headerOffset()}px 0px -60% 0px`, threshold: 0 });
+
+      sections.forEach(s => observer!.observe(s));
+      setActive(sections[0].id);
+    }
+
+    observeActiveContent();
+
+    // Collapse the table of contents by default on narrow screens
+    const toc = document.getElementById('article-toc') as HTMLDetailsElement | null;
+    const dossierNavEl = document.getElementById('dossier-nav') as HTMLDetailsElement | null;
+    if (window.matchMedia('(max-width: 1099px)').matches) {
+      if (toc) toc.open = false;
+      if (dossierNavEl) dossierNavEl.open = false;
+    }
+
+    // Font scaler
+    const fontDecrease = document.getElementById('font-decrease');
+    const fontIncrease = document.getElementById('font-increase');
+    const scaleIndicator = document.getElementById('font-scale-indicator');
+    let currentScale = parseFloat(localStorage.getItem('midrash-font-scale') || '1.0');
+    updateFontScale(currentScale);
+
+    fontDecrease?.addEventListener('click', () => {
+      if (currentScale > 0.85) updateFontScale(currentScale - 0.1);
+    });
+    fontIncrease?.addEventListener('click', () => {
+      if (currentScale < 1.35) updateFontScale(currentScale + 0.1);
+    });
+
+    function updateFontScale(scale: number) {
+      currentScale = Math.round(scale * 10) / 10;
+      localStorage.setItem('midrash-font-scale', currentScale.toString());
+      if (scaleIndicator) scaleIndicator.textContent = `${Math.round(currentScale * 100)}%`;
+      document.querySelectorAll('.article-content').forEach(c => {
+        (c as HTMLElement).style.fontSize = `${currentScale}rem`;
+      });
+    }
+
+    // Copy link
+    const shareBtn = document.getElementById('share-btn');
+    shareBtn?.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+        const label = document.getElementById('share-text');
+        if (label && !label.dataset.label) {
+          label.dataset.label = label.textContent ?? '';
+          label.textContent = label.dataset.copied ?? '';
+          setTimeout(() => {
+            label.textContent = label.dataset.label ?? '';
+            delete label.dataset.label;
+          }, 2000);
+        }
+      } catch (err) {
+        console.error('Failed to copy', err);
+      }
+    });
+
+    // Back to top
+    document.getElementById('back-top-btn')?.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  document.addEventListener('astro:page-load', initArticlePage);
+  initArticlePage();
+</script>
+
+<style>
+  .article-layout {
+    padding-top: var(--space-xl);
+    padding-bottom: var(--space-2xl);
+  }
+
+  /* Reading Toolbar */
+  .reading-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    margin-bottom: var(--space-xl);
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--border-light);
+  }
+
+  .back-home-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+  .back-home-btn:hover { color: var(--accent); }
+
+  .toolbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+  }
+
+  .font-scaler {
+    display: inline-flex;
+    align-items: center;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 0.15rem 0.35rem;
+    font-size: 0.78rem;
+  }
+
+  .scale-btn {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    transition: color 0.15s ease, background 0.15s ease;
+  }
+  .scale-btn:hover { color: var(--text); background: var(--bg-muted); }
+
+  .scale-indicator {
+    padding: 0 0.35rem;
+    color: var(--text-muted);
+    font-size: 0.72rem;
+    font-weight: 500;
+  }
+
+  .share-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 0.35rem 0.65rem;
+    font-family: var(--font-body);
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .share-btn:hover { border-color: var(--text-secondary); color: var(--text); }
+
+  /* Article Header */
+  .article-header {
+    margin-bottom: var(--space-xl);
+    padding-bottom: var(--space-xl);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .header-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .meta-item {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .badge-link { text-decoration: none; }
+  .badge-visual {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: transparent;
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .meta-item { display: inline-flex; align-items: center; gap: 0.3rem; }
+  .dossier-context .glyph { margin-right: 0.4rem; }
+
+  /* Dossier navigator in the sidebar */
+  .dossier-nav { margin-top: var(--space-md); }
+  .dossier-nav-list a { display: flex; gap: 0.45rem; align-items: baseline; }
+  .dossier-nav-n {
+    flex-shrink: 0;
+    min-width: 1.3rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    text-align: right;
+  }
+  .dossier-nav-act {
+    margin: var(--space-sm) 0 0.2rem;
+    padding-left: 0.5rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+  }
+
+  /* Further reading */
+  .related { margin-bottom: var(--space-xl); }
+  .related-title { font-size: 1.25rem; margin-bottom: var(--space-md); }
+  .related-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    gap: var(--space-md);
+  }
+  .related-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: var(--space-md);
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.2s ease;
+  }
+  .related-card:hover { border-color: var(--accent); }
+  .related-card-title { font-family: var(--font-heading); font-weight: 600; line-height: 1.3; }
+  .related-card-desc { font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5; }
+  .related-card-tags { margin-top: auto; font-size: 0.7rem; color: var(--text-muted); letter-spacing: 0.02em; }
+  .badge-link:hover { filter: brightness(0.95); }
+
+  .dossier-context {
+    margin: 0 0 var(--space-sm);
+    font-size: 0.9rem;
+    font-family: var(--font-heading);
+    font-style: italic;
+  }
+  .dossier-context a { color: var(--text-secondary); text-decoration: none; }
+  .dossier-context a:hover { color: var(--accent); }
+
+  .article-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.18;
+    margin-bottom: var(--space-md);
+    letter-spacing: -0.025em;
+  }
+
+  .article-subtitle {
+    font-size: 1.15rem;
+    color: var(--text-secondary);
+    font-family: var(--font-heading);
+    font-style: italic;
+    line-height: 1.65;
+    margin: 0;
+  }
+
+  /* Body grid */
+  .article-body-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .article-toc {
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: var(--space-sm) var(--space-md);
+    font-size: 0.86rem;
+  }
+
+  .article-toc summary {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-muted);
+    list-style: none;
+    padding: 0.35rem 0;
+  }
+  .article-toc summary::-webkit-details-marker { display: none; }
+  .article-toc summary::after {
+    content: '';
+    margin-left: auto;
+    width: 0.5rem;
+    height: 0.5rem;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.2s ease;
+  }
+  .article-toc[open] summary::after { transform: rotate(-135deg); }
+
+  .toc-count {
+    background: var(--bg-soft);
+    border-radius: 9999px;
+    padding: 0 0.5rem;
+    font-size: 0.7rem;
+  }
+
+  .toc-list {
+    list-style: none;
+    margin: var(--space-xs) 0 var(--space-xs);
+    padding: 0;
+  }
+  .toc-list li { margin: 0; }
+  .toc-list a {
+    display: block;
+    padding: 0.3rem 0.5rem;
+    border-left: 2px solid transparent;
+    color: var(--text-secondary);
+    text-decoration: none;
+    line-height: 1.4;
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+  }
+  .toc-list a:hover { color: var(--text); background: var(--bg-soft); }
+  .toc-list a.active { color: var(--accent); border-left-color: var(--accent); font-weight: 600; }
+
+  /* Wide screens: sticky sidebar on the right of the text */
+  @media (min-width: 1100px) {
+    .article-layout {
+      max-width: calc(var(--max-article) + 16rem + var(--space-xl));
+    }
+    .reading-toolbar,
+    .article-header,
+    .article-footer-nav {
+      max-width: var(--max-article);
+    }
+    .article-body-grid {
+      grid-template-columns: minmax(0, 1fr) 16rem;
+      gap: var(--space-xl);
+      align-items: start;
+    }
+    .article-toc-aside {
+      order: 2;
+      position: sticky;
+      top: calc(var(--header-height) + var(--space-md));
+      max-height: calc(100vh - var(--header-height) - var(--space-xl));
+      overflow-y: auto;
+    }
+    .article-main { order: 1; min-width: 0; }
+    .article-toc summary { pointer-events: none; }
+    .article-toc summary::after { display: none; }
+  }
+
+  /* Article Content */
+  .article-content {
+    line-height: 1.8;
+    color: var(--text);
+    transition: font-size 0.2s ease;
+  }
+  .article-content p {
+    margin-bottom: var(--space-lg);
+    font-size: 1.05rem;
+  }
+  .article-content h2 {
+    font-size: 1.6rem;
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--border-light);
+    scroll-margin-top: calc(var(--header-height) + var(--space-md));
+  }
+  .article-content h3 {
+    font-size: 1.25rem;
+    scroll-margin-top: calc(var(--header-height) + var(--space-md));
+  }
+
+  /* Pagination Footer */
+  .article-footer-nav {
+    margin-top: var(--space-2xl);
+    padding-top: var(--space-xl);
+    border-top: 1px solid var(--border);
+  }
+
+  .pagination-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-lg);
+    margin-bottom: var(--space-xl);
+  }
+
+  .pagination-card {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-lg);
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    transition: all 0.2s ease;
+    box-shadow: var(--shadow-sm);
+  }
+  .pagination-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  .next-card { text-align: right; }
+
+  .pagination-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: var(--space-2xs);
+  }
+
+  .pagination-title {
+    font-family: var(--font-heading);
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.35;
+  }
+
+  .back-top-wrapper { display: flex; justify-content: center; }
+
+  .back-top-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.5rem 1rem;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: 9999px;
+    font-family: var(--font-body);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .back-top-btn:hover { background: var(--bg-muted); color: var(--text); }
+
+  @media (max-width: 640px) {
+    .article-title { font-size: 1.85rem; }
+    .pagination-grid { grid-template-columns: 1fr; }
+    .next-card { text-align: left; }
+  }
+</style>

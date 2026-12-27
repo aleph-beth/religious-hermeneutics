@@ -218,3 +218,9 @@ export function readingTime(bodyText: string | undefined): number {
   const wordCount = bodyText.replace(/<[^>]*>/g, '').trim().split(/\s+/).length;
   return Math.max(2, Math.ceil(wordCount / 220));
 }
+
+/** Title and description of a dossier, keyed by language. */
+export const dossierTexts = (d: DossierMeta) => ({
+  title: { en: d.titleEn, fr: d.titleFr, zh: d.titleZh, es: d.titleEs, hi: d.titleHi },
+  desc: { en: d.descEn, fr: d.descFr, zh: d.descZh, es: d.descEs, hi: d.descHi },
+});

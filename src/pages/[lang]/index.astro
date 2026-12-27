@@ -1,0 +1,964 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import L from '../../components/L.astro';
+import Icon from '../../components/Icon.astro';
+import { dossiers, categories, readingTime, dossierCategories, dossierTexts } from '../../data/dossiers';
+import { featured, readingPaths, traditionFilters, ESSAYS_SHOWN } from '../../data/home';
+import { articleLinker, loadArticles, type Article } from '../../lib/articles';
+import { LANGS, SITE_META, homeOf, type Lang } from '../../lib/i18n';
+
+export const getStaticPaths = () => LANGS.map(lang => ({ params: { lang } }));
+
+const lang = Astro.params.lang as Lang;
+const home = homeOf(lang);
+const all = await loadArticles();
+const articleHref = articleLinker(all, lang);
+const { en: enArticles, fr: frArticles, zh: zhArticles, es: esArticles, hi: hiArticles } = all;
+const frOf = (pair: string) => frArticles.find(a => a.data.pair === pair);
+const zhOf = (pair: string) => zhArticles.find(a => a.data.pair === pair);
+const esOf = (pair: string) => esArticles.find(a => a.data.pair === pair);
+const hiOf = (pair: string) => hiArticles.find(a => a.data.pair === pair);
+const enOf = (pair: string) => enArticles.find(a => a.data.pair === pair);
+
+const totalArticlesCount = enArticles.length;
+
+/** Title, description, reading time in the five languages (EN when not translated). */
+function texts(a: Article) {
+  const p = a.data.pair;
+  const tr = { fr: frOf(p), zh: zhOf(p), es: esOf(p), hi: hiOf(p) };
+  return {
+    title: { en: a.data.title, fr: tr.fr?.data.title, zh: tr.zh?.data.title, es: tr.es?.data.title, hi: tr.hi?.data.title },
+    desc: { en: a.data.description || '', fr: tr.fr?.data.description, zh: tr.zh?.data.description, es: tr.es?.data.description, hi: tr.hi?.data.description },
+    minutes: {
+      en: readingTime(a.body), fr: readingTime((tr.fr || a).body), zh: readingTime((tr.zh || a).body),
+      es: readingTime((tr.es || a).body), hi: readingTime((tr.hi || a).body),
+    },
+  };
+}
+const searchText = (a: Article) => {
+  const t = texts(a);
+  return [t.title.en, t.title.fr, t.title[lang], t.desc[lang] ?? t.desc.en, ...(a.data.tags || [])].filter(Boolean).join(' ');
+};
+const sumMinutes = (ms: ReturnType<typeof texts>['minutes'][]) => ({
+  en: ms.reduce((s, m) => s + m.en, 0), fr: ms.reduce((s, m) => s + m.fr, 0), zh: ms.reduce((s, m) => s + m.zh, 0),
+  es: ms.reduce((s, m) => s + m.es, 0), hi: ms.reduce((s, m) => s + m.hi, 0),
+});
+
+// ---- Dossiers: several parts; investigations: a dossier with a single part so far
+const dossierCards = Object.entries(dossiers).map(([id, meta]) => {
+  const parts = enArticles
+    .filter(a => a.data.dossier === id)
+    .sort((a, b) => (a.data.order || 0) - (b.data.order || 0));
+  const cats = dossierCategories(parts);
+  const traditions = [...new Set(parts.flatMap(p => p.data.traditions || []))];
+  const latest = parts.reduce((d, a) => ((a.data.date || '') > d ? a.data.date || '' : d), '');
+  const searchable = [meta.titleEn, meta.titleFr, dossierTexts(meta).title[lang], dossierTexts(meta).desc[lang], ...parts.map(searchText)]
+    .join(' ').toLowerCase();
+  const minutes = sumMinutes(parts.map(p => texts(p).minutes));
+  const { title, desc } = dossierTexts(meta);
+  const preview = parts.slice(0, 3).map(p => texts(p).title);
+  return { id, meta, title, desc, parts, cats, traditions, latest, searchable, minutes, preview };
+}).filter(d => d.parts.length > 0).sort((a, b) => b.latest.localeCompare(a.latest));
+
+const multiPart = dossierCards.filter(d => d.parts.length > 1);
+const investigations = dossierCards.filter(d => d.parts.length === 1);
+
+/** Kind of illustration an article carries: a timeline for tools and chronologies, a diagram otherwise. */
+const visualKind = (a: Article) => (a.data.format === 'tool' ? 'timeline' : 'diagram') as 'timeline' | 'diagram';
+const visualLabel = {
+  timeline: { en: 'Timeline', fr: 'Frise', zh: '时间轴', es: 'Cronograma', hi: 'samay-rekhā' },
+  diagram: { en: 'Diagram', fr: 'Schéma', zh: '图示', es: 'Esquema', hi: 'ārekh' },
+};
+
+// ---- Essays (standalone) and tools
+const essays = enArticles
+  .filter(a => !a.data.dossier && a.data.format !== 'tool')
+  .sort((a, b) => (b.data.date || '').localeCompare(a.data.date || ''));
+const tools = enArticles
+  .filter(a => a.data.format === 'tool')
+  .sort((a, b) => (a.data.title).localeCompare(b.data.title));
+
+/** One entry of the essays grid: an essay, or an investigation shown as its first part. */
+type LibItem = {
+  kind: 'essay' | 'investigation';
+  href: string;
+  title: Record<string, string | undefined>;
+  desc: Record<string, string | undefined>;
+  minutes: Record<string, number>;
+  cats: typeof categories;
+  traditions: string[];
+  date: string;
+  searchable: string;
+  visual?: 'timeline' | 'diagram';
+};
+const libItems: LibItem[] = [
+  ...essays.map(a => {
+    const t = texts(a);
+    return {
+      kind: 'essay' as const, href: articleHref(a.data.pair), ...t,
+      cats: categories.filter(c => c.id === a.data.category), traditions: a.data.traditions || [],
+      date: a.data.date || '', searchable: searchText(a).toLowerCase(),
+      visual: a.data.hasVisuals ? visualKind(a) : undefined,
+    };
+  }),
+  ...investigations.map(d => ({
+    kind: 'investigation' as const, href: `${home}dossiers/${d.id}/`, title: d.title, desc: d.desc, minutes: d.minutes,
+    cats: d.cats, traditions: d.traditions, date: d.latest, searchable: d.searchable,
+  })),
+].sort((a, b) => b.date.localeCompare(a.date));
+
+// ---- Featured piece and reading paths
+const featuredDossier = featured.kind === 'dossier' ? dossierCards.find(d => d.id === featured.id) : undefined;
+const featuredArticle = featured.kind === 'article' ? enOf(featured.id) : undefined;
+const featuredData = featuredDossier
+  ? {
+      title: featuredDossier.title, desc: featuredDossier.desc, minutes: featuredDossier.minutes, cats: featuredDossier.cats,
+      icon: featuredDossier.meta.icon, parts: featuredDossier.parts.length,
+      href: `${home}dossiers/${featuredDossier.id}/`, start: articleHref(featuredDossier.parts[0].data.pair),
+    }
+  : featuredArticle
+    ? {
+        ...texts(featuredArticle), cats: categories.filter(c => c.id === featuredArticle.data.category), icon: '', parts: 0,
+        href: articleHref(featuredArticle.data.pair), start: articleHref(featuredArticle.data.pair),
+      }
+    : undefined;
+
+const paths = readingPaths.map(p => ({
+  ...p,
+  articles: p.steps.map(enOf).filter((a): a is Article => Boolean(a)).map(a => ({ pair: a.data.pair, ...texts(a) })),
+}));
+const pathMinutes = (p: (typeof paths)[number]) => sumMinutes(p.articles.map(a => a.minutes));
+
+const catTitle = (c: (typeof categories)[number]) => ({ en: c.titleEn, fr: c.titleFr, zh: c.titleZh, es: c.titleEs, hi: c.titleHi });
+const minLabel = (m: Record<string, number>) => ({ en: `${m.en} min`, fr: `${m.fr} min`, zh: `${m.zh} 分钟`, es: `${m.es} min`, hi: `${m.hi} min` });
+const dataMinutes = (m: Record<string, number>) => ({ 'data-min-en': m.en, 'data-min-fr': m.fr, 'data-min-zh': m.zh, 'data-min-es': m.es, 'data-min-hi': m.hi });
+---
+
+<BaseLayout title={SITE_META[lang].title} description={SITE_META[lang].description} langs={[...LANGS]} jsonLd={{
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: 'Midrash',
+  description: SITE_META[lang].description,
+  inLanguage: lang,
+  url: new URL(Astro.url.pathname, Astro.site).href,
+}}>
+  <section class="hero container">
+    <div class="hero-content">
+      <div class="hero-badge-pill">
+        <span class="pulse-dot"></span>
+        {lang === 'en' && <span>{totalArticlesCount} essays · {dossierCards.length} dossiers · EN/FR/中文/ES/HI</span>}
+        {lang === 'fr' && <span>{totalArticlesCount} essais · {dossierCards.length} dossiers · FR/EN/中文/ES/HI</span>}
+        {lang === 'zh' && <span>{totalArticlesCount} 篇文章 · {dossierCards.length} 个专题 · 中文/EN/FR/ES/HI</span>}
+        {lang === 'es' && <span>{totalArticlesCount} ensayos · {dossierCards.length} dosieres · ES/EN/FR/中文/HI</span>}
+        {lang === 'hi' && <span>{totalArticlesCount} nibandh · {dossierCards.length} saṅgraha · HI/EN/FR/中文/ES</span>}
+      </div>
+
+      <h1 class="hero-title">
+        <L en="Hermeneutics and Reason in the Semitic World" fr="Herméneutique et raison dans le monde sémitique" zh="闪米特世界中的阐释学与理性" es="Hermenéutica y razón en el mundo semítico" hi="semītik duniyā meṁ vyākhyā aur tark" />
+      </h1>
+
+      <p class="hero-desc">
+        <L
+          en="Comparative readings across Jewish, Christian, and Islamic traditions under the gaze of midrash."
+          fr="Lectures comparées à travers les traditions juive, chrétienne et islamique sous le regard du midrash."
+          zh="以米德拉什的目光，对犹太、基督教与伊斯兰传统进行比较研究。"
+          es="Lecturas comparadas de las tradiciones judía, cristiana e islámica bajo la mirada del midrash."
+          hi="midrāś kī nigāh meṁ yahūdī, īsāī aur islāmī paramparāõ kī tulnātmak paṭhan."
+        />
+      </p>
+    </div>
+  </section>
+
+  {featuredData && (
+    <section class="featured container" aria-labelledby="featured-title">
+      <div class="featured-card">
+        <p class="section-kicker"><L en="Featured" fr="À la une" zh="重点推荐" es="Destacado" hi="mukhya" /></p>
+        <div class="card-meta">
+          {featuredData.parts > 1 && (
+            <span class="badge badge-dossier">
+              <L en={`Dossier · ${featuredData.parts} parts`} fr={`Dossier · ${featuredData.parts} volets`} zh={`专题 · ${featuredData.parts} 篇`} es={`Dosier · ${featuredData.parts} partes`} hi={`saṅgraha · ${featuredData.parts} bhāg`} />
+            </span>
+          )}
+          {featuredData.cats.map(c => <span class={`badge ${c.badgeClass}`}><L {...catTitle(c)} /></span>)}
+          <span class="reading-time"><Icon name="clock" size={12} /> <L {...minLabel(featuredData.minutes)} /></span>
+        </div>
+        <h2 class="featured-title" id="featured-title">
+          {featuredData.icon && <span class="card-icon glyph" aria-hidden="true">{featuredData.icon}</span>}
+          <L {...featuredData.title} />
+        </h2>
+        <p class="featured-desc"><L {...featuredData.desc} /></p>
+        <div class="featured-actions">
+          <a class="btn-primary" href={featuredData.start}>
+            <L en="Start with part 1" fr="Commencer au volet 1" zh="从第 1 篇开始" es="Empezar por la parte 1" hi="bhāg 1 se śurū kareṁ" /> →
+          </a>
+          {featuredData.parts > 1 && (
+            <a class="btn-secondary" href={featuredData.href}>
+              <L en="See the dossier" fr="Voir le dossier" zh="查看专题" es="Ver el dosier" hi="saṅgraha dekhiye" />
+            </a>
+          )}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="paths container" id="start" aria-labelledby="paths-title">
+    <header class="section-header">
+      <h2 class="section-title" id="paths-title"><L en="Where to start?" fr="Par où commencer ?" zh="从哪里开始？" es="¿Por dónde empezar?" hi="kahāṁ se śurū kareṁ?" /></h2>
+      <p class="category-desc"><L en="Three guided paths, three to four texts each." fr="Trois parcours guidés, de trois à quatre textes chacun." zh="三条导读路线，每条三到四篇。" es="Tres recorridos guiados, de tres a cuatro textos cada uno." hi="tīn nirdeśit mārg, har ek meṁ tīn se chār pāṭh." /></p>
+    </header>
+    <div class="paths-grid">
+      {paths.map(p => (
+        <article class="path-card">
+          <h3 class="path-title"><span class="card-icon glyph" aria-hidden="true">{p.icon}</span><L {...p.title} /></h3>
+          <p class="path-desc"><L {...p.desc} /></p>
+          <ol class="path-steps">
+            {p.articles.map(a => (
+              <li><a href={articleHref(a.pair)}><L {...a.title as any} /></a></li>
+            ))}
+          </ol>
+          <p class="path-meta"><Icon name="clock" size={12} /> <L {...minLabel(pathMinutes(p))} /></p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="articles container" id="library" aria-labelledby="library-title">
+    <header class="section-header">
+      <h2 class="section-title" id="library-title"><L en="The library" fr="La bibliothèque" zh="文库" es="La biblioteca" hi="pustakālay" /></h2>
+    </header>
+
+    <div class="search-box-wrapper">
+      <div class="search-input-group">
+        <Icon name="search" size={18} class="search-icon" />
+        <input
+          type="text"
+          id="article-search"
+          class="search-input"
+          placeholder="Rechercher un article, une racine, un concept (ex : Spinoza, Kafir, Médine…)"
+          data-placeholder-en="Search an article, a root, a concept (e.g. Spinoza, Kafir, Medina…)"
+          data-placeholder-fr="Rechercher un article, une racine, un concept (ex : Spinoza, Kafir, Médine…)"
+          data-placeholder-zh="搜索文章、词根或概念（例如：斯宾诺莎、Kafir、麦地那……）"
+          data-placeholder-es="Buscar un artículo, una raíz, un concepto (ej.: Spinoza, Kafir, Medina…)"
+          data-placeholder-hi="lekh, mūl yā avadhāṇā khojiye (jaise: Spinoza, Kafir, Madīnā…)"
+          aria-label="Rechercher des articles"
+        />
+        <button type="button" id="search-clear" class="search-clear-btn" aria-label="Effacer" style="display:none;"><Icon name="close" size={14} /></button>
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-tabs" id="filter-tabs" role="group" aria-label="Catégorie">
+          <button type="button" class="filter-tab active" data-filter="all"><L en="All" fr="Tout" zh="全部" es="Todo" hi="sab" /></button>
+          <button type="button" class="filter-tab" data-filter="dossiers"><L en="Dossiers" fr="Dossiers" zh="专题" es="Dosieres" hi="saṅgraha" /></button>
+          {categories.map(cat => (
+            <button type="button" class="filter-tab" data-filter={cat.id}><L {...catTitle(cat)} /></button>
+          ))}
+        </div>
+      </div>
+      <div class="filter-row">
+        <div class="filter-tabs filter-tabs-secondary" id="tradition-tabs" role="group" aria-label="Tradition">
+          <button type="button" class="filter-tab active" data-tradition="all"><L en="All traditions" fr="Toutes traditions" zh="全部传统" es="Todas las tradiciones" hi="sabhī paramparāeṁ" /></button>
+          {traditionFilters.map(t => (
+            <button type="button" class="filter-tab" data-tradition={t.id}><L {...t.title} /></button>
+          ))}
+        </div>
+        <label class="sort-control">
+          <span class="visually-hidden">Sort</span>
+          <select id="sort-select" class="sort-select" aria-label="Trier">
+            <option value="recent" data-label-en="Most recent" data-label-fr="Plus récents" data-label-zh="最新" data-label-es="Más recientes" data-label-hi="navīnatam">Plus récents</option>
+            <option value="time" data-label-en="Reading time" data-label-fr="Temps de lecture" data-label-zh="阅读时长" data-label-es="Tiempo de lectura" data-label-hi="paṭhan samay">Temps de lecture</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <!-- Multi-part dossiers -->
+    <div class="category-section" id="dossiers" data-block="dossiers">
+      <div class="category-header">
+        <div class="category-title-group">
+          <h3 class="block-title"><L en="Dossiers" fr="Dossiers" zh="专题" es="Dosieres" hi="saṅgraha" /></h3>
+          <span class="category-count" data-count>{multiPart.length}</span>
+        </div>
+        <p class="category-desc"><L en="Multi-part investigations, to be read in order." fr="Enquêtes en plusieurs volets, à lire dans l'ordre." zh="分多篇展开的专题调查，请按顺序阅读。" es="Investigaciones en varios capítulos, para leer en orden." hi="kai bhāgoṁ meṁ vibhājit anveṣaṇ, kram se paṛhiye." /></p>
+      </div>
+
+      <div class="card-grid" data-grid>
+        {multiPart.map(d => (
+          <article class="article-card dossier-card-item lib-card" data-kind="dossier" data-searchable={d.searchable}
+            data-cats={d.cats.map(c => c.id).join(' ')} data-trads={d.traditions.join(' ')} data-date={d.latest} {...dataMinutes(d.minutes)}>
+            <a href={`${home}dossiers/${d.id}/`} class="card-inner">
+              <div class="card-meta">
+                <span class="badge badge-dossier"><L en={`${d.parts.length} parts`} fr={`${d.parts.length} volets`} zh={`${d.parts.length} 篇`} es={`${d.parts.length} partes`} hi={`${d.parts.length} bhāg`} /></span>
+                {d.cats.map(c => <span class={`badge ${c.badgeClass}`}><L {...catTitle(c)} /></span>)}
+                <span class="reading-time"><Icon name="clock" size={12} /> <L {...minLabel(d.minutes)} /></span>
+              </div>
+              <h4 class="card-title"><span class="card-icon glyph" aria-hidden="true">{d.meta.icon}</span><L {...d.title} /></h4>
+              <p class="card-desc"><L {...d.desc} /></p>
+              <ol class="card-preview">
+                {d.preview.map(t => <li><L {...t as any} /></li>)}
+                {d.parts.length > 3 && (
+                  <li class="card-preview-more">
+                    <L en={`and ${d.parts.length - 3} more parts`} fr={`et ${d.parts.length - 3} autres volets`} zh={`另有 ${d.parts.length - 3} 篇`} es={`y ${d.parts.length - 3} partes más`} hi={`aur ${d.parts.length - 3} bhāg`} />
+                    {d.meta.acts && <> · <L en={`${d.meta.acts.length} acts`} fr={`${d.meta.acts.length} actes`} zh={`${d.meta.acts.length} 幕`} es={`${d.meta.acts.length} actos`} hi={`${d.meta.acts.length} aṅk`} /></>}
+                  </li>
+                )}
+              </ol>
+              <div class="card-footer">
+                <span class="card-cta">
+                  <L en="Open the dossier" fr="Ouvrir le dossier" zh="打开专题" es="Abrir el dosier" hi="saṅgraha kholiye" />
+                  <Icon name="arrow-right" class="cta-arrow" />
+                </span>
+              </div>
+            </a>
+          </article>
+        ))}
+      </div>
+    </div>
+
+    <!-- Essays and investigations -->
+    <div class="category-section" id="essays" data-block="essays">
+      <div class="category-header">
+        <div class="category-title-group">
+          <h3 class="block-title"><L en="Essays and investigations" fr="Essais et enquêtes" zh="文章与专题调查" es="Ensayos e investigaciones" hi="nibandh aur anveṣaṇ" /></h3>
+          <span class="category-count" data-count>{libItems.length}</span>
+        </div>
+        <p class="category-desc"><L en="Standalone essays, and investigations whose first part is out." fr="Essais autonomes, et enquêtes dont le premier volet est paru." zh="独立文章，以及已发表第一篇的专题调查。" es="Ensayos independientes e investigaciones cuya primera parte ya se publicó." hi="svatantra nibandh, aur ve anveṣaṇ jinkā pahlā bhāg prakāśit ho chukā hai." /></p>
+      </div>
+
+      <div class="card-grid" data-grid data-limit={ESSAYS_SHOWN}>
+        {libItems.map((item, i) => (
+          <article hidden={i >= ESSAYS_SHOWN} class={`article-card lib-card${item.kind === 'investigation' ? ' investigation-card' : ''}`} data-kind={item.kind} data-searchable={item.searchable}
+            data-cats={item.cats.map(c => c.id).join(' ')} data-trads={item.traditions.join(' ')} data-date={item.date} {...dataMinutes(item.minutes)}>
+            <a href={item.href} class="card-inner">
+              <div class="card-meta">
+                {item.kind === 'investigation' && (
+                  <span class="badge badge-investigation"><L en="Ongoing investigation · Part 1" fr="Enquête en cours · Volet 1" zh="进行中的调查 · 第 1 篇" es="Investigación en curso · Parte 1" hi="jārī anveṣaṇ · bhāg 1" /></span>
+                )}
+                {item.cats.map(c => <span class={`badge ${c.badgeClass}`}><L {...catTitle(c)} /></span>)}
+                {item.visual && <span class="badge badge-visual"><Icon name={item.visual} size={12} /> <L {...visualLabel[item.visual]} /></span>}
+                <span class="reading-time"><Icon name="clock" size={12} /> <L {...minLabel(item.minutes)} /></span>
+              </div>
+              <h4 class="card-title"><L {...item.title as any} /></h4>
+              <p class="card-desc"><L {...item.desc as any} /></p>
+              <div class="card-footer">
+                <span class="card-cta">
+                  {item.kind === 'investigation'
+                    ? <L en="Open the investigation" fr="Ouvrir l'enquête" zh="打开调查" es="Abrir la investigación" hi="anveṣaṇ kholiye" />
+                    : <L en="Read the essay" fr="Lire l'essai" zh="阅读文章" es="Leer el ensayo" hi="nibandh paṛhiye" />}
+                  <Icon name="arrow-right" class="cta-arrow" />
+                </span>
+              </div>
+            </a>
+          </article>
+        ))}
+      </div>
+      <div class="show-more-wrapper">
+        <button type="button" class="show-more-btn" data-show-more aria-expanded="false">
+          <span class="show-more-label"><L en="Show all" fr="Tout afficher" zh="显示全部" es="Mostrar todo" hi="sab dikhāeṁ" /> (<span data-total></span>)</span>
+          <span class="show-less-label"><L en="Show less" fr="Réduire" zh="收起" es="Mostrar menos" hi="kam dikhāeṁ" /></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="empty-search" class="empty-search-box" style="display:none;">
+      <div class="empty-search-icon"><Icon name="search" size={32} /></div>
+      <h3><L en="No essays found" fr="Aucun essai trouvé" zh="未找到文章" es="No se encontraron ensayos" hi="koī nibandh nahīṁ milā" /></h3>
+      <p><L en="Try another search term or filter." fr="Essayez un autre terme ou un autre filtre." zh="请尝试其他搜索词或筛选。" es="Prueba con otro término de búsqueda u otro filtro." hi="kripayā anya khoj śabd yā anya philṭar āzmāyeṁ." /></p>
+      <button type="button" id="reset-search-btn" class="reset-search-btn"><L en="Reset search" fr="Réinitialiser la recherche" zh="重置搜索" es="Restablecer búsqueda" hi="khoj rīseṭ kareṁ" /></button>
+    </div>
+  </section>
+
+  <section class="tools container" id="tools" aria-labelledby="tools-title">
+    <header class="section-header">
+      <h2 class="section-title" id="tools-title"><L en="Reference & tools" fr="Repères & outils" zh="参考与工具" es="Referencias y herramientas" hi="sandarbh aur upkaraṇ" /></h2>
+      <p class="category-desc"><L en="Method sheet, chronologies and bibliography: to keep at hand while reading." fr="Fiche méthode, chronologies et bibliographie : à garder sous la main pendant la lecture." zh="方法页、年表与书目：阅读时随手可查。" es="Hoja metodológica, cronologías y bibliografía: para tener a mano durante la lectura." hi="vidhi patra, kālakram aur granthasūchī: paṛhte samay pās rakhiye." /></p>
+    </header>
+    <div class="tools-grid">
+      {tools.map(a => {
+        const t = texts(a);
+        return (
+          <a class="tool-card" href={articleHref(a.data.pair)}>
+            <span class="tool-title"><L {...t.title as any} /></span>
+            <span class="tool-desc"><L {...t.desc as any} /></span>
+            <span class="tool-meta"><Icon name="clock" size={12} /> <L {...minLabel(t.minutes)} />{a.data.hasVisuals && <> · <Icon name={visualKind(a)} size={12} /> <L {...visualLabel[visualKind(a)]} /></>}</span>
+          </a>
+        );
+      })}
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  const CATEGORY_HASHES = ['hermeneutics', 'etymology', 'philosophy', 'cultural', 'dossiers'];
+
+  function initLibrary() {
+    const library = document.getElementById('library');
+    if (!library || library.dataset.ready) return;
+    library.dataset.ready = '1';
+    const searchInput = document.getElementById('article-search') as HTMLInputElement | null;
+    const clearBtn = document.getElementById('search-clear');
+    const catTabs = library.querySelectorAll<HTMLElement>('[data-filter]');
+    const tradTabs = library.querySelectorAll<HTMLElement>('[data-tradition]');
+    const sortSelect = document.getElementById('sort-select') as HTMLSelectElement | null;
+    const blocks = library.querySelectorAll<HTMLElement>('[data-block]');
+    const emptyState = document.getElementById('empty-search');
+    const resetBtn = document.getElementById('reset-search-btn');
+
+    const state = { cat: 'all', trad: 'all', q: '', sort: 'recent', expanded: false };
+    const lang = () => document.documentElement.getAttribute('data-lang') || 'fr';
+
+    function matches(card: HTMLElement) {
+      const kind = card.dataset.kind;
+      const cats = (card.dataset.cats || '').split(' ');
+      const trads = (card.dataset.trads || '').split(' ');
+      if (state.q && !(card.dataset.searchable || '').includes(state.q)) return false;
+      if (state.cat === 'dossiers' && kind === 'essay') return false;
+      if (state.cat !== 'all' && state.cat !== 'dossiers' && !cats.includes(state.cat)) return false;
+      if (state.trad !== 'all' && !trads.includes(state.trad)) return false;
+      return true;
+    }
+
+    function sortGrid(grid: HTMLElement) {
+      const cards = Array.from(grid.querySelectorAll<HTMLElement>('.lib-card'));
+      const l = lang();
+      cards.sort((a, b) => state.sort === 'time'
+        ? Number(a.getAttribute(`data-min-${l}`)) - Number(b.getAttribute(`data-min-${l}`))
+        : (b.dataset.date || '').localeCompare(a.dataset.date || ''));
+      cards.forEach(c => grid.appendChild(c));
+    }
+
+    function apply() {
+      let visibleTotal = 0;
+      blocks.forEach(block => {
+        const grid = block.querySelector<HTMLElement>('[data-grid]')!;
+        sortGrid(grid);
+        const limit = Number(grid.dataset.limit || 0);
+        let n = 0;
+        grid.querySelectorAll<HTMLElement>('.lib-card').forEach(card => {
+          const ok = matches(card);
+          if (ok) n++;
+          card.hidden = !ok || (limit > 0 && !state.expanded && n > limit);
+        });
+        visibleTotal += n;
+        block.hidden = n === 0;
+        const count = block.querySelector('[data-count]');
+        if (count) count.textContent = String(n);
+        const more = block.querySelector<HTMLElement>('[data-show-more]');
+        if (more) {
+          more.parentElement!.hidden = !(limit > 0 && n > limit);
+          more.setAttribute('aria-expanded', String(state.expanded));
+          more.classList.toggle('expanded', state.expanded);
+          const total = more.querySelector('[data-total]');
+          if (total) total.textContent = String(n);
+        }
+      });
+      if (emptyState) emptyState.style.display = visibleTotal === 0 ? 'block' : 'none';
+      if (clearBtn) clearBtn.style.display = state.q ? 'inline-flex' : 'none';
+    }
+
+    function setTab(tabs: NodeListOf<HTMLElement>, attr: string, value: string) {
+      tabs.forEach(t => t.classList.toggle('active', t.getAttribute(attr) === value));
+    }
+
+    searchInput?.addEventListener('input', () => { state.q = searchInput.value.toLowerCase().trim(); apply(); });
+    clearBtn?.addEventListener('click', () => { if (searchInput) searchInput.value = ''; state.q = ''; apply(); });
+    resetBtn?.addEventListener('click', () => {
+      if (searchInput) searchInput.value = '';
+      Object.assign(state, { cat: 'all', trad: 'all', q: '' });
+      setTab(catTabs, 'data-filter', 'all');
+      setTab(tradTabs, 'data-tradition', 'all');
+      apply();
+    });
+    catTabs.forEach(tab => tab.addEventListener('click', () => {
+      state.cat = tab.getAttribute('data-filter') || 'all';
+      setTab(catTabs, 'data-filter', state.cat);
+      apply();
+    }));
+    tradTabs.forEach(tab => tab.addEventListener('click', () => {
+      state.trad = tab.getAttribute('data-tradition') || 'all';
+      setTab(tradTabs, 'data-tradition', state.trad);
+      apply();
+    }));
+    sortSelect?.addEventListener('change', () => { state.sort = sortSelect.value; apply(); });
+    library.querySelectorAll('[data-show-more]').forEach(btn => btn.addEventListener('click', () => {
+      state.expanded = !state.expanded;
+      apply();
+    }));
+
+    // Links such as /fr/#etymology (header, footer) open the library filtered on that category
+    function fromHash() {
+      const h = decodeURIComponent(location.hash.slice(1));
+      if (!h) return;
+      if (!CATEGORY_HASHES.includes(h)) {
+        // Cards were just collapsed: scroll again to the anchor (e.g. #tools)
+        document.getElementById(h)?.scrollIntoView({ block: 'start' });
+        return;
+      }
+      state.cat = h;
+      setTab(catTabs, 'data-filter', h);
+      apply();
+      library!.scrollIntoView({ block: 'start' });
+    }
+    window.addEventListener('hashchange', fromHash);
+
+    // Labels of the sort menu follow the language of the page
+    function localize() {
+      const l = lang();
+      sortSelect?.querySelectorAll('option').forEach(o => { o.textContent = o.getAttribute(`data-label-${l}`) || o.textContent; });
+      if (searchInput) searchInput.placeholder = searchInput.getAttribute(`data-placeholder-${l}`) || searchInput.placeholder;
+    }
+    apply();
+    localize();
+    fromHash();
+  }
+
+  document.addEventListener('astro:page-load', initLibrary);
+  initLibrary();
+</script>
+
+<style>
+  .hero {
+    padding-top: var(--space-2xl);
+    padding-bottom: var(--space-xl);
+  }
+
+  .hero-content { max-width: 44rem; }
+
+  .hero-badge-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.85rem;
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: 9999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-md);
+  }
+
+  .pulse-dot {
+    width: 7px;
+    height: 7px;
+    background-color: var(--accent);
+    border-radius: 50%;
+    display: inline-block;
+    box-shadow: 0 0 0 3px var(--accent-soft);
+  }
+
+  .hero-title {
+    font-size: 2.85rem;
+    font-weight: 700;
+    margin-bottom: var(--space-md);
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+  }
+
+  .hero-desc {
+    font-size: 1.15rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: var(--space-xl);
+    font-family: var(--font-heading);
+    font-style: italic;
+  }
+
+  .hero-method {
+    margin: calc(-1 * var(--space-md)) 0 var(--space-xl);
+    font-size: 0.92rem;
+  }
+
+  .hero-method a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s ease;
+  }
+
+  .hero-method a:hover {
+    border-bottom-color: var(--accent);
+  }
+
+  .search-box-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    margin-top: var(--space-lg);
+  }
+
+  .search-input-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+  }
+
+  .search-input-group :global(.search-icon) {
+    position: absolute;
+    left: 1rem;
+    color: var(--text-muted);
+    pointer-events: none;
+  }
+
+  .search-input {
+    width: 100%;
+    padding: 0.85rem 2.8rem 0.85rem 2.8rem;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--text);
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    transition: all 0.2s ease;
+  }
+  .search-input:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+  }
+
+  .search-clear-btn {
+    position: absolute;
+    right: 0.85rem;
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    font-size: 0.9rem;
+    padding: 0.25rem;
+  }
+
+  .filter-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .filter-tab {
+    padding: 0.4rem 0.9rem;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 9999px;
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .filter-tab:hover { border-color: var(--text-secondary); color: var(--text); }
+  .filter-tab.active {
+    background: var(--text);
+    border-color: var(--text);
+    color: var(--bg);
+  }
+
+  .articles { padding-bottom: var(--space-2xl); }
+
+  .category-section { margin-bottom: var(--space-2xl); }
+
+  .category-header {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    margin-bottom: var(--space-lg);
+    padding-bottom: var(--space-md);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .category-title-group {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .category-count {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .category-desc {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+  }
+
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+    gap: var(--space-lg);
+  }
+
+  .article-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .article-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--accent);
+  }
+  .dossier-card-item { border-left: 3px solid var(--cat-dossier-fg); }
+
+  .card-inner {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: var(--space-lg);
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .card-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: var(--space-md);
+  }
+
+  .reading-time {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-left: auto;
+  }
+
+  .card-title {
+    font-size: 1.2rem;
+    line-height: 1.3;
+    margin-bottom: var(--space-sm);
+  }
+  .card-icon { margin-right: 0.45rem; }
+  .card-icon.glyph { font-size: 0.95em; }
+  .card-preview {
+    margin: 0 0 var(--space-md);
+    padding-left: 1.1rem;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.45;
+  }
+  .card-preview li { margin-bottom: 0.2rem; }
+  .card-preview-more { list-style: none; margin-left: -1.1rem; color: var(--text-muted); font-style: italic; }
+  .badge-visual {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: transparent;
+    color: var(--text-secondary);
+    border: 1px solid var(--border);
+  }
+  .reading-time, .path-meta, .tool-meta { display: inline-flex; align-items: center; gap: 0.3rem; flex-wrap: wrap; }
+
+  .card-desc {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: var(--space-md);
+    flex-grow: 1;
+  }
+
+  .card-footer { margin-top: auto; }
+
+  .card-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .card-cta :global(.cta-arrow) { transition: transform 0.2s ease; }
+  .article-card:hover :global(.cta-arrow) { transform: translateX(3px); }
+
+  .empty-search-box {
+    text-align: center;
+    padding: var(--space-2xl) var(--space-lg);
+    color: var(--text-secondary);
+  }
+  .empty-search-icon { color: var(--text-muted); margin-bottom: var(--space-md); }
+
+  .reset-search-btn {
+    margin-top: var(--space-md);
+    padding: 0.5rem 1.1rem;
+    background: var(--text);
+    color: var(--bg);
+    border: none;
+    border-radius: 9999px;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  @media (max-width: 640px) {
+    .hero-title { font-size: 2rem; }
+    .card-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ---- Sections */
+  .section-header { margin-bottom: var(--space-lg); }
+  .section-title {
+    font-size: 1.6rem;
+    margin-bottom: var(--space-2xs);
+  }
+  .section-kicker {
+    margin: 0 0 var(--space-sm);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
+  .block-title { font-size: 1.15rem; margin: 0; }
+  .visually-hidden {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+
+  /* ---- Featured */
+  .featured { padding-bottom: var(--space-2xl); }
+  .featured-card {
+    padding: var(--space-xl);
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+  }
+  .featured-title { font-size: 2rem; line-height: 1.2; margin-bottom: var(--space-sm); }
+  .featured-desc {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    font-family: var(--font-heading);
+    font-style: italic;
+    line-height: 1.65;
+    max-width: 48rem;
+    margin-bottom: var(--space-lg);
+  }
+  .featured-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .btn-primary, .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.55rem 1.1rem;
+    border-radius: 9999px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .btn-primary { background: var(--text); color: var(--bg); }
+  .btn-primary:hover { background: var(--accent); }
+  .btn-secondary { border: 1px solid var(--border); color: var(--text); }
+  .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ---- Reading paths */
+  .paths { padding-bottom: var(--space-2xl); }
+  .paths-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: var(--space-lg);
+  }
+  .path-card {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-lg);
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+  }
+  .path-title { font-size: 1.15rem; margin-bottom: var(--space-xs); }
+  .path-desc { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.55; margin-bottom: var(--space-md); }
+  .path-steps {
+    margin: 0 0 var(--space-md);
+    padding-left: 1.2rem;
+    font-size: 0.92rem;
+    line-height: 1.45;
+    flex-grow: 1;
+  }
+  .path-steps li { margin-bottom: 0.45rem; }
+  .path-steps a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border); }
+  .path-steps a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+  .path-meta { margin: 0; font-size: 0.75rem; color: var(--text-muted); }
+
+  /* ---- Library filters */
+  .search-box-wrapper { margin-top: 0; margin-bottom: var(--space-xl); }
+  .filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+  .filter-tabs-secondary .filter-tab { font-size: 0.75rem; padding: 0.3rem 0.75rem; }
+  .sort-select {
+    padding: 0.35rem 0.7rem;
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    color: var(--text);
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+
+  .investigation-card { border-style: dashed; }
+  .badge-investigation {
+    background: var(--bg-soft);
+    color: var(--text-secondary);
+    border: 1px dashed var(--border);
+  }
+
+  .show-more-wrapper { display: flex; justify-content: center; margin-top: var(--space-lg); }
+  .show-more-wrapper[hidden] { display: none; }
+  .show-more-btn {
+    padding: 0.5rem 1.1rem;
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: 9999px;
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+  }
+  .show-more-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .show-less-label { display: none; }
+  .show-more-btn.expanded .show-more-label { display: none; }
+  .show-more-btn.expanded .show-less-label { display: inline; }
+
+  /* ---- Tools */
+  .tools { padding-bottom: var(--space-2xl); }
+  .tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: var(--space-md);
+  }
+  .tool-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: var(--space-md) var(--space-lg);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--text-muted);
+    border-radius: var(--radius-sm);
+    background: var(--bg-surface);
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.2s ease;
+  }
+  .tool-card:hover { border-color: var(--accent); }
+  .tool-title { font-family: var(--font-heading); font-weight: 600; font-size: 1rem; }
+  .tool-desc { font-size: 0.84rem; color: var(--text-secondary); line-height: 1.5; }
+  .tool-meta { font-size: 0.72rem; color: var(--text-muted); }
+
+  @media (max-width: 640px) {
+    .featured-card { padding: var(--space-lg); }
+    .featured-title { font-size: 1.5rem; }
+  }
+</style>
