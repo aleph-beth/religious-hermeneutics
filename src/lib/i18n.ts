@@ -32,6 +32,13 @@ export const SITE_META: Record<Lang, { title: string; description: string }> = {
   },
 };
 
+/** About page (/<lang>/about/), in the languages where it is written. */
+export const ABOUT = {
+  fr: { title: 'À propos', description: 'Midrash Academy : ce que publie le site, comment ses textes sont écrits, qui les signe et comment signaler une erreur.' },
+  en: { title: 'About', description: 'Midrash Academy: what the site publishes, how its texts are written, who signs them and how to report an error.' },
+};
+export type AboutLang = keyof typeof ABOUT;
+
 /** Site root, with a trailing slash. */
 export const BASE = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 /** Home page of a language, with a trailing slash. */
