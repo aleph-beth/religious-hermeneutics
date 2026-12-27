@@ -91,7 +91,7 @@ Roger Bacon (1214-1294), Franciscan friar at Oxford, is the principal European h
 - Defends the study of Arabic as necessary for science
 - Applies Alhazen's optics to practical problems (lenses, mirrors)
 
-The irony: Roger Bacon is often presented as the "father of the experimental method in Europe" — but he himself acknowledges that his method comes from Alhazen. The later erasure of this acknowledgment is a classic case of debt concealment.
+The irony: [Roger Bacon](../debt-concealment/) is often presented as the "father of the experimental method in Europe" — but he himself acknowledges that his method comes from Alhazen. The later erasure of this acknowledgment is a classic case of debt concealment.
 
 ## 5. Optics and perspective: from science to art {#s5}
 

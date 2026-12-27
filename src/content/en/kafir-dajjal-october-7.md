@@ -18,7 +18,7 @@ This article proceeds in three steps. It first returns to the word *kāfir*, oft
 
 ## 1. Kāfir: The One Who Covers the Seed {#s1}
 
-The Arabic root K-F-R means "to cover" or "to veil". The ancient language first used it for the farmer, the *kāfir*, the one who covers with earth the seed he has just sown. There is nothing hostile in this gesture: the farmer entrusts the seed to the soil, hides it, and waits for time to bring up the plant that will feed.
+The Arabic [root K-F-R](../kpr-kfr-recouvrement/) means "to cover" or "to veil". The ancient language first used it for the farmer, the *kāfir*, the one who covers with earth the seed he has just sown. There is nothing hostile in this gesture: the farmer entrusts the seed to the soil, hides it, and waits for time to bring up the plant that will feed.
 
 The primary sense is therefore one of hope. The earth keeps, then gives. The Qur'an itself uses the word in this agricultural sense, when it compares the life of this world to a rain whose vegetation delights the *kuffār*, the cultivators (Qur'an 57:20): the parable refers to those who gaze in wonder, not to those who would be condemned.
 
@@ -38,7 +38,7 @@ The reach of this intuition deserves emphasis. The tradition does not say that e
 
 ## 3. October 7, or the Gilding of Violence {#s3}
 
-Here the word becomes a key to interpretation. Hamas did not merely kill on October 7: it magnified death, cruelty and injustice. It laid a gilding of the sacred over murder and torture. The massacre was filmed by the assailants themselves, claimed and exalted: the crime was presented as an offering, and blood as glory. The staging was not a peripheral excess of the violence; it was its heart, its properly *dajjālic* dimension.
+Here the word becomes a key to interpretation. [Hamas](../stones-trees-law/) did not merely kill on October 7: it magnified death, cruelty and injustice. It laid a gilding of the sacred over murder and torture. The massacre was filmed by the assailants themselves, claimed and exalted: the crime was presented as an offering, and blood as glory. The staging was not a peripheral excess of the violence; it was its heart, its properly *dajjālic* dimension.
 
 The scandal goes further. Among the victims were residents of kibbutzim that were among the most left-leaning in Israel, long-time activists for coexistence and for Palestinian rights, some of whom regularly drove sick people from Gaza to Israeli hospitals. The gilding was applied even to the friends of the very cause invoked. This is the gesture of the *dajjāl* in its clearest form: to make what is abominable shine, and to destroy precisely those who could have testified that another path existed.
 
@@ -56,7 +56,7 @@ Take an emblematic example: the word *shahīd*. Its root Sh-H-D means "to witnes
 
 The contemporary shift is therefore twofold. On the one hand, the word has come to designate almost exclusively one who dies weapon in hand, then one who dies while killing: the suicide bomber is called *shahīd*, and the murder of civilians thus becomes a superior form of witness. On the other hand, this diversion is doubly profitable: it sacralises the act in the eyes of sympathisers, and it supplies the adversary with a vocabulary for describing Islam as a whole as a religion of death.
 
-The same mechanism appears elsewhere: the "just war", developed by Saint Augustine and then by the Christian tradition as a moral limit imposed on violence (strict conditions, last resort, proportionality), has become a nearly automatic formula of legitimation, invoked by almost every modern belligerent to baptise its own operations. And it appears, more deeply still, in a reflex that precedes all vocabularies: the conviction of being systematically on God's side, while the enemy is systematically on the side of evil. The sacred texts themselves tell the opposite: Jonah angry that God forgives the Ninevites, Job refusing to let his suffering prove him right against God, the prophets contesting the chosen people's election. To read Scripture is normally to lose the assurance of being in the right camp; to read it in order to regain that assurance is already gilding.
+The same mechanism appears elsewhere: the "just war", developed by Saint Augustine and then by the Christian tradition as a moral limit imposed on violence (strict conditions, last resort, proportionality), has become a nearly automatic formula of legitimation, invoked by almost every modern belligerent to baptise its own operations. And it appears, more deeply still, in a reflex that precedes all vocabularies: the conviction of being systematically on God's side, while the enemy is systematically on the side of evil. The sacred texts themselves tell the opposite: [Jonah](../jonah-god-mocks-prophets/) angry that God forgives the Ninevites, Job refusing to let his suffering prove him right against God, the prophets contesting the chosen people's election. To read Scripture is normally to lose the assurance of being in the right camp; to read it in order to regain that assurance is already gilding.
 
 ### How can we learn to recognise violence that adorns itself with glory, whatever its form, including when it is familiar to us?
 

@@ -24,9 +24,9 @@ date: 2026-08-28
 | | Detail |
 |---|---|
 | **Full name** | Abu al-Qasim Khalaf ibn al-Abbas al-Zahrawi |
-| **Location** | Madinat al-Zahra, suburb of Cordoba |
+| **Location** | Madinat al-Zahra, suburb of [Cordoba](../cordoba-enlightenment/) |
 | **Major work** | *Kitab al-Tasrif li-man 'ajiza 'an al-ta'lif* (The Method, 30 volumes) |
-| **Latin translation** | Gerard of Cremona, Toledo, 12th century |
+| **Latin translation** | Gerard of Cremona, [Toledo](../reception-expulsion-conquest-mechanism/), 12th century |
 
 **What he invents**:
 
@@ -54,11 +54,11 @@ The thirtieth volume of the *Tasrif*, devoted to surgery, is a revolution. Al-Za
 - The insistence on **direct clinical observation** over argument from authority
 - Systematic physician-pharmacist collaboration (with Ibn Rushd/Averroes, who wrote the *Kulliyyat* as a theoretical complement to the *Taysir*)
 
-The **Ibn Zuhr (practice) + Averroes (theory)** tandem prefigures the modern division between clinical medicine and theoretical medicine.
+The **Ibn Zuhr (practice) + [Averroes](../averroes-maimonides/) (theory)** tandem prefigures the modern division between clinical medicine and theoretical medicine.
 
 ### Maimonides the physician (1138-1204) — The Greco-Arabo-Jewish synthesis
 
-Maimonides, beyond his philosophical work, was the personal physician to the court of Saladin in Cairo. His medical treatises — written in Arabic — cover asthma, hemorrhoids, poisons, dietetics, and above all mental health.
+[Maimonides](../maimonides-spinoza/), beyond his philosophical work, was the personal physician to the court of Saladin in Cairo. His medical treatises — written in Arabic — cover asthma, hemorrhoids, poisons, dietetics, and above all mental health.
 
 His *Treatise on Asthma* is the first text to note the psychosomatic component of the disease. His *Medical Aphorisms* (1,500 aphorisms organized in 25 chapters) circulated throughout Latin Europe.
 

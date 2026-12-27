@@ -37,7 +37,7 @@ Mécanisme : « islam » n'est pas le nom de l'événement fondateur ; c'est le 
 - Au début du VIIe siècle, les monnaies frappées par les gouverneurs arabes imitent encore les modèles byzantins et sassanides, croix comprise ; ce n'est qu'avec la réforme monétaire d'ʿAbd al-Malik, vers 696-697, qu'apparaissent des dirhams aniconiques portant la profession de foi « il n'y a de dieu que Dieu, Muhammad est le messager de Dieu ».
 - L'inscription du Dôme du Rocher à Jérusalem (691-692, ʿAbd al-Malik) associe la même profession de foi à des versets coraniques sur Jésus (Coran 19,88-93 ; 4,171) : le pouvoir omeyyade y affirme pour la première fois une *religion* distincte dans l'espace monumental.
 - Les papyrus administratifs du VIIe siècle portent « au nom de Dieu », les noms des gouverneurs et le titre de « commandeur des croyants » (*amīr al-mu'minīn*) — jamais « calife d'un islam ».
-- Le basculement se situe concrètement sous le règne d'ʿAbd al-Malik (685-705), une fois le pouvoir omeyyade stabilisé après la seconde fitna.
+- Le basculement se situe concrètement sous le règne d'ʿAbd al-Malik (685-705), une fois le pouvoir omeyyade stabilisé après la seconde [fitna](../expansion-islam-internal-divisions/).
 
 Sources : Fred Donner, *Muhammad and the Believers: At the Origins of Islam*, Harvard University Press, 2010 ; « When Believers Became Muslims », *Oasis* 23.
 
@@ -45,7 +45,7 @@ Sources : Fred Donner, *Muhammad and the Believers: At the Origins of Islam*, Ha
 
 ## 3. Mécanisme étymologique : le nom désigne un acte, pas une communauté {#s3}
 
-La racine S-L-M (cf. volet 1) nomme un acte — se donner entier — et non un ensemble de personnes. Trois conséquences :
+La [racine S-L-M](../slm-war-or-peace/) (cf. volet 1) nomme un acte — se donner entier — et non un ensemble de personnes. Trois conséquences :
 
 1. Dans le Coran même, « musulman » n'est pas une étiquette communautaire : Abraham est *muslim*, les disciples de Jésus sont *muslimūn*. Le mot traverse l'histoire entière des prophètes ; il ne peut donc pas nommer le groupe fondé par Muhammad, qui n'en serait qu'un cas particulier.
 2. Une communauté d'actes est ouverte ; une communauté de nom est close. Le premier mouvement, celui des *mu'minūn*, était une communauté d'acte de foi — ouverte, œcuménique selon Donner, accueillant juifs et chrétiens. Le renommage en « musulmans » ferme l'ensemble.
@@ -96,4 +96,4 @@ Les trois axes s'enchaînent par nécessité :
 
 ## 6. Ouverture {#s6}
 
-Le corpus tient désormais trois racines : K-F-R, l'exclusion, qui porte en elle la rédemption (*kafir* / *kippour*) — et dont la forme ultime est la tombe, le *kafr* qui recouvre le sang des prophètes tués (Luc 11,47-48 ; volet 7 du dossier Kafir/Kippour) ; S-L-M, l'inclusion totale, qui porte en elle deux destins : la mort de l'institution-frontière et l'accomplissement de la voie ; A-M-N, la confiance. Question ouverte pour clore le triptyque : A-M-N est-elle la seule racine des trois qui ne porte ni frontière ni totalité — et serait-ce pour cela que la foi du cœur pourrait seule ne pas mourir ?
+Le corpus tient désormais trois racines : [K-F-R](../kpr-kfr-recouvrement/), l'exclusion, qui porte en elle la rédemption (*kafir* / *kippour*) — et dont la forme ultime est la tombe, le *kafr* qui recouvre le sang des prophètes tués ([Luc 11](../the-stone-that-covers/),47-48 ; volet 7 du dossier Kafir/Kippour) ; S-L-M, l'inclusion totale, qui porte en elle deux destins : la mort de l'institution-frontière et l'accomplissement de la voie ; A-M-N, la confiance. Question ouverte pour clore le triptyque : A-M-N est-elle la seule racine des trois qui ne porte ni frontière ni totalité — et serait-ce pour cela que la foi du cœur pourrait seule ne pas mourir ?

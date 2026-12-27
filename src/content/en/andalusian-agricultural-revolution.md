@@ -19,7 +19,7 @@ date: 2026-08-28
 
 ## 1. The Islamic "Green Revolution" (Andrew Watson, 1974) {#s1}
 
-Historian Andrew Watson identifies a genuine agricultural revolution in the medieval Islamic world, of which Al-Andalus is the western epicenter. This revolution rests on three pillars:
+Historian Andrew Watson identifies a genuine agricultural revolution in the medieval Islamic world, of which [Al-Andalus](../cordoba-enlightenment/) is the western epicenter. This revolution rests on three pillars:
 
 ### The introduction of new crops
 
@@ -69,7 +69,7 @@ Ibn al-'Awwam's *Kitab al-Filaha* was not translated into Spanish until **1802**
 
 ## 2. The colonial paradox: sugarcane {#s2}
 
-The sugarcane chain is the most striking example of the reception-expulsion-conquest mechanism applied to agriculture:
+The sugarcane chain is the most striking example of the [reception-expulsion-conquest](../reception-expulsion-conquest-mechanism/) mechanism applied to agriculture:
 
 ```
 India (sugarcane cultivation)

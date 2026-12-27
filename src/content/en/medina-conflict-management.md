@@ -16,7 +16,7 @@ date: 2026-07-13
 
 The [first part of this dossier](../medina-umma-dhimma/) established that the Jews of Medina were members of the *umma* as Jews, with their law and customs guaranteed. Had the Medinan experiment stopped there, it would stand as an almost ideal precedent of plural governance.
 
-It did not stop there. Within five years (622–627), the three great Jewish tribes of Medina were expelled or destroyed: the Banū Qaynuqāʿ (624), the Banū Naḍīr (625), the Banū Qurayẓa (627). How could so inclusive a pact fail so fast?
+It did not stop there. Within five years (622–627), the three great [Jewish tribes](../jews-medina-isa/) of Medina were expelled or destroyed: the Banū Qaynuqāʿ (624), the Banū Naḍīr (625), the Banū Qurayẓa (627). How could so inclusive a pact fail so fast?
 
 The thesis of this article is that the failure is not primarily a matter of bad faith among the actors, nor of any incompatibility between the communities, but of a **defect in institutional design**: the Charter accepts the other, yet provides no working mechanism for managing conflicts *between* the communities it federates. Acceptance without procedure leaves, in a crisis, only one avenue open: force.
 

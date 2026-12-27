@@ -12,7 +12,7 @@ date: 2026-04-11
 
 ## 1. Introduction {#s1}
 
-Dans le débat contemporain sur la compatibilité entre islam et laïcité, un argument revient avec insistance : le Mutazilisme, courant rationaliste de l'islam médiéval, aurait démontré que l'islam et la raison — et donc la laïcité — sont compatibles. On invoque cette tradition pour réfuter l'essentialisation de l'islam comme bloc homogène et irraisonnable.
+Dans le débat contemporain sur la compatibilité entre islam et [laïcité](../prophete-laicite-genealogie/), un argument revient avec insistance : le Mutazilisme, courant rationaliste de l'islam médiéval, aurait démontré que l'islam et la raison — et donc la laïcité — sont compatibles. On invoque cette tradition pour réfuter l'essentialisation de l'islam comme bloc homogène et irraisonnable.
 
 L'argument mérite d'être soumis à une analyse rigoureuse. Car si l'intention est louable — éviter l'essentialisation d'une religion pratiquée par près de deux milliards de personnes — le raisonnement porte en lui une contradiction fondamentale que la chronologie de l'histoire islamique suffit à exposer.
 
@@ -45,7 +45,7 @@ Le Mutazilisme ne sera plus jamais une force dominante dans l'islam sunnite. Il 
 
 ### 3 1258 : Bagdad brûle, le Mutazilisme est enterré définitivement
 
-Si 848 marque la défaite institutionnelle du Mutazilisme, la destruction de Bagdad par les Mongols en 1258 en constitue le tombeau définitif. La capitale abbasside était le cœur vivant de la *falsafa* arabe — ces traducteurs et philosophes qui avaient absorbé l'héritage hellénistique pour le fondre dans la pensée islamique.
+Si 848 marque la défaite institutionnelle du Mutazilisme, la destruction de [Bagdad](../islam-europe-chronology/) par les Mongols en 1258 en constitue le tombeau définitif. La capitale abbasside était le cœur vivant de la *[falsafa](../falsafa-caliphate/)* arabe — ces traducteurs et philosophes qui avaient absorbé l'héritage hellénistique pour le fondre dans la pensée islamique.
 
 Après 1258, l'islam est en deuil de sa propre capacité spéculative. Le *taqlīd* — l'imitation des anciens — prime désormais sur l'*ijtihād* — l'effort d'interprétation. La porte de l'ijtihād est progressivement fermée. L'islam post-1258 est structuralement anti-mutazilite parce qu'il est en deuil de sa propre modernité possible.
 
@@ -55,7 +55,7 @@ Après 1258, l'islam est en deuil de sa propre capacité spéculative. Le *taql�
 
 ### 1 L'Ashʿarisme : une réponse systématique au rationalisme
 
-La théologie ashʿarite, formulée par Abū al-Ḥasan al-Ashʿarī (873–935), n'est pas simplement une alternative au Mutazilisme. Elle en est la négation systématique, construite point par point en réponse à ses thèses :
+La théologie [ashʿarite](../truth-before-god/), formulée par Abū al-Ḥasan al-Ashʿarī (873–935), n'est pas simplement une alternative au Mutazilisme. Elle en est la négation systématique, construite point par point en réponse à ses thèses :
 
 - **Le Coran est incréé et éternel** : ses prescriptions juridiques sont transcendantes, non contingentes. Le droit civil ne peut donc pas les remplacer, seulement les administrer.
 - **La raison est subordonnée à la révélation** : l'éthique ne précède pas le texte. Ce que Dieu ordonne est juste par définition.

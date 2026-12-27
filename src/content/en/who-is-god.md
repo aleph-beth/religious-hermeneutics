@@ -12,21 +12,21 @@ date: 2026-01-28
 
 | Current / Tradition | Ontology (God) | Causality | Divine will | Relationship to the world | Law | Interpretation |
 | ---------------------------------- | ---------------------------------- | --------- | -------------- | ----------------- | --------- | -------------- |
-| **Rabbinic Midrash** | Symbolized personal | ❌ | ◐ | Transcendent | ✅ | ✅ |
-| **Jewish Kabbalah** | Structured principle (Sefirot) | ❌ | ❌ | Transcendent/Immanent | ◐ | ✅ |
+| **Rabbinic [Midrash](../midrash-water/)** | Symbolized personal | ❌ | ◐ | Transcendent | ✅ | ✅ |
+| **Jewish [Kabbalah](../zohar-cordoba-mysticism/)** | Structured principle (Sefirot) | ❌ | ❌ | Transcendent/Immanent | ◐ | ✅ |
 | **Literalist Judaism** | Personal | ❌ | ✅ | Transcendent | ✅ | ❌ |
 | **Thomistic Catholicism** | Metaphysical personal | ❌ | ✅ | Transcendent/Immanent | ✅ | ◐ |
 | **Popular Catholicism** | Personal | ❌ | ✅ | Transcendent | ◐ | ❌ |
 | **Classical Protestantism** | Personal | ◐ | ◐ | Transcendent | ◐ | ◐ |
 | **Evangelism** | Personal | ❌ | ✅ | Transcendent | ❌ | ❌ |
-| **Falāsifa (al-Fārābī, Avicenna)** | Intellectual principle | ✅ | ❌ | Transcendent/Immanent | ◐ | ◐ |
-| **Muʿtazilism** | Rational personal | ◐ | ◐ | Transcendent | ◐ | ◐ |
+| **[Falāsifa](../falsafa-caliphate/) (al-Fārābī, Avicenna)** | Intellectual principle | ✅ | ❌ | Transcendent/Immanent | ◐ | ◐ |
+| **[Muʿtazilism](../laicite-mutazilisme/)** | Rational personal | ◐ | ◐ | Transcendent | ◐ | ◐ |
 | **Twelver Shiism** | Hierarchical personal | ◐ | ◐ | Transcendent | ◐ | ✅ |
 | **Initiatory Sufism** | Ineffable God | ❌ | ❌ | Immanent | ◐ | ✅ |
 | **Acharite Sunni Islam** | Personal | ❌ | ✅ | Transcendent | ✅ | ❌ |
 | **Salafism / Islamism** | Personal | ❌ | ✅ | Transcendent | ✅ | ❌ |
 | **Gnosticism** | Hidden / foreign God | ❌ | ❌ | Out of this world | ❌ | ✅ |
-| **Spinoza** | Single principle (Deus sive Natura) | ✅ | ❌ | Immanent | ❌ | ❌ |
+| **[Spinoza](../maimonides-spinoza/)** | Single principle (Deus sive Natura) | ✅ | ❌ | Immanent | ❌ | ❌ |
 | **Deism (Voltaire)** | Creative principle | ◐ | ◐ | Transcendent | ❌ | ❌ |
 | **Hinduism (Vedānta)** | Absolute principle (Brahman) | ◐ | ❌ | Immanent | ❌ | ◐ |
 | **Devotional Hinduism (bhakti)** | Personal God (Īśvara) | ❌ | ✅ | Immanent | ◐ | ◐ |

@@ -122,7 +122,7 @@ Si Averroès et Maïmonide partent du même problème au même endroit, pourquoi
 Réponse — non essentialiste mais historique :
 
 1. **La diaspora juive** transporte le texte. Les Juifs, peuple du Livre sans territoire, préservent et transmettent par le commentaire. Les manuscrits voyagent avec eux.
-2. **La centralisation islamique** étouffe le débat. Le sunnisme ash'arite, consolidé par les Mamelouks puis les Ottomans, marginalise la *falsafa*.
+2. **La centralisation islamique** étouffe le débat. Le sunnisme ash'arite, consolidé par les Mamelouks puis les Ottomans, marginalise la *[falsafa](../falsafa-caliphate/)*.
 3. **L'imprimerie** : le *Guide des égarés* est imprimé en 1520 (Rome), puis largement diffusé. Les commentaires d'Averroès sont imprimés à Venise. Le monde ottoman refuse l'imprimerie en caractères arabes jusqu'au XVIIIe siècle.
 4. **La tolérance hollandaise** : Spinoza peut publier le TTP (sous pseudonyme) à Amsterdam. Aucun espace comparable n'existe dans le monde islamique.
 

@@ -18,7 +18,7 @@ date: 2026-05-09
 
 L'hypothèse de cet article est qu'une seule lettre — la **dalet** ד — condense un schéma sémantique qui traverse les trois grands corpus monothéistes du Levant. Cette lettre porte un nom (*dālet*) presque homophone de deux mots distincts en hébreu : *dal* (דַּל), *« le pauvre, l'abaissé, l'épuisé »*, et *delet* (דֶּלֶת), *« la porte, le battant »*. Sa graphie même, deux traits formant un angle ouvert, dessine un linteau et un montant : la lettre *est* déjà une porte.
 
-Cette coïncidence n'est pas un jeu fortuit. Elle est exploitée systématiquement par la littérature rabbinique, qui fait de la *dalet* un opérateur herméneutique liant le pauvre, le seuil, et la rencontre avec Dieu. La thèse défendue ici est que cette matrice — *le pauvre est la porte ; la porte est le pauvre* — n'est pas restée confinée à l'hébreu rabbinique. Elle se retrouve, transposée et restructurée, dans les Évangiles (Lazare au porche, le Christ-porte, la porte étroite) et dans le Coran (la passe escarpée d'*al-Balad*, le mur du pauvre dans la sourate de la Caverne, la religion vraie comme soin du pauvre). Le soufisme classique, en faisant du *faqr* la voie royale vers Dieu, ne fait qu'expliciter ce qui était déjà inscrit dans la phonétique sémitique.
+Cette coïncidence n'est pas un jeu fortuit. Elle est exploitée systématiquement par la littérature rabbinique, qui fait de la *dalet* un opérateur herméneutique liant le pauvre, le seuil, et la rencontre avec Dieu. La thèse défendue ici est que cette matrice — *le pauvre est la porte ; la porte est le pauvre* — n'est pas restée confinée à l'hébreu rabbinique. Elle se retrouve, transposée et restructurée, dans [les Évangiles](../gospels-midrash-to-history/) (Lazare au porche, le Christ-porte, la porte étroite) et dans le Coran (la passe escarpée d'*al-Balad*, le mur du pauvre dans la sourate de la Caverne, la religion vraie comme soin du pauvre). Le soufisme classique, en faisant du *faqr* la voie royale vers Dieu, ne fait qu'expliciter ce qui était déjà inscrit dans la phonétique sémitique.
 
 Le programme de cet article est donc de suivre un seul opérateur — le couple *dal/delet* et la figure du pauvre au seuil — à travers quatre strates : la philologie sémitique commune, la grammatologie rabbinique, la narrativisation évangélique, et la reprise structurelle coranique et soufie. L'enjeu est moins de prouver une transmission directe (les datations interdisent la simplification) que de mettre en évidence une *grammaire partagée du seuil*.
 
@@ -42,7 +42,7 @@ La poésie hébraïque exploite déjà cette résonance. Proverbes 22, 22 lit : 
 
 *« Quand vous moissonnerez la moisson de votre terre, tu n'achèveras pas de moissonner les coins de ton champ, et tu ne glaneras pas la glanure de ta moisson… au pauvre (*ʿani*) et à l'étranger tu les laisseras. »*
 
-Le Lévitique inscrit le pauvre dans une topographie : la *péa*, la *lisière*. Le pauvre n'est pas hors du champ, il est à sa limite — au *seuil* du champ. La halakha rabbinique développera ce dispositif : la *péa* est la portion qui doit rester *ouverte* au pauvre. La structure est déjà celle de la porte : un espace qui s'ouvre sur l'autre.
+Le Lévitique inscrit le pauvre dans une topographie : la *péa*, la *lisière*. Le pauvre n'est pas hors du champ, il est à sa limite — au *seuil* du champ. La [halakha](../midrash-water/) rabbinique développera ce dispositif : la *péa* est la portion qui doit rester *ouverte* au pauvre. La structure est déjà celle de la porte : un espace qui s'ouvre sur l'autre.
 
 ### 2 Proverbes 22, 22 : la porte comme tribunal
 
@@ -184,7 +184,7 @@ L'épisode du mur, dans la sourate de la Caverne, opère une inversion subtile. 
 
 *« Et ses portes [du Jardin] s'ouvrirent. »* (Q 39, 73)
 
-La sourate al-Insān (Q 76, 8-9) précise : *« Ils donnent la nourriture, malgré l'amour qu'ils en ont, au pauvre, à l'orphelin et au captif »*. Les portes du Jardin s'ouvrent à ceux qui ont ouvert leur table aux pauvres. Le hadith développe : *« Le Paradis a huit portes »* (Bukhārī, *Bad' al-Khalq* 9), et certaines, dont la *bāb al-ṣadaqa* — *« la porte de l'aumône »* — sont réservées à ceux qui ont nourri le pauvre. Le schéma est intact, et explicité : *donner au pauvre est franchir la porte*.
+La sourate al-Insān (Q 76, 8-9) précise : *« Ils donnent la nourriture, malgré l'amour qu'ils en ont, au pauvre, à l'orphelin et au captif »*. Les portes du Jardin s'ouvrent à ceux qui ont ouvert leur table aux pauvres. [Le hadith](../hadith-as-mishna/) développe : *« Le Paradis a huit portes »* (Bukhārī, *Bad' al-Khalq* 9), et certaines, dont la *bāb al-ṣadaqa* — *« la porte de l'aumône »* — sont réservées à ceux qui ont nourri le pauvre. Le schéma est intact, et explicité : *donner au pauvre est franchir la porte*.
 
 ---
 

@@ -16,7 +16,7 @@ date: 2026-07-13
 
 La [première partie de ce dossier](../medina-umma-dhimma/) a établi que les Juifs de Médine étaient membres de la *umma* en tant que tels, avec leur loi et leurs usages garantis. Si l'expérience médinoise s'était arrêtée là, elle constituerait un précédent presque idéal de gouvernance plurielle.
 
-Elle ne s'est pas arrêtée là. En cinq ans (622–627), les trois grandes tribus juives de Médine sont expulsées ou détruites : Banū Qaynuqāʿ (624), Banū Naḍīr (625), Banū Qurayẓa (627). Comment un pacte aussi inclusif a-t-il pu échouer aussi vite ?
+Elle ne s'est pas arrêtée là. En cinq ans (622–627), les trois grandes [tribus juives](../jews-medina-isa/) de Médine sont expulsées ou détruites : Banū Qaynuqāʿ (624), Banū Naḍīr (625), Banū Qurayẓa (627). Comment un pacte aussi inclusif a-t-il pu échouer aussi vite ?
 
 La thèse de cet article est que l'échec ne tient pas d'abord à la mauvaise foi des acteurs ni à une incompatibilité des communautés, mais à un **défaut de conception institutionnelle** : la Charte accepte l'autre, mais ne prévoit aucun mécanisme opérant pour gérer les conflits *entre* les communautés qu'elle fédère. L'acceptation sans procédure laisse, en cas de crise, une seule voie ouverte : le rapport de force.
 

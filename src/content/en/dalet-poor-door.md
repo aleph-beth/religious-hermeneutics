@@ -18,7 +18,7 @@ date: 2026-05-09
 
 The hypothesis of this article is that a single letter — the **dalet** ד — condenses a semantic schema running through the three great Levantine monotheistic corpora. Its name (*dālet*) is nearly homophonous with two distinct Hebrew words: *dal* (דַּל), *"the poor, the lowly, the worn out"*, and *delet* (דֶּלֶת), *"the door, the leaf"*. Its very shape — two strokes forming an open angle — draws a lintel and a jamb: the letter *is* already a door.
 
-This coincidence is no idle pun. It is exploited systematically by the rabbinic literature, which makes the *dalet* a hermeneutic operator linking the poor, the threshold, and the encounter with God. The thesis defended here is that this matrix — *the poor is the door; the door is the poor* — did not remain confined to rabbinic Hebrew. It is found, transposed and restructured, in the Gospels (Lazarus at the gate, Christ-as-door, the narrow gate) and in the Qur'an (the steep pass of *al-Balad*, the wall of the poor in the sura of the Cave, true religion as care of the poor). Classical Sufism, in making *faqr* the royal road to God, only makes explicit what was already inscribed in Semitic phonetics.
+This coincidence is no idle pun. It is exploited systematically by the rabbinic literature, which makes the *dalet* a hermeneutic operator linking the poor, the threshold, and the encounter with God. The thesis defended here is that this matrix — *the poor is the door; the door is the poor* — did not remain confined to rabbinic Hebrew. It is found, transposed and restructured, in [the Gospels](../gospels-midrash-to-history/) (Lazarus at the gate, Christ-as-door, the narrow gate) and in the Qur'an (the steep pass of *al-Balad*, the wall of the poor in the sura of the Cave, true religion as care of the poor). Classical Sufism, in making *faqr* the royal road to God, only makes explicit what was already inscribed in Semitic phonetics.
 
 The programme of this article is therefore to track a single operator — the *dal/delet* couple and the figure of the poor at the threshold — across four strata: shared Semitic philology, rabbinic grammatology, Gospel narrativization, and Qur'anic and Sufi structural retrieval. The aim is less to prove direct transmission (the dating forbids any simplification) than to make visible a *shared grammar of the threshold*.
 
@@ -40,7 +40,7 @@ Hebrew poetry already exploits this resonance. Proverbs 22:22 reads: *"Do not op
 
 > When you reap the harvest of your land, you shall not reap to the very edges of your field, nor gather the gleanings of your harvest… You shall leave them for the poor (*ʿani*) and for the alien.
 
-Leviticus inscribes the poor within a topography: the *peʾah*, the *edge*. The poor are not outside the field — they are at its limit, at the *threshold* of the field. Rabbinic halakha will develop this device: the *peʾah* is the portion that must remain *open* to the poor. The structure is already that of the door: a space opening onto the other.
+Leviticus inscribes the poor within a topography: the *peʾah*, the *edge*. The poor are not outside the field — they are at its limit, at the *threshold* of the field. Rabbinic [halakha](../midrash-water/) will develop this device: the *peʾah* is the portion that must remain *open* to the poor. The structure is already that of the door: a space opening onto the other.
 
 ### 2 Proverbs 22:22 — the gate as tribunal
 
@@ -156,7 +156,7 @@ The episode of the wall, in the sura of the Cave, performs a subtle inversion. A
 
 > And its doors will be opened. (Q 39:73)
 
-Sura al-Insān (Q 76:8-9) specifies: *"They give food, despite their love for it, to the poor, the orphan and the captive"*. The doors of the Garden open to those who have opened their table to the poor. The hadith develops: *"Paradise has eight doors"* (Bukhārī, *Bad' al-Khalq* 9), and some of them — including the *bāb al-ṣadaqa*, *"the door of almsgiving"* — are reserved for those who fed the poor. The schema is intact and explicit: *to give to the poor is to pass through the door*.
+Sura al-Insān (Q 76:8-9) specifies: *"They give food, despite their love for it, to the poor, the orphan and the captive"*. The doors of the Garden open to those who have opened their table to the poor. [The hadith](../hadith-as-mishna/) develops: *"Paradise has eight doors"* (Bukhārī, *Bad' al-Khalq* 9), and some of them — including the *bāb al-ṣadaqa*, *"the door of almsgiving"* — are reserved for those who fed the poor. The schema is intact and explicit: *to give to the poor is to pass through the door*.
 
 ---
 

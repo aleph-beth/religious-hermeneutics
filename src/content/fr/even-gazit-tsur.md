@@ -40,7 +40,7 @@ Détail grammatical qui aura son importance : *even* est un mot **féminin**, ma
 
 Les lecteurs anciens ne pratiquaient pas la linguistique historique ; ils pratiquaient l'écoute. Et à l'oreille, *even* (א־ב־ן) contient deux mots : **אָב** (*av*), le père, et **בֵּן** (*ben*), le fils. La tradition midrashique a largement exploité cette décomposition : la pierre est le lieu où le père et le fils tiennent ensemble, ce qui fait d'elle l'image même de la transmission.
 
-Est-ce une étymologie ? Non, et il faut le dire clairement : historiquement, *even* n'est pas formé de *av* et *ben*. Mais le procédé n'est pas un accident, et il n'est pas non plus une naïveté. Le texte biblique lui-même joue de ces proximités sonores. Le Psaume 118 fait rimer la pierre et les bâtisseurs — « la *even* qu'ont rejetée les *bonim* (bâtisseurs) est devenue tête d'angle » (Ps 118,22) — et le verbe בנה (*banah*), bâtir, sonne comme *ben*, le fils. Bâtir et engendrer partagent, en hébreu, le même voisinage sonore. Le midrash ne fait qu'aller au bout d'une virtualité déposée dans la langue.
+Est-ce une étymologie ? Non, et il faut le dire clairement : historiquement, *even* n'est pas formé de *av* et *ben*. Mais le procédé n'est pas un accident, et il n'est pas non plus une naïveté. Le texte biblique lui-même joue de ces proximités sonores. Le Psaume 118 fait rimer la pierre et les bâtisseurs — « la *even* qu'ont rejetée les *bonim* (bâtisseurs) est devenue tête d'angle » (Ps 118,22) — et le verbe בנה (*banah*), bâtir, sonne comme *ben*, le fils. Bâtir et engendrer partagent, en hébreu, le même voisinage sonore. Le [midrash](../midrash-water/) ne fait qu'aller au bout d'une virtualité déposée dans la langue.
 
 Cette parenté entre la pierre et l'enfantement n'est d'ailleurs pas seulement une affaire de sonorités. Le duel **אָבְנַיִם** (*ovnayim*), « les deux pierres », désigne en hébreu biblique le siège d'accouchement — les deux blocs sur lesquels la parturiente prenait appui. Pharaon ordonne aux sages-femmes hébreues de surveiller les naissances « sur les *ovnayim* » (Exode 1,16). Le même mot, chez Jérémie, désigne le tour du potier : le prophète descend chez le potier et le trouve « faisant son ouvrage sur les *ovnayim* » (Jr 18,3).
 
@@ -56,7 +56,7 @@ Exode 20,25 : « Si tu me fais un autel de pierres, tu ne les bâtiras pas en pi
 
 Deutéronome 27,5-6 : « Tu bâtiras là un autel à YHWH ton Dieu, un autel de pierres ; tu n'y porteras pas le fer. C'est de pierres entières (*avanim shlemot*) que tu bâtiras l'autel. »
 
-Le clivage n'est donc pas entre la pierre et le rocher, mais à l'intérieur même de la pierre : **גָּזִית** (*gazit*), la pierre coupée, de la racine גזז qui donne aussi la tonte des moutons — l'idée de retrancher —, contre **שְׁלֵמָה** (*shlemah*), la pierre entière, complète, intacte. Même racine que *shalom* : ce qui est *shalem* est ce à quoi rien ne manque.
+Le clivage n'est donc pas entre la pierre et le rocher, mais à l'intérieur même de la pierre : **גָּזִית** (*gazit*), la pierre coupée, de la racine גזז qui donne aussi la tonte des moutons — l'idée de retrancher —, contre **שְׁלֵמָה** (*shlemah*), la pierre entière, complète, intacte. Même racine que *[shalom](../shalom-shillem/)* : ce qui est *shalem* est ce à quoi rien ne manque.
 
 La Mishna durcira encore la règle. Pour l'autel, on tire les pierres du sol vierge de la vallée de Beit Kérem, on creuse jusqu'à la roche non travaillée, et si le fer touche une pierre, elle est disqualifiée (traité *Middot* 3,4). Le contact suffit ; il n'est même pas nécessaire que la pierre ait été entamée.
 
@@ -96,7 +96,7 @@ Autrement dit : la sainteté n'est pas dans la matière. C'est la même pierre p
 
 Le raisonnement de la Mekhilta reposait sur une prémisse : les pierres de l'autel « ne voient pas, n'entendent pas, ne parlent pas ». C'est ce mutisme qui rendait l'argument efficace — si l'on épargne le fer à ce qui ne sent rien, à combien plus forte raison à ce qui sent.
 
-Or la Bible, ailleurs, dit exactement l'inverse. Il existe tout un dossier des pierres qui entendent, qui témoignent et qui crient. Et c'est ce dossier que les Évangiles vont récupérer.
+Or la Bible, ailleurs, dit exactement l'inverse. Il existe tout un dossier des pierres qui entendent, qui témoignent et qui crient. Et c'est ce dossier que [les Évangiles](../gospels-midrash-to-history/) vont récupérer.
 
 À la fin du livre de Josué, l'alliance est conclue à Sichem, et Josué dresse une pierre sous le chêne du sanctuaire. Sa formule est frappante : « Voici, cette pierre sera un témoin contre nous, **car elle a entendu** toutes les paroles que YHWH nous a dites » (Jos 24,27). La pierre n'est pas un pense-bête : elle est un témoin de plein exercice, parce qu'elle était là et qu'elle a écouté.
 
@@ -136,7 +136,7 @@ Il y a plus. Cette phrase répond point par point à Isaïe 51, que nous lirons 
 
 ## 12. Daniel 2 : la pierre qui n'a pas été taillée par des mains {#s12}
 
-Un dernier écho mérite d'être signalé, parce qu'il boucle le thème du fer. Dans le livre de Daniel, Nabuchodonosor rêve d'une statue faite d'or, d'argent, de bronze, de fer et d'argile. Une pierre s'en détache de la montagne **« sans le secours d'aucune main »** (Dn 2,34), frappe la statue aux pieds, pulvérise les métaux — puis grossit jusqu'à devenir une montagne qui remplit toute la terre.
+Un dernier écho mérite d'être signalé, parce qu'il boucle le thème du fer. Dans le livre de Daniel, [Nabuchodonosor](../nabu/) rêve d'une statue faite d'or, d'argent, de bronze, de fer et d'argile. Une pierre s'en détache de la montagne **« sans le secours d'aucune main »** (Dn 2,34), frappe la statue aux pieds, pulvérise les métaux — puis grossit jusqu'à devenir une montagne qui remplit toute la terre.
 
 La pierre non ouvrée détruit l'empire des métaux, et redevient roche mère. Le Nouveau Testament connaît ce texte et le combine à celui du psaume : après avoir cité « la pierre qu'ont rejetée les bâtisseurs », Luc ajoute que quiconque tombera sur cette pierre sera brisé, et que celui sur qui elle tombera sera écrasé (Lc 20,17-18). La pierre d'angle, la pierre d'achoppement d'Isaïe et la pierre non taillée de Daniel se sont fondues en une seule image.
 

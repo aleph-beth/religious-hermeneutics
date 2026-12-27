@@ -21,7 +21,7 @@ date: 2026-08-28
 
 ### The arrival
 
-Abu l-Hasan Ali ibn Nafi', nicknamed **Ziryab** ("blackbird," for his voice and complexion), arrived in Cordoba in **822**, driven from Baghdad by the jealousy of his master, the musician Ishaq al-Mawsili. Emir Abd al-Rahman II welcomed him with a salary of 200 gold dinars per month.
+Abu l-Hasan Ali ibn Nafi', nicknamed **Ziryab** ("blackbird," for his voice and complexion), arrived in Cordoba in **822**, driven from [Baghdad](../islam-europe-chronology/) by the jealousy of his master, the musician Ishaq al-Mawsili. Emir Abd al-Rahman II welcomed him with a salary of 200 gold dinars per month.
 
 ### What he transformed
 
@@ -32,7 +32,7 @@ Abu l-Hasan Ali ibn Nafi', nicknamed **Ziryab** ("blackbird," for his voice and 
 | **Gastronomy** | Three-course service (soup -> main course -> dessert), white tablecloth, crystal glassware | French-style service descends from Ziryab's protocol |
 | **Hygiene** | Toothpaste, deodorant, shampoo, regular baths | "European" personal hygiene is an Andalusian import |
 | **Hairdressing** | Short hair with bangs, clean shaving | Break with long hair and untrimmed beards |
-| **Conservatory** | Created the first structured music school in Western Europe, in Cordoba | Pedagogical model later adopted |
+| **Conservatory** | Created the first structured music school in Western Europe, in [Cordoba](../cordoba-enlightenment/) | Pedagogical model later adopted |
 
 Ziryab did not merely transform music — he transformed **the art of living**. He made Cordoba the capital of Western refinement, rivaling Baghdad and Constantinople.
 
@@ -106,4 +106,4 @@ Love as the central literary subject of Europe — from Tristan and Isolde to Ro
 
 ## 5. The colonial irony {#s5}
 
-When the French colonized the Maghreb, they brought a "superior culture" whose musical foundations (the lute), poetic foundations (courtly love), and gastronomic foundations (table service) were inheritances from the very world they were colonizing. The "civilizing mission" carried, unknowingly, a civilization that Ziryab had invented a thousand years earlier in Cordoba.
+When the French colonized the [Maghreb](../maghreb-colonization/), they brought a "superior culture" whose musical foundations (the lute), poetic foundations (courtly love), and gastronomic foundations (table service) were inheritances from the very world they were colonizing. The "civilizing mission" carried, unknowingly, a civilization that Ziryab had invented a thousand years earlier in Cordoba.

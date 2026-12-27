@@ -12,7 +12,7 @@ date: 2026-04-11
 
 ## 1. Introduction {#s1}
 
-In the contemporary debate over the compatibility between Islam and secularism, one argument recurs with insistence: Mutazilism, the rationalist current of medieval Islam, supposedly demonstrated that Islam and reason — and therefore secularism — are compatible. This tradition is invoked to refute the essentialization of Islam as a homogeneous and irrational bloc.
+In the contemporary debate over the compatibility between Islam and [secularism](../prophete-laicite-genealogie/), one argument recurs with insistence: Mutazilism, the rationalist current of medieval Islam, supposedly demonstrated that Islam and reason — and therefore secularism — are compatible. This tradition is invoked to refute the essentialization of Islam as a homogeneous and irrational bloc.
 
 The argument deserves rigorous analysis. For while the intention is commendable — avoiding the essentialization of a religion practiced by nearly two billion people — the reasoning carries within it a fundamental contradiction that the chronology of Islamic history is sufficient to expose.
 
@@ -45,7 +45,7 @@ Mutazilism would never again be a dominant force in Sunni Islam. It survived, ma
 
 ### 3 1258: Baghdad Burns, Mutazilism Is Buried Definitively
 
-If 848 marks the institutional defeat of Mutazilism, the destruction of Baghdad by the Mongols in 1258 constitutes its definitive tomb. The Abbasid capital was the living heart of Arab *falsafa* — those translators and philosophers who had absorbed the Hellenistic heritage to fuse it with Islamic thought.
+If 848 marks the institutional defeat of Mutazilism, the destruction of [Baghdad](../islam-europe-chronology/) by the Mongols in 1258 constitutes its definitive tomb. The Abbasid capital was the living heart of Arab *[falsafa](../falsafa-caliphate/)* — those translators and philosophers who had absorbed the Hellenistic heritage to fuse it with Islamic thought.
 
 After 1258, Islam was in mourning for its own speculative capacity. *Taqlīd* — the imitation of the ancients — henceforth took precedence over *ijtihād* — the effort of interpretation. The gate of ijtihād was progressively closed. Post-1258 Islam is structurally anti-Mutazilite because it is in mourning for its own possible modernity.
 
@@ -55,7 +55,7 @@ After 1258, Islam was in mourning for its own speculative capacity. *Taqlīd* �
 
 ### 1 Ashʿarism: A Systematic Response to Rationalism
 
-Ashʿarite theology, formulated by Abū al-Ḥasan al-Ashʿarī (873–935), is not simply an alternative to Mutazilism. It is its systematic negation, constructed point by point in response to its theses:
+[Ashʿarite](../truth-before-god/) theology, formulated by Abū al-Ḥasan al-Ashʿarī (873–935), is not simply an alternative to Mutazilism. It is its systematic negation, constructed point by point in response to its theses:
 
 - **The Quran is uncreated and eternal**: its juridical prescriptions are transcendent, not contingent. Civil law therefore cannot replace them, only administer them.
 - **Reason is subordinate to revelation**: ethics does not precede the text. What God commands is just by definition.

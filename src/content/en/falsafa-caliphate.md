@@ -163,7 +163,7 @@ The first century has no philosophers: it has jurists, collectors of traditions 
 
 ## 4. 750 – 950 · Baghdad translates, and begins to think in Greek {#s4}
 
-In two generations, almost the whole Greek scientific and philosophical corpus passes into Arabic — carried by paper, state patronage and mostly Christian workshops. Muʿtazilism conquers power and then loses it with the miḥna; al-Kindī and then al-Fārābī invent a philosophy that speaks Greek in Arabic; al-Ashʿarī turns its tools against it. Everything that follows starts here.
+In two generations, almost the whole Greek scientific and philosophical corpus passes into Arabic — carried by paper, state patronage and mostly Christian workshops. [Muʿtazilism](../laicite-mutazilisme/) conquers power and then loses it with the miḥna; al-Kindī and then [al-Fārābī](../semitic-reason/) invent a philosophy that speaks Greek in Arabic; al-Ashʿarī turns its tools against it. Everything that follows starts here.
 
 ### Historical landmarks <span class="tl-count">12 landmarks</span>
 
@@ -246,7 +246,7 @@ The century in which Abbasid power is reduced to a symbol is also the most ferti
 
 ## 6. 1100 – 1258 · The Muslim West, the apogee and the break {#s6}
 
-Al-Ghazālī puts falsafa on trial, and it is from al-Andalus that the reply comes: Ibn Ṭufayl, Ibn Rushd, while Maimonides writes his Guide in Arabic. Ibn ʿArabī and Suhrawardī open another path, metaphysical and visionary. Within half a century, Muslim Spain collapses, Latin Europe translates everything, and Baghdad burns.
+[Al-Ghazālī](../ghazali-title-against-philosophy/) puts falsafa on trial, and it is from al-Andalus that the reply comes: Ibn Ṭufayl, [Ibn Rushd](../averroes-maimonides/), while Maimonides writes his Guide in Arabic. Ibn ʿArabī and Suhrawardī open another path, metaphysical and visionary. Within half a century, Muslim Spain collapses, Latin Europe translates everything, and Baghdad burns.
 
 ### Historical landmarks <span class="tl-count">7 landmarks</span>
 
@@ -282,7 +282,7 @@ Al-Ghazālī puts falsafa on trial, and it is from al-Andalus that the reply com
 
 ## 7. 1258 – 1500 · After the catastrophe: scholasticism, critique, a science of history {#s7}
 
-The narrative of “decline” does not survive scrutiny well. Al-Ṭūsī saves Avicennism under the Mongols and founds Marāgha; Ījī, Taftāzānī and al-Jurjānī build a scholasticism of extreme technicality, taught for four centuries; Ibn Taymiyya conducts the most radical critique of Greek logic; Ibn Khaldūn invents a science of civilisation that no one will take up before the nineteenth century.
+The narrative of “decline” does not survive scrutiny well. Al-Ṭūsī saves Avicennism under the Mongols and founds Marāgha; Ījī, Taftāzānī and al-Jurjānī build a scholasticism of extreme technicality, taught for four centuries; Ibn Taymiyya conducts the most radical critique of Greek logic; [Ibn Khaldūn](../ibn-khaldoun/) invents a science of civilisation that no one will take up before the nineteenth century.
 
 ### Historical landmarks <span class="tl-count">8 landmarks</span>
 

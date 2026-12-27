@@ -18,7 +18,7 @@ Un nom de ville détruite peut-il contenir, en creux, le programme de toutes les
 
 C'est la méthode appliquée ici. Elle se distingue de la linguistique historique, qui a ses propres règles et ses propres refus. Chaque rapprochement sera donc marqué de son statut : étymologie établie, jeu de mots interne au texte, ou lecture midrashique assumée.
 
-Le parcours suit six temps. La première partie établit ce que le nom de Sodome autorise et ce qu'il interdit. La deuxième suit le sang qui relie Adam, Abel et la fin des temps. Les troisième et quatrième parties dégagent une même faute, le *ga'on*, sous deux directions : la fermeture horizontale de Sodome et la montée verticale de Babel. La cinquième compare les deux eschatologies, juive et islamique, autour d'un discriminateur inattendu : l'argent. La sixième lit le Dajjal comme l'inverse de Babel : celui qui ne monte plus vers la porte de Dieu, mais prétend être Dieu, et porte K-F-R sur le front. La conclusion laisse ouvertes trois questions.
+Le parcours suit six temps. La première partie établit ce que le nom de Sodome autorise et ce qu'il interdit. La deuxième suit le sang qui relie Adam, Abel et la fin des temps. Les troisième et quatrième parties dégagent une même faute, le *ga'on*, sous deux directions : la fermeture horizontale de Sodome et la montée verticale de Babel. La cinquième compare les deux eschatologies, juive et islamique, autour d'un discriminateur inattendu : l'argent. La sixième lit le [Dajjal](../kafir-dajjal-october-7/) comme l'inverse de Babel : celui qui ne monte plus vers la porte de Dieu, mais prétend être Dieu, et porte K-F-R sur le front. La conclusion laisse ouvertes trois questions.
 
 ---
 
@@ -58,9 +58,9 @@ Le sang continue de couler, mais ce qui disparaît, c'est sa lisibilité. La vio
 
 ## 4. Le ga'on de Sodome : la porte fermée {#s4}
 
-Ézéchiel 16,49 donne la définition juridique de Sodome : *ga'on*, l'orgueil ; la satiété de pain ; la tranquillité oisive ; et la main du pauvre qui n'est pas soutenue. La faute n'est ni la luxure, lecture tardive, ni même la violence physique, mais la fermeture : la grandeur accumulée qui ne circule pas. Le premier mot de la liste mérite l'attention : *ga'on*, la racine même que la partie suivante retrouvera à Babel.
+Ézéchiel 16,49 donne la définition juridique de Sodome : *ga'on*, l'orgueil ; la satiété de pain ; la tranquillité oisive ; et la main du pauvre qui n'est pas soutenue. La faute n'est ni la luxure, lecture tardive, ni même la violence physique, mais la fermeture : la grandeur accumulée qui ne circule pas. Le premier mot de la liste mérite l'attention : *ga'on*, la racine même que la partie suivante retrouvera à [Babel](../babel/).
 
-Le récit de Genèse 19 est construit autour d'une porte. Lot est assis à la porte de la ville (*sha'ar Sedom*, 19,1), lieu du jugement et de l'accueil. Il ferme la porte de sa maison derrière lui (19,6). Les assaillants, frappés d'aveuglement, s'épuisent à chercher l'entrée (19,11). Le Coran, en écho, reproche au peuple de Lot de « couper la route » (29,29) : la ville se ferme aux voyageurs.
+Le récit de Genèse 19 est construit autour d'une porte. Lot est assis à [la porte](../dalet-poor-door/) de la ville (*sha'ar Sedom*, 19,1), lieu du jugement et de l'accueil. Il ferme la porte de sa maison derrière lui (19,6). Les assaillants, frappés d'aveuglement, s'épuisent à chercher l'entrée (19,11). Le Coran, en écho, reproche au peuple de Lot de « couper la route » (29,29) : la ville se ferme aux voyageurs.
 
 Le corpus islamique des signes de l'Heure décrit exactement cette rétraction :
 
@@ -97,7 +97,7 @@ L'asymétrie des deux corpus eschatologiques est réelle, mais elle doit être f
 | Posture | Débat ouvert ; malédiction de « ceux qui calculent la fin » (Sanhédrin 97b) | Identification des signes accomplis |
 | Matériaux partagés | Gog et Magog, division familiale (Michée 7,6 en Sotah 9,15) | Gog et Magog, descente de Jésus, division familiale |
 
-Les canaux de transmission sont multiples. Les *isrā'īliyyāt* en sont un ; l'apocalyptique chrétienne syriaque (Pseudo-Méthode, l'Antéchrist, Gog et Magog) en est un autre, probablement aussi important. Un corpus a gardé le récit dans sa norme ; l'autre a gardé dans sa norme le raisonnement sur le récit.
+Les canaux de transmission sont multiples. Les *isrā'īliyyāt* en sont un ; l'apocalyptique chrétienne syriaque (Pseudo-Méthode, l'[Antéchrist](../infidel-antichrist-end-times/), Gog et Magog) en est un autre, probablement aussi important. Un corpus a gardé le récit dans sa norme ; l'autre a gardé dans sa norme le raisonnement sur le récit.
 
 Vient maintenant l'argent, discriminateur le plus précis de la comparaison. Côté juif, deux textes font de la monnaie le signe de l'approche :
 

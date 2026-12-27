@@ -37,7 +37,7 @@ Mechanism: "Islam" is not the name of the founding event; it is the name the eve
 - In the early 7th century, coins struck by Arab governors still imitate Byzantine and Sasanian models, cross included; only with the monetary reform of ʿAbd al-Malik, around 696-697, do aniconic dirhams appear bearing the profession of faith "there is no god but God, Muhammad is the messenger of God".
 - The inscription of the Dome of the Rock in Jerusalem (691-692, ʿAbd al-Malik) pairs the same profession of faith with Qur'anic verses about Jesus (Qur'an 19:88-93; 4:171): the Umayyad power there asserts a distinct *religion* in monumental space for the first time.
 - 7th-century administrative papyri bear "in the name of God", the governors' names and the title "commander of the believers" (*amīr al-mu'minīn*) — never "caliph of an Islam".
-- The shift concretely occurs under the reign of ʿAbd al-Malik (685-705), once Umayyad power was stabilized after the second fitna.
+- The shift concretely occurs under the reign of ʿAbd al-Malik (685-705), once Umayyad power was stabilized after the second [fitna](../expansion-islam-internal-divisions/).
 
 Sources: Fred Donner, *Muhammad and the Believers: At the Origins of Islam*, Harvard University Press, 2010; "When Believers Became Muslims", *Oasis* 23.
 
@@ -45,7 +45,7 @@ Sources: Fred Donner, *Muhammad and the Believers: At the Origins of Islam*, Har
 
 ## 3. Etymological mechanism: the name designates an act, not a community {#s3}
 
-The root S-L-M (cf. part 1) names an act — giving oneself whole — and not a set of persons. Three consequences:
+The [root S-L-M](../slm-war-or-peace/) (cf. part 1) names an act — giving oneself whole — and not a set of persons. Three consequences:
 
 1. In the Qur'an itself, "Muslim" is not a communal label: Abraham is *muslim*, the disciples of Jesus are *muslimūn*. The word runs through the whole history of the prophets; it therefore cannot name the group founded by Muhammad, of which that group would be only one instance.
 2. A community of acts is open; a community of a name is closed. The first movement, that of the *mu'minūn*, was a community of the act of faith — open, ecumenical in Donner's account, welcoming Jews and Christians. The renaming as "Muslims" closes the set.
@@ -94,4 +94,4 @@ The three axes chain together by necessity:
 
 ## 6. Opening {#s6}
 
-The corpus now holds three roots: K-F-R, exclusion, which carries within it redemption (*kafir* / *kippur*) — and whose ultimate form is the tomb, the *kafr* that covers the blood of the slain prophets (Luke 11:47-48; part 7 of the Kafir/Kippur dossier); S-L-M, total inclusion, which carries within it two destinies: the death of the border-institution and the fulfilment of the path; A-M-N, trust. Open question to close the triptych: is A-M-N the only one of the three roots that carries neither border nor totality — and is that why the faith of the heart alone might not die?
+The corpus now holds three roots: [K-F-R](../kpr-kfr-recouvrement/), exclusion, which carries within it redemption (*kafir* / *kippur*) — and whose ultimate form is the tomb, the *kafr* that covers the blood of the slain prophets ([Luke 11](../the-stone-that-covers/):47-48; part 7 of the Kafir/Kippur dossier); S-L-M, total inclusion, which carries within it two destinies: the death of the border-institution and the fulfilment of the path; A-M-N, trust. Open question to close the triptych: is A-M-N the only one of the three roots that carries neither border nor totality — and is that why the faith of the heart alone might not die?

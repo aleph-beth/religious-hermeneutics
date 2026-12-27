@@ -78,7 +78,7 @@ L'infrastructure même du capitalisme commercial européen — douane, tarif, ma
 | **Artichaut** | الخرشوف | *al-kharshūf* | Artichaut |
 | **Épinard** | إسبناخ | *isbānākh* | Du persan via l'arabe |
 
-L'agriculture européenne elle-même porte la marque d'Al-Andalus : les Arabes ont introduit l'irrigation, les agrumes, le coton, le riz, la canne à sucre en Ibérie.
+L'agriculture européenne elle-même porte la marque d'[Al-Andalus](../cordoba-enlightenment/) : les Arabes ont introduit l'irrigation, les agrumes, le coton, le riz, la [canne à sucre](../andalusian-agricultural-revolution/) en Ibérie.
 
 ## 6. Le constat {#s6}
 

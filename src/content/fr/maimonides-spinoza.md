@@ -87,7 +87,7 @@ Dans le sunnisme majoritaire, le tournant décisif n’est pas simplement un ant
 * Conséquence épistémologique : la raison peut décrire des régularités, mais peine à fonder une nécessité ontologique stable (au sens aristotélicien/avicenno-averroïste).
 
 **Point d’inflexion canonique : al-Ghazālī**  
- Al-Ghazālī, dans sa critique des philosophes (*Tahāfut al-falāsifa*), attaque précisément l’idée que les causes naturelles **nécessitent** leurs effets, car cela limiterait, selon lui, l’intervention divine (miracle) et menacerait l’unicité de l’agir divin. Il ne s’agit pas d’un rejet de l’observation empirique, mais d’un refus de l’inférence métaphysique “nécessitariste”. 
+ [Al-Ghazālī](../ghazali-title-against-philosophy/), dans sa critique des philosophes (*Tahāfut al-falāsifa*), attaque précisément l’idée que les causes naturelles **nécessitent** leurs effets, car cela limiterait, selon lui, l’intervention divine (miracle) et menacerait l’unicité de l’agir divin. Il ne s’agit pas d’un rejet de l’observation empirique, mais d’un refus de l’inférence métaphysique “nécessitariste”. 
 
 **Réponse philosophique : Ibn Rushd**  
  Ibn Rushd réplique (notamment dans *Tahāfut al-tahāfut*) qu’un occasionalisme strict rend problématique la science : si l’enchaînement causal n’a aucune stabilité ontologique, alors la connaissance humaine perd sa base. Le conflit est donc **épistémologique** : la science présuppose une forme de stabilité causale. 
@@ -130,7 +130,7 @@ Mais la controverse porte sur **l’étendue** et la **légitimité** du *ta’w
 
 ### La disqualification de la philosophie : de l’outil interne à la suspicion d’extériorité (grecque, élitiste, subversive)
 
-La philosophie (falsafa) a bel et bien existé **dans** le monde islamique, et à haut niveau. Mais, au sein du sunnisme majoritaire, elle subit un processus de **dé-légitimation** : non parce qu’elle serait “la raison” en général, mais parce qu’elle incarne une raison **spéculative métaphysique** jugée dangereuse lorsqu’elle prétend arbitrer le religieux.
+La philosophie ([falsafa](../falsafa-caliphate/)) a bel et bien existé **dans** le monde islamique, et à haut niveau. Mais, au sein du sunnisme majoritaire, elle subit un processus de **dé-légitimation** : non parce qu’elle serait “la raison” en général, mais parce qu’elle incarne une raison **spéculative métaphysique** jugée dangereuse lorsqu’elle prétend arbitrer le religieux.
 
 **Position sunnite :**
 
@@ -161,13 +161,13 @@ Entre le VIIIᵉ et le début du XIIIᵉ siècle, le monde islamique constitue l
 
 Sous les Abbassides, et notamment à Bagdad, la *Bayt al-Ḥikma* (Maison de la Sagesse) joue un rôle structurant. Les œuvres grecques (Aristote, Plotin, Galien), syriaques et perses sont traduites en arabe, non comme de simples curiosités érudites, mais comme des instruments conceptuels permettant de penser la théologie, le droit et la cosmologie.
 
-C’est dans ce contexte que se déploie la **falāsifa** (al-Kindī, al-Fārābī, Avicenne, puis Averroès). Leur projet n’est pas de séculariser la révélation, mais de la rendre intelligible :
+C’est dans ce contexte que se déploie la **falāsifa** (al-Kindī, [al-Fārābī](../semitic-reason/), Avicenne, puis Averroès). Leur projet n’est pas de séculariser la révélation, mais de la rendre intelligible :
 
 * la causalité est conçue comme nécessaire ;  
 * l’intellect humain est capable d’accéder à l’ordre du réel ;  
 * la Loi (sharīʿa) doit être comprise à différents niveaux, dont un niveau rationnel et symbolique.
 
-Parallèlement, des courants théologiques rationalistes (muʿtazilisme) et des formes d’ésotérisme structuré (ismaélisme, chiisme imamite) maintiennent une pluralité interprétative. La philosophie n’est pas encore extérieure à l’islam : elle en constitue l’un des langages internes possibles.
+Parallèlement, des courants théologiques rationalistes ([muʿtazilisme](../laicite-mutazilisme/)) et des formes d’ésotérisme structuré (ismaélisme, chiisme imamite) maintiennent une pluralité interprétative. La philosophie n’est pas encore extérieure à l’islam : elle en constitue l’un des langages internes possibles.
 
 Cette période est donc caractérisée par une **tension féconde** : la Révélation impose un cadre normatif, mais la raison philosophique demeure un outil légitime pour en explorer le sens profond. C’est dans cet espace que Maïmonide peut écrire en judéo-arabe, au cœur même du monde islamique, sans apparaître comme un corps étranger.
 
@@ -185,7 +185,7 @@ La destruction des centres urbains, des bibliothèques et des institutions savan
 
 Dans ce contexte, la théologie volontariste (acharisme) trouve un terrain particulièrement favorable. L’idée d’une causalité nécessaire, déjà contestée, devient suspecte : si le monde peut être détruit à tout instant, c’est qu’il ne repose pas sur des lois intelligibles, mais sur une volonté divine absolue.
 
-La philosophie, associée à une élite urbaine et à un ordre ancien effondré, est progressivement disqualifiée. Averroès est marginalisé, puis neutralisé ; la falāsifa cesse d’être une tradition vivante et devient un objet de réfutation ou d’érudition marginale.
+La philosophie, associée à une élite urbaine et à un ordre ancien effondré, est progressivement disqualifiée. [Averroès](../averroes-maimonides/) est marginalisé, puis neutralisé ; la falāsifa cesse d’être une tradition vivante et devient un objet de réfutation ou d’érudition marginale.
 
 ---
 

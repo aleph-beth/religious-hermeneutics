@@ -128,7 +128,7 @@ La racine S-L-M relie ainsi la paix, l'intégrité et le paiement d'une dette : 
 
 ### K-F-R : un exemple de calcul
 
-La racine K-F-R signifie d'abord **couvrir**. Ses dérivés se répartissent selon le schème :
+La [racine K-F-R](../kpr-kfr-recouvrement/) signifie d'abord **couvrir**. Ses dérivés se répartissent selon le schème :
 
 - en arabe, *kafara* (couvrir, puis nier), *kāfir* (celui qui couvre), *kufr* (la négation), *kaffāra* (l'expiation qui couvre la faute) ;
 - en hébreu, *kipper* (expier, au pi'el), *Yom Kippur* (le jour des expiations), *kofer* (la rançon), *kapporet* (le couvercle de l'Arche, Exode 25,17).
@@ -258,11 +258,11 @@ Le prologue de Jean s'inscrit dans cette tradition. Son *en archē*, « au comme
 
 La philosophie médiévale de langue arabe a pensé la révélation comme une transmission rationnelle. La chaîne est la suivante :
 
-- **Al-Fārābī** (Xᵉ siècle) explique, dans *Les Opinions des habitants de la cité vertueuse*, que le prophète reçoit les intelligibles de l'Intellect agent par l'intermédiaire de son imagination. Dans *Le Régime politique*, il précise que cet Intellect agent est ce qu'on doit appeler l'« Esprit fidèle » et l'« Esprit saint », deux épithètes coraniques de Gabriel.
+- **[Al-Fārābī](../semitic-reason/)** (Xᵉ siècle) explique, dans *Les Opinions des habitants de la cité vertueuse*, que le prophète reçoit les intelligibles de l'Intellect agent par l'intermédiaire de son imagination. Dans *Le Régime politique*, il précise que cet Intellect agent est ce qu'on doit appeler l'« Esprit fidèle » et l'« Esprit saint », deux épithètes coraniques de Gabriel.
 - **Avicenne** (Ibn Sīnā, XIᵉ siècle) identifie explicitement l'ange de la révélation à l'Intellect agent. Dans son récit visionnaire *Ḥayy ibn Yaqẓān*, le sage qui guide le narrateur figure ce même Intellect (Corbin, 1954).
 - **Ibn Ṭufayl** (XIIᵉ siècle) reprend le nom de Ḥayy pour un roman philosophique : un enfant élevé seul sur une île parvient, par la seule raison, aux vérités que la révélation enseigne.
 - **Suhrawardī** (XIIᵉ siècle) intègre Gabriel à une angélologie de la lumière, où chaque ange est un degré d'intellect. Un de ses traités persans s'intitule *Le Bruissement de l'aile de Gabriel*.
-- **Maïmonide** (*Guide des égarés* II, 36) offre le pendant juif : la prophétie est un épanchement divin qui passe par l'Intellect agent, d'abord sur la faculté rationnelle, puis sur la faculté imaginative.
+- **[Maïmonide](../maimonides-spinoza/)** (*Guide des égarés* II, 36) offre le pendant juif : la prophétie est un épanchement divin qui passe par l'Intellect agent, d'abord sur la faculté rationnelle, puis sur la faculté imaginative.
 
 La conséquence est nette pour ces auteurs : le prophète ne reçoit pas de l'irrationnel. Il reçoit de l'intellect, par l'intellect, sous la figure de l'ange. Gabriel ne parle pas en son nom propre : il transmet. Il est le canal entre l'ordre intelligible et l'esprit humain.
 
@@ -295,7 +295,7 @@ Le droit islamique a construit une méthodologie parallèle, la science des fond
 
 Le Talmud raconte un débat sur la pureté d'un four (*Bava Metzia* 59b). Rabbi Éliézer, seul contre tous, produit des miracles à l'appui de son opinion, puis une voix céleste lui donne raison. Rabbi Josué se lève et cite le Deutéronome (30,12) : « elle n'est pas au ciel ». La Torah ayant été donnée aux hommes, la décision revient à l'argumentation et à la majorité des sages, non au prodige. Le récit ajoute que Dieu, apprenant le verdict, sourit et dit : « Mes enfants m'ont vaincu. »
 
-Un autre passage (*Eruvin* 13b) rapporte trois ans de controverse entre les écoles de Hillel et de Shammaï. Une voix déclare que les deux opinions sont « paroles du Dieu vivant », mais que la loi suit l'école de Hillel. La raison donnée est méthodologique : ses disciples étaient humbles et enseignaient l'opinion adverse avant la leur. La pluralité des lectures est reconnue, et la décision tranche selon une règle.
+Un autre passage (*Eruvin* 13b) rapporte trois ans de controverse entre les écoles de [Hillel et de Shammaï](../hillel-shammai-gospels/). Une voix déclare que les deux opinions sont « paroles du Dieu vivant », mais que la loi suit l'école de Hillel. La raison donnée est méthodologique : ses disciples étaient humbles et enseignaient l'opinion adverse avant la leur. La pluralité des lectures est reconnue, et la décision tranche selon une règle.
 
 ### Une lecture jamais close
 
@@ -330,7 +330,7 @@ Enfin, le fondamentalisme et l'accusation d'irrationalité partagent un même ge
 
 ### Les condamnations de la raison
 
-Des traditions religieuses ont condamné la philosophie. Al-Ghazālī réfute les philosophes dans *L'Incohérence des philosophes* (*Tahāfut al-falāsifa*, fin du XIᵉ siècle). Ibn Rushd est disgracié à Cordoue en 1195. L'évêque de Paris Étienne Tempier condamne 219 thèses philosophiques en 1277.
+Des traditions religieuses ont condamné la philosophie. [Al-Ghazālī](../ghazali-title-against-philosophy/) réfute les philosophes dans *L'Incohérence des philosophes* (*Tahāfut al-falāsifa*, fin du XIᵉ siècle). Ibn Rushd est disgracié à Cordoue en 1195. L'évêque de Paris Étienne Tempier condamne 219 thèses philosophiques en 1277.
 
 Ces faits ne doivent pas être écartés comme de simples accidents humains : ce serait rendre la thèse irréfutable. Ils doivent être lus pour ce qu'ils sont, des conflits internes entre rationalités. Al-Ghazālī réfute la *falsafa* par l'argument, et il fait de la logique aristotélicienne la condition de la science juridique dans le prologue de *al-Mustaṣfā*. Ibn Rushd lui répond par *L'Incohérence de l'Incohérence* et, dans le *Discours décisif* (*Faṣl al-maqāl*), soutient que l'examen philosophique est une obligation de la Loi. La controverse est argumentée de part et d'autre : elle porte sur le bon usage de la raison, non sur son principe.
 

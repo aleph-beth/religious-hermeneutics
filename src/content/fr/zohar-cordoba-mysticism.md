@@ -28,7 +28,7 @@ date: 2026-08-28
 | **Contexte** | Post-Reconquista, controverse maïmonidienne, crépuscule d'Al-Andalus |
 | **Statut** | Troisième pilier du judaïsme (avec la Torah et le Talmud) pour la tradition kabbalistique |
 
-Le Zohar naît dans l'Espagne de la Reconquista — exactement le même terreau que les lignées d'Averroès et de Maïmonide. Il est la réponse **mystique** au même effondrement de la *convivencia* qui produit les réponses **rationalistes** d'Averroès et de Maïmonide.
+Le [Zohar](../zohar-flame-microgravity/) naît dans l'Espagne de la Reconquista — exactement le même terreau que les lignées d'Averroès et de Maïmonide. Il est la réponse **mystique** au même effondrement de la *convivencia* qui produit les réponses **rationalistes** d'Averroès et de Maïmonide.
 
 ## 2. Ce que le Zohar invente {#s2}
 

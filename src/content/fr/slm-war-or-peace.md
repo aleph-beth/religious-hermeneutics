@@ -50,7 +50,7 @@ L'argument symétrique n'est pas sentimental — « l'islam est une *religion* d
 
 1. *Al-Salām* est un nom divin (Coran 59,23). La paix n'y est pas un état entre nations, résultat d'équilibres de forces : c'est un attribut de Dieu lui-même.
 2. La formule de salutation obligatoire entre croyants est *salām*. Chaque interaction sociale répète la paix comme norme de fond ; la communauté se salue en nommant ce que Dieu est.
-3. « Pas de contrainte en *religion* » (Coran 2,256 — où le mot arabe est *dîn*, la voie) ; le traité d'*al-Ḥudaybiyya*, accepté en position de faiblesse et en apparence défavorable, devient « victoire manifeste » dans le texte ; l'eschatologie est un état où la guerre cesse. La paix est la fin, la guerre l'exception réglementée.
+3. « Pas de contrainte en *religion* » (Coran 2,256 — où le mot arabe est *dîn*, la voie) ; le traité d'*al-Ḥudaybiyya*, accepté en position de faiblesse et en apparence défavorable, devient « victoire manifeste » dans le texte ; l'[eschatologie](../slm-dominate-then-die/) est un état où la guerre cesse. La paix est la fin, la guerre l'exception réglementée.
 
 Mécanisme : la paix y est la fin, la guerre le moyen borné — ce qui est la définition même d'une *religion* de paix régulée.
 
@@ -71,7 +71,7 @@ Les deux arguments sont donc internes, cohérents, et chacun soutenu par les sou
 
 La racine sémitique S-L-M ne signifie ni « paix » ni « guerre ». Elle signifie totalité, intégrité, l'état de ce qui est entier. Deux dérivés majeurs en procèdent :
 
-- *shalom* / *salām* : l'état de totalité atteint — l'achèvement, d'où le sens courant de « paix » ;
+- *[shalom](../shalom-shillem/)* / *salām* : l'état de totalité atteint — l'achèvement, d'où le sens courant de « paix » ;
 - *islām* : l'acte par lequel on entre dans cet état — *aslama*, « livrer la paix », remettre le *salām* ; la racine ne dit pas « soumission » au sens d'une capitulation.
 
 Paix et guerre ne sont donc pas deux sens opposés de la racine, mais deux voies vers le même référent. La totalité se rétablit de deux manières : par adhésion, lorsque l'ensemble accepte d'entrer dans le tout — c'est le *salām* ; par réduction, lorsque l'extérieur doit être ramené de force dans le tout — c'est l'*islām* au sens militaire que portent les lexiques classiques. La racine nomme le critère — l'intégrité du tout — et laisse ouverts les moyens.
@@ -109,4 +109,4 @@ Cette distribution biblique est l'attestation externe la plus forte de la thèse
 
 La question « *religion* de guerre ou de paix » suppose que la racine contient la réponse. Elle contient la question. S-L-M définit l'état visé — l'ordre entier du monde sous Dieu — et désigne simultanément les deux opérations qui y mènent : la paix quand la totalité est acceptée, l'*islām* imposé quand elle doit être ramenée de force. Dire « islam » n'est donc ni bénir ni maudire : c'est nommer l'exigence de totalité, dont guerre et paix sont les deux mains.
 
-Ce résultat ouvre sur un parallèle structurel avec la série K-F-R : cette racine nommait l'exclusion et portait en elle la rédemption (*kafir* / *kippour*) ; S-L-M nomme l'inclusion totale et porte en elle sa propre fin. Deux racines, un même mécanisme : le mot ne décide pas, il mesure.
+Ce résultat ouvre sur un parallèle structurel avec la série [K-F-R](../kpr-kfr-recouvrement/) : cette racine nommait l'exclusion et portait en elle la rédemption (*kafir* / *kippour*) ; S-L-M nomme l'inclusion totale et porte en elle sa propre fin. Deux racines, un même mécanisme : le mot ne décide pas, il mesure.

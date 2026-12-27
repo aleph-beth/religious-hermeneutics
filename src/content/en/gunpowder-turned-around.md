@@ -59,12 +59,12 @@ Arab engineers of the 13th century had empirically reached the ideal composition
 The Ottomans — the Islamic gunpowder empire — used giant cannons (cast by the Hungarian engineer Orban) to breach the walls of Constantinople. Here, the Muslim world uses gunpowder *against* Christian Europe. The last moment when the advantage lies on the Islamic side.
 
 ### Battle of the Pyramids (1798)
-Napoleon crushes the Mamluks with perfected artillery. The Mamluks — heirs of those who had possibly used gunpowder at Ain Jalut — are destroyed by the technological descendants of their own weapons.
+[Napoleon](../napoleon-egypt/) crushes the Mamluks with perfected artillery. The Mamluks — heirs of those who had possibly used gunpowder at [Ain Jalut](../islam-europe-chronology/) — are destroyed by the technological descendants of their own weapons.
 
 **The irony**: the Mamluks of 1798 still fight on horseback and with sabers, as in 1260. Europe industrialized gunpowder; the Islamic world froze it.
 
 ### Algiers (1830)
-France takes Algiers with overwhelming firepower. The city where Moriscos expelled from Spain (1609) had taken refuge falls to cannons descending from the same gunpowder that Arab engineers had perfected.
+France takes Algiers with overwhelming firepower. The city where [Moriscos](../maghreb-colonization/) expelled from Spain (1609) had taken refuge falls to cannons descending from the same gunpowder that Arab engineers had perfected.
 
 ## 5. The analysis: why Europe industrializes and Islam freezes {#s5}
 

@@ -26,7 +26,7 @@ date: 2026-05-09
 
 Les articles précédents du dossier ont établi que la racine sémitique *k-p-r / k-f-r* est, à la veille de la modernité, un opérateur d'une grande richesse : sept registres concurrents, tenus ensemble par toutes les grandes traditions héritières (rabbinique, chrétienne, islamique classique, soufie, falsafienne). La retenue dans l'usage du *takfīr* est la *règle* dans le sunnisme classique ; le maximalisme khārijite est l'*exception* explicitement dénoncée par les grands théologiens.
 
-**Or l'usage contemporain dominant — dans l'espace médiatique, dans les réseaux jihadistes, dans la polémique inter-musulmane et dans la perception occidentale — a presque entièrement réduit la racine à *un seul* de ses pôles : le pôle polémique négatif.** Le mot *kāfir* est devenu, dans une part importante du discours islamique mondialisé, un mot *d'anathème étendu*, parfois prononçable contre des musulmans eux-mêmes, et systématiquement contre les non-musulmans.
+**Or l'usage contemporain dominant — dans l'espace médiatique, dans les réseaux jihadistes, dans la polémique inter-musulmane et dans la perception occidentale — a presque entièrement réduit la racine à *un seul* de ses pôles : le pôle polémique négatif.** Le mot *[kāfir](../kpr-kfr-recouvrement/)* est devenu, dans une part importante du discours islamique mondialisé, un mot *d'anathème étendu*, parfois prononçable contre des musulmans eux-mêmes, et systématiquement contre les non-musulmans.
 
 Cet article reconstitue **l'histoire courte (XIVe-XXIe siècles)** de cette réduction. Il ne prétend pas représenter l'islam dans son ensemble — la majorité des musulmans pratiquants n'utilisent pas le mot *kāfir* dans ce registre polémique radical, et de nombreux courants reformistes, soufis, traditionnels modérés et académiques en récusent l'usage. Il documente comment **une minorité doctrinale a, en quelques siècles, capté l'usage public de la racine**, au détriment de sa profondeur historique.
 
@@ -36,7 +36,7 @@ Cet article reconstitue **l'histoire courte (XIVe-XXIe siècles)** de cette réd
 
 ### 1 Le contexte
 
-Taqī al-Dīn Ibn Taymiyya (m. 1328) écrit après la chute de Bagdad (1258) et dans un contexte de pression mongole sur le monde musulman. Sa réflexion s'inscrit dans un horizon de *crise civilisationnelle*. Les Mongols se sont convertis officiellement à l'islam mais continuent d'appliquer la *Yāsā* mongole comme loi parallèle à la *Sharīʿa*. Ibn Taymiyya écrit dans la Syrie mamelouke menacée, et son ton est polémique.
+Taqī al-Dīn Ibn Taymiyya (m. 1328) écrit après la [chute de Bagdad](../islam-europe-chronology/) (1258) et dans un contexte de pression mongole sur le monde musulman. Sa réflexion s'inscrit dans un horizon de *crise civilisationnelle*. Les Mongols se sont convertis officiellement à l'islam mais continuent d'appliquer la *Yāsā* mongole comme loi parallèle à la *Sharīʿa*. Ibn Taymiyya écrit dans la Syrie mamelouke menacée, et son ton est polémique.
 
 ### 2 La fatwā de Mardin (c. 1303)
 
@@ -103,7 +103,7 @@ Cette inversion est, philosophiquement et théologiquement, *sans précédent da
 
 ### 1 Muḥammad ʿAbd al-Salām Faraj
 
-Idéologue du Jihād islamique égyptien, Faraj (m. 1982) dans *al-Farīḍa al-Ghāʾiba* (*« L'obligation absente »*, 1981) opérationnalise Quṭb. Sa thèse : le *jihād* contre les régimes musulmans en *kufr* est une *obligation individuelle* (*farḍ ʿayn*), supérieure même au pèlerinage. Il fonde la légitimation de l'assassinat de Sadate (octobre 1981).
+Idéologue du Jihād islamique égyptien, Faraj (m. 1982) dans *al-Farīḍa al-Ghāʾiba* (*« L'obligation absente »*, 1981) opérationnalise Quṭb. Sa thèse : le *[jihād](../slm-war-or-peace/)* contre les régimes musulmans en *kufr* est une *obligation individuelle* (*farḍ ʿayn*), supérieure même au pèlerinage. Il fonde la légitimation de l'assassinat de Sadate (octobre 1981).
 
 ### 2 *al-Takfīr wa-l-Hijra*
 
@@ -183,7 +183,7 @@ Si l'on regarde la racine *k-f-r* dans la longue durée (du XVIIIe siècle av. J
 
 **Sur le plan statistique.** Le mot *kāfir* dans le discours public musulman des XIXe-XXIe siècles est *quantitativement écrasé* par son usage polémique négatif. Les usages classiques (paysan, expiation, geste protecteur, pôle dialectique) deviennent inaudibles dans l'espace public, conservés seulement dans les commentaires académiques et la pratique soufie.
 
-**Sur le plan doctrinal.** Le *takfīr* est passé du statut d'*exception réservée* (Ghazālī) au statut de *catégorie applicable à des populations entières* (Quṭb, Daesh). Cette extension est une *rupture* avec le sunnisme classique.
+**Sur le plan doctrinal.** Le *takfīr* est passé du statut d'*exception réservée* ([Ghazālī](../ghazali-title-against-philosophy/)) au statut de *catégorie applicable à des populations entières* (Quṭb, Daesh). Cette extension est une *rupture* avec le sunnisme classique.
 
 **Sur le plan discursif.** Le mot a été capté par une *rhétorique d'identification-sécession* (*« nous, les vrais croyants, contre eux, les *kuffār* »*), structure inverse de la rhétorique coranique mecquoise (où le *kufr* est un état dont chacun peut sortir par le *shukr* et l'*īmān*).
 

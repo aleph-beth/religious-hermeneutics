@@ -54,7 +54,7 @@ Les reproches collectifs attribuent au peuple juif tout entier une volonté, un 
 
 Le mythe veut qu’un groupe juif caché dirige l’histoire : guerres, révolutions, crises, épidémies. Pendant la peste noire, on accuse les Juifs d’empoisonner les puits, et des aveux obtenus sous la torture déclenchent des massacres, comme à Strasbourg en 1349. Au XIXᵉ siècle, le complot devient politique avec l’abbé Barruel (1797) puis le roman *Biarritz* de Hermann Goedsche (1868).
 
-Les *Protocoles des Sages de Sion* en sont la forme achevée. C’est un faux fabriqué vers 1901-1903 dans l’entourage de la police tsariste, en grande partie plagié d’un pamphlet de Maurice Joly contre Napoléon III. *The Times* démontre la falsification en 1921. Le texte nourrit pourtant Henry Ford, la propagande nazie, puis la Charte du Hamas de 1988, qui le cite à l’article 32.
+Les *Protocoles des Sages de Sion* en sont la forme achevée. C’est un faux fabriqué vers 1901-1903 dans l’entourage de la police tsariste, en grande partie plagié d’un pamphlet de Maurice Joly contre Napoléon III. *The Times* démontre la falsification en 1921. Le texte nourrit pourtant Henry Ford, la propagande nazie, puis la Charte du [Hamas](../stones-trees-law/) de 1988, qui le cite à l’article 32.
 
 Le mythe est irréfutable : l’absence de preuve devient la preuve que le complot est bien caché. Il tolère même la contradiction, puisque les Juifs sont accusés d’être à la fois capitalistes et bolcheviks.
 
@@ -78,7 +78,7 @@ C’est le ressort commun de tous les reproches collectifs. Hier on expulsait ou
 
 ### Le calendrier comme réservoir de soupçons
 
-Le calendrier juif est lunisolaire : des mois lunaires, et un treizième mois ajouté 7 années sur 19. Ses fêtes ont été chargées d’accusations. Pessah, proche de Pâques, a nourri le meurtre rituel. Pourim, où l’on brûlait l’effigie d’Haman, a été lu comme une moquerie de la croix, d’où une interdiction dans le Code théodosien en 408. Aujourd’hui, une numérologie complotiste prétend que des événements sont « programmés » sur des dates juives. En réalité, ce sont des agresseurs qui choisissent ces dates pour frapper des communautés rassemblées : Halle à Yom Kippour 2019, le 7 octobre 2023 jour de Simhat Torah, Manchester à Yom Kippour 2025.
+Le calendrier juif est lunisolaire : des mois lunaires, et un treizième mois ajouté 7 années sur 19. Ses fêtes ont été chargées d’accusations. Pessah, proche de Pâques, a nourri le meurtre rituel. [Pourim](../morris-cohen-esther/), où l’on brûlait l’effigie d’Haman, a été lu comme une moquerie de la croix, d’où une interdiction dans le Code théodosien en 408. Aujourd’hui, une numérologie complotiste prétend que des événements sont « programmés » sur des dates juives. En réalité, ce sont des agresseurs qui choisissent ces dates pour frapper des communautés rassemblées : Halle à Yom Kippour 2019, le [7 octobre 2023](../kafir-dajjal-october-7/) jour de Simhat Torah, Manchester à Yom Kippour 2025.
 
 ## 4. Les reproches faits au Juif comme individu {#s4}
 

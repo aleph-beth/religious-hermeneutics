@@ -24,11 +24,11 @@ Cette chronologie retrace les evenements cles, en placant **Cordoue**, **Jerusal
 |------|-----------|---------------|
 | 711 | Conquete musulmane de l'Iberie | Debut d'al-Andalus ; siecles de convivencia |
 | 762 | Fondation de Bagdad | La capitale abbasside devient le centre intellectuel du monde |
-| 813–833 | Regne du calife al-Ma'mun | Fondation de la Maison de la Sagesse (Bayt al-Hikma) ; immense mouvement de traduction du grec vers l'arabe |
+| 813–833 | Regne du calife al-Ma'mun | Fondation de la [Maison de la Sagesse](../falsafa-caliphate/) (Bayt al-Hikma) ; immense mouvement de traduction du grec vers l'arabe |
 | 929 | Abd al-Rahman III proclame le Califat de Cordoue | Cordoue rivalise avec Bagdad : 400 000 volumes dans sa bibliotheque, plus grande ville d'Europe |
 | 1009–1031 | Fitna d'al-Andalus | Effondrement du Califat de Cordoue en royaumes de taifas |
 | 1085 | Chute de Tolede sous Alphonse VI | **Premier canal de transmission** : Gerard de Cremone traduit 87 oeuvres arabes en latin |
-| 1095 | Al-Ghazali ecrit *L'Incoherence des philosophes* | Coup interne au rationalisme islamique (falsafa) — la philosophie declaree dangereuse avant meme le debut des Croisades |
+| 1095 | [Al-Ghazali](../ghazali-title-against-philosophy/) ecrit *L'Incoherence des philosophes* | Coup interne au rationalisme islamique (falsafa) — la philosophie declaree dangereuse avant meme le debut des [Croisades](../infidel-antichrist-end-times/) |
 
 ---
 
@@ -56,7 +56,7 @@ Cette chronologie retrace les evenements cles, en placant **Cordoue**, **Jerusal
 | 1255 | **L'Universite de Paris impose Aristote** | Le programme exige desormais des textes arrives via la traduction arabe depuis Cordoue et Tolede |
 | 1270 | **Huitieme Croisade** (Louis IX) | Louis IX meurt a Tunis ; derniere grande Croisade occidentale |
 | 1270 | L'eveque Tempier condamne l'averroisme latin a Paris | Paradoxe : la condamnation prouve l'influence massive d'Averroes sur la pensee chretienne |
-| ~1280–1290 | Composition du Zohar en Castille | Troisieme reponse a la crise foi-raison, a cote d'Averroes (rationalisme) et Maimonide (synthese) : la mystique juive |
+| ~1280–1290 | Composition du [Zohar](../zohar-cordoba-mysticism/) en Castille | Troisieme reponse a la crise foi-raison, a cote d'Averroes (rationalisme) et Maimonide (synthese) : la mystique juive |
 | 1291 | **Chute de Saint-Jean-d'Acre** | Fin des Etats croises ; les Mamelouks completent l'expulsion sous al-Ashraf Khalil |
 
 ---
@@ -84,7 +84,7 @@ Cette chronologie retrace les evenements cles, en placant **Cordoue**, **Jerusal
 | 1265–1271 | Campagnes de Baybars | Cesaree, Arsuf, Safed, Jaffa, Antioche (1268 — le plus grand massacre de toute l'ere des Croisades), Krak des Chevaliers |
 | 1277 | Mort de Baybars | Ses successeurs acheveront l'oeuvre |
 | 1291 | Chute de Saint-Jean-d'Acre | Dernier bastion croise ; fin de 192 ans de presence croisee |
-| 1332–1406 | Ibn Khaldoun | Plus grand historien de la civilisation islamique — mais il ecrit l'histoire, non la philosophie. L'age de la falsafa est revolu. |
+| 1332–1406 | [Ibn Khaldoun](../ibn-khaldoun/) | Plus grand historien de la civilisation islamique — mais il ecrit l'histoire, non la philosophie. L'age de la falsafa est revolu. |
 | 1453 | Conquete ottomane de Constantinople | Le vieux monde byzantin-croise prend fin definitivement |
 | 1492 | Chute de Grenade + Christophe Colomb | Fin d'al-Andalus ; debut de l'ere atlantique |
 | 1517 | Conquete ottomane de l'Egypte | Fin du Sultanat mamelouk ; la centralisation ottomane commence |

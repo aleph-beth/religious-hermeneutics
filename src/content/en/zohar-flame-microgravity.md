@@ -91,7 +91,7 @@ The white light rests upon the black light. It subsists only as long as the othe
 
 ### The Aristotelian physics of the Zohar
 
-The Zohar, composed in thirteenth-century Castile, belongs to an intellectual context shaped by Aristotelianism, transmitted by Arab commentators such as Averroes. In that physics, fire rises because it returns to its *natural place*, the sphere of fire located beneath the moon. The flame does not rise *because of* the earth but *by fleeing* it. Its entire dynamic is a flight toward its own element.
+The [Zohar](../zohar-cordoba-mysticism/), composed in thirteenth-century Castile, belongs to an intellectual context shaped by Aristotelianism, transmitted by Arab commentators such as [Averroes](../averroes-maimonides/). In that physics, fire rises because it returns to its *natural place*, the sphere of fire located beneath the moon. The flame does not rise *because of* the earth but *by fleeing* it. Its entire dynamic is a flight toward its own element.
 
 Here lies our deliberate inversion. Modern physics teaches us that the flame does not rise because it flees the earth, but because the earth provides it with an *orientation*. Without the gravitational field, the flame cannot create the draft it needs to feed itself with oxygen.
 
@@ -239,7 +239,7 @@ Another Semitic root sheds light on how orientation is constructed. The root **Q
 | Arabic | قَدَم (*qadam*) | the foot |
 | Arabic | تَقَدُّم (*taqaddum*) | advance, progress |
 
-In Genesis 2:8, the garden of Eden is planted *be-Eden miqedem* (בְּעֵדֶן מִקֶּדֶם), which can equally be read as:
+In Genesis 2:8, the [garden of Eden](../gilgamesh-eden/) is planted *be-Eden miqedem* (בְּעֵדֶן מִקֶּדֶם), which can equally be read as:
 
 - "in the east" (a spatial direction);
 - "from the origin" (a temporal dimension).
@@ -459,7 +459,7 @@ Without an initial spark, the candle does not light. All the elements may be in 
 This fifth term raises a fundamental philosophical question:
 
 - **Theist position**: ignition is an input from outside the system. In the Genesis account, it is God's breath that animates man (Genesis 2:7): God lights the flame of life.
-- **Spinozist position**: ignition is internal to the system. In Spinoza's philosophy, God is not a transcendent being but *natura naturans*, nature naturing. Ignition is then internal, without an external agent: a fluctuation that needs no one in order to occur.
+- **Spinozist position**: ignition is internal to the system. In [Spinoza](../maimonides-spinoza/)'s philosophy, God is not a transcendent being but *natura naturans*, nature naturing. Ignition is then internal, without an external agent: a fluctuation that needs no one in order to occur.
 
 This text does not decide, and it would be dishonest to pretend that physics decides in its place. What physics teaches us is that ignition is punctual (a spark suffices), that it is not permanent (once lit, the candle sustains itself), and that the apparatus, once lit, sustains itself as long as it receives and as long as it evacuates.
 

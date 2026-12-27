@@ -21,7 +21,7 @@ date: 2026-08-28
 
 ### Technical innovations (785-987)
 
-The Mezquita of Cordoba, built in four phases (Abd al-Rahman I, 785 -> al-Mansur, 987), is a laboratory of architectural innovation without parallel in Western Europe at that time:
+The Mezquita of [Cordoba](../cordoba-enlightenment/), built in four phases (Abd al-Rahman I, 785 -> al-Mansur, 987), is a laboratory of architectural innovation without parallel in Western Europe at that time:
 
 | Innovation | Date | Description | Precedence over Europe |
 |-----------|------|-------------|----------------------|
@@ -84,7 +84,7 @@ Amalfi, Pisa, Genoa, and Venice traded with the Islamic world. Merchants brought
 
 ### Synthesis
 
-The current historiographical position (Bony, Dodds, Menocal) tends toward a **model of stimulation rather than copying**: European architects did not copy mosques, but contact with Islamic architecture — through Spain, Sicily, and the Crusades — stimulated technical solutions that Europeans then developed autonomously. Without this contact, the Gothic might have emerged later, or differently.
+The current historiographical position (Bony, Dodds, Menocal) tends toward a **model of stimulation rather than copying**: European architects did not copy mosques, but contact with Islamic architecture — through Spain, Sicily, and the [Crusades](../infidel-antichrist-end-times/) — stimulated technical solutions that Europeans then developed autonomously. Without this contact, the Gothic might have emerged later, or differently.
 
 ## 4. Mudejar: proof through architecture {#s4}
 

@@ -20,7 +20,7 @@ date: 2026-02-11
 * Les **Évangiles**, loin d’être des récits littéraux, sont une **réécriture midrashique** (Halakha et Agada) des Écritures juives, combinant **enseignements éthiques** (paroles de Jésus) et **récits symboliques** (vie de Jésus).  
 * Résultat : les débats sur la laïcité se polarisent sur des symboles (voile, kippa) plutôt que sur les **textes** et leurs interprétations.
 
-**Problématique** : La laïcité française, héritière des Lumières, s’est construite sur une opposition binaire entre **raison** et **religion**, en méconnaissant les courants rationnels des monothéismes. Pourtant :
+**Problématique** : La [laïcité française](../prophete-laicite-genealogie/), héritière des Lumières, s’est construite sur une opposition binaire entre **raison** et **religion**, en méconnaissant les courants rationnels des monothéismes. Pourtant :
 
 * **Qui sait qu’Al-Fārābī a influencé Thomas d’Aquin ?**  
 * **Qui connaît l’art midrashique derrière les paraboles de Jésus ?**  
@@ -54,7 +54,7 @@ Le **Midrash** (מדרש) est une méthode juive d’interprétation des Écritu
 1. **Halakha** (הלכה) : Exégèse juridique et éthique, centrée sur l’application pratique de la loi.  
 2. **Agada** (אגדה) : Exégèse narrative et symbolique, explorant les récits bibliques pour en extraire des enseignements moraux ou théologiques.
 
-Les Évangiles ne sont pas simplement un récit historique ou une œuvre de fiction. Ils peuvent être compris comme un **Midrash combinant Halakha et Agada** :
+[Les Évangiles](../gospels-midrash-to-history/) ne sont pas simplement un récit historique ou une œuvre de fiction. Ils peuvent être compris comme un **Midrash combinant Halakha et Agada** :
 
 * **Midrash Halakha** : Les **enseignements de Jésus** (Sermon sur la Montagne, paraboles) sont une **réinterprétation créative de la Torah**. Jésus agit comme un **maître de la Halakha**, proposant une lecture renouvelée de la loi juive.
 
@@ -84,7 +84,7 @@ Al-Fārābī et le Midrash montrent que **raison et révélation ne s’opposent
 * Qui connaît l’art midrashique derrière les enseignements et les récits de Jésus ?  
 * Résultat : on réduit les religions à des dogmes, alors qu’elles ont développé des **outils critiques** bien avant les Lumières.
 
-*Si ces traditions offrent des clés pour concilier foi et raison, pourquoi la laïcité française les ignore-t-elle ? Et comment cette méconnaissance alimente-t-elle les tensions actuelles ?*
+*Si ces traditions offrent des clés pour concilier [foi et raison](../religion-is-reason/), pourquoi la laïcité française les ignore-t-elle ? Et comment cette méconnaissance alimente-t-elle les tensions actuelles ?*
 
 ## 3. La laïcité française : un héritage des Lumières en décalage avec les traditions sémites {#s3}
 
@@ -100,7 +100,7 @@ Al-Fārābī et le Midrash montrent que **raison et révélation ne s’opposent
 * ***Dans les médias** :*
 
   * ***Focus sur les polémiques** : Les débats publics se concentrent sur des symboles (voile, kippa, menus sans porc) plutôt que sur les **textes** et leurs interprétations.*  
-  * *Exemple : Le traitement médiatique du "séparatisme" ignore les courants réformistes de l’islam (comme l’islam des Lumières prôné par Tareq Oubrou) ou les lectures critiques du Coran (comme celles des mutazilites).*  
+  * *Exemple : Le traitement médiatique du "séparatisme" ignore les courants réformistes de l’islam (comme l’islam des Lumières prôné par Tareq Oubrou) ou les lectures critiques du Coran (comme celles des [mutazilites](../laicite-mutazilisme/)).*  
   * *Résultat : On réduit les religions à des dogmes, sans jamais aborder leur dimension philosophique.*  
 * ***Dans les lieux de culte** :*
 
@@ -116,7 +116,7 @@ Al-Fārābī et le Midrash montrent que **raison et révélation ne s’opposent
 
 * ***Pour les musulmans** :*
 
-  * *L’islam est souvent réduit à sa dimension **littéraliste** (salafisme), alors que des figures comme **Averroès** ou **Al-Fārābī** ont montré sa compatibilité avec la raison.*  
+  * *L’islam est souvent réduit à sa dimension **littéraliste** (salafisme), alors que des figures comme **[Averroès](../averroes-maimonides/)** ou **Al-Fārābī** ont montré sa compatibilité avec la raison.*  
   * *Exemple : Les débats sur le voile ou l’islam radical ignorent les **courants réformistes** (comme le soufisme ou l’islam libéral), qui proposent des lectures contextuelles et critiques du Coran.*  
 * ***Pour les juifs** :*
 
@@ -155,7 +155,7 @@ Al-Fārābī et le Midrash montrent que **raison et révélation ne s’opposent
 
 **Synthèse** :
 
-* **Al-Fārābī** et le **Midrash** démontrent que les religions ne sont pas des dogmes irrationnels, mais des traditions **structurées par la raison** (philosophie islamique, exégèse juive).  
+* **Al-Fārābī** et le **Midrash** démontrent que les religions ne sont pas des dogmes irrationnels, mais des traditions **structurées par la raison** ([philosophie islamique](../arabic-philosophy-bibliography/), exégèse juive).  
 * Les **Évangiles**, en tant que Midrash Halakha (enseignements de Jésus) et Agada (récits symboliques), illustrent une **méthode herméneutique rigoureuse**, compatible avec la modernité.  
 * La laïcité française, en ignorant ces héritages, se prive d’outils pour **comprendre les textes sacrés** et **lutter contre les fondamentalismes**.
 

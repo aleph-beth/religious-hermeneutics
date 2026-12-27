@@ -37,7 +37,7 @@ Chine (Cai Lun, ~105 ap. J.-C.)
 
 En 751, les armées abbassides battent les forces Tang chinoises sur la rivière Talas (actuel Kirghizistan). Parmi les prisonniers se trouvent des artisans papetiers. C'est la transmission technologique la plus conséquente de l'histoire médiévale.
 
-Les Abbassides installent immédiatement des papeteries à Samarkand, puis à Bagdad (794). Le papier remplace le papyrus et le parchemin dans tout le monde islamique en moins d'un siècle.
+Les [Abbassides](../falsafa-caliphate/) installent immédiatement des papeteries à Samarkand, puis à [Bagdad](../islam-europe-chronology/) (794). Le papier remplace le papyrus et le parchemin dans tout le monde islamique en moins d'un siècle.
 
 ## 3. Xàtiva : la porte d'entrée européenne {#s3}
 
@@ -81,7 +81,7 @@ Les Italiens de Fabriano ajoutent ensuite le **filigrane** (1282) et la **colle 
 | **Disponibilité** | Limitée | Abondante |
 | **Conséquence** | Livres rares, réservés à l'élite | Démocratisation de l'écrit |
 
-Le monde islamique utilise le papier massivement dès le IXe siècle. À Cordoue au Xe siècle, la bibliothèque d'al-Hakam II contient **400 000 volumes** — plus que toutes les bibliothèques d'Europe chrétienne réunies. Cette abondance n'est possible que grâce au papier.
+Le monde islamique utilise le papier massivement dès le IXe siècle. À [Cordoue](../cordoba-enlightenment/) au Xe siècle, la bibliothèque d'al-Hakam II contient **400 000 volumes** — plus que toutes les bibliothèques d'Europe chrétienne réunies. Cette abondance n'est possible que grâce au papier.
 
 L'Europe chrétienne, qui reste au parchemin jusqu'au XIIIe-XIVe siècle, a un retard de **quatre siècles** dans la production du savoir écrit. Ce retard explique en partie l'asymétrie intellectuelle entre Islam et chrétienté au Moyen Âge.
 

@@ -26,7 +26,7 @@ date: 2026-05-09
 
 The previous articles of the dossier have established that the Semitic root *k-p-r / k-f-r* is, on the eve of modernity, an operator of great richness: seven competing registers, held together by all the great inheriting traditions (rabbinic, Christian, classical Islamic, Sufi, falsafian). Restraint in the use of *takfīr* is the *rule* in classical Sunnism; Khārijite maximalism is the *exception* explicitly denounced by the great theologians.
 
-**Yet dominant contemporary usage — in media space, in jihadist networks, in inter-Muslim polemics, and in Western perception — has almost entirely reduced the root to *one only* of its poles: the negative polemical pole.** The word *kāfir* has become, in a significant part of globalized Islamic discourse, a word of *extended anathema*, sometimes uttered against fellow Muslims, and systematically against non-Muslims.
+**Yet dominant contemporary usage — in media space, in jihadist networks, in inter-Muslim polemics, and in Western perception — has almost entirely reduced the root to *one only* of its poles: the negative polemical pole.** The word *[kāfir](../kpr-kfr-recouvrement/)* has become, in a significant part of globalized Islamic discourse, a word of *extended anathema*, sometimes uttered against fellow Muslims, and systematically against non-Muslims.
 
 This article reconstitutes **the short history (14th-21st centuries)** of this reduction. It does not claim to represent Islam as a whole — the majority of practising Muslims do not use the word *kāfir* in this radical polemical register, and many reformist, Sufi, moderate traditional and academic currents reject it. It documents how **a doctrinal minority has, over a few centuries, captured public usage of the root**, at the expense of its historical depth.
 
@@ -36,7 +36,7 @@ This article reconstitutes **the short history (14th-21st centuries)** of this r
 
 ### 1 The context
 
-Taqī al-Dīn Ibn Taymiyya (d. 1328) writes after the fall of Baghdad (1258) and against the background of Mongol pressure on the Muslim world. His thought is inscribed within an horizon of *civilizational crisis*. The Mongols have officially converted to Islam but continue to apply Mongol *Yāsā* as a parallel law to *Sharīʿa*. Ibn Taymiyya writes in threatened Mamluk Syria, and his tone is polemical.
+Taqī al-Dīn Ibn Taymiyya (d. 1328) writes after the [fall of Baghdad](../islam-europe-chronology/) (1258) and against the background of Mongol pressure on the Muslim world. His thought is inscribed within an horizon of *civilizational crisis*. The Mongols have officially converted to Islam but continue to apply Mongol *Yāsā* as a parallel law to *Sharīʿa*. Ibn Taymiyya writes in threatened Mamluk Syria, and his tone is polemical.
 
 ### 2 The Mardin fatwa (c. 1303)
 
@@ -103,7 +103,7 @@ This inversion is, philosophically and theologically, *without precedent in the 
 
 ### 1 Muḥammad ʿAbd al-Salām Faraj
 
-Ideologue of Egyptian Islamic Jihad, Faraj (d. 1982) in *al-Farīḍa al-Ghāʾiba* (*"The Absent Obligation,"* 1981) operationalizes Quṭb. His thesis: *jihād* against Muslim regimes in *kufr* is an *individual obligation* (*farḍ ʿayn*), even superior to the pilgrimage. He grounds the legitimation of Sadat's assassination (October 1981).
+Ideologue of Egyptian Islamic Jihad, Faraj (d. 1982) in *al-Farīḍa al-Ghāʾiba* (*"The Absent Obligation,"* 1981) operationalizes Quṭb. His thesis: *[jihād](../slm-war-or-peace/)* against Muslim regimes in *kufr* is an *individual obligation* (*farḍ ʿayn*), even superior to the pilgrimage. He grounds the legitimation of Sadat's assassination (October 1981).
 
 ### 2 *al-Takfīr wa-l-Hijra*
 
@@ -183,7 +183,7 @@ If one looks at the root *k-f-r* over the long term (from the 18th century BCE �
 
 **On the statistical plane.** The word *kāfir* in 19th-21st-century Muslim public discourse is *quantitatively crushed* by its negative polemical use. Classical uses (peasant, expiation, protective gesture, dialectical pole) become inaudible in public space, preserved only in academic commentaries and Sufi practice.
 
-**On the doctrinal plane.** *Takfīr* has passed from the status of *reserved exception* (Ghazālī) to that of *category applicable to entire populations* (Quṭb, Daesh). This extension is a *rupture* with classical Sunnism.
+**On the doctrinal plane.** *Takfīr* has passed from the status of *reserved exception* ([Ghazālī](../ghazali-title-against-philosophy/)) to that of *category applicable to entire populations* (Quṭb, Daesh). This extension is a *rupture* with classical Sunnism.
 
 **On the discursive plane.** The word has been captured by a *rhetoric of identification-secession* (*"we, the true believers, against them, the *kuffār*"*), an inverse structure of Meccan Qur'anic rhetoric (in which *kufr* is a state from which everyone can exit through *shukr* and *īmān*).
 

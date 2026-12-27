@@ -36,13 +36,13 @@ In *The Animals Sick of the Plague*, the lion's crimes find defenders, while the
 
 The context of Jesus and the first disciples makes it possible to imagine a comparable function for indirect speech. Jesus taught in a society under Roman rule, shot through with political and religious tensions. His crucifixion under Pontius Pilate gives this history a horizon of violence. After his death, his disciples also faced repression: Paul mentions his imprisonments and the beatings he received; Acts tells of the execution of James, brother of John, and the arrest of Peter. These testimonies refer to different situations rather than to a uniform and permanent persecution (Tacitus, *Annals* XV.44; 2 Corinthians 11; Acts 12).
 
-In such an environment, one may suppose that symbolic narrative sometimes made it possible to convey risky claims about authority, deliverance or the legitimacy of institutions. Yet the life of Jesus, the transmission of his traditions and the writing of the gospels must be kept apart: the authors may give the actions they narrate a significance that also answers the concerns of their communities.
+In such an environment, one may suppose that symbolic narrative sometimes made it possible to convey risky claims about authority, deliverance or the legitimacy of institutions. Yet the life of Jesus, the transmission of his traditions and the writing of the [gospels](../gospels-midrash-to-history/) must be kept apart: the authors may give the actions they narrate a significance that also answers the concerns of their communities.
 
 ---
 
 ## 5. Teaching stated, teaching staged {#s5}
 
-On the hypothesis of a midrashic reading, the Scriptures then form a reservoir of figures, situations and words from which meaning can be built. The reader recognises an old story within a new one. The loaves distributed to the crowd thus recall Elisha feeding a hundred people with too little food, of which some was nonetheless left over. Through this echo, the gospel narrative can teach something about Jesus' identity (2 Kings 4:42-44).
+On the hypothesis of a [midrashic](../midrash-water/) reading, the Scriptures then form a reservoir of figures, situations and words from which meaning can be built. The reader recognises an old story within a new one. The loaves distributed to the crowd thus recall Elisha feeding a hundred people with too little food, of which some was nonetheless left over. Through this echo, the gospel narrative can teach something about Jesus' identity (2 Kings 4:42-44).
 
 One can therefore propose a distinction between **teaching that is stated and teaching that is staged**. Some sayings set out a demand directly; some narrated actions give that demand a symbolic form. The distinction remains flexible, since Jesus also speaks in parables. Mark even presents the parables as a place where meaning is revealed to some while remaining obscure to others. The veil thus belongs to the way the story works. Its function may be to protect a word, but also to prompt a search and to put understanding to the test (Mark 4:10-13).
 

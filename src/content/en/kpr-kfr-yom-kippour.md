@@ -213,7 +213,7 @@ The midrash makes Adam, after the transgression of the garden, the first *baʿal
 
 > *"Great is teshuvah, which transforms voluntary faults into merits."* (*Yoma* 86b)
 
-The Amoraic aphorism pushes the grammar to its peak. *Teshuvah* not only *covers* the fault (a *kpr* gesture): it *transforms* it. The voluntary fault (*zadon*) becomes, through the dynamic of return, a *merit* (*zekhut*). The rejected stone becomes the cornerstone; the wound becomes a place of strength. This idea — that the fault, *covered by teshuvah*, becomes a resource — is one of the most singular Jewish contributions to the grammar of forgiveness.
+The Amoraic aphorism pushes the grammar to its peak. *Teshuvah* not only *covers* the fault (a *kpr* gesture): it *transforms* it. The voluntary fault (*zadon*) becomes, through the dynamic of return, a *merit* (*zekhut*). The rejected stone becomes the [cornerstone](../even-gazit-tsur/); the wound becomes a place of strength. This idea — that the fault, *covered by teshuvah*, becomes a resource — is one of the most singular Jewish contributions to the grammar of forgiveness.
 
 ### 4 *Teshuvah* rises to the Throne
 
@@ -258,9 +258,9 @@ This continuity is consistent with the general thesis of the dossier: the root *
 
 ### 4 A common grammar of forgiveness as recovering-effacement
 
-Yom Kippur, the Pauline *kapporet*, the Qur'anic divine *takfīr*: three distinct configurations of *one and the same grammar*. In all of them, God *covers* the fault so that the human face may appear again. In all of them, forgiveness is not a mere affective disposition but an *operation* — gesture, rite, sacrifice, word. In all of them, *kpr* is the central operator.
+Yom Kippur, the Pauline *kapporet*, the Qur'anic divine *[takfīr](../kpr-kfr-takfir/)*: three distinct configurations of *one and the same grammar*. In all of them, God *covers* the fault so that the human face may appear again. In all of them, forgiveness is not a mere affective disposition but an *operation* — gesture, rite, sacrifice, word. In all of them, *kpr* is the central operator.
 
-Theologies diverge — on whether the sacrifice is repeated or unique, on the mediation of priest or Christ, on unconditional grace or human cooperation. But the *grammar* is shared. And this shared grammar is exactly what modern polemical usage of the word *kāfir* has lost.
+Theologies diverge — on whether the sacrifice is repeated or unique, on the mediation of priest or Christ, on unconditional grace or human cooperation. But the *grammar* is shared. And this shared grammar is exactly what modern polemical usage of the word *[kāfir](../kpr-kfr-recouvrement/)* has lost.
 
 ---
 

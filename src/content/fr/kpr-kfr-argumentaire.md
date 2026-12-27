@@ -16,7 +16,7 @@ date: 2026-05-09
 
 ## 1. La thèse en une phrase {#s1}
 
-**L'usage contemporain dominant du mot *kāfir* — celui qui circule dans une part significative du discours islamique mondialisé et qui est repris en miroir par l'islamophobie occidentale — constitue une rupture moderne et minoritaire d'avec la mémoire profonde de la racine sémitique *k-p-r / k-f-r*, dont la pluralité de sens (matériel, cultuel, expiatoire, juridique, agraire, mystique, théologique) a été tenue ensemble par toutes les grandes traditions héritières (rabbinique, chrétienne, soufie, falsafienne, classique sunnite et shīʿite) jusqu'au tournant des XVIIIe-XXe siècles.**
+**L'usage contemporain dominant du mot *[kāfir](../kpr-kfr-recouvrement/)* — celui qui circule dans une part significative du discours islamique mondialisé et qui est repris en miroir par l'islamophobie occidentale — constitue une rupture moderne et minoritaire d'avec la mémoire profonde de la racine sémitique *k-p-r / k-f-r*, dont la pluralité de sens (matériel, cultuel, expiatoire, juridique, agraire, mystique, théologique) a été tenue ensemble par toutes les grandes traditions héritières (rabbinique, chrétienne, soufie, falsafienne, classique sunnite et shīʿite) jusqu'au tournant des XVIIIe-XXe siècles.**
 
 Cette thèse n'est ni apologétique (elle ne défend pas un islam idéal contre des dévoyés) ni polémique externe (elle n'attaque pas l'islam depuis le dehors). Elle est *philologique et comparative*. Elle s'appuie sur les textes primaires, les traductions critiques, et l'histoire reçue de la racine, telles que l'ensemble du dossier *Kafir / Kippour* les a établies.
 
@@ -24,11 +24,11 @@ Cette thèse n'est ni apologétique (elle ne défend pas un islam idéal contre 
 
 ## 2. Position du problème : les deux miroirs {#s2}
 
-Quiconque ouvre aujourd'hui un journal occidental, un site jihadiste, un manuel scolaire saoudien, un sermon télévisé ou une conversation publique sur l'islam rencontrera le mot *kāfir* avec un *seul* sens dominant : *le mécréant*, l'infidèle, le non-musulman, dans une charge polémique stable et négative. Du côté islamiste radical, ce mot fonde des opérations militaires ; du côté islamophobe, il fonde des essentialisations. Des deux côtés, c'est *le même mot* dans *le même sens unique*.
+Quiconque ouvre aujourd'hui un journal occidental, un site jihadiste, un manuel scolaire saoudien, un sermon télévisé ou une conversation publique sur l'islam rencontrera le mot *kāfir* avec un *seul* sens dominant : *le mécréant*, l'infidèle, le non-musulman, dans une charge polémique stable et négative. Du côté [islamiste](../veil-over-the-seed/) radical, ce mot fonde des opérations militaires ; du côté islamophobe, il fonde des essentialisations. Des deux côtés, c'est *le même mot* dans *le même sens unique*.
 
 **Or aucun lecteur ayant fréquenté les sources primaires de l'arabe pré-islamique, du Coran lui-même, du *kalām* classique, de la *falsafa*, du soufisme, ne peut accepter cette réduction.** La racine *k-f-r* est, dans ces sources, *plurivoque*. Le réduire à un sens unique relève d'une opération discursive qui n'est ni philologique ni théologique, mais politique et identitaire.
 
-Le présent article récapitule l'argumentaire diffus dans les quatre articles précédents et le concentre en une *grille de réouverture sémantique*. Son intention est explicitement *engagée* : non pas dans le sens d'une polémique partisane, mais dans le sens d'une *philologie comparée engagée*, en continuité avec la tradition de Massignon, Corbin, Arkoun, Reynolds, Boyarin.
+Le présent article récapitule l'argumentaire diffus dans les quatre articles précédents et le concentre en une *grille de réouverture sémantique*. Son intention est explicitement *engagée* : non pas dans le sens d'une polémique partisane, mais dans le sens d'une *[philologie comparée](../method-sheet/) engagée*, en continuité avec la tradition de Massignon, Corbin, Arkoun, Reynolds, Boyarin.
 
 ---
 
@@ -74,7 +74,7 @@ Tout étudiant en langues sémitiques familiarisé avec Lane (*Arabic-English Le
 
 ### 2 Argument coranique interne
 
-Le Coran lui-même *préserve* la pluralité. Le *takfīr* divin (Q 5, 65 ; 8, 29 ; 64, 9 ; 4, 31) et la *kaffāra* (Q 5, 89 ; 4, 92 ; 58, 3-4) y sont *positifs*. Q 57, 20 emploie *al-kuffār* dans son sens agricole archaïque. **Réduire le *kufr* coranique à un seul pôle est donc une opération qui *contredit le texte canonique lui-même*.**
+Le Coran lui-même *préserve* la pluralité. Le *[takfīr](../kpr-kfr-takfir/)* divin (Q 5, 65 ; 8, 29 ; 64, 9 ; 4, 31) et la *kaffāra* (Q 5, 89 ; 4, 92 ; 58, 3-4) y sont *positifs*. Q 57, 20 emploie *al-kuffār* dans son sens agricole archaïque. **Réduire le *kufr* coranique à un seul pôle est donc une opération qui *contredit le texte canonique lui-même*.**
 
 ### 3 Argument du *kalām* classique
 
@@ -94,7 +94,7 @@ Le soufisme classique a *inversé* la racine. Hallāj, Ibn ʿArabī, Rūmī, ʿA
 
 ### 6 Argument comparatif
 
-Les traditions juives et chrétiennes, qui héritent de la même racine, ont massivement préservé son pôle positif : Yom Kippour reste le sommet du calendrier juif ; le *kapporet* a été christologisé chez Paul ; le sémeur et le grain ont nourri l'imaginaire évangélique. Une racine qui, dans la tradition sœur, est *salvatrice* ne peut pas, dans la tradition islamique, être *univoquement anathématique* — sauf à opérer une rupture explicite.
+Les traditions juives et chrétiennes, qui héritent de la même racine, ont massivement préservé son pôle positif : [Yom Kippour](../kpr-kfr-yom-kippour/) reste le sommet du calendrier juif ; le *kapporet* a été christologisé chez Paul ; le sémeur et le grain ont nourri l'imaginaire évangélique. Une racine qui, dans la tradition sœur, est *salvatrice* ne peut pas, dans la tradition islamique, être *univoquement anathématique* — sauf à opérer une rupture explicite.
 
 ### 7 Conclusion partielle
 

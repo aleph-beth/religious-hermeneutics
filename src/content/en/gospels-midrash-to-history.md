@@ -32,7 +32,7 @@ This genre presupposes an equipped reader: one who hears the echo, recognizes th
 
 ### Translation carries the content, not the genre
 
-When a midrashic text is translated into Greek, each word passes, but the instructions for use do not. The alliteration disappears, the play on words becomes inaudible, the implicit quotation becomes an ordinary sentence. The translated text is exact, and yet it has changed in nature: it no longer signals that it is a rewriting. The Greek reader has no chance of knowing that they are reading a midrash, because the target language does not mark non-literality.
+When a midrashic text is translated into Greek, each word passes, but the instructions for use do not. The alliteration disappears, the play on words becomes inaudible, the implicit quotation becomes an ordinary sentence. The translated text is exact, and yet it has changed in nature: it no longer signals that it is a rewriting. The Greek reader has no chance of knowing that they are reading a [midrash](../midrash-water/), because the target language does not mark non-literality.
 
 The so-called "midrashic" hypothesis advances precisely this: the earliest Christian texts are not documents reporting historical facts, but texts of a midrashic nature, written in Hebrew before being translated into their present Greek ([Le champ du Midrash, "Allitérations et Rétroversion"](https://www.lechampdumidrash.net/category/lecture-midrashique-des-evangiles/)).
 
@@ -45,7 +45,7 @@ The same verse, depending on the regime, is a figure or a statement. The miracle
 
 ### Canonization closes the trap
 
-The canon fixes the language, the language fixes the regime of reading, and the regime becomes indistinguishable from the content. The Hellenophone generation can no longer go back to the midrashic intention: the reading code is dead, the text remains. It then closes upon the only mode of reading available, the literal one. Theology is built on this literalized text, and miracles become articles of faith. The evolution is historical and proceeds in three stages:
+The canon fixes the language, the language fixes the regime of reading, and the regime becomes indistinguishable from the content. The Hellenophone generation can no longer go back to the midrashic intention: the reading code is dead, the text remains. It then closes upon the only mode of reading available, the literal one. Theology is built on this literalized text, and [miracles](../lafontaine-gospel-miracles/) become articles of faith. The evolution is historical and proceeds in three stages:
 
 | Phase | Language | Mode of reading | Status of the "miracle" |
 |---|---|---|---|

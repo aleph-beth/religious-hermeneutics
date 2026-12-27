@@ -28,7 +28,7 @@ This datum is crucial for understanding the modern rupture, whose archaeology wi
 
 ### 1 The material gesture
 
-In Akkadian, the root *k-p-r* unfolds into two related verbs: *kapāru* (*"to wipe, to rub, to ritually purify"*) and the noun *kupru* (*"bitumen"*). Both are attested as early as Old Akkadian. The practice is concrete: one applies a coating, one wipes, one makes disappear by covering. The gesture is *technical* before being *moral*.
+In Akkadian, the root *[k-p-r](../kpr-kfr-recouvrement/)* unfolds into two related verbs: *kapāru* (*"to wipe, to rub, to ritually purify"*) and the noun *kupru* (*"bitumen"*). Both are attested as early as Old Akkadian. The practice is concrete: one applies a coating, one wipes, one makes disappear by covering. The gesture is *technical* before being *moral*.
 
 ### 2 The ritual gesture
 
@@ -48,7 +48,7 @@ Genesis 6:14 takes up Akkadian without rupture: *"kafarta otah ba-kofer."* The b
 
 ### 2 The central ritual gesture
 
-The great Hebrew innovation is to make *kpr* the central operator of the priestly sacrificial system. Leviticus 1-7, 16, 17 articulate the entire expiatory liturgy around the verb *kipper*. The blood poured on the altar or sprinkled on the *kapporet* (Lev 16:14) accomplishes the *kpr*. The system presupposes a *physics of the sacred*: sin leaves a material trace contaminating the sanctuary; a layer (the blood, the gold lid) is required that *interposes* between the trace and the divine gaze.
+The great Hebrew innovation is to make *kpr* the central operator of the priestly sacrificial system. Leviticus 1-7, 16, 17 articulate the entire expiatory liturgy around the verb *kipper*. The blood poured on the altar or sprinkled on the *[kapporet](../kpr-kfr-yom-kippour/)* (Lev 16:14) accomplishes the *kpr*. The system presupposes a *physics of the sacred*: sin leaves a material trace contaminating the sanctuary; a layer (the blood, the gold lid) is required that *interposes* between the trace and the divine gaze.
 
 ### 3 The sense of ransom
 
@@ -90,7 +90,7 @@ Sanhedrin 99a introduces the category of *kofer ba-ʿiqqar* (*"one who denies th
 
 ### 6 The word and the letter
 
-Speculation on the letter *kaf* (כ) — open palm, hand that *covers* — appears in the *Otiyot of Rabbi Akiva* and in the *Zohar* (II, 152a). The *kaf* is the letter of the *kapporet* and of prayer (palms open upward). The priestly blessing gesture (*Birkat Kohanim*) is itself a *kpr* operation.
+Speculation on the letter *kaf* (כ) — open palm, hand that *covers* — appears in the *Otiyot of Rabbi Akiva* and in the *[Zohar](../zohar-cordoba-mysticism/)* (II, 152a). The *kaf* is the letter of the *kapporet* and of prayer (palms open upward). The priestly blessing gesture (*Birkat Kohanim*) is itself a *kpr* operation.
 
 ---
 
@@ -160,7 +160,7 @@ The theological status of the *kāfir* becomes the central stake of the first Is
 
 ### 1 Khārijites (from the *fitna* of 656)
 
-Extremist position: any Muslim who commits a major sin (*kabīra*) is *kāfir* and therefore to be excluded from the community. *Takfīr* is *easy and extensive*. Khārijites practise inter-Muslim anathema and civil war. **A numerically minoritarian position but the matrix of all later returns to extensive *takfīr*.**
+Extremist position: any Muslim who commits a major sin (*kabīra*) is *kāfir* and therefore to be excluded from the community. *Takfīr* is *easy and extensive*. Khārijites practise inter-Muslim anathema and civil war. **A numerically minoritarian position but the matrix of all later returns to extensive *[takfīr](../kpr-kfr-takfir/)*.**
 
 ### 2 Murjiʾa (end of the first hijri century)
 
@@ -198,7 +198,7 @@ Ibn Rushd (d. 1198), in his *Faṣl al-Maqāl*, defends explicitly that *the phi
 
 ### 3 Maimonides
 
-Mūsā ibn Maymūn (d. 1204), in his *Guide for the Perplexed* I, 50 and III, 27-28, performs for Judaism the same operation Averroes does for Islam: *the philosopher who reads the Torah allegorically is not *kofer**. He distinguishes *true opinions* (philosophically demonstrated) and *necessary opinions* (politically useful for the masses).
+Mūsā ibn Maymūn (d. 1204), in his *Guide for the Perplexed* I, 50 and III, 27-28, performs for Judaism the same operation [Averroes](../averroes-maimonides/) does for Islam: *the philosopher who reads the Torah allegorically is not *kofer**. He distinguishes *true opinions* (philosophically demonstrated) and *necessary opinions* (politically useful for the masses).
 
 ### 4 What this shows
 

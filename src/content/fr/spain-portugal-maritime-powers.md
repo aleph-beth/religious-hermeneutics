@@ -23,7 +23,7 @@ L'Espagne et le Portugal sont, au XIe siècle, les pays les plus pauvres et les 
 
 Comment deux petits royaumes de la périphérie européenne deviennent-ils les premiers empires mondiaux ?
 
-**Réponse** : parce qu'ils sont les premiers à digérer le savoir andalou. La Reconquista n'est pas seulement une conquête militaire — c'est un pillage intellectuel qui transforme les vainqueurs.
+**Réponse** : parce qu'ils sont les premiers à digérer le savoir andalou. La [Reconquista](../islam-europe-chronology/) n'est pas seulement une conquête militaire — c'est un pillage intellectuel qui transforme les vainqueurs.
 
 ## 2. L'avantage géographique : la proximité avec Al-Andalus {#s2}
 
@@ -39,7 +39,7 @@ Le Portugal et l'Espagne ont un avantage de **deux à trois générations** sur 
 
 ### Tolède (1085) — le trésor intellectuel
 
-La prise de Tolède par Alphonse VI est le moment fondateur. La ville conserve une immense bibliothèque arabe. L'École de Tolède traduit massivement de l'arabe au latin :
+La prise de [Tolède](../reception-expulsion-conquest-mechanism/) par Alphonse VI est le moment fondateur. La ville conserve une immense bibliothèque arabe. L'École de Tolède traduit massivement de l'arabe au latin :
 - Gérard de Crémone : 87 ouvrages traduits
 - Michael Scot : Aristote, astronomie
 - Dominique Gundissalinus : philosophie
@@ -48,7 +48,7 @@ Ce savoir se diffuse d'abord en Ibérie, puis vers Paris et le reste de l'Europe
 
 ### Cordoue (1236) — les manuscrits et les instruments
 
-La prise de Cordoue par Ferdinand III livre des manuscrits, des instruments astronomiques, et — surtout — les techniques d'irrigation, d'agriculture et d'artisanat qui enrichissent la Castille.
+La prise de Cordoue par Ferdinand III livre des manuscrits, des instruments astronomiques, et — surtout — les techniques d'[irrigation](../andalusian-agricultural-revolution/), d'agriculture et d'artisanat qui enrichissent la Castille.
 
 ### Grenade (1492) — le dernier verrou
 
@@ -87,7 +87,7 @@ Les cartes utilisées par les navigateurs portugais et espagnols portent les don
 
 ### La poudre → la supériorité militaire
 
-L'artillerie navale portugaise et espagnole — qui leur donne la supériorité sur les flottes de l'océan Indien (indienne, arabe, malaise) — repose sur la poudre transmise via le monde islamique. Les canons montés sur les caravelles et les carraques permettent de dominer les mers sans supériorité numérique.
+L'artillerie navale portugaise et espagnole — qui leur donne la supériorité sur les flottes de l'océan Indien (indienne, arabe, malaise) — repose sur [la poudre](../gunpowder-turned-around/) transmise via le monde islamique. Les canons montés sur les caravelles et les carraques permettent de dominer les mers sans supériorité numérique.
 
 ## 5. Le calendrier de la preuve {#s5}
 

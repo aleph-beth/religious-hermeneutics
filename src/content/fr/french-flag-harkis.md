@@ -42,7 +42,7 @@ Le 1er décembre 1944, au camp de Thiaroye, près de Dakar, l'armée française 
 
 Il a fallu attendre le 27 mars 2026 pour que le tribunal administratif de Paris condamne l'État dans cette affaire. La tuerie elle-même était prescrite. La faute retenue est de n'avoir pas tout fait pour établir la vérité.
 
-Les survivants des guerres françaises ont connu une injustice plus discrète. La loi de finances du 26 décembre 1959 gèle les pensions des anciens combattants des colonies devenus indépendantes. En 2009, un député relevait des pensions jusqu'à huit fois inférieures à celles des soldats français.
+Les survivants des guerres françaises ont connu une injustice plus discrète. La loi de finances du 26 décembre 1959 gèle les pensions des anciens combattants des [colonies](../decolonization-boomerang/) devenus indépendantes. En 2009, un député relevait des pensions jusqu'à huit fois inférieures à celles des soldats français.
 
 Ces hommes avaient pourtant pesé dans la Libération. L'armée comptait alors 134 000 Algériens, 73 000 Marocains et 26 000 Tunisiens. L'alignement complet n'a été voté que fin 2010, quand beaucoup étaient morts.
 
@@ -70,7 +70,7 @@ Le schéma est chaque fois le même : la faute, le silence, puis l'avoue tardif,
 
 ## 6. Les tombeaux des prophètes {#s6}
 
-La France, dira-t-on, a fini par reconnaître. Une parole de Jésus oblige à y regarder de plus près : « Vous bâtissez les tombeaux des prophètes, que vos pères ont tués. Vous rendez donc témoignage aux œuvres de vos pères, et vous les approuvez ; car eux, ils ont tué les prophètes, et vous, vous bâtissez leurs tombeaux » (Luc 11, 47-48, trad. Segond 1910).
+La France, dira-t-on, a fini par reconnaître. Une parole de Jésus oblige à y regarder de plus près : « Vous bâtissez les tombeaux des prophètes, que vos pères ont tués. Vous rendez donc témoignage aux œuvres de vos pères, et vous les approuvez ; car eux, ils ont tué les prophètes, et vous, vous bâtissez leurs tombeaux » ([Luc 11](../the-stone-that-covers/), 47-48, trad. Segond 1910).
 
 Le reproche surprend, car honorer un mort paraît juste. Mais Jésus vise l'hommage qui achève le meurtre au lieu de le réparer. Les pères font taire le prophète ; les fils scellent la pierre, et se croient quittes. Chez Matthieu (23, 30), ils ajoutent même qu'à la place de leurs pères, ils n'auraient pas tué.
 
@@ -82,7 +82,7 @@ Une stèle ne vaut reconnaissance que si elle ouvre les archives, répare et cha
 
 ## 7. La fracture : aimer un pays qui ne vous voit pas {#s7}
 
-Cette histoire n'est plus lointaine. Les enfants et petits-enfants de ces soldats, de ces harkis et de ces colonisés sont nés en France. Ils sont français.
+Cette histoire n'est plus lointaine. Les enfants et petits-enfants de ces soldats, de ces harkis et de ces [colonisés](../maghreb-colonization/) sont nés en France. Ils sont français.
 
 Et la plupart se sentent français. Dans l'enquête de l'Ined et de l'Insee menée en 2008-2009, c'était le cas de 90 % des enfants d'immigrés algériens. Mais 30 % des descendants de Maghrébins estiment qu'on ne les voit pas comme des Français. Or ceux qui ne se sentent pas reconnus se disent bien moins souvent français.
 

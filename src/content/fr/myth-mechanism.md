@@ -51,7 +51,7 @@ Le même mécanisme traverse Rome. Romulus tue Remus pour tracer le premier sill
 
 Mais Rome va plus loin encore dans la construction symbolique. La *Legio X Fretensis* — la légion de Titus qui détruit Jérusalem en 70 de l'ère commune — avait pour emblème le sanglier. Ce n'est pas une coïncidence. Dans la littérature rabbinique, Rome est systématiquement symbolisée par le porc — le *hazir*. La raison est déjà un mécanisme : le porc présente les sabots fendus — signe extérieur de pureté — mais ne rumine pas — impureté intérieure. Rome est la puissance qui exhibe la loi, la justice, l'ordre, et qui est corrompue dans ses entrailles. L'apparence de la légalité, la réalité de la violence.
 
-Cette identification du porc à Rome irrigue ensuite la tradition islamique de façon saisissante. Parmi les signes de la fin des temps, plusieurs hadiths évoquent le retour de Jésus qui accomplit trois actes : il brise la croix, tue le Dajjâl, et abolit le porc. La construction est limpide : Jésus revient pour défaire symboliquement ce que Rome a fait. La croix, instrument de l'exécution romaine. Le porc, emblème de la légion. Briser la croix et tuer le porc, c'est le même acte accompli deux fois — défaire Ponce Pilate.
+Cette identification du porc à Rome irrigue ensuite la tradition islamique de façon saisissante. Parmi les signes de la [fin des temps](../slm-dominate-then-die/), plusieurs hadiths évoquent le retour de Jésus qui accomplit trois actes : il brise la croix, tue le Dajjâl, et abolit le porc. La construction est limpide : Jésus revient pour défaire symboliquement ce que Rome a fait. La croix, instrument de l'exécution romaine. Le porc, emblème de la légion. Briser la croix et tuer le porc, c'est le même acte accompli deux fois — défaire Ponce Pilate.
 
 > *"L'interdiction du porc n'est pas une loi hygiénique. C'est un acte politique encodé : refuser de communier avec l'empire qui tue les prophètes."*
 
@@ -61,7 +61,7 @@ Cette identification du porc à Rome irrigue ensuite la tradition islamique de f
 
 Antiochus Épiphane, en 167 avant notre ère, sacrifie un porc sur l'autel du Temple — c'est l'abomination de la désolation dans le livre de Daniel. Les textes apocalyptiques juifs voient ensuite en Rome la répétition d'Antiochus à plus grande échelle. L'empire se répète avec le même symbole, à travers les siècles, parce qu'il accomplit la même fonction.
 
-Rome construit le Colisée sur les ruines symboliques du Temple de Jérusalem. L'arène remplace le sanctuaire. Le spectacle supplante le sacré. Le peuple préfère les jeux à la religion — ce que les commentateurs rabbiniques et patristiques ont vu comme une substitution eschatologique : l'Antichrist, à la fin des temps, sera celui qui rend le divin jouable, consommable, spectaculaire.
+Rome construit le Colisée sur les ruines symboliques du Temple de Jérusalem. L'arène remplace le sanctuaire. Le spectacle supplante le sacré. Le peuple préfère les jeux à la religion — ce que les commentateurs rabbiniques et patristiques ont vu comme une substitution eschatologique : l'[Antichrist](../infidel-antichrist-end-times/), à la fin des temps, sera celui qui rend le divin jouable, consommable, spectaculaire.
 
 Ce mécanisme ne s'est pas éteint à l'Antiquité. Après Gaza, des équipes américaines ont proposé d'en faire une riviera. Rome a toujours fonctionné ainsi. Les États-Unis aussi. Détruire pour re-signifier l'espace. Caïn comme opérateur logique de l'histoire impériale. Ce n'est pas une analogie. C'est le mécanisme à l'œuvre, identique, à travers les millénaires.
 
@@ -83,6 +83,6 @@ Et ces mécanismes, nous les avons déjà. Ils dorment dans les textes que nous 
 
 Relire Caïn, c'est comprendre l'empire. Relire le porc, c'est comprendre la résistance. Relire Romulus, c'est comprendre la fondation. Pas comme allégories — comme opérateurs logiques de l'histoire qui se répète, non par fatalité, mais parce que les mêmes mécanismes, face aux mêmes conditions, produisent les mêmes résultats.
 
-C'est cela, le midrash. Une lecture qui ne commente pas — qui met à jour.
+C'est cela, [le midrash](../midrash-water/). Une lecture qui ne commente pas — qui met à jour.
 
 *— fin —*

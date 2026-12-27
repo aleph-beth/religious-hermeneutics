@@ -71,7 +71,7 @@ Le midrash ne se réduit pas à un genre littéraire mais constitue une méthode
 - **Dimension 1 — Symbolique.** Chaque élément narratif renvoie à une réalité spirituelle plus profonde. Le puits n'est pas seulement un trou dans la terre mais un accès à la sagesse ancestrale ; l'eau n'est pas seulement H₂O mais la Torah, le Logos, ou la Révélation divine.
 - **Dimension 2 — Étymologique.** Les mots sont « creusés » (בֵּאֵר, *be'er* — expliquer) pour révéler leurs strates de signification. L'étymologie n'est pas une science historique neutre mais un acte herméneutique qui fait affleurer les couches de sens sédimentées dans la langue par des siècles de transmission orale et de pratique interprétative.
 - **Dimension 3 — Numérologique (Gematria).** La גימטריה (*gematria*) attribue une valeur numérique à chaque lettre hébraïque, permettant d'établir des correspondances entre mots ayant la même valeur. Bien que moins développée dans les traditions chrétiennes et musulmanes, la numérologie existe : l'isopséphie grecque, les valeurs des lettres arabes (*ḥisāb al-jummal*) dans le soufisme.
-- **Dimension 4 — Intertextuelle.** Les textes se répondent et se transforment mutuellement à travers les siècles et les traditions. Un récit biblique est relu par les Évangiles, qui sont relus par le Coran, dans une chaîne ininterrompue de réinterprétations.
+- **Dimension 4 — Intertextuelle.** Les textes se répondent et se transforment mutuellement à travers les siècles et les traditions. Un récit biblique est relu par [les Évangiles](../gospels-midrash-to-history/), qui sont relus par le Coran, dans une chaîne ininterrompue de réinterprétations.
 - **Dimension 5 — Performative.** L'interprétation ne décrit pas le réel, elle le construit. Lire un texte avec telle ou telle clé transforme la réalité vécue du croyant. Le midrash n'est pas contemplatif mais opératoire.
 
 ### Définition Opératoire
@@ -344,7 +344,7 @@ Le *remez* (littéralement « signe », « indice ») est le deuxième niveau d'
 
 **Équivalent Chrétien : La Typologie**
 
-La typologie est la méthode par laquelle l'Ancien Testament est lu comme annonçant le Nouveau Testament. Exemples classiques : Jonas trois jours dans le poisson → Jésus trois jours dans le tombeau ; Moïse libère Israël de l'esclavage → Christ libère l'humanité du péché ; le serpent d'airain (Nombres 21) → la croix (Jean 3,14). Cette lecture typologique est du *remez*/midrash — elle établit une correspondance entre deux récits séparés par des siècles.
+La typologie est la méthode par laquelle l'Ancien Testament est lu comme annonçant le Nouveau Testament. Exemples classiques : [Jonas](../jonah-god-mocks-prophets/) trois jours dans le poisson → Jésus trois jours dans le tombeau ; Moïse libère Israël de l'esclavage → Christ libère l'humanité du péché ; le serpent d'airain (Nombres 21) → la croix (Jean 3,14). Cette lecture typologique est du *remez*/midrash — elle établit une correspondance entre deux récits séparés par des siècles.
 
 **Parallèle Islamique : Le Ta'wīl (تَأْوِيل)**
 

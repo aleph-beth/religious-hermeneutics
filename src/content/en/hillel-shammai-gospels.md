@@ -12,9 +12,9 @@ date: 2026-04-26
 
 ## 1. Introduction {#s1}
 
-Historical-critical scholarship has long established that the Gospels did not fall from a Greek heaven into an indifferent world. They are inscribed in the Jewish matrix of the first century, and their deep grammar is that of midrash. Daniel Boyarin, Geza Vermes, David Daube, Maurice Mergui — each in his own way has demonstrated that the Gospels belong simultaneously to both great midrashic families: **midrash halakha**, which interprets law and teaching, and **midrash aggada**, which weaves symbolic stories by reworking the figures and narratives of earlier Scripture.
+Historical-critical scholarship has long established that the Gospels did not fall from a Greek heaven into an indifferent world. They are inscribed in the Jewish matrix of the first century, and their deep grammar is that of [midrash](../midrash-water/). Daniel Boyarin, Geza Vermes, David Daube, Maurice Mergui — each in his own way has demonstrated that [the Gospels](../gospels-midrash-to-history/) belong simultaneously to both great midrashic families: **midrash halakha**, which interprets law and teaching, and **midrash aggada**, which weaves symbolic stories by reworking the figures and narratives of earlier Scripture.
 
-This double inscription — law and narrative, *halakha* and *aggada* — already suffices to dislodge the reading that would make early Christianity a frontal break with Judaism. The parables of the Kingdom are tannaitic *meshalim*; the antitheses of the Sermon on the Mount are *yakhol... talmud lomar* in disguise; the Last Supper is a Hillelite *seder*; the Passion is woven from Psalms and Isaiah.
+This double inscription — law and narrative, *halakha* and *aggada* — already suffices to dislodge the reading that would make early Christianity a frontal break with Judaism. The [parables](../lafontaine-gospel-miracles/) of the Kingdom are tannaitic *meshalim*; the antitheses of the Sermon on the Mount are *yakhol... talmud lomar* in disguise; the Last Supper is a Hillelite *seder*; the Passion is woven from Psalms and Isaiah.
 
 But this double inscription, on its own, does not say everything. If we stop there, we have shown the *Jewish form* of the Gospels without grasping the **internal dispute** that animates them. For the Gospels are not simply "midrashic" in a generic sense: they are *a particular kind* of midrash, traversed by a precise tension, an oscillation that cannot be understood without naming two figures whom Gospel scholarship mentions too rarely and too quickly: **Hillel the Elder** and **Shammai the Elder**.
 
@@ -54,7 +54,7 @@ This staging is not anecdotal: it is a programme. It declares the difference bet
 
 ### 2 Dispute as institution
 
-The schools founded by the two masters — *Beit Hillel* and *Beit Shammai* — debated intensely between Hillel's death and the destruction of the Temple in 70. The Mishnah and the *midrashei halakha* preserve several hundreds of their controversies. On the egg laid on a feast day (*m.Beitzah* 1:1), on table blessings (*m.Berakhot* 8:1-8), on grounds for divorce (*m.Gittin* 9:10), on the praise of the bride (*b.Ketubot* 16b-17a), on the creation of man (*b.Eruvin* 13b), on the Hanukkah candles (*b.Shabbat* 21b), on the eighteen separation decrees (*m.Shabbat* 1:4) — everywhere the two schools oppose each other.
+The schools founded by the two masters — *Beit Hillel* and *Beit Shammai* — debated intensely between Hillel's death and the destruction of the Temple in 70. [The Mishnah](../hadith-as-mishna/) and the *midrashei halakha* preserve several hundreds of their controversies. On the egg laid on a feast day (*m.Beitzah* 1:1), on table blessings (*m.Berakhot* 8:1-8), on grounds for divorce (*m.Gittin* 9:10), on the praise of the bride (*b.Ketubot* 16b-17a), on the creation of man (*b.Eruvin* 13b), on the Hanukkah candles (*b.Shabbat* 21b), on the eighteen separation decrees (*m.Shabbat* 1:4) — everywhere the two schools oppose each other.
 
 What is extraordinary, in rabbinic culture, is that **this dispute was not settled by elimination**. The Talmud articulates, in a now famous formula, the cohabitational verdict:
 

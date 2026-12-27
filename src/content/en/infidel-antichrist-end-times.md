@@ -52,7 +52,7 @@ Islamization was, however, slow and diverse. According to Richard Bulliet's esti
 
 Among the Franks of the eleventh century, this prior Christianity is not so much forgotten as unknown. The word *infidelis* does not proceed from a deliberate erasure, but it entrenches an ignorance and makes it durable. It posits the Muslim as a total outsider.
 
-Two readings of Islam coexisted. John of Damascus (eighth century), living under Muslim rule, classes it among the heresies, under the name of the "heresy of the Ishmaelites"⁷. The first crusaders, for their part, see pagans in it. One might think that geographical distance arbitrates between these readings. But Peter the Venerable, abbot of Cluny, very far from the East, also qualifies Islam as a heresy, and Dante places Muhammad among the sowers of schism⁸.
+Two readings of Islam coexisted. John of Damascus (eighth century), living under Muslim rule, classes it among the heresies, under the name of the "heresy of the Ishmaelites"⁷. The first crusaders, for their part, see pagans in it. One might think that geographical distance arbitrates between these readings. But Peter the Venerable, abbot of Cluny, very far from the East, also qualifies Islam as a heresy, and [Dante](../dante-islamic-imagination/) places Muhammad among the sowers of schism⁸.
 
 The decisive criterion is therefore less distance than knowledge of the texts. Peter the Venerable had the Qur'an translated into Latin in 1143⁹; once it is read, one recognizes in it a deformation of Christianity. Heresy is the reading of those who know; paganism, that of those who do not.
 
@@ -116,7 +116,7 @@ One must not, however, reduce the crusade to this reading. The indulgence of Cle
 
 The word "infidel", examined closely, is an archive of mechanisms. It is a late term, which replaces the ethnic lexicon of the first crusaders. It is a scholastic category that hesitates between absence and refusal of the faith. It entrenches an ignorance of the Christian genealogy of the Islamized peoples. It fits into a grid of law and faith in which Islam has no box of its own. It rests on a Johannine syllogism that makes the Muslim the denier of the Father and the Son. Finally, an eschatological reading, present without being universal, gives it its urgency. Each layer is coherent in itself; it is their stacking that produces the violence of the vocabulary.
 
-The comparison with the Arabic *kāfir* opens a final perspective. The root *k-f-r* evokes the act of covering, concealing²². The Qur'anic *kāfir* is the one who covers a sign already received, or an innate disposition to recognize God. The Latin *infidelis*, on the contrary, designates the one who would never have received the gift. The two words each deny, by construction, the other's anteriority.
+The comparison with the Arabic *[kāfir](../kpr-kfr-recouvrement/)* opens a final perspective. The root *k-f-r* evokes the act of covering, concealing²². The Qur'anic *kāfir* is the one who covers a sign already received, or an innate disposition to recognize God. The Latin *infidelis*, on the contrary, designates the one who would never have received the gift. The two words each deny, by construction, the other's anteriority.
 
 One question remains open. Is a reconciliation possible without asking one of the two systems to renounce its axiom, that is, what each defines as renunciation itself? Here the historian steps out of his role to suggest a path: the work perhaps begins not with theology, but with the restitution of the shared history that the two vocabularies held apart.
 

@@ -23,17 +23,17 @@ date: 2026-08-28
 
 Bonaparte to the troops: *"Soldats, du haut de ces pyramides, quarante siecles vous contemplent."* ("Soldiers, from the heights of these pyramids, forty centuries look down upon you.")
 
-What he does not say: the cannons firing are descendants of the gunpowder that Hasan al-Rammah had perfected for the ancestors of those very Mamluks.
+What he does not say: the cannons firing are descendants of the [gunpowder](../gunpowder-turned-around/) that Hasan al-Rammah had perfected for the ancestors of those very Mamluks.
 
 ## 2. The layered ironies {#s2}
 
 ### Irony 1: Gunpowder
 
-The Mamluks of 1260 had possibly used gunpowder at Ain Jalut against the Mongols. The Mamluks of 1798 are destroyed by the same gunpowder, industrialized by Europe. 538 years, and the weapon has switched sides.
+The Mamluks of 1260 had possibly used gunpowder at Ain Jalut against the [Mongols](../islam-europe-chronology/). The Mamluks of 1798 are destroyed by the same gunpowder, industrialized by Europe. 538 years, and the weapon has switched sides.
 
 ### Irony 2: Science
 
-Bonaparte brings **167 scholars** — mathematicians, geologists, botanists, engineers. They will produce the *Description de l'Egypte* (23 volumes), a monument of European science. But this science is the direct heir of the scientific method whose roots lie in the House of Wisdom that Hulagu had destroyed in 1258. The French scholars measure, classify, and map Egypt with intellectual tools forged in Baghdad and Cordoba.
+Bonaparte brings **167 scholars** — mathematicians, geologists, botanists, engineers. They will produce the *Description de l'Egypte* (23 volumes), a monument of European science. But this science is the direct heir of the scientific method whose roots lie in the [House of Wisdom](../falsafa-caliphate/) that Hulagu had destroyed in 1258. The French scholars measure, classify, and map Egypt with intellectual tools forged in Baghdad and Cordoba.
 
 ### Irony 3: The place
 
@@ -52,9 +52,9 @@ The 1798 expedition inaugurates the European colonial model in the Middle East:
 | Military superiority | Artillery against cavalry | Arabo-Chinese gunpowder |
 | Scientific mission | *Description de l'Egypte* | Method inherited from Baghdad/Cordoba |
 | Civilizing rhetoric | "Liberating Egypt from the Mamluks" | Discourse in Arabic |
-| Cartography | Systematic geographic surveys | Andalusian portolan cartography |
+| Cartography | Systematic geographic surveys | Andalusian portolan [cartography](../spain-portugal-maritime-powers/) |
 
-This model would be reproduced in Algeria (1830), Tunisia (1881), Morocco (1912), Palestine and Iraq (mandates 1920).
+This model would be reproduced in [Algeria](../maghreb-colonization/) (1830), Tunisia (1881), Morocco (1912), Palestine and Iraq (mandates 1920).
 
 ## 4. The Mamluk paradox {#s4}
 

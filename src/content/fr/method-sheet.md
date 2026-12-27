@@ -12,7 +12,7 @@ date: 2026-10-08
 
 ## 1. Finalité {#s1}
 
-Midrash Academy propose des lectures comparées des traditions juive, chrétienne et islamique, fondées sur une thèse : les langues sémitiques partagent un même substrat et des méthodes de pensée communes ; le mécanisme de l'histoire y est le midrash ; et la compréhension du monde, comme de la philosophie, passe par le *sod*, niveau le plus profond de la lecture. Un texte se lit alors comme une structure, et un mythe comme un mécanisme.
+Midrash Academy propose des lectures comparées des traditions juive, chrétienne et islamique, fondées sur une thèse : les langues sémitiques partagent un même substrat et des méthodes de pensée communes ; le mécanisme de l'histoire y est [le midrash](../midrash-water/) ; et la compréhension du monde, comme de la philosophie, passe par le *sod*, niveau le plus profond de la lecture. Un texte se lit alors comme une structure, et un mythe comme un mécanisme.
 
 **Ce que le site fait :**
 
@@ -72,7 +72,7 @@ Le site travaille sur des textes primaires dans leur langue d'origine chaque foi
 
 Un rapprochement de racines n'est présenté comme solide que s'il passe cinq contrôles ; sinon il est classé comme hypothèse ou comme lecture midrashique.
 
-1. **Correspondances phonétiques régulières.** Le passage d'une racine à l'autre suit les correspondances connues entre langues sémitiques (par exemple K-P-R en hébreu et K-F-R en arabe), et non une ressemblance de surface.
+1. **Correspondances phonétiques régulières.** Le passage d'une racine à l'autre suit les correspondances connues entre langues sémitiques (par exemple [K-P-R](../kpr-kfr-recouvrement/) en hébreu et K-F-R en arabe), et non une ressemblance de surface.
 2. **Attestation.** Chaque sens avancé est attesté dans un corpus, avec une référence. Un sens simplement reconstruit est signalé comme tel.
 3. **Dictionnaires de référence.** Les racines sont vérifiées dans des ouvrages comme HALOT, Brown-Driver-Briggs, le Lexique de Lane ou le *Lisān al-ʿArab*, et le désaccord entre dictionnaires est mentionné.
 4. **Distinction entre étymologie et paronomase.** Un jeu de sonorités ou de lettres (comme lire un mot à l'envers) relève de la lecture midrashique, pas de la linguistique historique. Le site les nomme séparément.

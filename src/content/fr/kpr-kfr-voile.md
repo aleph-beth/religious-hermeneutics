@@ -86,7 +86,7 @@ Le Coran lui-même articule *kufr* et imagerie textile-architecturale, comme l'a
 - **Q 2, 42** : *« وَلَا تَلۡبِسُواْ ٱلۡحَقَّ بِٱلۡبَٰطِلِ »* — *« ne *labbasez* pas (litt. : ne *vêtez* pas) la vérité de fausseté »*. Le verbe *labasa* (vêtir) sert à décrire le *kufr*.
 - **Q 17, 45** : un *ḥijāb* est posé entre le Prophète et les *kāfirūn* qui le rejettent.
 
-**Le Coran, par sa propre rhétorique, lie *kufr* et opérations de voilage**. Le *kāfir* est, dans la grammaire coranique elle-même, *celui qui a un voile sur les yeux* ou *qui revêt la vérité d'un mensonge*. La parenté structurelle voile / *kufr* est *interne au texte*.
+**Le Coran, par sa propre rhétorique, lie *kufr* et opérations de voilage**. Le *[kāfir](../kpr-kfr-recouvrement/)* est, dans la grammaire coranique elle-même, *celui qui a un voile sur les yeux* ou *qui revêt la vérité d'un mensonge*. La parenté structurelle voile / *kufr* est *interne au texte*.
 
 ---
 
@@ -128,7 +128,7 @@ Le port effectif du voile a été *régionalement très divers* dans le monde mu
 
 ### 1 Ibn Taymiyya (XIVe s.)
 
-Ibn Taymiyya (m. 1328) durcit la position hanbalite et tend à étendre la *ʿawra* au visage. Ibn al-Qayyim al-Jawziyya prolonge le courant. Le tournant néo-hanbalite est ici parallèle à celui qu'on a vu sur le *takfīr* (article 3 § 2).
+Ibn Taymiyya (m. 1328) durcit la position hanbalite et tend à étendre la *ʿawra* au visage. Ibn al-Qayyim al-Jawziyya prolonge le courant. Le tournant néo-hanbalite est ici parallèle à celui qu'on a vu sur le *[takfīr](../kpr-kfr-takfir/)* (article 3 § 2).
 
 ### 2 Le wahhabisme (XVIIIe s.)
 
@@ -172,7 +172,7 @@ Le voile facial contemporain (*niqāb*, *burqaʿ*) **inverse philologiquement** 
 - Le Coran décrit le *kufr* comme *« ghishāwa sur les yeux »* (Q 2, 7).
 - Le voile facial pose un *ghishāwa* sur le visage.
 - Là où le Coran reproche au *kāfir* d'avoir le regard couvert, le voile facial couvre le visage de la croyante.
-- **La structure du voile facial moderne reproduit, sur le corps de la croyante, le geste que le Coran reproche au mécréant.**
+- **La structure du voile facial moderne reproduit, sur le corps de la croyante, le geste que le Coran reproche au [mécréant](../kpr-kfr-argumentaire/).**
 
 ### 2 Le théorème
 
@@ -186,7 +186,7 @@ Cette inversion philologique est *l'une des opérations les plus saisissantes* d
 
 ### 3 Articulation interne avec les sœurs sémitiques
 
-Le *kapporet* hébraïque (Lv 16) — couvercle d'or qui *recouvre* l'Arche d'Alliance — est posé pour *protéger* la rencontre du saint et de l'humain ; il ne s'agit jamais d'effacer l'humain. Le *parokhet* du Temple de Jérusalem sépare le Saint des Saints du sanctuaire ordinaire, mais il ne s'agit pas non plus d'effacer le visage du grand prêtre. La déchirure de ce *parokhet* à la mort du Christ (Mt 27, 51 ; Mc 15, 38 ; Lc 23, 45) est chez les Synoptiques *une ouverture*, pas une fermeture. **Toute la tradition sémitique du voile cultuel est protectrice, jamais occultatrice.** Le voile facial moderne est, en ce sens, *exorbitant* à la grammaire sémitique partagée.
+Le *[kapporet](../kpr-kfr-yom-kippour/)* hébraïque (Lv 16) — couvercle d'or qui *recouvre* l'Arche d'Alliance — est posé pour *protéger* la rencontre du saint et de l'humain ; il ne s'agit jamais d'effacer l'humain. Le *parokhet* du Temple de Jérusalem sépare le Saint des Saints du sanctuaire ordinaire, mais il ne s'agit pas non plus d'effacer le visage du grand prêtre. La déchirure de ce *parokhet* à la mort du Christ (Mt 27, 51 ; Mc 15, 38 ; Lc 23, 45) est chez les Synoptiques *une ouverture*, pas une fermeture. **Toute la tradition sémitique du voile cultuel est protectrice, jamais occultatrice.** Le voile facial moderne est, en ce sens, *exorbitant* à la grammaire sémitique partagée.
 
 ---
 

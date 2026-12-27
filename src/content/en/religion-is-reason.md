@@ -128,7 +128,7 @@ The root S-L-M thus links peace, wholeness, and the payment of a debt: to be at 
 
 ### K-F-R: an example of calculation
 
-The root K-F-R first means **to cover**. Its derivatives are distributed according to the pattern:
+The [root K-F-R](../kpr-kfr-recouvrement/) first means **to cover**. Its derivatives are distributed according to the pattern:
 
 - in Arabic, *kafara* (to cover, then to deny), *kāfir* (the one who covers), *kufr* (denial), *kaffāra* (the expiation that covers the fault);
 - in Hebrew, *kipper* (to expiate, in the pi'el), *Yom Kippur* (the day of expiations), *kofer* (the ransom), *kapporet* (the cover of the Ark, Exodus 25:17).
@@ -258,11 +258,11 @@ John's prologue stands in this tradition. His *en archē*, "in the beginning", t
 
 Medieval philosophy in the Arabic language conceived revelation as a rational transmission. The chain is as follows:
 
-- **Al-Fārābī** (10th century) explains, in *The Opinions of the Inhabitants of the Virtuous City*, that the prophet receives intelligibles from the Active Intellect through the intermediary of his imagination. In *The Political Regime*, he specifies that this Active Intellect is what should be called the "Faithful Spirit" and the "Holy Spirit", two Qur'anic epithets of Gabriel.
+- **[Al-Fārābī](../semitic-reason/)** (10th century) explains, in *The Opinions of the Inhabitants of the Virtuous City*, that the prophet receives intelligibles from the Active Intellect through the intermediary of his imagination. In *The Political Regime*, he specifies that this Active Intellect is what should be called the "Faithful Spirit" and the "Holy Spirit", two Qur'anic epithets of Gabriel.
 - **Avicenna** (Ibn Sīnā, 11th century) explicitly identifies the angel of revelation with the Active Intellect. In his visionary tale *Ḥayy ibn Yaqẓān*, the sage who guides the narrator figures this same Intellect (Corbin, 1954).
 - **Ibn Ṭufayl** (12th century) borrows the name of Ḥayy for a philosophical novel: a child raised alone on an island reaches, by reason alone, the truths that revelation teaches.
 - **Suhrawardī** (12th century) integrates Gabriel into an angelology of light, where each angel is a degree of intellect. One of his Persian treatises is titled *The Rustling of Gabriel's Wing*.
-- **Maimonides** (*Guide of the Perplexed* II, 36) offers the Jewish counterpart: prophecy is a divine effusion that passes through the Active Intellect, first onto the rational faculty, then onto the imaginative faculty.
+- **[Maimonides](../maimonides-spinoza/)** (*Guide of the Perplexed* II, 36) offers the Jewish counterpart: prophecy is a divine effusion that passes through the Active Intellect, first onto the rational faculty, then onto the imaginative faculty.
 
 The consequence is clear for these authors: the prophet does not receive the irrational. He receives intellect, through intellect, in the figure of the angel. Gabriel does not speak in his own name: he transmits. He is the channel between the intelligible order and the human mind.
 
@@ -295,7 +295,7 @@ Islamic law built a parallel methodology, the science of the foundations of law 
 
 The Talmud tells of a debate on the purity of an oven (*Bava Metzia* 59b). Rabbi Eliezer, alone against all, produces miracles in support of his opinion, and then a heavenly voice gives him right. Rabbi Joshua rises and quotes Deuteronomy (30:12): "it is not in heaven". The Torah having been given to men, the decision belongs to argument and to the majority of the sages, not to the miracle. The narrative adds that God, learning the verdict, smiled and said: "My children have defeated me."
 
-Another passage (*Eruvin* 13b) reports three years of controversy between the schools of Hillel and Shammai. A voice declares that both opinions are "words of the living God", but that the law follows the school of Hillel. The reason given is methodological: its disciples were humble and taught the opposing opinion before their own. The plurality of readings is recognized, and the decision is made according to a rule.
+Another passage (*Eruvin* 13b) reports three years of controversy between the schools of [Hillel and Shammai](../hillel-shammai-gospels/). A voice declares that both opinions are "words of the living God", but that the law follows the school of Hillel. The reason given is methodological: its disciples were humble and taught the opposing opinion before their own. The plurality of readings is recognized, and the decision is made according to a rule.
 
 ### A reading never closed
 
@@ -330,7 +330,7 @@ Finally, fundamentalism and the accusation of irrationality share one and the sa
 
 ### Condemnations of reason
 
-Religious traditions have condemned philosophy. Al-Ghazālī refutes the philosophers in *The Incoherence of the Philosophers* (*Tahāfut al-falāsifa*, late 11th century). Ibn Rushd is disgraced in Cordoba in 1195. The bishop of Paris, Étienne Tempier, condemns 219 philosophical theses in 1277.
+Religious traditions have condemned philosophy. [Al-Ghazālī](../ghazali-title-against-philosophy/) refutes the philosophers in *The Incoherence of the Philosophers* (*Tahāfut al-falāsifa*, late 11th century). Ibn Rushd is disgraced in Cordoba in 1195. The bishop of Paris, Étienne Tempier, condemns 219 philosophical theses in 1277.
 
 These facts must not be dismissed as mere human accidents: that would make the thesis irrefutable. They must be read for what they are, internal conflicts between rationalities. Al-Ghazālī refutes *falsafa* by argument, and he makes Aristotelian logic the condition of legal science in the prologue of *al-Mustaṣfā*. Ibn Rushd answers him with *The Incoherence of the Incoherence* and, in the *Decisive Treatise* (*Faṣl al-maqāl*), holds that philosophical examination is an obligation of the Law. The controversy is argued on both sides: it concerns the right use of reason, not its principle.
 

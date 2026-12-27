@@ -23,17 +23,17 @@ date: 2026-08-28
 
 Bonaparte aux troupes : *"Soldats, du haut de ces pyramides, quarante siècles vous contemplent."*
 
-Ce qu'il ne dit pas : les canons qui tirent sont les descendants de la poudre qu'Hasan al-Rammah avait perfectionnée pour les ancêtres de ces mêmes Mamelouks.
+Ce qu'il ne dit pas : les canons qui tirent sont les descendants de [la poudre](../gunpowder-turned-around/) qu'Hasan al-Rammah avait perfectionnée pour les ancêtres de ces mêmes Mamelouks.
 
 ## 2. L'empilement des ironies {#s2}
 
 ### Ironie 1 : La poudre
 
-Les Mamelouks de 1260 avaient possiblement utilisé la poudre à Aïn Jalout contre les Mongols. Les Mamelouks de 1798 sont détruits par la même poudre, industrialisée par l'Europe. 538 ans, et l'arme a changé de camp.
+Les Mamelouks de 1260 avaient possiblement utilisé la poudre à Aïn Jalout contre les [Mongols](../islam-europe-chronology/). Les Mamelouks de 1798 sont détruits par la même poudre, industrialisée par l'Europe. 538 ans, et l'arme a changé de camp.
 
 ### Ironie 2 : La science
 
-Bonaparte emmène **167 savants** — mathématiciens, géologues, botanistes, ingénieurs. Ils produiront la *Description de l'Égypte* (23 volumes), monument de la science européenne. Mais cette science est l'héritière directe de la méthode scientifique dont les racines sont dans la Maison de la Sagesse que Hülagü avait détruite en 1258. Les savants français mesurent, classifient, cartographient l'Égypte avec des outils intellectuels forgés à Bagdad et Cordoue.
+Bonaparte emmène **167 savants** — mathématiciens, géologues, botanistes, ingénieurs. Ils produiront la *Description de l'Égypte* (23 volumes), monument de la science européenne. Mais cette science est l'héritière directe de la méthode scientifique dont les racines sont dans la [Maison de la Sagesse](../falsafa-caliphate/) que Hülagü avait détruite en 1258. Les savants français mesurent, classifient, cartographient l'Égypte avec des outils intellectuels forgés à Bagdad et Cordoue.
 
 ### Ironie 3 : Le lieu
 
@@ -52,9 +52,9 @@ L'expédition de 1798 inaugure le modèle colonial européen au Moyen-Orient :
 | Supériorité militaire | Artillerie contre cavalerie | Poudre arabo-chinoise |
 | Mission scientifique | *Description de l'Égypte* | Méthode héritée de Bagdad/Cordoue |
 | Rhétorique civilisatrice | "Libérer l'Égypte des Mamelouks" | Discours en arabe |
-| Cartographie | Relevés géographiques systématiques | Cartographie portulane andalouse |
+| Cartographie | Relevés géographiques systématiques | [Cartographie](../spain-portugal-maritime-powers/) portulane andalouse |
 
-Ce modèle sera reproduit en Algérie (1830), en Tunisie (1881), au Maroc (1912), en Palestine et en Irak (mandats 1920).
+Ce modèle sera reproduit en [Algérie](../maghreb-colonization/) (1830), en Tunisie (1881), au Maroc (1912), en Palestine et en Irak (mandats 1920).
 
 ## 4. Le paradoxe mamelouk {#s4}
 

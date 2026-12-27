@@ -13,7 +13,7 @@ date: 2026-04-07
 ## 1. Introduction {#s1}
 
 A widely held belief in the Islamic tradition asserts that the Jews of Medina knew, even before Muhammad's coming, that a prophet would arise from Arabia.
-The sources of the Sīra and the hadiths report that these Jewish communities possessed indications in their Scriptures about this imminent arrival.
+The sources of the Sīra and the [hadiths](../hadith-as-mishna/) report that these Jewish communities possessed indications in their Scriptures about this imminent arrival.
 
 This claim, often taken for granted in Muslim apologetics, deserves to be examined through its own internal logic. For if one reasons strictly within the Quranic framework, an unexpected consequence emerges: to expect a prophet after the line of Israel, these Jews must have recognized the last prophet sent to the Banū Isrā'īl — that is, in the Quranic perspective, ʿĪsā (Jesus).
 
@@ -83,7 +83,7 @@ It is important to emphasize that this hypothesis is not formulated against the 
 
 If one follows this logic to its conclusion, an additional consequence imposes itself: Jewish Christians present in Medina — recognizing ʿĪsā as prophet and messiah without deification, and expecting the Arab prophet announced in their traditions — would have had every reason to embrace Muhammad's preaching. Their theology — strict monotheism, rejection of the Trinity, recognition of the complete prophetic chain — was precisely what the Quran defends.
 
-These communities would therefore not have been counted among the "Jews" who refuse the message, but among the *mu'minūn* — the believers. The Charter of Medina itself designates the *umma* as an ensemble encompassing believers and Jews in a common alliance, without rigidly defining the confessional boundaries of each group. Jewish Christians who rallied to Muhammad would simply have been integrated into the community of companions, on the same footing as former converted polytheists or monotheistic hanīf.
+These communities would therefore not have been counted among the "Jews" who refuse the message, but among the *mu'minūn* — the believers. The [Charter of Medina](../charter-of-medina/) itself designates the *[umma](../medina-umma-dhimma/)* as an ensemble encompassing believers and Jews in a common alliance, without rigidly defining the confessional boundaries of each group. Jewish Christians who rallied to Muhammad would simply have been integrated into the community of companions, on the same footing as former converted polytheists or monotheistic hanīf.
 
 This hypothesis would also explain why the Quran never polemicizes against Jewish Christianity as such: not because it is unaware of it, but because its adherents were already *inside* the movement. One does not refute a position one shares. The Quranic polemics target those who refused — the rabbinic Jews who reject ʿĪsā, the Trinitarian Christians who deify him — but not those who accept him as a prophet without deifying him, since that is exactly the Quranic position.
 

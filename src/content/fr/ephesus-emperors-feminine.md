@@ -14,7 +14,7 @@ description: "À Éphèse, l'empereur ne descend pas de la déesse comme à Rome
 
 ## 1. Le mécanisme général : co-protection plutôt que descendance {#s1}
 
-Contrairement à Rome, où les Julio-Claudiens se disaient descendants de Vénus, les empereurs à Éphèse ne se prétendent jamais descendants d'Artémis. La formule locale est celle de la co-protection : l'empereur se place en protecteur et bienfaiteur de la déesse, et la ville devient « néocore » (gardienne) à la fois du temple d'Artémis et des temples du culte impérial. Les deux sacralités cohabitent hiérarchiquement : Artémis demeure « la déesse », l'empereur est « le seigneur ».
+Contrairement à Rome, où les Julio-Claudiens se disaient descendants de Vénus, les empereurs à Éphèse ne se prétendent jamais descendants d'[Artémis](../ephesus-artemis-amazons-mary/). La formule locale est celle de la co-protection : l'empereur se place en protecteur et bienfaiteur de la déesse, et la ville devient « néocore » (gardienne) à la fois du temple d'Artémis et des temples du culte impérial. Les deux sacralités cohabitent hiérarchiquement : Artémis demeure « la déesse », l'empereur est « le seigneur ».
 
 ---
 
@@ -22,7 +22,7 @@ Contrairement à Rome, où les Julio-Claudiens se disaient descendants de Vénus
 
 ### Auguste
 
-Premier empereur implanté dans la ville de la déesse. Il fait restaurer la paix civile et Éphèse obtient progressivement la néocorie du culte impérial à côté de celle d'Artémis. Le culte impérial éphésien naît dans l'ombre de l'Artémision.
+Premier empereur implanté dans la ville de la déesse. Il fait restaurer la paix civile et [Éphèse](../ephesus-sacred-geography/) obtient progressivement la néocorie du culte impérial à côté de celle d'Artémis. Le culte impérial éphésien naît dans l'ombre de l'Artémision.
 
 ### Trajan
 

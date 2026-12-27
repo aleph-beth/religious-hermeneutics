@@ -23,8 +23,8 @@ Pendant la période de réception active, les Européens reconnaissent ouverteme
 
 | Figure | Date | Position |
 |--------|------|----------|
-| **Gérard de Crémone** | ~1167 | Voyage à Tolède spécifiquement pour accéder au savoir arabe |
-| **Michael Scot** | ~1220 | Traduit Averroès, reconnaît la supériorité scientifique arabe |
+| **Gérard de Crémone** | ~1167 | Voyage à [Tolède](../reception-expulsion-conquest-mechanism/) spécifiquement pour accéder au savoir arabe |
+| **Michael Scot** | ~1220 | Traduit [Averroès](../averroes-maimonides/), reconnaît la supériorité scientifique arabe |
 | **Roger Bacon** | 1267 | Appelle les penseurs islamiques "philosophes et auteurs sacrés", défend l'intégration du savoir arabe |
 | **Thomas d'Aquin** | ~1270 | Dialogue constamment avec Averroès ("Le Commentateur") et Maïmonide ("Rabbi Moïse") |
 | **Université de Paris** | 1255 | Rend Aristote (via les traductions arabes) obligatoire |
@@ -67,13 +67,13 @@ La figure clé de l'occultation. Sa conférence *"L'islamisme et la science"* (1
 Grèce antique → Rome → Moyen Âge chrétien → Renaissance → Lumières → Modernité
 ```
 
-La médiation arabe disparaît. Averroès, Maïmonide, al-Khwarizmi sont effacés du récit fondateur. L'Islam est relégué au rôle de "bibliothécaire passif" — il aurait simplement stocké les livres grecs en attendant que l'Europe vienne les récupérer.
+La médiation arabe disparaît. Averroès, [Maïmonide](../maimonides-spinoza/), al-Khwarizmi sont effacés du récit fondateur. L'Islam est relégué au rôle de "bibliothécaire passif" — il aurait simplement stocké les livres grecs en attendant que l'Europe vienne les récupérer.
 
 Ce récit est faux. Le monde islamique n'a pas seulement *conservé* Aristote — il l'a *commenté*, *critiqué*, *développé*, *synthétisé* avec d'autres traditions (persane, indienne, chinoise). Averroès n'est pas un copiste : c'est un philosophe original. Al-Khwarizmi n'a pas "conservé" l'algèbre — il l'a *inventée*.
 
 ## 5. Phase 5 : L'orientalisme comme système (XIXe-XXe siècles) {#s5}
 
-Edward Saïd (*L'Orientalisme*, 1978) analyse ce processus : l'Orient est construit par l'Europe comme un objet d'étude, un espace passif, un musée — jamais comme un sujet actif de l'histoire intellectuelle. La *Description de l'Égypte* de Napoléon (1809-1829) est le prototype : l'Europe cartographie, mesure, classifie le monde islamique comme un entomologiste classifie des insectes.
+Edward Saïd (*L'Orientalisme*, 1978) analyse ce processus : l'Orient est construit par l'Europe comme un objet d'étude, un espace passif, un musée — jamais comme un sujet actif de l'histoire intellectuelle. La *Description de l'Égypte* de [Napoléon](../napoleon-egypt/) (1809-1829) est le prototype : l'Europe cartographie, mesure, classifie le monde islamique comme un entomologiste classifie des insectes.
 
 ## 6. Le lien entre occultation et colonisation {#s6}
 

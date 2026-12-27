@@ -91,7 +91,7 @@ Roger Bacon (1214-1294), franciscain d'Oxford, est le principal héritier europ�
 - Défend l'étude de l'arabe comme nécessaire à la science
 - Applique l'optique d'Alhazen à des problèmes pratiques (lentilles, miroirs)
 
-L'ironie : Roger Bacon est souvent présenté comme le "père de la méthode expérimentale en Europe" — mais il reconnaît lui-même que sa méthode vient d'Alhazen. L'effacement postérieur de cette reconnaissance est un cas classique d'occultation de la dette.
+L'ironie : [Roger Bacon](../debt-concealment/) est souvent présenté comme le "père de la méthode expérimentale en Europe" — mais il reconnaît lui-même que sa méthode vient d'Alhazen. L'effacement postérieur de cette reconnaissance est un cas classique d'occultation de la dette.
 
 ## 5. L'optique et la perspective : de la science à l'art {#s5}
 

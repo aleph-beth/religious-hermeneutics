@@ -50,7 +50,7 @@ The symmetrical argument is not sentimental — "Islam is a *religion* of love" 
 
 1. *Al-Salām* is a divine name (Qur'an 59:23). Peace there is not a state between nations, the result of balances of power: it is an attribute of God himself.
 2. The obligatory greeting between believers is *salām*. Every social interaction repeats peace as the underlying norm; the community greets one another by naming what God is.
-3. "No coercion in *religion*" (Qur'an 2:256 — where the Arabic word is *dîn*, the path); the treaty of *al-Ḥudaybiyya*, accepted from a position of weakness and apparently to disadvantage, becomes a "clear victory" in the text; eschatology is a state in which war ceases. Peace is the end, war the regulated exception.
+3. "No coercion in *religion*" (Qur'an 2:256 — where the Arabic word is *dîn*, the path); the treaty of *al-Ḥudaybiyya*, accepted from a position of weakness and apparently to disadvantage, becomes a "clear victory" in the text; [eschatology](../slm-dominate-then-die/) is a state in which war ceases. Peace is the end, war the regulated exception.
 
 Mechanism: peace is the end there, war the bounded means — which is the very definition of a regulated *religion* of peace.
 
@@ -71,7 +71,7 @@ The two arguments are therefore internal, coherent, and each supported by the so
 
 The Semitic root S-L-M means neither "peace" nor "war." It means totality, integrity, the state of what is whole. Two major derivatives proceed from it:
 
-- *shalom* / *salām*: the state of totality attained — the completion, whence the ordinary sense of "peace";
+- *[shalom](../shalom-shillem/)* / *salām*: the state of totality attained — the completion, whence the ordinary sense of "peace";
 - *islām*: the act by which one enters this state — *aslama*, "to hand over peace," to restore *salām*; the root does not mean "submission" in the sense of capitulation.
 
 Peace and war are therefore not two opposite meanings of the root, but two ways toward the same referent. Totality is restored in two ways: by adherence, when the whole accepts entering into the whole — that is *salām*; by reduction, when the outside must be forcibly brought back into the whole — that is *islām* in the military sense carried by the classical lexicons. The root names the criterion — the integrity of the whole — and leaves the means open.
@@ -109,4 +109,4 @@ This biblical distribution is the strongest external attestation of the etymolog
 
 The question "*religion* of war or of peace?" assumes that the root contains the answer. It contains the question. S-L-M defines the state aimed at — the whole order of the world under God — and designates simultaneously the two operations that lead to it: peace when totality is accepted, imposed *islām* when it must be forcibly brought back. To say "islām" is therefore neither to bless nor to curse: it is to name the demand for totality, of which war and peace are the two hands.
 
-This result opens onto a structural parallel with the K-F-R series: that root named exclusion and carried redemption within it (*kafir* / *kippur*); S-L-M names total inclusion and carries its own end within it. Two roots, one and the same mechanism: the word does not decide, it measures.
+This result opens onto a structural parallel with the [K-F-R](../kpr-kfr-recouvrement/) series: that root named exclusion and carried redemption within it (*kafir* / *kippur*); S-L-M names total inclusion and carries its own end within it. Two roots, one and the same mechanism: the word does not decide, it measures.

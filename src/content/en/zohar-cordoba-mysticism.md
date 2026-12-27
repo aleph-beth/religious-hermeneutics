@@ -28,7 +28,7 @@ date: 2026-08-28
 | **Context** | Post-Reconquista, Maimonidean controversy, twilight of Al-Andalus |
 | **Status** | Third pillar of Judaism (alongside the Torah and the Talmud) for the Kabbalistic tradition |
 
-The Zohar is born in Reconquista Spain — the exact same soil as the lineages of Averroes and Maimonides. It is the **mystical** response to the same collapse of *convivencia* that produces the **rationalist** responses of Averroes and Maimonides.
+The [Zohar](../zohar-flame-microgravity/) is born in Reconquista Spain — the exact same soil as the lineages of Averroes and Maimonides. It is the **mystical** response to the same collapse of *convivencia* that produces the **rationalist** responses of Averroes and Maimonides.
 
 ## 2. What the Zohar invents {#s2}
 

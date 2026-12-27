@@ -14,7 +14,7 @@ description: "From Shamela to the Stanford Encyclopedia: digital libraries, ency
 
 No, the original report is not "the only tangible thing": it lists some thirty web pages, while the field counts thousands of critical editions, translations and studies. The *Bibliotheca Arabica* from Brill alone, Vrin's "Sic et non" collection or the *Islamic Philosophy, Theology and Science* series gather hundreds of volumes. The report mainly offered online gateways; what it lacked was the books themselves.
 
-**Hook.** When Averroes comments on Aristotle in Cordoba around 1170, he writes in Arabic on a text that passed through Greek, Syriac and Baghdad; forty years later, Michael Scot translates it into Latin and Paris catches fire. Following a bibliography of Arabic philosophy is therefore following a chain of languages as much as a chain of ideas.
+**Hook.** When [Averroes](../averroes-maimonides/) comments on Aristotle in Cordoba around 1170, he writes in Arabic on a text that passed through Greek, Syriac and Baghdad; forty years later, Michael Scot translates it into Latin and Paris catches fire. Following a bibliography of [Arabic philosophy](../falsafa-caliphate/) is therefore following a chain of languages as much as a chain of ideas.
 
 **Plan.** The document goes from tool to text:
 
@@ -173,7 +173,7 @@ For each author, the *Stanford Encyclopedia* entry [open] gives an up-to-date bi
 - *Rasāʾil falsafiyya*, ed. Paul Kraus (Cairo, 1939) \[[search](https://archive.org/search?query=Kraus+Razi+Rasail+falsafiyya)\].
 - *La médecine spirituelle*, trans. Rémi Brague (GF, 2003).
 
-**al-Fārābī (d. 950)** · [SEP entry](https://plato.stanford.edu/entries/al-farabi/) · [TDV entry](https://islamansiklopedisi.org.tr/farabi)
+**[al-Fārābī](../semitic-reason/) (d. 950)** · [SEP entry](https://plato.stanford.edu/entries/al-farabi/) · [TDV entry](https://islamansiklopedisi.org.tr/farabi)
 
 - *Mabādiʾārāʾ ahl al-madīna al-fāḍila*, ed. and trans. R. Walzer, *Al-Farabi on the Perfect State* (OUP, 1985).
 - *Idées des habitants de la cité vertueuse*, trans. Y. Karam, J. Chlala and A. Jaussen (Cairo, IFAO, 1949).
@@ -246,7 +246,7 @@ For each author, the *Stanford Encyclopedia* entry [open] gives an up-to-date bi
 - al-Juwaynī, *Kitāb al-irshād*, ed. and trans. J.-D. Luciani (Paris, 1938) \[[search](https://archive.org/search?query=Luciani+Irchad+Juwaini)\].
 - al-Māturīdī, *Kitāb al-tawḥīd*, ed. F. Kholeif (Beirut, 1970); Turkish trans. B. Topaloğlu, *Kitâbü't-Tevhîd* (Ankara, İSAM, 2002); U. Rudolph, *Al-Māturīdī und die sunnitische Theologie in Samarkand* (Brill, 1997; English trans. 2015).
 
-**al-Ghazālī (d. 1111)** · [SEP entry](https://plato.stanford.edu/entries/al-ghazali/)
+**[al-Ghazālī](../ghazali-title-against-philosophy/) (d. 1111)** · [SEP entry](https://plato.stanford.edu/entries/al-ghazali/)
 
 - *Tahāfut al-falāsifa*, ed. M. Bouyges (Beirut, 1927) \[[search](https://archive.org/search?query=Bouyges+Tahafot+al-falasifat)\]; ed. S. Dunyā (Cairo, Dār al-Maʿārif); trans. M. Marmura, *The Incoherence of the Philosophers* (BYU, 1997).
 - *al-Munqidh min al-ḍalāl*: *Erreur et délivrance*, trans. F. Jabre (Beirut, 1959).
@@ -321,7 +321,7 @@ These books are almost all under copyright; the Arabic texts of the Nahda (befor
 
 - Albert Hourani, *La pensée arabe et l'Occident* (Naufal, 1991; orig. *Arabic Thought in the Liberal Age*, OUP, 1962).
 - Rifāʿa al-Ṭahṭāwī, *Takhlīṣ al-ibrīz fī talkhīṣ Bārīz*: *L'Or de Paris*, trans. A. Louca (Sindbad, 1988).
-- Jamāl al-Dīn al-Afghānī, *al-Radd ʿalā l-dahriyyīn*: *Réfutation des matérialistes*, trans. A.-M. Goichon (Geuthner, 1942); and his reply to Renan (1883).
+- Jamāl al-Dīn al-Afghānī, *al-Radd ʿalā l-dahriyyīn*: *Réfutation des matérialistes*, trans. A.-M. Goichon (Geuthner, 1942); and his reply to [Renan](../debt-concealment/) (1883).
 - Muḥammad ʿAbduh, *Risālat al-tawḥīd*, trans. B. Michel and M. Abdel Razik (Geuthner, 1925) \[[search](https://archive.org/search?query=%D8%B1%D8%B3%D8%A7%D9%84%D8%A9+%D8%A7%D9%84%D8%AA%D9%88%D8%AD%D9%8A%D8%AF+%D9%85%D8%AD%D9%85%D8%AF+%D8%B9%D8%A8%D8%AF%D9%87)\].
 - ʿAlī ʿAbd al-Rāziq, *al-Islām wa-uṣūl al-ḥukm* (1925): *L'Islam et les fondements du pouvoir*, trans. A. Filali-Ansary (La Découverte, 1994).
 

@@ -23,7 +23,7 @@ In the 11th century, Spain and Portugal are the poorest and most backward countr
 
 How do two small kingdoms on Europe's periphery become the first global empires?
 
-**Answer**: because they are the first to digest Andalusian knowledge. The Reconquista is not merely a military conquest — it is an intellectual plunder that transforms the victors.
+**Answer**: because they are the first to digest Andalusian knowledge. The [Reconquista](../islam-europe-chronology/) is not merely a military conquest — it is an intellectual plunder that transforms the victors.
 
 ## 2. The geographic advantage: proximity to Al-Andalus {#s2}
 
@@ -39,7 +39,7 @@ Portugal and Spain have an advantage of **two to three generations** over the re
 
 ### Toledo (1085) — the intellectual treasure
 
-The capture of Toledo by Alfonso VI is the founding moment. The city preserved an immense Arabic library. The School of Toledo translated massively from Arabic to Latin:
+The capture of [Toledo](../reception-expulsion-conquest-mechanism/) by Alfonso VI is the founding moment. The city preserved an immense Arabic library. The School of Toledo translated massively from Arabic to Latin:
 - Gerard of Cremona: 87 works translated
 - Michael Scot: Aristotle, astronomy
 - Dominicus Gundissalinus: philosophy
@@ -48,7 +48,7 @@ This knowledge spread first in Iberia, then to Paris and the rest of Europe. The
 
 ### Cordoba (1236) — manuscripts and instruments
 
-The capture of Cordoba by Ferdinand III delivered manuscripts, astronomical instruments, and — above all — the irrigation, agricultural, and craft techniques that enriched Castile.
+The capture of Cordoba by Ferdinand III delivered manuscripts, astronomical instruments, and — above all — the [irrigation](../andalusian-agricultural-revolution/), agricultural, and craft techniques that enriched Castile.
 
 ### Granada (1492) — the final lock
 
@@ -87,7 +87,7 @@ The charts used by Portuguese and Spanish navigators carried data accumulated by
 
 ### Gunpowder -> military superiority
 
-Portuguese and Spanish naval artillery — which gave them superiority over the fleets of the Indian Ocean (Indian, Arab, Malay) — rested on gunpowder transmitted via the Islamic world. Cannons mounted on caravels and carracks allowed them to dominate the seas without numerical superiority.
+Portuguese and Spanish naval artillery — which gave them superiority over the fleets of the Indian Ocean (Indian, Arab, Malay) — rested on [gunpowder](../gunpowder-turned-around/) transmitted via the Islamic world. Cannons mounted on caravels and carracks allowed them to dominate the seas without numerical superiority.
 
 ## 5. The calendar of proof {#s5}
 

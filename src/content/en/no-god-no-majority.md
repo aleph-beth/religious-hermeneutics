@@ -48,11 +48,11 @@ The aporia is not only institutional, it is first philological. One cannot judge
 | Hebrew, Arabic | K-F-R | to cover, to conceal; *kippur* "atonement", *kāfir* "disbeliever" |
 | Hebrew, Arabic | S-L-M | to be whole, intact, at peace; *shalom* "peace", *islam* "submission" |
 
-Each time, a concrete and dynamic semantics is converted into a frozen legal or confessional category. The *torah* becomes a code; the *kāfir*, he who "covers" or conceals a received benefit, becomes the infidel marked out for exclusion. A minority scholarly tradition has always performed this work of restoration, from Rashi in Hebrew to Ibn Faris in his *Maqāyīs al-luġa*. It remains, however, barely audible in the face of discourses of authority.
+Each time, a concrete and dynamic semantics is converted into a frozen legal or confessional category. The *torah* becomes a code; the *[kāfir](../kpr-kfr-recouvrement/)*, he who "covers" or conceals a received benefit, becomes the infidel marked out for exclusion. A minority scholarly tradition has always performed this work of restoration, from Rashi in Hebrew to Ibn Faris in his *Maqāyīs al-luġa*. It remains, however, barely audible in the face of discourses of authority.
 
 ### The Idolatry of Mediation
 
-This is where heteronomy turns against itself. The discourse of authority proceeds by simplification: one word, one meaning, one belonging. Once the norm is deemed to come entirely from God, reason no longer needs to judge; it need only obey whoever speaks in His name. The interpreter then substitutes himself for the source, and we witness what must be named, in the very vocabulary of the biblical tradition, an **idolatry of mediation** (*‘avodah zarah*): worship rendered no longer to the universal, but to its spokesman.
+This is where heteronomy turns against itself. The discourse of authority proceeds by simplification: one word, one meaning, one belonging. Once the norm is deemed to come entirely from God, reason no longer needs to judge; it need only obey whoever speaks in His name. The interpreter then substitutes himself for the source, and we witness what must be named, in the very vocabulary of the biblical tradition, an **idolatry of [mediation](../who-is-god/)** (*‘avodah zarah*): worship rendered no longer to the universal, but to its spokesman.
 
 This abdication of reason has an extreme legal translation. *Takfīr*, the act by which an individual or a group declares another *kāfir* and places him outside the community, is its most violent form. The traditional safeguards (the superiority of the sage, the seal of prophecy) did not prevent this phenomenon. Nor did they prevent, in contemporary times, a form of **diffuse prophetism**: everyone sets himself up as an authorized interpreter of the absolute, with no instance of control other than his own reason and his own limits.
 
@@ -74,7 +74,7 @@ History offers proof. The racial segregation laws of the American South were ado
 
 More fundamentally, "the will of the people" does not exist as an empirical fact. Rousseau knew this, affirming the general will "always right" while carefully distinguishing it from the will of all. It manifests itself with any evidence only in rare moments of unanimity, in the face of oppression or calamity. The rest of the time, there is a majority that imposes its norm and a minority that undergoes it. Tocqueville named this phenomenon the **tyranny of the majority**.
 
-The fiction collapses entirely in civil war. When two factions each claim to incarnate the people, no instance can decide in the name of that people, since it is precisely its existence that is at issue. The Arabic tradition names this moment *fitna*, from the root F-T-N: to test metal in the fire to separate the gold. The Qur'an states that "*fitna* is worse than killing" (Qur'an 2:191). *Fitna* is the ordeal in which the supposed unity of the body politic reveals itself never to have been more than a hypothesis.
+The fiction collapses entirely in civil war. When two factions each claim to incarnate the people, no instance can decide in the name of that people, since it is precisely its existence that is at issue. The Arabic tradition names this moment *[fitna](../expansion-islam-internal-divisions/)*, from the root F-T-N: to test metal in the fire to separate the gold. The Qur'an states that "*fitna* is worse than killing" (Qur'an 2:191). *Fitna* is the ordeal in which the supposed unity of the body politic reveals itself never to have been more than a hypothesis.
 
 ### Limits Set by the Will Itself
 

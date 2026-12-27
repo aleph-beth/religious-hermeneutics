@@ -102,11 +102,11 @@ La structure complexe et systématique de la *Commedia* — enfer descendant, mo
 | **Atmosphère culturelle** | Menocal (1987) | Le milieu intellectuel de Florence/Bologne au XIIIe s. est saturé de savoir arabe — Dante y baigne |
 | **Négation** | Certains dantologues traditionnels | Coïncidences ou sources communes (néoplatonisme) |
 
-Le consensus actuel penche vers la **transmission indirecte** : Dante n'a probablement pas lu le *Kitab al-Miraj* en arabe, mais le texte existait en latin dans son environnement intellectuel, et l'imaginaire islamique de l'au-delà circulait via de multiples canaux (Tolède, Sicile, Croisades).
+Le consensus actuel penche vers la **transmission indirecte** : Dante n'a probablement pas lu le *Kitab al-Miraj* en arabe, mais le texte existait en latin dans son environnement intellectuel, et l'imaginaire islamique de l'au-delà circulait via de multiples canaux (Tolède, Sicile, [Croisades](../infidel-antichrist-end-times/)).
 
 ## 6. La thèse en trois phrases {#s6}
 
-La *Divine Comédie* — le texte fondateur de la littérature européenne, le monument de l'identité culturelle italienne — doit sa structure cosmologique à l'imaginaire islamique du Miraj, transmis par Tolède et la cour d'Alphonse X. Ce n'est pas un plagiat mais une fécondation : Dante prend une graine islamique et en fait le plus grand poème chrétien. L'Europe la plus intime — sa littérature — est encore une fille de Cordoue.
+La *Divine Comédie* — le texte fondateur de la littérature européenne, le monument de l'identité culturelle italienne — doit sa structure cosmologique à l'imaginaire islamique du Miraj, transmis par Tolède et la cour d'Alphonse X. Ce n'est pas un plagiat mais une fécondation : Dante prend une graine islamique et en fait le plus grand poème chrétien. L'Europe la plus intime — sa littérature — est encore une fille de [Cordoue](../cordoba-enlightenment/).
 
 ## 7. Référence croisée {#s7}
 

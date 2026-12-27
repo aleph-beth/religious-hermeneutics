@@ -24,7 +24,7 @@ date: 2026-08-28
 | Date | Exilés | Destination |
 |------|--------|-------------|
 | 1148 | Juifs et intellectuels fuyant les Almohades | Provence, Espagne chrétienne, Maghreb |
-| 1492 | 200 000 Juifs expulsés d'Espagne | Maghreb, Empire ottoman, Italie |
+| 1492 | 200 000 [Juifs expulsés d'Espagne](../reception-expulsion-conquest-mechanism/) | Maghreb, Empire ottoman, Italie |
 | 1492 | Musulmans de Grenade | Maghreb (Fès, Tétouan, Tlemcen) |
 | 1502 | Musulmans convertis de force (Morisques) | Certains fuient vers le Maghreb |
 | **1609** | **~300 000 Morisques expulsés d'Espagne** | **Maghreb (Alger, Tunis, Rabat, Salé)** |
@@ -58,7 +58,7 @@ La conquête est brutale :
 
 ### Tunisie (1881)
 
-Protectorat français imposé par le traité du Bardo. La Tunisie — où les Morisques avaient apporté l'agriculture andalouse, l'artisanat, la musique — passe sous domination française.
+Protectorat français imposé par le traité du Bardo. La Tunisie — où les Morisques avaient apporté l'agriculture andalouse, l'artisanat, la [musique](../ziryab-troubadours/) — passe sous domination française.
 
 ### Maroc (1912)
 
@@ -70,7 +70,7 @@ La colonisation du Maghreb est un **double retour** :
 
 1. **L'Europe revient sur les terres d'Al-Andalus** : le Maghreb est le miroir d'Al-Andalus — mêmes villes, mêmes familles, même culture. Coloniser le Maghreb, c'est coloniser l'héritage andalou.
 
-2. **L'Europe revient avec les outils d'Al-Andalus** : artillerie (poudre arabe), navigation (astrolabe), science (héritée via Tolède). Les outils de la conquête sont ceux du conquis.
+2. **L'Europe revient avec les outils d'Al-Andalus** : [artillerie](../gunpowder-turned-around/) (poudre arabe), navigation ([astrolabe](../spain-portugal-maritime-powers/)), science (héritée via Tolède). Les outils de la conquête sont ceux du conquis.
 
 ## 4. La mémoire andalouse dans la résistance {#s4}
 

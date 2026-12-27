@@ -14,7 +14,7 @@ description: "At Ephesus the emperor does not descend from the goddess as in Rom
 
 ## 1. The general mechanism: co-protection rather than descent {#s1}
 
-Unlike Rome, where the Julio-Claudians claimed descent from Venus, the emperors at Ephesus never claim descent from Artemis. The local formula is co-protection: the emperor presents himself as protector and benefactor of the goddess, and the city becomes "neokoros" (temple-warden) of both the Temple of Artemis and the temples of the imperial cult. The two sacralities coexist hierarchically: Artemis remains "the goddess", the emperor is "the lord".
+Unlike Rome, where the Julio-Claudians claimed descent from Venus, the emperors at Ephesus never claim descent from [Artemis](../ephesus-artemis-amazons-mary/). The local formula is co-protection: the emperor presents himself as protector and benefactor of the goddess, and the city becomes "neokoros" (temple-warden) of both the Temple of Artemis and the temples of the imperial cult. The two sacralities coexist hierarchically: Artemis remains "the goddess", the emperor is "the lord".
 
 ---
 
@@ -22,7 +22,7 @@ Unlike Rome, where the Julio-Claudians claimed descent from Venus, the emperors 
 
 ### Augustus
 
-The first emperor established in the goddess's city. He restored civil peace, and Ephesus gradually obtained the neokorate of the imperial cult alongside that of Artemis. The Ephesian imperial cult is born in the shadow of the Artemision.
+The first emperor established in the goddess's city. He restored civil peace, and [Ephesus](../ephesus-sacred-geography/) gradually obtained the neokorate of the imperial cult alongside that of Artemis. The Ephesian imperial cult is born in the shadow of the Artemision.
 
 ### Trajan
 

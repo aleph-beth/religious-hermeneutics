@@ -24,7 +24,7 @@ description: "Entre le mont Pion et le Coressos, Éphèse superpose le culte civ
 
 Situé au nord-est, il borde directement la ville antique. C'est la montagne du récit de résurrection.
 
-- La caverne des Sept Dormants s'ouvre sur son flanc : sept jeunes chrétiens y dormirent près de deux siècles, selon la tradition chrétienne, avant de se réveiller sous Théodose II.
+- La caverne des [Sept Dormants](../ephesus-seven-sleepers/) s'ouvre sur son flanc : sept jeunes chrétiens y dormirent près de deux siècles, selon la tradition chrétienne, avant de se réveiller sous Théodose II.
 - Le Coran (sourate al-Kahf) en fait le récit des Gens de la Caverne (*Ashâb al-Kahf*), avec le chien Qitmir couché sur le seuil.
 - Le folklore local nomme la grotte « caverne de la sorcière » : une guérisseuse y opérait des cures depuis des temps anciens.
 - Fonction symbolique : la montagne du sommeil et du réveil, du passage de la mort à la vie, du refuge contre la persécution.
@@ -44,10 +44,10 @@ Elle ferme la vallée au sud. C'est la montagne de l'habitation divine.
 
 Entre les deux montagnes s'étend la ville antique elle-même :
 
-- **L'Artémision**, temple d'Artémis et l'une des Sept Merveilles du monde, se dressait dans la plaine, hors de la ville : la déesse tutélaire veillait sur la cité depuis son propre domaine.
+- **L'Artémision**, temple d'[Artémis](../ephesus-artemis-amazons-mary/) et l'une des Sept Merveilles du monde, se dressait dans la plaine, hors de la ville : la déesse tutélaire veillait sur la cité depuis son propre domaine.
 - **La voie des Curetes** relie les hauteurs au cœur urbain ; les Curetes, prêtres-danseurs mythiques, frappaient leurs boucliers pour couvrir les cris de Léto accouchant d'Artémis et détourner l'attention d'Héra.
 - **Le grand théâtre** (24 000 places) : lieu de l'émeute contre saint Paul (« Grande est l'Artémis des Éphésiens ! », Actes 19).
-- **La fontaine de Trajan et le temple d'Hadrien** alignent le culte impérial sur l'axe processionnel.
+- **La fontaine de Trajan et le temple d'Hadrien** alignent le [culte impérial](../ephesus-emperors-feminine/) sur l'axe processionnel.
 
 ---
 

@@ -49,21 +49,21 @@ Enlightenment values — liberty, equality, reason, human rights — are used by
 |--------|-----------|-------------------|
 | **Ho Chi Minh** | Paris | Cites the Declaration of the Rights of Man in Vietnam's declaration of independence (1945) |
 | **Frantz Fanon** | Medicine in Lyon, philosophy | Turns the Hegelian dialectic (master-slave) against the colonizer |
-| **Ferhat Abbas** | Pharmacy in Algiers | Demands the application of French republican values to Algeria |
+| **Ferhat Abbas** | Pharmacy in Algiers | Demands the application of French republican values to [Algeria](../maghreb-colonization/) |
 | **Gandhi** | Law in London | Uses British liberalism against the British Empire |
 | **Senghor** | Aggregation in grammar, Paris | Uses the French language and philosophy to theorize negritude |
 | **Bourguiba** | Law in Paris | A French-trained modernist, turns the republican model around |
 
 ### The printing press and media
 
-The printing press — which the Ottoman world had refused for three centuries — is adopted in the 19th century in the Arab world. It enables the *nahda* (Arab renaissance), the spread of nationalist ideas, and political mobilization.
+The [printing press](../xativa-paper/) — which the Ottoman world had refused for three centuries — is adopted in the 19th century in the Arab world. It enables the *nahda* (Arab renaissance), the spread of nationalist ideas, and political mobilization.
 
 The press, radio, then television — European technologies — become the vehicles of independence movements.
 
 ### Military technology
 
 Independence armies use European weapons (or Soviet ones — another variant of industrial modernity):
-- The Algerian ALN fights with captured French weapons and Kalashnikovs
+- The [Algerian ALN](../french-flag-harkis/) fights with captured French weapons and Kalashnikovs
 - The Viet Minh uses artillery at Dien Bien Phu (1954)
 - African liberation movements are armed by both blocs
 

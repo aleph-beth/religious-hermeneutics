@@ -89,7 +89,7 @@ In mainstream Sunni Islam, the decisive turning point is not simply anti-intelle
 * Epistemological consequence: reason can describe regularities, but struggles to establish a stable ontological necessity (in the Aristotelian/Avicennian-Averroist sense).
 
 **Canonical turning point: al-Ghazālī**
-Al-Ghazālī, in his critique of philosophers (*Tahāfut al-falāsifa*), specifically attacks the idea that natural causes **necessitate** their effects, because, according to him, this would limit divine intervention (miracles) and threaten the uniqueness of divine action.
+[Al-Ghazālī](../ghazali-title-against-philosophy/), in his critique of philosophers (*Tahāfut al-falāsifa*), specifically attacks the idea that natural causes **necessitate** their effects, because, according to him, this would limit divine intervention (miracles) and threaten the uniqueness of divine action.
  
 This is not a rejection of empirical observation, but a rejection of “necessitarian” metaphysical inference. 
 
@@ -136,7 +136,7 @@ However, in the majority Sunni configuration, polysemy tends to be **re-closed**
 
 ### The disqualification of philosophy: from an internal tool to suspicion of external influence (Greek, elitist, subversive)
 
-Philosophy (falsafa) did indeed exist **in** the Islamic world, and at a high level. But within the Sunni majority, it underwent a process of **delegitimization**: not because it was “reason” in general, but because it embodies a **speculative metaphysical** reason that is considered dangerous when it claims to arbitrate religion.
+Philosophy ([falsafa](../falsafa-caliphate/)) did indeed exist **in** the Islamic world, and at a high level. But within the Sunni majority, it underwent a process of **delegitimization**: not because it was “reason” in general, but because it embodies a **speculative metaphysical** reason that is considered dangerous when it claims to arbitrate religion.
 
 **Sunni position:**
 
@@ -170,13 +170,13 @@ Between the 8th and early 13th centuries, the Islamic world was one of the most 
 
 Under the Abbasids, and particularly in Baghdad, the *Bayt al-Ḥikma* (House of Wisdom) played a structuring role. Greek (Aristotle, Plotinus, Galen), Syriac, and Persian works were translated into Arabic, not as mere scholarly curiosities, but as conceptual tools for thinking about theology, law, and cosmology.
 
-It was in this context that the *falāsifa* (al-Kindī, al-Fārābī, Avicenna, then Averroes) developed. Their project was not to secularize revelation, but to make it intelligible:
+It was in this context that the *falāsifa* (al-Kindī, [al-Fārābī](../semitic-reason/), Avicenna, then Averroes) developed. Their project was not to secularize revelation, but to make it intelligible:
 
 * causality is conceived as necessary; 
 * the human intellect is capable of accessing the order of reality; 
 * the Law (sharīʿa) must be understood at different levels, including a rational and symbolic level.
 
-At the same time, rationalist theological currents (Muʿtazilism) and forms of structured esotericism (Ismailism, Imamite Shiism) maintained a plurality of interpretation. Philosophy was not yet external to Islam: it was one of its possible internal languages.
+At the same time, rationalist theological currents ([Muʿtazilism](../laicite-mutazilisme/)) and forms of structured esotericism (Ismailism, Imamite Shiism) maintained a plurality of interpretation. Philosophy was not yet external to Islam: it was one of its possible internal languages.
 
 This period is therefore characterized by a **fruitful tension**: Revelation imposes a normative framework, but philosophical reason remains a legitimate tool for exploring its deeper meaning. It is in this space that Maimonides can write in Judeo-Arabic, at the very heart of the Islamic world, without appearing to be a foreign body.
 
@@ -194,7 +194,7 @@ The destruction of urban centers, libraries, and scholarly institutions led to t
 
 In this context, voluntarist theology (Acharism) found particularly fertile ground. The idea of necessary causality, already contested, becomes suspect: if the world can be destroyed at any moment, it is because it is not based on intelligible laws, but on absolute divine will.
 
-Philosophy, associated with an urban elite and a collapsed old order, is gradually discredited. Averroes is marginalized, then neutralized; the falāsifa ceased to be a living tradition and became an object of refutation or marginal scholarship.
+Philosophy, associated with an urban elite and a collapsed old order, is gradually discredited. [Averroes](../averroes-maimonides/) is marginalized, then neutralized; the falāsifa ceased to be a living tradition and became an object of refutation or marginal scholarship.
 
 ---
 

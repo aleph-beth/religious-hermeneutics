@@ -16,7 +16,7 @@ date: 2026-01-26
 
 ### Medina: a predominantly Jewish city before the pact
 
-Any historically rigorous reading of the Medina Charter must start from a fact that is often downplayed in subsequent reconstructions: **at the beginning of the 7th century, Yathrib/Medina was not a predominantly Muslim city**. Of the five major tribal groups that structured the city and its immediate territory, **three were established Jewish tribes** (Banū Qaynuqāʿ, Banū Naḍīr, Banū Qurayẓa), with their own economic networks, alliances, laws, and political memory.
+Any historically rigorous reading of the Medina Charter must start from a fact that is often downplayed in subsequent reconstructions: **at the beginning of the 7th century, Yathrib/Medina was not a predominantly Muslim city**. Of the five major tribal groups that structured the city and its immediate territory, **three were established Jewish tribes** (Banū Qaynuqāʿ, Banū Naḍīr, [Banū Qurayẓa](../medina-conflict-management/)), with their own economic networks, alliances, laws, and political memory.
 
 The Arab clans—Aws and Khazraj—were themselves divided by various religious affiliations and did not constitute a homogeneous confessional bloc. Muhammad's preaching therefore took place in an **already pluralistic** space, where Judaism was neither marginal nor external, but **structural**.
 
@@ -46,7 +46,7 @@ In this context, **Judaism and Christianity are not outside the community**, but
 
 ### *Umma*: an inclusive political community
 
-The term *umma*, as used in the Charter, refers to a **community of responsibility**, not a church. It refers to a legal and military confederation based on loyalty to the pact and solidarity in the face of external threats.
+The term *[umma](../medina-umma-dhimma/)*, as used in the Charter, refers to a **community of responsibility**, not a church. It refers to a legal and military confederation based on loyalty to the pact and solidarity in the face of external threats.
 
 Being a member of the *umma* means:
 
@@ -79,7 +79,7 @@ The historical strength of the Charter lies precisely in this point: it preserve
 
 ### The moment of crisis: conflict, rupture, and rewriting of the pact
 
-The pluralistic dynamic promoted by the Charter of Medina did not remain in a neutral historical space. It was quickly subjected to internal tensions related to war, ruptures in alliances, and the recomposition of power. Conflicts with certain Jewish tribes, armed clashes, and the gradual assertion of Muhammad's authority as supreme arbiter altered the initial framework of the pact.
+The pluralistic dynamic promoted by the Charter of Medina did not remain in a neutral historical space. It was quickly subjected to internal tensions related to war, ruptures in alliances, and the recomposition of power. Conflicts with certain [Jewish tribes](../jews-medina-isa/), armed clashes, and the gradual assertion of Muhammad's authority as supreme arbiter altered the initial framework of the pact.
 
 At this stage, it was not yet a theology in the strict sense, but rather a political hardening. Plurality remained formally accepted, but it was now conditional on the recognition of a central authority. The pact ceased to be strictly horizontal; it became asymmetrical. This transformation marked a first decisive shift: the alliance was no longer merely contractual, it became subordinate.
 
@@ -133,7 +133,7 @@ This transformation sheds light on the ambiguous status of the document: fundame
 
 Part II highlights a process of gradual closure: what was initially an open vocabulary, inscribed in a logic of pact, becomes a language of exclusive identity. This shift is not the result of a sudden revelation or a doctrinal break, but of a political and hermeneutic reconfiguration.
 
-The Charter of Medina thus appears as the site of a major historical shift: one in which a multicultural alliance is transformed, in successive layers, into the symbolic foundation of an institutional religion. This dynamic paved the way for the Umayyad turning point, when imperial centralization and the theologization of vocabulary reached their full maturity.
+The Charter of Medina thus appears as the site of a major historical shift: one in which a multicultural alliance is transformed, in successive layers, into the symbolic foundation of an institutional religion. This dynamic paved the way for the [Umayyad turning point](../expansion-islam-internal-divisions/), when imperial centralization and the theologization of vocabulary reached their full maturity.
 
 ## 3. The Umayyad turning point: from inherited plurality to imperial unification {#s3}
 

@@ -54,7 +54,7 @@ Collective accusations attribute to the entire Jewish people a will, a power or 
 
 The myth claims that a hidden Jewish group directs history: wars, revolutions, crises, epidemics. During the Black Death, Jews are accused of poisoning wells, and confessions obtained under torture trigger massacres, as in Strasbourg in 1349. In the nineteenth century, the conspiracy becomes political with Abbé Barruel (1797) and then Hermann Goedsche's novel *Biarritz* (1868).
 
-The *Protocols of the Elders of Zion* is its completed form. It is a forgery fabricated around 1901-1903 in the entourage of the tsarist police, largely plagiarized from Maurice Joly's pamphlet against Napoleon III. *The Times* exposed the falsification in 1921. Yet the text fed Henry Ford, Nazi propaganda, and then the 1988 Hamas Charter, which cites it in Article 32.
+The *Protocols of the Elders of Zion* is its completed form. It is a forgery fabricated around 1901-1903 in the entourage of the tsarist police, largely plagiarized from Maurice Joly's pamphlet against Napoleon III. *The Times* exposed the falsification in 1921. Yet the text fed Henry Ford, Nazi propaganda, and then the 1988 [Hamas](../stones-trees-law/) Charter, which cites it in Article 32.
 
 The myth is irrefutable: the absence of evidence becomes proof that the conspiracy is well hidden. It even tolerates contradiction, since Jews are accused of being both capitalists and Bolsheviks.
 
@@ -78,7 +78,7 @@ This is the common mechanism of all collective accusations. Yesterday a communit
 
 ### The calendar as a reservoir of suspicion
 
-The Jewish calendar is lunisolar: lunar months, and a thirteenth month added 7 years out of 19. Its festivals have been loaded with accusations. Passover, close to Easter, fed the ritual murder libel. Purim, where Haman's effigy was burned, was read as a mockery of the cross, hence a ban in the Theodosian Code in 408. Today, a conspiracist numerology claims that events are "scheduled" on Jewish dates. In reality, it is the attackers who choose these dates to strike gathered communities: Halle on Yom Kippur 2019, October 7, 2023, the day of Simhat Torah, Manchester on Yom Kippur 2025.
+The Jewish calendar is lunisolar: lunar months, and a thirteenth month added 7 years out of 19. Its festivals have been loaded with accusations. Passover, close to Easter, fed the ritual murder libel. [Purim](../morris-cohen-esther/), where Haman's effigy was burned, was read as a mockery of the cross, hence a ban in the Theodosian Code in 408. Today, a conspiracist numerology claims that events are "scheduled" on Jewish dates. In reality, it is the attackers who choose these dates to strike gathered communities: Halle on Yom Kippur 2019, [October 7](../kafir-dajjal-october-7/), 2023, the day of Simhat Torah, Manchester on Yom Kippur 2025.
 
 ## 4. Accusations Targeting the Jew as an Individual {#s4}
 

@@ -14,7 +14,7 @@ description: "In a story where every hero is a man, the cave, the baker-woman, t
 
 ## 1. The story {#s1}
 
-Under the persecution of Emperor Decius (around 250), seven young Christians of high birth flee Ephesus and take refuge in a cave on Mount Pion; the emperor has them walled in alive. Put to sleep by God, they awake nearly two centuries later, under Theodosius II, at the height of the controversy over the resurrection of bodies: their waking becomes the living proof that God raises the dead. The Qur'an (surat al-Kahf) makes them the People of the Cave (*Ashāb al-Kahf*), naming none of the characters and fixing neither their exact number nor the place, making the story available to every land.
+Under the persecution of Emperor Decius (around 250), seven young Christians of high birth flee Ephesus and take refuge in a cave on [Mount Pion](../ephesus-sacred-geography/); the emperor has them walled in alive. Put to sleep by God, they awake nearly two centuries later, under Theodosius II, at the height of the controversy over the resurrection of bodies: their waking becomes the living proof that God raises the dead. The Qur'an (surat al-Kahf) makes them the People of the Cave (*Ashāb al-Kahf*), naming none of the characters and fixing neither their exact number nor the place, making the story available to every land.
 
 ---
 
@@ -36,7 +36,7 @@ Local tradition calls the cave the "witch's cave": a woman healer is said to hav
 
 ### The guardian of the threshold
 
-In the Qur'anic version, the dog Qitmir lies on the threshold of the cave. Now the function of guardian of thresholds and crossroads belonged, in Ephesian antiquity, to Hecate, associated with Artemis at Ephesus itself, where she had her sanctuary in front of the city, and where statues of Artemis often carry figures of Hecate. The guardian of the cave's threshold discreetly takes the place of the goddess of thresholds.
+In the Qur'anic version, the dog Qitmir lies on the threshold of the cave. Now the function of guardian of thresholds and crossroads belonged, in Ephesian antiquity, to Hecate, associated with [Artemis](../ephesus-artemis-amazons-mary/) at Ephesus itself, where she had her sanctuary in front of the city, and where statues of Artemis often carry figures of Hecate. The guardian of the cave's threshold discreetly takes the place of the goddess of thresholds.
 
 ---
 
