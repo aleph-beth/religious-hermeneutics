@@ -29,6 +29,8 @@ const lang = langOf(Astro.url);
 const path = pathInLang(Astro.url);
 const urlIn = (l: Lang) => new URL(`${homeOf(l)}${path}`, Astro.site).href;
 const canonical = urlIn(lang);
+// Drawn at build time by src/pages/og/[lang]/[...page].png.ts
+const shareImage = new URL(`${BASE}og/${lang}/${path.replace(/\/$/, '') || 'index'}.png`, Astro.site).href;
 ---
 
 <!DOCTYPE html>
@@ -46,11 +48,17 @@ const canonical = urlIn(lang);
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
   <meta property="og:type" content={type} />
+  <meta property="og:image" content={shareImage} />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content={title} />
   <meta property="og:locale" content={OG_LOCALES[lang]} />
   {langs.filter(l => l !== lang).map(l => <meta property="og:locale:alternate" content={OG_LOCALES[l]} />)}
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   {published && <meta property="article:published_time" content={published} />}
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content={shareImage} />
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
   <link rel="alternate" type="application/rss+xml" title="Midrash" href={`${homeOf(lang)}rss.xml`} />
