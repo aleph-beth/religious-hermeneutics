@@ -1,0 +1,37 @@
+---
+/** About page, written in src/about/<lang>.md (French and English only). */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import * as fr from '../../about/fr.md';
+import * as en from '../../about/en.md';
+import { ABOUT, type AboutLang } from '../../lib/i18n';
+
+export const getStaticPaths = () => Object.keys(ABOUT).map(lang => ({ params: { lang } }));
+
+const lang = Astro.params.lang as AboutLang;
+const { Content } = { fr, en }[lang];
+const { title, description } = ABOUT[lang];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  name: title,
+  description,
+  inLanguage: lang,
+  mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+};
+---
+
+<BaseLayout title={`${title} – Midrash`} description={description} langs={Object.keys(ABOUT) as AboutLang[]} jsonLd={jsonLd}>
+  <div class="about-page container-article">
+    <h1>{title}</h1>
+    <div class="article-content"><Content /></div>
+  </div>
+</BaseLayout>
+
+<style>
+  .about-page { padding-top: var(--space-xl); padding-bottom: var(--space-2xl); }
+  h1 { font-size: 2.2rem; line-height: 1.2; letter-spacing: -0.02em; margin-bottom: var(--space-lg); }
+  .article-content { font-size: 1.05rem; line-height: 1.75; }
+  .article-content :global(h2) { font-size: 1.45rem; margin: var(--space-xl) 0 var(--space-sm); }
+  .article-content :global(p) { margin-bottom: var(--space-md); }
+  @media (max-width: 640px) { h1 { font-size: 1.7rem; } }
+</style>

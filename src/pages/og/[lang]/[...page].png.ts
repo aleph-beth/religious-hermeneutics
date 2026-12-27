@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { categories, dossiers, dossierTexts } from '../../../data/dossiers';
 import { loadArticles } from '../../../lib/articles';
-import { LANGS, SITE_META } from '../../../lib/i18n';
+import { ABOUT, LANGS, SITE_META, type AboutLang } from '../../../lib/i18n';
 import { renderShareImage, type ShareImage } from '../../../lib/share-image';
 
 const DOSSIER = { en: 'Dossier', fr: 'Dossier', zh: '专题', es: 'Dosier', hi: 'संग्रह' };
@@ -14,6 +14,7 @@ export async function getStaticPaths() {
     const image = (page: string, props: Omit<ShareImage, 'lang'>) => ({ params: { lang, page }, props: { lang, ...props } });
     return [
       image('index', { title: SITE_META[lang].title.replace(/^Midrash – /, '') }),
+      ...(lang in ABOUT ? [image('about', { title: ABOUT[lang as AboutLang].title })] : []),
       ...Object.entries(dossiers).map(([id, d]) =>
         image(`dossiers/${id}`, { title: dossierTexts(d).title[lang], kicker: DOSSIER[lang], glyph: d.icon })),
       ...all[lang].filter(a => pairs.has(a.data.pair)).map(a => {

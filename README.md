@@ -13,6 +13,7 @@ src/content/en/<slug>.md   version anglaise
 src/content/fr/<slug>.md   version française
 src/data/dossiers.ts       dossiers (séries en plusieurs volets) et catégories
 src/pages/                 /<lang>/, /<lang>/articles/<slug>/, /<lang>/dossiers/<id>/ (sans langue : redirections)
+src/about/<lang>.md        page « À propos » (FR et EN)
 src/lib/share-image.ts     images de partage, générées à partir des titres
 scripts/check-content.mjs  vérification des conventions éditoriales
 ```
