@@ -14,9 +14,17 @@
   "dependencies": {
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.7",
-    "astro": "^5.7.10"
+    "@fontsource/newsreader": "^6.0.0",
+    "@fontsource/noto-sans-phoenician": "^6.0.0",
+    "@fontsource/noto-serif": "^6.0.0",
+    "@fontsource/noto-serif-devanagari": "^6.0.0",
+    "@fontsource/noto-serif-sc": "^6.0.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "astro": "^5.7.10",
+    "fontkit": "^3.1.1"
   },
   "devDependencies": {
+    "@types/fontkit": "^2.0.9",
     "remark-custom-heading-id": "^2.0.0"
   }
 }
