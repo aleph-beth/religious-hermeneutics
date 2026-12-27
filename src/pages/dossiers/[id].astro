@@ -34,9 +34,17 @@ const totalMinutesZh = parts.reduce((sum, a) => sum + readingTime(zhOf(a.data.pa
 const totalMinutesEs = parts.reduce((sum, a) => sum + readingTime(esOf(a.data.pair)?.body), 0);
 const totalMinutesHi = parts.reduce((sum, a) => sum + readingTime(hiOf(a.data.pair)?.body), 0);
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const dossierJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: meta.titleEn,
+  description: meta.descEn,
+  inLanguage: ['en', 'fr', 'zh', 'es', 'hi'],
+  mainEntityOfPage: new URL(Astro.url.pathname, Astro.site).href,
+};
 ---
 
-<BaseLayout title={`${meta.titleEn} – Midrash`} description={meta.descEn}>
+<BaseLayout title={`${meta.titleEn} – Midrash`} description={meta.descEn} jsonLd={dossierJsonLd}>
   <div class="dossier-page container-article">
     <nav class="dossier-toolbar">
       <a href={`${base}#library`} class="back-link">

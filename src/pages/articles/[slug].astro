@@ -105,9 +105,24 @@ const dateHi = formatDate(enArticle.data.date, 'hi-IN');
 
 const catInfo = categoryBadges[enArticle.data.category] || { labelEn: 'Essay', labelFr: 'Essai', labelZh: '文章', labelEs: 'Ensayo', labelHi: 'nibandh', badgeClass: 'badge-hermeneutics' };
 const base = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+
+// Structured data: one URL serves the five language blocks (data-lang), so inLanguage lists them all.
+const articleUrl = new URL(Astro.url.pathname, Astro.site).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: enArticle.data.title,
+  description: enArticle.data.description || undefined,
+  inLanguage: ['en', 'fr', 'zh', 'es', 'hi'],
+  datePublished: enArticle.data.date || undefined,
+  author: { '@type': 'Organization', name: 'Midrash' },
+  publisher: { '@type': 'Organization', name: 'Midrash' },
+  mainEntityOfPage: articleUrl,
+  keywords: enArticle.data.tags?.join(', ') || undefined,
+};
 ---
 
-<BaseLayout title={`${enArticle.data.title} – Midrash`} description={enArticle.data.description} type="article" published={enArticle.data.date}>
+<BaseLayout title={`${enArticle.data.title} – Midrash`} description={enArticle.data.description} type="article" published={enArticle.data.date} jsonLd={jsonLd}>
   <div class="article-layout container-article">
     <!-- Top Reading Toolbar -->
     <nav class="reading-toolbar">
