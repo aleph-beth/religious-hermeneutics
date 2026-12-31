@@ -4,7 +4,7 @@ import remarkCustomHeadingId from 'remark-custom-heading-id';
 import rehypeSemitic from './src/lib/rehype-semitic.mjs';
 
 export default defineConfig({
-  site: 'https://aleph-beth.github.io',
+  site: 'https://midrash.academy',
   base: '/',
   output: 'static',
   integrations: [sitemap()],

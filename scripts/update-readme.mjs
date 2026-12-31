@@ -7,7 +7,7 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const ROOT = new URL('..', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
-const SITE = 'https://aleph-beth.github.io/religious-hermeneutics/';
+const SITE = 'https://midrash.academy/';
 
 function frontmatter(file) {
   const raw = readFileSync(file, 'utf8');
